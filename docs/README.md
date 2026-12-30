@@ -1,6 +1,6 @@
 # 研究文档总索引
 
-**Le Cao**　·　[首页](../README.md) · [按问题查找](contents/series.md) · [专题导读](five-research/README.md) · [25 个验收命题](five-research/verified.md)
+**Le Cao**　·　[首页](../README.md) · [按问题查找](contents/series.md) · [专题导读](five-research/README.md)
 
 下表按来源逐篇编排。每份研究文稿只计一次，专题导读和导航页另列。
 

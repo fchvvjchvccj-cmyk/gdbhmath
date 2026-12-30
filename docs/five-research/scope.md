@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [专题导读](README.md)
 
-[分册目录](README.md) · [验收命题](verified.md)
+[分册目录](README.md)
 
 | 研究记录 | 可以推出什么 | 还要核对什么 |
 | --- | --- | --- |

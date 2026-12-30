@@ -9,6 +9,6 @@
 | 频谱只保留一部分时会丢掉什么？ | [衍射与临界距离](research-diffraction.md) · [统一恢复](../five-research/C.md) |
 | 怎样保证不同目标选到不冲突的见证？ | [分拆与匹配](../five-research/A.md) · [带标签配平](../five-research/B.md) |
 | 数位条件如何转成乘积或多项式的界？ | [数位筛](../five-research/E.md) · [条件与变分](../five-research/F.md) |
-| 可以用几条记录选出原解？ | [样本压缩](../five-research/G.md) · [相关验收题](../five-research/G-verified.md) |
-| 哪些统计量可以识别序列、树或周期系数？ | [重构与周期级数](../five-research/H.md) · [相关验收题](../five-research/H-verified.md) |
+| 可以用几条记录选出原解？ | [样本压缩](../five-research/G.md) |
+| 哪些统计量可以识别序列、树或周期系数？ | [重构与周期级数](../five-research/H.md) |
 | 怎样追查前置引理？ | [引理与来源](asset-sources.md) · [论文说明](papers.md) |
