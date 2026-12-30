@@ -1,15 +1,15 @@
 # 均匀抽取全部真配对时，可以用哪些邻近素数作对照
 
-**Le Cao**　·　[56　真素数配对标签与相位信道](../INDEX.md#t56)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [56　真素数配对标签与相位信道](../INDEX.md#t56)
 
-2026-12-18 · [交替段](GOLDBACH-PRIME-RUNS.md) · [两端相位判别](GOLDBACH-PHASE-TEST.md) · [C0007 专题](../INDEX.md#t42)
+2026-12-18 · [数学资产库](../MATH-ASSETS.md) · [交替段](GOLDBACH-PRIME-RUNS.md) · [两端相位判别](GOLDBACH-PHASE-TEST.md) · [C0007](../conjectures/C0007.md)
 
 ## 1. 固定正侧的抽样法
 
 采用[交替段篇](GOLDBACH-PRIME-RUNS.md)的 $X,\mathcal J,\eta,b$。这里 $Y=|\mathcal J|\ge X^{1/3+\eta}$，$L=\log X$。先固定一个 $210\mid Q$、$Q\le L^b$，可随 $X$ 改变。对每个偶数 $M\in\mathcal J$，令
 
 $$
- \mathcal P_M^+=\{p\in I_M:p,\ M-p\text{ 都是素数}\},\qquad
+\mathcal P_M^+=\{p\in I_M:p,\ M-p\text{ 都是素数}\},\qquad
  P_M=\operatorname{Unif}(\mathcal P_M^+).
 $$
 
@@ -20,7 +20,7 @@ $$
 **平均界。** 可同时为所有 $T\ge0$ 取同一构造，使
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  \frac1Y\sum_{\substack{M\in\mathcal J\\2\mid M}} d_M(T)
  \ll_{\eta,b}
      \frac{(1+\log L)^2}{L}+\frac{TQL}{X}.}                      \tag{1}
@@ -40,25 +40,25 @@ $$
 直接把质量 $1/P$ 的每对耦合，剩余质量任意耦合，得到
 
 $$
- d_M(T)\le B_M/P+C\,T S_M/(XP).                                \tag{2}
+d_M(T)\le B_M/P+C\,T S_M/(XP).                                \tag{2}
 $$
 
 这避免用很小的成功送出数作分母。若 $P>0$ 但无后继，对照费用 1 也满足 (2)。
 
 ## 3. 计数要先固定左端，再让目标变化
 
-原短段估计式 (17)和封顶和不超过真配对总权给出 $P\gg X/L^2$，例外目标数为 $O_{\eta}(Y/L^3)$。对例外目标直接付 1。下面两项取遍全部目标。
+[原短段估计式 (17)](../research-quantum/C0007-LITERATURE.md)和封顶和不超过真配对总权给出 $P\gg X/L^2$，例外目标数为 $O_{\eta}(Y/L^3)$。对例外目标直接付 1。下面两项取遍全部目标。
 
 **未送出的正点。** 这种正点要么后面又是正点，要么在细类末尾。前者按[交替段篇式 (4)](GOLDBACH-PRIME-RUNS.md)取 $k=2$，后者每个块至多 $Q$ 个，合计
 
 $$
- \sum_M B_M\ll_\eta \frac{XY(1+\log L)^2}{L^3}+Y Q\sqrt X.      \tag{3}
+\sum_M B_M\ll_\eta \frac{XY(1+\log L)^2}{L^3}+Y Q\sqrt X.      \tag{3}
 $$
 
 **成功送出的总距离。** 把 $[X/4,3X/2]$ 的真素数按模 $Q$ 预先分列。每列所有相邻间隔望远镜相加至多 $2X$，全体至多 $2XQ$。同一块内的相邻同类素数在预排列中也相邻。固定一条这样的边 $(p,p')$，仅当 $M-p$ 为素数才可能使用。由[有限上界筛式 (3)](SIEVE-OVERLAP.md)取一个偏移，这样的 $M\in\mathcal J$ 至多 $O_\eta(Y/L)$ 个。这里不要求对某个固定素数间隔有渐近计数。于是
 
 $$
- \sum_M S_M\ll_\eta XQY/L.                                     \tag{4}
+\sum_M S_M\ll_\eta XQY/L.                                     \tag{4}
 $$
 
 (2)–(4) 给出 (1)，末点项 $O(QL^2/\sqrt X)$ 可吸收。若对单个目标只用所有间隔之和，第二项会多付一个 $L$。
@@ -68,7 +68,7 @@ $$
 对任意固定 $0<\delta<1$，可一次除去 $O_{\delta,\eta,b}(Y/L^\delta)$ 个目标。其余每个目标都有 $P\gg X/L^2$，且对所有 $T$ 同时有
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  d_M(T)\ll_{\delta,\eta,b}
         \frac{(1+\log L)^2}{L^{1-\delta}}
            +\frac{TQ L^{1+\delta}}X .}                          \tag{5}

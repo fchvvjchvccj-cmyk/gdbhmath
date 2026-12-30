@@ -1,8 +1,8 @@
 # 反复命中的素数怎样限制整段覆盖
 
-**Le Cao**　·　[16　带噪预测与覆盖数](../INDEX.md#t16)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [16　带噪预测与覆盖数](../INDEX.md#t16)
 
-2026-12-16 · [只命中一次的素数](PERMUTATION-OBSTRUCTION.md) · [覆盖数的同阶上下界](WINDOW-COVERING-NUMBERS.md) · [耦合长度](COUPLING-SCALES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [只命中一次的素数](PERMUTATION-OBSTRUCTION.md) · [覆盖数的同阶上下界](WINDOW-COVERING-NUMBERS.md) · [耦合长度](COUPLING-SCALES.md)
 
 **问题。** 当观测误差为常数乘 $1/k$，只命中一次的素数给出的覆盖代价为 $\exp(c k\log\log k/\log k)$。这里利用 $p\le k$ 的重复命中，把指数再提高一个 $\log\log k$ 因子。关键是固定一条有代表性的可行样本，让第二条样本的每个素数都受第一条的非空行集合约束。以下为纸面推导。
 

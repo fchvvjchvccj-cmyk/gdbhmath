@@ -1,8 +1,8 @@
 # 三角和的交替余弦展开与窗口能量
 
-**Le Cao**　·　[20　抽样、频谱与有符号能量](../INDEX.md#t20)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [20　抽样、频谱与有符号能量](../INDEX.md#t20)
 
-2026-12-15 · [反射窗](REFLECTED-WINDOWS.md) · [方差判据](WINDOW-ENERGY-CRITERIA.md) · [两种上界的差距](SIGNED-ENERGY-GAP.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [反射窗](REFLECTED-WINDOWS.md) · [方差判据](WINDOW-ENERGY-CRITERIA.md) · [两种上界的差距](SIGNED-ENERGY-GAP.md)
 
 **可复用结论。** 三角域 $a+b\le N$ 对应一个实对称矩阵。把它对角化后，奇数编号的项相加，偶数编号的项相减。若把每项改成正号，所得量与内部窗能量相差至多绝对常数倍。于是可以在**同一组频率**上比较两条证明路线，无须另选右端点。
 

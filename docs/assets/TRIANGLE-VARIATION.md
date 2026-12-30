@@ -1,8 +1,8 @@
 # 三角和的局部总变差与正负大值点数
 
-**Le Cao**　·　[03　中心三角和的短区间振荡](../INDEX.md#t03)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [03　中心三角和的短区间振荡](../INDEX.md#t03)
 
-2026-12-15 · [筛重合](SIEVE-OVERLAP.md) · [短区间振荡](TRIANGLE-OSCILLATION.md) · [偏差尾部](RESIDUE-TAILS.md) · [真实素数分拆](PRIMORIAL-PAIRS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [筛重合](SIEVE-OVERLAP.md) · [短区间振荡](TRIANGLE-OSCILLATION.md) · [偏差尾部](RESIDUE-TAILS.md) · [真实素数分拆](PRIMORIAL-PAIRS.md)
 
 **可以取走的工具。** 对连续 $k$ 个目标，逐点使用素数对上界会付出 $k\log\log X$ 的因子。先将小素数造成的局部乘积展开，再对区间求和，可以把这个因子换成 $k+\log\log X$。该量级在最坏的区间上可以达到。
 
@@ -49,7 +49,7 @@ $$
 
 **下界。** 由[真实素数分拆篇第 1 节](PRIMORIAL-PAIRS.md)取 $H=\lfloor X/2\rfloor$、$[u,v]=[1/4,3/4]$，存在 $n_0\in(X/2,X]$ 有 $\gg X\ell/\log^2 X$ 个分拆，两个素数均 $\gg X$。故 $G(n_0)\gg X\ell$，$\Delta T(n_0)\gg X\ell$。另一方面，对奇数 $n$，一个加数必为 2 的幂，故 $G(n)\ll\log^2 X$。由素数定理，$\Delta T(n)=-(1+o(1))n$ 对区间内的奇数一致成立。取包含 $n_0$ 的连续 $k$ 项，当 $k\ge2$ 时至少有 $\lfloor k/2\rfloor$ 个奇数。两部分合并即得下界，$k=1$ 用 $n_0$ 即可。
 
-**后续推导（2026-12-16）。** [大跳跃左右的变化](TRIANGLE-NEIGHBORS.md)在许多选定的中心处保留每一侧的符号，得到两段的累计变化都以 $-(n/2)\log k$ 为主项。由此可在中心一侧取得连续约 $\sqrt{\log X}$ 个同号大值。该结论只保证两种符号中至少一种，下面的第 3 节另行处理指定符号。
+**后续推导（2026-12-16）。** [大跳跃左右的变化](TRIANGLE-NEIGHBORS.md)在许多选定的中心处保留每一侧的符号，得到两段的累计变化都以 $-(n/2)\log k$ 为主项。该结论只保证两种符号中至少一种，下面的第 3 节另行处理指定符号。
 
 ## 3. 将一个余数类的平均放大为许多不同的点
 

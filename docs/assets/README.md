@@ -1,587 +1,1052 @@
-# 文件名索引
+# 数学笔记 · 逐篇索引
 
-**Le Cao**　·　[首页](../../README.md)　·　[专题索引](../INDEX.md)　·　[问题索引](../MATH-ASSETS.md)　·　[见证清单](../WITNESSES.md)
+**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [分册目录](../five-research/README.md)
 
-按文件名排序。点击文件名打开笔记，点击专题查看同组的其他笔记。
+本栏收录 **827** 份文稿。点击篇名打开正文。
 
-[A](#file-a)　[B](#file-b)　[C](#file-c)　[D](#file-d)　[E](#file-e)　[F](#file-f)　[G](#file-g)　[H](#file-h)　[I](#file-i)　[J](#file-j)　[L](#file-l)　[M](#file-m)　[N](#file-n)　[O](#file-o)　[P](#file-p)　[Q](#file-q)　[R](#file-r)　[S](#file-s)　[T](#file-t)　[U](#file-u)　[W](#file-w)　[Z](#file-z)
+原有 62 个专题见[早期专题索引](../INDEX.md)。本页按英文文件名首字母排列，已纳入分册的文章同时标出固定编号。
+
+[A](#file-a) · [B](#file-b) · [C](#file-c) · [D](#file-d) · [E](#file-e) · [F](#file-f) · [G](#file-g) · [H](#file-h) · [I](#file-i) · [J](#file-j) · [K](#file-k) · [L](#file-l) · [M](#file-m) · [N](#file-n) · [O](#file-o) · [P](#file-p) · [Q](#file-q) · [R](#file-r) · [S](#file-s) · [T](#file-t) · [U](#file-u) · [V](#file-v) · [W](#file-w) · [Z](#file-z)
 
 <a id="file-a"></a>
 
 ## A
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [ABEL-PRIME-TRANSFER.md](ABEL-PRIME-TRANSFER.md) | 指数平滑后，用完整分拆的均方替换任意一侧的素数权 | [01　稠密素数集的分拆损失](../INDEX.md#t01) |
-| [ADAPTIVE-PRIME-QUERIES.md](ADAPTIVE-PRIME-QUERIES.md) | 逐次补查整除次数，为什么通常至少要查剩余素因子的一半 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [ALL-SCALES.md](ALL-SCALES.md) | 同一份随机选择怎样同时控制所有窗口长度 | [34　多尺度抽样常数](../INDEX.md#t34) |
-| [ALTERNATING-MOMENT-MATCHING.md](ALTERNATING-MOMENT-MATCHING.md) | 在交替标签上匹配两套矩，同时限制每个点的概率 | [56　真素数配对标签与相位信道](../INDEX.md#t56) |
-| [ANCHOR-DIFFRACTION.md](ANCHOR-DIFFRACTION.md) | 单个异类参考点让强度谱恢复整个集合 | [52　衍射、双谱与反射算子](../INDEX.md#t52) |
-| [AREA-DUAL.md](AREA-DUAL.md) | 带高度截止的区间族有一个最小面积预算 | [45　禁子集和、倒数和与证书](../INDEX.md#t45) |
+| [指数平滑后，用完整分拆的均方替换任意一侧的素数权](ABEL-PRIME-TRANSFER.md) | `ABEL-PRIME-TRANSFER` | — |
+| [多种模型、未知误差尺度与跨空间最优恢复](ADAPTIVE-LIFT.md) | `ADAPTIVE-LIFT` | [C115](../five-research/C.md) |
+| [逐次补查整除次数，为什么通常至少要查剩余素因子的一半](ADAPTIVE-PRIME-QUERIES.md) | `ADAPTIVE-PRIME-QUERIES` | — |
+| [两个模型的最优恢复常数能有多高的代数次数](ALGEBRAIC-LIFT.md) | `ALGEBRAIC-LIFT` | [C116](../five-research/C.md) |
+| [同一份随机选择怎样同时控制所有窗口长度](ALL-SCALES.md) | `ALL-SCALES` | — |
+| [在交替标签上匹配两套矩，同时限制每个点的概率](ALTERNATING-MOMENT-MATCHING.md) | `ALTERNATING-MOMENT-MATCHING` | — |
+| [单个异类参考点让强度谱恢复整个集合](ANCHOR-DIFFRACTION.md) | `ANCHOR-DIFFRACTION` | — |
+| [带高度截止的区间族有一个最小面积预算](AREA-DUAL.md) | `AREA-DUAL` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-b"></a>
 
 ## B
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [BALANCED-GROUPS.md](BALANCED-GROUPS.md) | 哪些有限阿贝尔群允许任意大小的均匀和表示 | [31　有限群排列与表示分类](../INDEX.md#t31) |
-| [BALANCED-TRIANGLE-ERROR.md](BALANCED-TRIANGLE-ERROR.md) | 同一组平衡符号，同时控制三角和误差与全部频率 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [BAND-CANCELLATION-TEST.md](BAND-CANCELLATION-TEST.md) | 每一段都小，各段绝对值相加仍会多一个对数 | [20　抽样、频谱与有符号能量](../INDEX.md#t20) |
-| [BAND-ENTROPY.md](BAND-ENTROPY.md) | 按权重给素数分组，估计一行能透露多少余数信息 | [16　带噪预测与覆盖数](../INDEX.md#t16) |
-| [BIASED-CARRY.md](BIASED-CARRY.md) | 带负常数的逐位加法怎样只用非负进位表 | [49　有限查询、逐位运算与批量检验](../INDEX.md#t49) |
-| [BIDIRECTIONAL-AMPLITUDE.md](BIDIRECTIONAL-AMPLITUDE.md) | 正反两向使用反射积，Q 次制备查询覆盖 Q+1 个时钟位置 | [05　量子振幅估计的最优常数](../INDEX.md#t05) |
-| [BIPARTITE-STATE-CUTS.md](BIPARTITE-STATE-CUTS.md) | 二分图上未知删法的单份量子判别，可以逐层做加权点覆盖 | [62　未知删法与素数态检验](../INDEX.md#t62) |
-| [BOUNDED-QUOTIENT.md](BOUNDED-QUOTIENT.md) | 比值可以任意接近 1，交叉项稳定性等价于多强的素数计数误差界 | [18　同零点改权与反推](../INDEX.md#t18) |
-| [BRIDGE-PARITY.md](BRIDGE-PARITY.md) | 桥的奇偶性恢复引理 | [24　自适应补查与代价分离](../INDEX.md#t24) |
+| [一条线性约束下，重测次数怎样分配](BALANCE-ALLOCATION.md) | `BALANCE-ALLOCATION` | [C36](../five-research/C.md) |
+| [哪些有限阿贝尔群允许任意大小的均匀和表示](BALANCED-GROUPS.md) | `BALANCED-GROUPS` | — |
+| [从未知的干净位置恢复稠密异常](BALANCED-RECOVERY.md) | `BALANCED-RECOVERY` | [C04](../five-research/C.md) |
+| [同一组平衡符号，同时控制三角和误差与全部频率](BALANCED-TRIANGLE-ERROR.md) | `BALANCED-TRIANGLE-ERROR` | — |
+| [新增一批球，原来的最坏保证会不会变差](BALL-EXTENSIONS.md) | `BALL-EXTENSIONS` | [C122](../five-research/C.md) |
+| [给定全部半径后，哪些球交检查就够了](BALL-TESTS.md) | `BALL-TESTS` | [C120](../five-research/C.md) |
+| [每一段都小，各段绝对值相加仍会多一个对数](BAND-CANCELLATION-TEST.md) | `BAND-CANCELLATION-TEST` | — |
+| [按权重给素数分组，估计一行能透露多少余数信息](BAND-ENTROPY.md) | `BAND-ENTROPY` | — |
+| [带负常数的逐位加法怎样只用非负进位表](BIASED-CARRY.md) | `BIASED-CARRY` | — |
+| [正反两向使用反射积，Q 次制备查询覆盖 Q+1 个时钟位置](BIDIRECTIONAL-AMPLITUDE.md) | `BIDIRECTIONAL-AMPLITUDE` | — |
+| [二分图上未知删法的单份量子判别，可以逐层做加权点覆盖](BIPARTITE-STATE-CUTS.md) | `BIPARTITE-STATE-CUTS` | — |
+| [割点分解，有限冲突的局部充要条件](BLOCK-COVER.md) | `BLOCK-COVER` | [C67](../five-research/C.md) |
+| [有割点和弱边时最优失败率的非零首项](BLOCK-LIMIT.md) | `BLOCK-LIMIT` | [C70](../five-research/C.md) |
+| [独立块上的最优恢复，有限精确算法和相对误差保证](BLOCK-PLAN.md) | `BLOCK-PLAN` | [C65](../five-research/C.md) |
+| [重复单元何时不再改善最优恢复](BLOCK-TRANSFER.md) | `BLOCK-TRANSFER` | [C66](../five-research/C.md) |
+| [从局部二阶矩到有界精确配平](BOUNDED-CALIBRATION.md) | `BOUNDED-CALIBRATION` | — |
+| [比值可以任意接近 1，交叉项稳定性等价于多强的素数计数误差界](BOUNDED-QUOTIENT.md) | `BOUNDED-QUOTIENT` | — |
+| [桥的奇偶性恢复引理](BRIDGE-PARITY.md) | `BRIDGE-PARITY` | — |
+| [为什么不能把整数恢复门槛换成实数](BRIDGE-PHASE.md) | `BRIDGE-PHASE` | [C72](../five-research/C.md) |
+| [从桥比例到实际读数，有限规则、风险区间和首项保证](BRIDGE-RECOVERY.md) | `BRIDGE-RECOVERY` | [C73](../five-research/C.md) |
+| [预定测量预算的二阶公式](BUDGET-SERIES.md) | `BUDGET-SERIES` | [C21](../five-research/C.md) |
+| [普通读数与特殊读数怎样合并才最优](BULK-RANK.md) | `BULK-RANK` | [C86](../five-research/C.md) |
+
+[回到本页目录](README.md)
 
 <a id="file-c"></a>
 
 ## C
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [C0005-03-BOX.md](C0005-03-BOX.md) | C0005 方向三　一张整数表上正比例行可以独立调到哪些数值 | [57　反射行的独占位置与恢复成本](../INDEX.md#t57) |
-| [C0005-03-COST.md](C0005-03-COST.md) | C0005 方向三　恢复反射行的经典与量子消息长度 | [57　反射行的独占位置与恢复成本](../INDEX.md#t57) |
-| [C0005-03-FINITE.md](C0005-03-FINITE.md) | 真表所在的量化报告能否保证 51% | [40　谱读数与整行符号的预测](../INDEX.md#t40) |
-| [C0005-03-INFORMATION.md](C0005-03-INFORMATION.md) | 预测整行符号需要多少信息 | [40　谱读数与整行符号的预测](../INDEX.md#t40) |
-| [C0005-03-MESH.md](C0005-03-MESH.md) | 稠密整数位置上的对数子集和，怎样逐级填满粗调误差 | [57　反射行的独占位置与恢复成本](../INDEX.md#t57) |
-| [C0005-03-PRIVATE.md](C0005-03-PRIVATE.md) | C0005 方向三　正比例行中怎样留下只命中一行的位置 | [57　反射行的独占位置与恢复成本](../INDEX.md#t57) |
-| [C0005-03-ROWS.md](C0005-03-ROWS.md) | 同一张候选表能独立改变多少个整行符号 | [40　谱读数与整行符号的预测](../INDEX.md#t40) |
-| [C0005-03-SUPPLY.md](C0005-03-SUPPLY.md) | C0005 方向三　把两种符号都放在带大素因子的约数上 | [57　反射行的独占位置与恢复成本](../INDEX.md#t57) |
-| [C0006-C.md](C0006-C.md) | 选择步长的一位信息 | [41　双步长相位的联合观测](../INDEX.md#t41) |
-| [C0006-C10.md](C0006-C10.md) | 分段奇偶读数的极值与恢复精度 | [41　双步长相位的联合观测](../INDEX.md#t41) |
-| [C0006-C11.md](C0006-C11.md) | 联合读数能排除哪些低素数质量分布 | [41　双步长相位的联合观测](../INDEX.md#t41) |
-| [C0007-ADAPTIVE-GRIDS.md](C0007-ADAPTIVE-GRIDS.md) | 反射素数对的分格误差，允许看过数据再选区间和模数 | [59　可变分格与素数对判别](../INDEX.md#t59) |
-| [C0007-PAIR-TEST.md](C0007-PAIR-TEST.md) | 公开反射格子后，能否分清真素数对和预筛样本 | [59　可变分格与素数对判别](../INDEX.md#t59) |
-| [CAPACITATED-MATCHING.md](CAPACITATED-MATCHING.md) | 只看顶点分组，怎样核对带容量的最大匹配 | [25　整除数据与相邻目标](../INDEX.md#t25) |
-| [CARRY-BRIDGE.md](CARRY-BRIDGE.md) | 不同项数的下标和怎样拼成连续整数段 | [45　禁子集和、倒数和与证书](../INDEX.md#t45) |
-| [CLIPPED-CORRECTION.md](CLIPPED-CORRECTION.md) | 只允许补一位时，怎样逐行最大化有效修正 | [51　整数恢复、分块与共享误差](../INDEX.md#t51) |
-| [CLIQUE-SAVINGS.md](CLIQUE-SAVINGS.md) | 完全子超图分拆的精确节省量 | [44　横截、有限域染色与超图分拆](../INDEX.md#t44) |
-| [CLOCK-PATH-OPTIMUM.md](CLOCK-PATH-OPTIMUM.md) | 给相邻时钟位置重新配权，求出最小的有限长度方差 | [05　量子振幅估计的最优常数](../INDEX.md#t05) |
-| [CLOCK-VARIANCE-LIMIT.md](CLOCK-VARIANCE-LIMIT.md) | 正交时钟的一次无偏读数，最坏相对方差的首项为 π²/q² | [05　量子振幅估计的最优常数](../INDEX.md#t05) |
-| [COHERENT-REMAINDERS.md](COHERENT-REMAINDERS.md) | 同一行能相干读多少次，恰好决定了要保留哪些余数 | [11　小模数识别与查询下界](../INDEX.md#t11) |
-| [COHERENT-RESIDUES.md](COHERENT-RESIDUES.md) | 隐藏的是同一行时，相干余数查询能看见哪些分布 | [11　小模数识别与查询下界](../INDEX.md#t11) |
-| [COINCIDENT-GOLDBACH-PEAKS.md](COINCIDENT-GOLDBACH-PEAKS.md) | 相隔固定距离的几个偶数，素数分拆数能同时多到什么程度 | [17　增量过程与联合分布](../INDEX.md#t17) |
-| [COLLECTIVE-ORDER.md](COLLECTIVE-ORDER.md) | 多个元素怎样共同见证一个周期不能再缩短 | [54　跨题复用的代数与极值引理](../INDEX.md#t54) |
-| [COLLISION-KERNEL.md](COLLISION-KERNEL.md) | 从精确碰撞推到带误差的全部近碰撞 | [46　六阶能量、碰撞计数与格点](../INDEX.md#t46) |
-| [COMMON-GOLDBACH-TARGETS.md](COMMON-GOLDBACH-TARGETS.md) | 同一批偶数同时适用的模数、余数类和加数区间 | [19　共同目标与许可类](../INDEX.md#t19) |
-| [COMPRESSED-SWAP.md](COMPRESSED-SWAP.md) | 两个投影夹住交换算子，哪些谱数据恰好给出交集与并集 | [52　衍射、双谱与反射算子](../INDEX.md#t52) |
-| [CONDITIONAL-SAWTOOTH.md](CONDITIONAL-SAWTOOTH.md) | 给定有限段的全部整除信息后，共同平移方向仍有光滑密度 | [17　增量过程与联合分布](../INDEX.md#t17) |
-| [CONFLICT-BLOCKS.md](CONFLICT-BLOCKS.md) | 把互斥块压成点再选独立横截 | [44　横截、有限域染色与超图分拆](../INDEX.md#t44) |
-| [COUPLED-SPACING.md](COUPLED-SPACING.md) | 多条同余筛选的间距与窗口容量 | [49　有限查询、逐位运算与批量检验](../INDEX.md#t49) |
-| [COUPLING-SCALES.md](COUPLING-SCALES.md) | 精度与整段模拟长度的关系 | [16　带噪预测与覆盖数](../INDEX.md#t16) |
-| [CRITICAL-DEFECT-MEAN.md](CRITICAL-DEFECT-MEAN.md) | 临界线上，商的对数与它的导数能区分哪些缺口 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [CROSS-CUBE-COLLISIONS.md](CROSS-CUBE-COLLISIONS.md) | 六项联合统计的整数碰撞与真实端点供应 | [36　位置与联合整除观测](../INDEX.md#t36) |
-| [CROSS-CUBE-SIEVE.md](CROSS-CUBE-SIEVE.md) | 跨立方根的一项联合计数能消掉多少歧义 | [36　位置与联合整除观测](../INDEX.md#t36) |
-| [CURVED-ROWS.md](CURVED-ROWS.md) | 曲线取整后有多少个例外余数 | [29　多层取整与曲线读数](../INDEX.md#t29) |
-| [CUT-TRANSCRIPT.md](CUT-TRANSCRIPT.md) | 高位一开始相同，至少要跨切口传多少信息 | [49　有限查询、逐位运算与批量检验](../INDEX.md#t49) |
-| [CYCLE-COLLISIONS.md](CYCLE-COLLISIONS.md) | 用置换的循环构造两批小模数计数完全相同的整数 | [26　一般整除模型的碰撞](../INDEX.md#t26) |
-| [CYCLIC-OFFSETS.md](CYCLIC-OFFSETS.md) | 循环窗口只需保留哪些起点 | [47　循环覆盖与孤独跑者](../INDEX.md#t47) |
-| [CYCLIC-ROW-PACKING.md](CYCLIC-ROW-PACKING.md) | 从相邻行的缺额到一整圈的精确打包数 | [33　周期格打包与稳定性](../INDEX.md#t33) |
-| [CYCLIC-SUMS.md](CYCLIC-SUMS.md) | 给定各集合的大小，让每个和出现得尽量一样多 | [31　有限群排列与表示分类](../INDEX.md#t31) |
+| [C0005 方向三　一张整数表上正比例行可以独立调到哪些数值](C0005-03-BOX.md) | `C0005-03-BOX` | — |
+| [C0005 方向三　恢复反射行的经典与量子消息长度](C0005-03-COST.md) | `C0005-03-COST` | — |
+| [方向三 · 真表所在的量化报告能否保证 51%](C0005-03-FINITE.md) | `C0005-03-FINITE` | — |
+| [方向三 · 预测整行符号需要多少信息](C0005-03-INFORMATION.md) | `C0005-03-INFORMATION` | — |
+| [稠密整数位置上的对数子集和，怎样逐级填满粗调误差](C0005-03-MESH.md) | `C0005-03-MESH` | — |
+| [C0005 方向三　正比例行中怎样留下只命中一行的位置](C0005-03-PRIVATE.md) | `C0005-03-PRIVATE` | — |
+| [方向三 · 同一张候选表能独立改变多少个整行符号](C0005-03-ROWS.md) | `C0005-03-ROWS` | — |
+| [C0005 方向三　把两种符号都放在带大素因子的约数上](C0005-03-SUPPLY.md) | `C0005-03-SUPPLY` | — |
+| [C0006 第九轮 C 组　选择步长的一位信息](C0006-C.md) | `C0006-C` | — |
+| [C0006 第十轮 C 组　分段奇偶读数的极值与恢复精度](C0006-C10.md) | `C0006-C10` | — |
+| [C0006 第十一轮 C 组　联合读数能排除哪些低素数质量分布](C0006-C11.md) | `C0006-C11` | — |
+| [反射素数对的分格误差，允许看过数据再选区间和模数](C0007-ADAPTIVE-GRIDS.md) | `C0007-ADAPTIVE-GRIDS` | — |
+| [公开反射格子后，能否分清真素数对和预筛样本](C0007-PAIR-TEST.md) | `C0007-PAIR-TEST` | — |
+| [只看顶点分组，怎样核对带容量的最大匹配](CAPACITATED-MATCHING.md) | `CAPACITATED-MATCHING` | — |
+| [不同项数的下标和怎样拼成连续整数段](CARRY-BRIDGE.md) | `CARRY-BRIDGE` | — |
+| [循环相邻的有序队列怎样交错才能使加权代价最小](CHAIN-ORDER.md) | `CHAIN-ORDER` | [C58](../five-research/C.md) |
+| [只允许补一位时，怎样逐行最大化有效修正](CLIPPED-CORRECTION.md) | `CLIPPED-CORRECTION` | — |
+| [完全子超图分拆的精确节省量](CLIQUE-SAVINGS.md) | `CLIQUE-SAVINGS` | — |
+| [给相邻时钟位置重新配权，求出最小的有限长度方差](CLOCK-PATH-OPTIMUM.md) | `CLOCK-PATH-OPTIMUM` | — |
+| [正交时钟的一次无偏读数，最坏相对方差的首项为 π²/q²](CLOCK-VARIANCE-LIMIT.md) | `CLOCK-VARIANCE-LIMIT` | — |
+| [同一行能相干读多少次，恰好决定了要保留哪些余数](COHERENT-REMAINDERS.md) | `COHERENT-REMAINDERS` | — |
+| [隐藏的是同一行时，相干余数查询能看见哪些分布](COHERENT-RESIDUES.md) | `COHERENT-RESIDUES` | — |
+| [相隔固定距离的几个偶数，素数分拆数能同时多到什么程度](COINCIDENT-GOLDBACH-PEAKS.md) | `COINCIDENT-GOLDBACH-PEAKS` | — |
+| [多个元素怎样共同见证一个周期不能再缩短](COLLECTIVE-ORDER.md) | `COLLECTIVE-ORDER` | — |
+| [从精确碰撞推到带误差的全部近碰撞](COLLISION-KERNEL.md) | `COLLISION-KERNEL` | — |
+| [两组计数沿对角线扫描时，短组模式数怎样决定难度](COLOR-RANK.md) | `COLOR-RANK` | [C96](../five-research/C.md) |
+| [改写数、短组模式数和单行零数的共同时间界](COLOR-TABLE.md) | `COLOR-TABLE` | [C97](../five-research/C.md) |
+| [同一批偶数同时适用的模数、余数类和加数区间](COMMON-GOLDBACH-TARGETS.md) | `COMMON-GOLDBACH-TARGETS` | — |
+| [所有测量方案的最坏维数损失，能由多大一道题达到](COMPACT-RANK.md) | `COMPACT-RANK` | [C128](../five-research/C.md) |
+| [完全图能承受的最大改写数与最优噪声代价](COMPLETE-BUDGET.md) | `COMPLETE-BUDGET` | [C14](../five-research/C.md) |
+| [两个投影夹住交换算子，哪些谱数据恰好给出交集与并集](COMPRESSED-SWAP.md) | `COMPRESSED-SWAP` | — |
+| [给定有限段的全部整除信息后，共同平移方向仍有光滑密度](CONDITIONAL-SAWTOOTH.md) | `CONDITIONAL-SAWTOOTH` | — |
+| [把互斥块压成点再选独立横截](CONFLICT-BLOCKS.md) | `CONFLICT-BLOCKS` | — |
+| [用投影体积同时估计最优失败率的上下界](CONFLICT-VOLUME.md) | `CONFLICT-VOLUME` | [C51](../five-research/C.md) |
+| [用最高阶交错差恢复带权表，逐线负载的精确门槛](CONTRAST-RECOVERY.md) | `CONTRAST-RECOVERY` | [C02](../five-research/C.md) |
+| [重复线性测量只用正负计数求最优恢复率](COUNT-FAMILY.md) | `COUNT-FAMILY` | [C26](../five-research/C.md) |
+| [多条同余筛选的间距与窗口容量](COUPLED-SPACING.md) | `COUPLED-SPACING` | — |
+| [精度与整段模拟长度的关系](COUPLING-SCALES.md) | `COUPLING-SCALES` | — |
+| [临界线上，商的对数与它的导数能区分哪些缺口](CRITICAL-DEFECT-MEAN.md) | `CRITICAL-DEFECT-MEAN` | — |
+| [六项联合统计的整数碰撞与真实端点供应](CROSS-CUBE-COLLISIONS.md) | `CROSS-CUBE-COLLISIONS` | — |
+| [跨立方根的一项联合计数能消掉多少歧义](CROSS-CUBE-SIEVE.md) | `CROSS-CUBE-SIEVE` | — |
+| [曲线取整后有多少个例外余数](CURVED-ROWS.md) | `CURVED-ROWS` | — |
+| [高位一开始相同，至少要跨切口传多少信息](CUT-TRANSCRIPT.md) | `CUT-TRANSCRIPT` | — |
+| [有限改写下的逐行计价，怎样给所有恢复器做上下界](CYCLE-CHARGE.md) | `CYCLE-CHARGE` | [C74](../five-research/C.md) |
+| [用置换的循环构造两批小模数计数完全相同的整数](CYCLE-COLLISIONS.md) | `CYCLE-COLLISIONS` | — |
+| [给定点数和预算，构造一张测量图](CYCLE-DESIGN.md) | `CYCLE-DESIGN` | [C19](../five-research/C.md) |
+| [有滑动窗口的循环队列排序，有限状态定理与可复核最优证书](CYCLE-SCHEDULE.md) | `CYCLE-SCHEDULE` | [C61](../five-research/C.md) |
+| [循环窗口只需保留哪些起点](CYCLIC-OFFSETS.md) | `CYCLIC-OFFSETS` | — |
+| [从相邻行的缺额到一整圈的精确打包数](CYCLIC-ROW-PACKING.md) | `CYCLIC-ROW-PACKING` | — |
+| [给定各集合的大小，让每个和出现得尽量一样多](CYCLIC-SUMS.md) | `CYCLIC-SUMS` | — |
+| [从多模数计数到等幂和的双向整除法](CYCLOTOMIC-MULTIPLICITY.md) | `CYCLOTOMIC-MULTIPLICITY` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-d"></a>
 
 ## D
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [DENSE-PRIME-LOSSES.md](DENSE-PRIME-LOSSES.md) | 保留至少 1−δ 比例的素数，最多能让多少偶数失去分拆 | [01　稠密素数集的分拆损失](../INDEX.md#t01) |
-| [DICKMAN-SAWTOOTH.md](DICKMAN-SAWTOOTH.md) | 素数连乘模数的锯齿偏差为什么出现 Dickman 函数 | [04　中心三角和的局部分布与极值](../INDEX.md#t04) |
-| [DIFFERENCE-VETO.md](DIFFERENCE-VETO.md) | 等差骨架的存活差如何封锁整个禁区 | [45　禁子集和、倒数和与证书](../INDEX.md#t45) |
-| [DISCRETE-CENTER-FILTER.md](DISCRETE-CENTER-FILTER.md) | 消掉前几层邻点后，怎样用正矩夹住中心质量 | [53　随机删点、筛权读数与独立校验](../INDEX.md#t53) |
-| [DISJOINT-PRIME-PAIRS.md](DISJOINT-PRIME-PAIRS.md) | 一段连续偶数的分拆可以怎样避免重复使用素数 | [19　共同目标与许可类](../INDEX.md#t19) |
-| [DIVISOR-DEFECT-TAILS.md](DIVISOR-DEFECT-TAILS.md) | 约数偏差的尾部，为什么每个低于二阶的矩都可能漏掉缺口 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [DIVISOR-DEFECT.md](DIVISOR-DEFECT.md) | 用约数恒等式的均方偏差识别分拆缺口 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [DIVISOR-ENDPOINT.md](DIVISOR-ENDPOINT.md) | 从全部真约数退回一点，误差为什么按宽度的平方增长 | [26　一般整除模型的碰撞](../INDEX.md#t26) |
-| [DIVISOR-TAIL-OBSERVATIONS.md](DIVISOR-TAIL-OBSERVATIONS.md) | 不逐个查大素因子，改查小因子的区间计数 | [22　因子取整与临界精度](../INDEX.md#t22) |
-| [DIVISOR-TOTALS.md](DIVISOR-TOTALS.md) | 每个模数只留一个整除总数，素数个数能还原到多准 | [22　因子取整与临界精度](../INDEX.md#t22) |
-| [DOUBLE-LIFT.md](DOUBLE-LIFT.md) | 把一条闭路从两个起点各走一次 | [31　有限群排列与表示分类](../INDEX.md#t31) |
-| [DUAL-CURVATURE.md](DUAL-CURVATURE.md) | 在斜率变量上求四阶导数，改进逐行取整分布 | [29　多层取整与曲线读数](../INDEX.md#t29) |
-| [DYADIC-ENVELOPE-BARRIER.md](DYADIC-ENVELOPE-BARRIER.md) | 为什么只凭相位包络还不能再降低倍长窗的对数指数 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
-| [DYADIC-LINEAR-LIMIT.md](DYADIC-LINEAR-LIMIT.md) | 倍长窗负部的最坏恢复误差，为什么出现三次对数 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [DYADIC-PHASE-MATRIX.md](DYADIC-PHASE-MATRIX.md) | 把反射倍长窗的负部压到有限相位矩阵 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [DYADIC-PHASE-NOISE.md](DYADIC-PHASE-NOISE.md) | 倍长窗相位有误差时，平方根损失能否消去 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [DYADIC-POINT-QUERIES.md](DYADIC-POINT-QUERIES.md) | 倍长窗只读单个窗口时，随机和量子最坏误差各有多大 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [DYADIC-REFLECTION-CUTOFF.md](DYADIC-REFLECTION-CUTOFF.md) | 倍长窗可以把莫比乌斯截点移到平方根附近 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
-| [DYADIC-SHORT-TARGETS.md](DYADIC-SHORT-TARGETS.md) | 每个短目标窗口内，倍长窗亏损和反射相位同时很小 | [09　短窗口的平均抵消](../INDEX.md#t09) |
-| [DYADIC-SIGN-DECAY.md](DYADIC-SIGN-DECAY.md) | 每个偶数的倍长窗符号信息都趋于零，独立副本数的统一下界 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
-| [DYADIC-SIGN-WINDOWS.md](DYADIC-SIGN-WINDOWS.md) | 倍长窗的负部，有限平移、输运和取样误差 | [13　符号判别与倍长窗编码](../INDEX.md#t13) |
-| [DYADIC-TRUE-ENERGY.md](DYADIC-TRUE-ENERGY.md) | 每个偶数的真实倍长窗，平方积分如何省下对数幂 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
+| [保留至少 1−δ 比例的素数，最多能让多少偶数失去分拆](DENSE-PRIME-LOSSES.md) | `DENSE-PRIME-LOSSES` | — |
+| [用最密诱导子图决定能承受多少次改写](DENSE-RECOVERY.md) | `DENSE-RECOVERY` | [C41](../five-research/C.md) |
+| [素数连乘模数的锯齿偏差为什么出现 Dickman 函数](DICKMAN-SAWTOOTH.md) | `DICKMAN-SAWTOOTH` | — |
+| [等差骨架的存活差如何封锁整个禁区](DIFFERENCE-VETO.md) | `DIFFERENCE-VETO` | — |
+| [大维数一维筛权的第三项](DIGITAL-AIRY.md) | `DIGITAL-AIRY` | [E10](../five-research/E.md) |
+| [任意评分次数下的统一取样判据](DIGITAL-ALL-DEGREES.md) | `DIGITAL-ALL-DEGREES` | [E33](../five-research/E.md) |
+| [每条一次式只留一个大素因子](DIGITAL-CAP.md) | `DIGITAL-CAP` | [E08](../five-research/E.md) |
+| [大次数指数权的直接判定](DIGITAL-CAYLEY.md) | `DIGITAL-CAYLEY` | [E24](../five-research/E.md) |
+| [利用实际点集，同时控制整个偏置盒中的平方平均](DIGITAL-CENTERED.md) | `DIGITAL-CENTERED` | [E28](../five-research/E.md) |
+| [让原平方比较几乎无误差，同时达到偏置后的最坏增量](DIGITAL-COMPENSATION.md) | `DIGITAL-COMPENSATION` | [E34](../five-research/E.md) |
+| [将线性次数的有限投影压缩到小矩阵](DIGITAL-COMPRESSED.md) | `DIGITAL-COMPRESSED` | [E29](../five-research/E.md) |
+| [逐素因子门槛的平方根系数](DIGITAL-CONSTANT.md) | `DIGITAL-CONSTANT` | [E14](../five-research/E.md) |
+| [指数权的临界尺度与全局最高点](DIGITAL-CONTACT.md) | `DIGITAL-CONTACT` | [E20](../five-research/E.md) |
+| [用有理函数夹住临界曲线和逆函数](DIGITAL-CURVE.md) | `DIGITAL-CURVE` | [E23](../five-research/E.md) |
+| [线性次数的截断误差、整数修正和指数尾部](DIGITAL-EDGE.md) | `DIGITAL-EDGE` | [E26](../five-research/E.md) |
+| [逐素因子选择系数，降低线性项](DIGITAL-FACTORS.md) | `DIGITAL-FACTORS` | [E11](../five-research/E.md) |
+| [从一次式直接判定哪些位数可用](DIGITAL-FAMILY.md) | `DIGITAL-FAMILY` | [E02](../five-research/E.md) |
+| [数位低次检验的有理频率估计](DIGITAL-FREQUENCIES.md) | `DIGITAL-FREQUENCIES` | [E05](../five-research/E.md) |
+| [用相邻变化之间的距离提高可检验的数位比例](DIGITAL-GAPS.md) | `DIGITAL-GAPS` | [E06](../five-research/E.md) |
+| [任意相互作用图上的低次平方比较](DIGITAL-GIBBS.md) | `DIGITAL-GIBBS` | [E18](../five-research/E.md) |
+| [整数格的有限证书和大规模次数估计](DIGITAL-LATTICE-CERT.md) | `DIGITAL-LATTICE-CERT` | [E22](../five-research/E.md) |
+| [整数格上多个指数的共同临界曲线](DIGITAL-LATTICE.md) | `DIGITAL-LATTICE` | [E21](../five-research/E.md) |
+| [多段汉明层上的最坏平方质量](DIGITAL-LAYER-BANDS.md) | `DIGITAL-LAYER-BANDS` | [E37](../five-research/E.md) |
+| [任意有限节点上，平方比较降次的最优代价](DIGITAL-LAYER-PRICE.md) | `DIGITAL-LAYER-PRICE` | [E36](../five-research/E.md) |
+| [布尔立方体上的分层平方比较](DIGITAL-LAYERS.md) | `DIGITAL-LAYERS` | [E35](../five-research/E.md) |
+| [由各个最高点计算整个区间上的相对误差](DIGITAL-LOCAL.md) | `DIGITAL-LOCAL` | [E03](../five-research/E.md) |
+| [自适应读位之后，如何按余位打分](DIGITAL-MIXED.md) | `DIGITAL-MIXED` | [E15](../five-research/E.md) |
+| [用素因子对数的幂和构造筛权](DIGITAL-POWERS.md) | `DIGITAL-POWERS` | [E12](../five-research/E.md) |
+| [独立偏置下低次平方比较的精确分界](DIGITAL-PRODUCT.md) | `DIGITAL-PRODUCT` | [E17](../five-research/E.md) |
+| [独立位偏置的精确有限损失，只用一个三对角矩阵](DIGITAL-PROJECTION.md) | `DIGITAL-PROJECTION` | [E27](../five-research/E.md) |
+| [指数权需要多少次多项式](DIGITAL-RELATIVE.md) | `DIGITAL-RELATIVE` | [E19](../five-research/E.md) |
+| [指数逼近的共同尺度与两端等价式](DIGITAL-SCALING.md) | `DIGITAL-SCALING` | [E25](../five-research/E.md) |
+| [线性次数下实际平方平均的精确余量](DIGITAL-SHARP.md) | `DIGITAL-SHARP` | [E31](../five-research/E.md) |
+| [用数位低次多项式检验一整族筛余集](DIGITAL-SIEVE.md) | `DIGITAL-SIEVE` | [E01](../five-research/E.md) |
+| [用有限计数矩阵求逐素因子筛的门槛](DIGITAL-SPECTRUM.md) | `DIGITAL-SPECTRUM` | [E13](../five-research/E.md) |
+| [在原始数位上直接检验多项式阈值](DIGITAL-TESTS.md) | `DIGITAL-TESTS` | [E07](../five-research/E.md) |
+| [一维筛权能达到哪个整数限额](DIGITAL-THRESHOLDS.md) | `DIGITAL-THRESHOLDS` | [E09](../five-research/E.md) |
+| [从低次平方比较转到相关分布](DIGITAL-TILT.md) | `DIGITAL-TILT` | [E16](../five-research/E.md) |
+| [固定分母先取极限，再沿数位逐段求和](DIGITAL-TRANSFER.md) | `DIGITAL-TRANSFER` | [E04](../five-research/E.md) |
+| [从常数到线性次数共用的一条尾部公式](DIGITAL-UNIFORM.md) | `DIGITAL-UNIFORM` | [E32](../five-research/E.md) |
+| [固定评分次数下，偏置转移需要预留多少次](DIGITAL-WINDOW.md) | `DIGITAL-WINDOW` | [E30](../five-research/E.md) |
+| [从指定测试维数到指定目标维数](DIMENSION-RATIO.md) | `DIMENSION-RATIO` | [C129](../five-research/C.md) |
+| [固定错误概率下，测量设计能把失败率降到多少](DIRECTION-BOUNDS.md) | `DIRECTION-BOUNDS` | [C30](../five-research/C.md) |
+| [给定方向，几个系数能使消去关系唯一](DIRECTION-RANK.md) | `DIRECTION-RANK` | [C124](../five-research/C.md) |
+| [消掉前几层邻点后，怎样用正矩夹住中心质量](DISCRETE-CENTER-FILTER.md) | `DISCRETE-CENTER-FILTER` | — |
+| [一段连续偶数的分拆可以怎样避免重复使用素数](DISJOINT-PRIME-PAIRS.md) | `DISJOINT-PRIME-PAIRS` | — |
+| [约数偏差的尾部，为什么每个低于二阶的矩都可能漏掉缺口](DIVISOR-DEFECT-TAILS.md) | `DIVISOR-DEFECT-TAILS` | — |
+| [用约数恒等式的均方偏差识别分拆缺口](DIVISOR-DEFECT.md) | `DIVISOR-DEFECT` | — |
+| [从全部真约数退回一点，误差为什么按宽度的平方增长](DIVISOR-ENDPOINT.md) | `DIVISOR-ENDPOINT` | — |
+| [不逐个查大素因子，改查小因子的区间计数](DIVISOR-TAIL-OBSERVATIONS.md) | `DIVISOR-TAIL-OBSERVATIONS` | — |
+| [每个模数只留一个整除总数，素数个数能还原到多准](DIVISOR-TOTALS.md) | `DIVISOR-TOTALS` | — |
+| [把一条闭路从两个起点各走一次](DOUBLE-LIFT.md) | `DOUBLE-LIFT` | — |
+| [在斜率变量上求四阶导数，改进逐行取整分布](DUAL-CURVATURE.md) | `DUAL-CURVATURE` | — |
+| [为什么只凭相位包络还不能再降低倍长窗的对数指数](DYADIC-ENVELOPE-BARRIER.md) | `DYADIC-ENVELOPE-BARRIER` | — |
+| [倍长窗负部的最坏恢复误差，为什么出现三次对数](DYADIC-LINEAR-LIMIT.md) | `DYADIC-LINEAR-LIMIT` | — |
+| [把反射倍长窗的负部压到有限相位矩阵](DYADIC-PHASE-MATRIX.md) | `DYADIC-PHASE-MATRIX` | — |
+| [倍长窗相位有误差时，平方根损失能否消去](DYADIC-PHASE-NOISE.md) | `DYADIC-PHASE-NOISE` | — |
+| [倍长窗只读单个窗口时，随机和量子最坏误差各有多大](DYADIC-POINT-QUERIES.md) | `DYADIC-POINT-QUERIES` | — |
+| [倍长窗可以把莫比乌斯截点移到平方根附近](DYADIC-REFLECTION-CUTOFF.md) | `DYADIC-REFLECTION-CUTOFF` | — |
+| [每个短目标窗口内，倍长窗亏损和反射相位同时很小](DYADIC-SHORT-TARGETS.md) | `DYADIC-SHORT-TARGETS` | — |
+| [每个偶数的倍长窗符号信息都趋于零，独立副本数的统一下界](DYADIC-SIGN-DECAY.md) | `DYADIC-SIGN-DECAY` | — |
+| [倍长窗的负部，有限平移、输运和取样误差](DYADIC-SIGN-WINDOWS.md) | `DYADIC-SIGN-WINDOWS` | — |
+| [每个偶数的真实倍长窗，平方积分如何省下对数幂](DYADIC-TRUE-ENERGY.md) | `DYADIC-TRUE-ENERGY` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-e"></a>
 
 ## E
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [ENDPOINT-ELIGIBILITY.md](ENDPOINT-ELIGIBILITY.md) | 把最小物件交给哪一组才不会破坏所有子批的和值界 | [54　跨题复用的代数与极值引理](../INDEX.md#t54) |
-| [ENDPOINT-LOSS.md](ENDPOINT-LOSS.md) | 固定截断点最多损失两个对数，这个阶可以达到 | [21　窗口等价、反推与反例](../INDEX.md#t21) |
-| [ENERGY-SYMMETRIZE.md](ENERGY-SYMMETRIZE.md) | 混合标签的碰撞能量为何不超过某个纯标签 | [46　六阶能量、碰撞计数与格点](../INDEX.md#t46) |
-| [EQUAL-MASS-DELETIONS.md](EQUAL-MASS-DELETIONS.md) | 共同删法的多份副本，何时只看极大保留集就够了 | [10　共享支撑下的量子判别](../INDEX.md#t10) |
-| [EXCEPTION-PATH.md](EXCEPTION-PATH.md) | 只跟踪首次偏离，怎样计数整棵自适应判定树 | [49　有限查询、逐位运算与批量检验](../INDEX.md#t49) |
-| [EXCEPTION-PROPAGATION.md](EXCEPTION-PROPAGATION.md) | 一个哥德巴赫反例要传到多少个不同的偶数 | [28　条件归约和覆盖障碍](../INDEX.md#t28) |
-| [EXCEPTIONAL-CLASS-FACTOR.md](EXCEPTIONAL-CLASS-FACTOR.md) | 例外实零点怎样影响指定余数类里的素数分拆 | [19　共同目标与许可类](../INDEX.md#t19) |
-| [EXCEPTIONAL-TILTS.md](EXCEPTIONAL-TILTS.md) | 改变斜率以后，坏参数集可以有多大 | [02　例外斜率的维数增长](../INDEX.md#t02) |
+| [多份解释的改写预算取整损失](EDIT-DISCREPANCY.md) | `EDIT-DISCREPANCY` | [C100](../five-research/C.md) |
+| [一条额外改写何时改变环形网络的最优排序](EDITED-RING.md) | `EDITED-RING` | [C60](../five-research/C.md) |
+| [把最小物件交给哪一组才不会破坏所有子批的和值界](ENDPOINT-ELIGIBILITY.md) | `ENDPOINT-ELIGIBILITY` | — |
+| [固定截断点最多损失两个对数，这个阶可以达到](ENDPOINT-LOSS.md) | `ENDPOINT-LOSS` | — |
+| [混合标签的碰撞能量为何不超过某个纯标签](ENERGY-SYMMETRIZE.md) | `ENERGY-SYMMETRIZE` | — |
+| [共同删法的多份副本，何时只看极大保留集就够了](EQUAL-MASS-DELETIONS.md) | `EQUAL-MASS-DELETIONS` | — |
+| [未知误差尺度下的欧氏恢复](EUCLIDEAN-RECOVERY-RESULTS.md) | `EUCLIDEAN-RECOVERY-RESULTS` | [C111](../five-research/C.md) |
+| [低维检验何时完全无损，至少几个输出会暴露差距](EXACT-BLOCKS.md) | `EXACT-BLOCKS` | [C127](../five-research/C.md) |
+| [只跟踪首次偏离，怎样计数整棵自适应判定树](EXCEPTION-PATH.md) | `EXCEPTION-PATH` | — |
+| [一个哥德巴赫反例要传到多少个不同的偶数](EXCEPTION-PROPAGATION.md) | `EXCEPTION-PROPAGATION` | — |
+| [例外实零点怎样影响指定余数类里的素数分拆](EXCEPTIONAL-CLASS-FACTOR.md) | `EXCEPTIONAL-CLASS-FACTOR` | — |
+| [改变斜率以后，坏参数集可以有多大](EXCEPTIONAL-TILTS.md) | `EXCEPTIONAL-TILTS` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-f"></a>
 
 ## F
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [FACTOR-COVER-COST.md](FACTOR-COVER-COST.md) | 覆盖一批补数，至少要动用多少种大素因子 | [28　条件归约和覆盖障碍](../INDEX.md#t28) |
-| [FACTOR-LOG-MOMENTS.md](FACTOR-LOG-MOMENTS.md) | 用对数比的奇次矩消掉全部双因子命中 | [22　因子取整与临界精度](../INDEX.md#t22) |
-| [FACTOR-MATCHING.md](FACTOR-MATCHING.md) | 改变素数端点后，哪些合数见证可以同时配给不同的行 | [28　条件归约和覆盖障碍](../INDEX.md#t28) |
-| [FACTOR-MOMENT-DEGREE.md](FACTOR-MOMENT-DEGREE.md) | 对数比用多少阶奇多项式才能达到整数精度 | [22　因子取整与临界精度](../INDEX.md#t22) |
-| [FACTOR-RESIDUE-BOXES.md](FACTOR-RESIDUE-BOXES.md) | 素数与多因子补数的余数分布，无权抽样也有任意对数精度 | [11　小模数识别与查询下界](../INDEX.md#t11) |
-| [FACTOR-RESIDUE-COUNT.md](FACTOR-RESIDUE-COUNT.md) | 只看到平方根，如何用同一行的联合余数精确数出素数 | [11　小模数识别与查询下界](../INDEX.md#t11) |
-| [FAREY-OVERLAP.md](FAREY-OVERLAP.md) | 同时接近两批有理数的平移有多少 | [02　例外斜率的维数增长](../INDEX.md#t02) |
-| [FIBER-PEELING.md](FIBER-PEELING.md) | 坏纤维可以反复删，损失却只按投影数计 | [46　六阶能量、碰撞计数与格点](../INDEX.md#t46) |
-| [FIBER-PULLBACK.md](FIBER-PULLBACK.md) | 非恒定有理读数拉回有限异常集的成本 | [49　有限查询、逐位运算与批量检验](../INDEX.md#t49) |
-| [FIXED-DIVISOR-DATA.md](FIXED-DIVISOR-DATA.md) | 已知一份整除计数，能确定多少个素数 | [25　整除数据与相邻目标](../INDEX.md#t25) |
-| [FIXED-PHASE-BAND.md](FIXED-PHASE-BAND.md) | 真实反射列只需固定个数的非零相位就能检验固定余量 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [FIXED-REFLECTION-SPIKES.md](FIXED-REFLECTION-SPIKES.md) | 固定同一张稀疏表，短窗平方和可以漏掉无穷多个中心 | [09　短窗口的平均抵消](../INDEX.md#t09) |
-| [FLAT-SLOPES.md](FLAT-SLOPES.md) | 取整分布的两种障碍，直线斜率与零曲率集 | [02　例外斜率的维数增长](../INDEX.md#t02) |
-| [FOLDED-MODULI.md](FOLDED-MODULI.md) | 折叠合数后，哪些模数能把所有点分开 | [28　条件归约和覆盖障碍](../INDEX.md#t28) |
-| [FORCED-OMISSION.md](FORCED-OMISSION.md) | 从接近最小的子批和值锁定必须使用的物件 | [43　定长和值与多组分配](../INDEX.md#t43) |
-| [FOREIGN-PALETTE.md](FOREIGN-PALETTE.md) | 单色团外缺失的颜色必须由外部边支付 | [44　横截、有限域染色与超图分拆](../INDEX.md#t44) |
-| [FOURIER-CAPACITY.md](FOURIER-CAPACITY.md) | 用连续频率的 Gram 矩阵精确检测容量缺口 | [52　衍射、双谱与反射算子](../INDEX.md#t52) |
-| [FOURIER-PAIR-TRANSFER.md](FOURIER-PAIR-TRANSFER.md) | 一份傅里叶误差同时控制所有区间和同模余数类的配对 | [19　共同目标与许可类](../INDEX.md#t19) |
-| [FRACTIONAL-GAME.md](FRACTIONAL-GAME.md) | 用小子集的加权覆盖证明一整类策略有效 | [35　覆盖、检查点与通用引理](../INDEX.md#t35) |
-| [FRESH-REMAINDER-QUERIES.md](FRESH-REMAINDER-QUERIES.md) | 一行只问一次时，地址数与独立行数各付一个平方根 | [11　小模数识别与查询下界](../INDEX.md#t11) |
+| [覆盖一批补数，至少要动用多少种大素因子](FACTOR-COVER-COST.md) | `FACTOR-COVER-COST` | — |
+| [用对数比的奇次矩消掉全部双因子命中](FACTOR-LOG-MOMENTS.md) | `FACTOR-LOG-MOMENTS` | — |
+| [改变素数端点后，哪些合数见证可以同时配给不同的行](FACTOR-MATCHING.md) | `FACTOR-MATCHING` | — |
+| [对数比用多少阶奇多项式才能达到整数精度](FACTOR-MOMENT-DEGREE.md) | `FACTOR-MOMENT-DEGREE` | — |
+| [素数与多因子补数的余数分布，无权抽样也有任意对数精度](FACTOR-RESIDUE-BOXES.md) | `FACTOR-RESIDUE-BOXES` | — |
+| [只看到平方根，如何用同一行的联合余数精确数出素数](FACTOR-RESIDUE-COUNT.md) | `FACTOR-RESIDUE-COUNT` | — |
+| [同时接近两批有理数的平移有多少](FAREY-OVERLAP.md) | `FAREY-OVERLAP` | — |
+| [固定半径的快速算法和线性大小的选组计划](FAST-BALLS.md) | `FAST-BALLS` | [C121](../five-research/C.md) |
+| [坏纤维可以反复删，损失却只按投影数计](FIBER-PEELING.md) | `FIBER-PEELING` | — |
+| [非恒定有理读数拉回有限异常集的成本](FIBER-PULLBACK.md) | `FIBER-PULLBACK` | — |
+| [从固定顺序取解，用临时记录减少投票所需的锚点](FIRST-CHOICE-VOTES.md) | `FIRST-CHOICE-VOTES` | [G01](../five-research/G.md) |
+| [原 VC 维为一和对偶 VC 维为一的差别](FIRST-MISSED-DIMENSION-ONE.md) | `FIRST-MISSED-DIMENSION-ONE` | [G14](../five-research/G.md) |
+| [两点触发时如何把总输出降到任意固定的 $1+1/r$ 次幂](FIRST-MISSED-GROWTH.md) | `FIRST-MISSED-GROWTH` | [G15](../five-research/G.md) |
+| [只用实际输入长度计费，四点触发时的最优阶](FIRST-MISSED-LOCAL.md) | `FIRST-MISSED-LOCAL` | [G16](../five-research/G.md) |
+| [首个漏集的总输出，二点表的最坏放大倍数恰为对数阶](FIRST-MISSED-RATIO.md) | `FIRST-MISSED-RATIO` | [G17](../five-research/G.md) |
+| [首个未命中集合需要几个输入点](FIRST-MISSED-SET.md) | `FIRST-MISSED-SET` | [G12](../five-research/G.md) |
+| [单点检查表的最坏容量恰为对数平方阶](FIRST-MISSED-UNARY.md) | `FIRST-MISSED-UNARY` | [G13](../five-research/G.md) |
+| [首漏检查的线性输出门槛恰为对数个输入点](FIRST-MISSED-WIDTH.md) | `FIRST-MISSED-WIDTH` | [G19](../five-research/G.md) |
+| [已知一份整除计数，能确定多少个素数](FIXED-DIVISOR-DATA.md) | `FIXED-DIVISOR-DATA` | — |
+| [真实反射列只需固定个数的非零相位就能检验固定余量](FIXED-PHASE-BAND.md) | `FIXED-PHASE-BAND` | — |
+| [固定同一张稀疏表，短窗平方和可以漏掉无穷多个中心](FIXED-REFLECTION-SPIKES.md) | `FIXED-REFLECTION-SPIKES` | — |
+| [固定任意条独立关系时，全部坐标恢复的完全多项式近似](FIXED-RELATIONS.md) | `FIXED-RELATIONS` | [C109](../five-research/C.md) |
+| [取整分布的两种障碍，直线斜率与零曲率集](FLAT-SLOPES.md) | `FLAT-SLOPES` | — |
+| [能否把局部正态波动拼成守恒流，以及不能拼合时能省多少](FLOW-GRAM.md) | `FLOW-GRAM` | [C63](../five-research/C.md) |
+| [正则网络最优失败率的首项，增长的改写次数与平方根尺度](FLOW-LIMIT.md) | `FLOW-LIMIT` | [C69](../five-research/C.md) |
+| [折叠合数后，哪些模数能把所有点分开](FOLDED-MODULI.md) | `FOLDED-MODULI` | — |
+| [从接近最小的子批和值锁定必须使用的物件](FORCED-OMISSION.md) | `FORCED-OMISSION` | — |
+| [单色团外缺失的颜色必须由外部边支付](FOREIGN-PALETTE.md) | `FOREIGN-PALETTE` | — |
+| [用互补秩精确处理森林上的差测量](FOREST-RANKS.md) | `FOREST-RANKS` | [C52](../five-research/C.md) |
+| [用连续频率的 Gram 矩阵精确检测容量缺口](FOURIER-CAPACITY.md) | `FOURIER-CAPACITY` | — |
+| [一份傅里叶误差同时控制所有区间和同模余数类的配对](FOURIER-PAIR-TRANSFER.md) | `FOURIER-PAIR-TRANSFER` | — |
+| [用小子集的加权覆盖证明一整类策略有效](FRACTIONAL-GAME.md) | `FRACTIONAL-GAME` | — |
+| [一行只问一次时，地址数与独立行数各付一个平方根](FRESH-REMAINDER-QUERIES.md) | `FRESH-REMAINDER-QUERIES` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-g"></a>
 
 ## G
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [GENERALIZED-REFLECTION-MOMENTS.md](GENERALIZED-REFLECTION-MOMENTS.md) | 反射素数与广义冯·曼戈尔特权，高阶矩偏离主项多少 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
-| [GEOMETRIC-CONTINUATION.md](GEOMETRIC-CONTINUATION.md) | 有限合法种子的最优超递增续接 | [45　禁子集和、倒数和与证书](../INDEX.md#t45) |
-| [GOLDBACH-ENERGY-INPUTS.md](GOLDBACH-ENERGY-INPUTS.md) | 二元哥德巴赫例外集，哪些输入能用于哪种传播 | [27　平方位移与新分拆](../INDEX.md#t27) |
-| [GOLDBACH-GAP-PATTERNS.md](GOLDBACH-GAP-PATTERNS.md) | 固定一个偶数，连续多份分拆的间距向量有多少种 | [15　分拆间距与转移路径](../INDEX.md#t15) |
-| [GOLDBACH-INCREMENT-PROCESS.md](GOLDBACH-INCREMENT-PROCESS.md) | 同一组随机余数怎样给出整列三角和增量 | [17　增量过程与联合分布](../INDEX.md#t17) |
-| [GOLDBACH-LOSS-INVERSE.md](GOLDBACH-LOSS-INVERSE.md) | 从很少的删点反推共同余数，及随机目标的对照 | [01　稠密素数集的分拆损失](../INDEX.md#t01) |
-| [GOLDBACH-OVERLAP-COST.md](GOLDBACH-OVERLAP-COST.md) | 同时清空多个偶数的全部素数分拆，最少要删多少素数 | [01　稠密素数集的分拆损失](../INDEX.md#t01) |
-| [GOLDBACH-PHASE-TEST.md](GOLDBACH-PHASE-TEST.md) | 两端都能测相位时，怎样构造补数素性相反的真素数分布 | [56　真素数配对标签与相位信道](../INDEX.md#t56) |
-| [GOLDBACH-PRIME-RUNS.md](GOLDBACH-PRIME-RUNS.md) | 沿真素数列观察补数，配对与非配对会切换多少次 | [56　真素数配对标签与相位信道](../INDEX.md#t56) |
-| [GOLDBACH-SPACING.md](GOLDBACH-SPACING.md) | 同一个偶数的不同素数分拆，端点能挤得多近 | [15　分拆间距与转移路径](../INDEX.md#t15) |
-| [GOLDBACH-TRANSITION-GRAPH.md](GOLDBACH-TRANSITION-GRAPH.md) | 允许选择步长时，三个相邻能量层之间有多少条素数路径 | [15　分拆间距与转移路径](../INDEX.md#t15) |
-| [GOLDBACH-UNIFORM-COUPLING.md](GOLDBACH-UNIFORM-COUPLING.md) | 均匀抽取全部真配对时，可以用哪些邻近素数作对照 | [56　真素数配对标签与相位信道](../INDEX.md#t56) |
-| [GRID-LIFT.md](GRID-LIFT.md) | 离散避让点数怎样转成连续时间测度 | [47　循环覆盖与孤独跑者](../INDEX.md#t47) |
-| [GRID-MOMENT-EXTREMES.md](GRID-MOMENT-EXTREMES.md) | 已知和与项数时，互异格点的二阶矩能缩到多窄 | [54　跨题复用的代数与极值引理](../INDEX.md#t54) |
+| [用面上的递推计算高斯多面体概率](GAUSSIAN-FACES.md) | `GAUSSIAN-FACES` | [C49](../five-research/C.md) |
+| [反射素数与广义冯·曼戈尔特权，高阶矩偏离主项多少](GENERALIZED-REFLECTION-MOMENTS.md) | `GENERALIZED-REFLECTION-MOMENTS` | — |
+| [有限合法种子的最优超递增续接](GEOMETRIC-CONTINUATION.md) | `GEOMETRIC-CONTINUATION` | — |
+| [二元哥德巴赫例外集，哪些输入能用于哪种传播](GOLDBACH-ENERGY-INPUTS.md) | `GOLDBACH-ENERGY-INPUTS` | — |
+| [固定一个偶数，连续多份分拆的间距向量有多少种](GOLDBACH-GAP-PATTERNS.md) | `GOLDBACH-GAP-PATTERNS` | — |
+| [同一组随机余数怎样给出整列三角和增量](GOLDBACH-INCREMENT-PROCESS.md) | `GOLDBACH-INCREMENT-PROCESS` | — |
+| [从很少的删点反推共同余数，及随机目标的对照](GOLDBACH-LOSS-INVERSE.md) | `GOLDBACH-LOSS-INVERSE` | — |
+| [同时清空多个偶数的全部素数分拆，最少要删多少素数](GOLDBACH-OVERLAP-COST.md) | `GOLDBACH-OVERLAP-COST` | — |
+| [两端都能测相位时，怎样构造补数素性相反的真素数分布](GOLDBACH-PHASE-TEST.md) | `GOLDBACH-PHASE-TEST` | — |
+| [沿真素数列观察补数，配对与非配对会切换多少次](GOLDBACH-PRIME-RUNS.md) | `GOLDBACH-PRIME-RUNS` | — |
+| [同一个偶数的不同素数分拆，端点能挤得多近](GOLDBACH-SPACING.md) | `GOLDBACH-SPACING` | — |
+| [允许选择步长时，三个相邻能量层之间有多少条素数路径](GOLDBACH-TRANSITION-GRAPH.md) | `GOLDBACH-TRANSITION-GRAPH` | — |
+| [均匀抽取全部真配对时，可以用哪些邻近素数作对照](GOLDBACH-UNIFORM-COUPLING.md) | `GOLDBACH-UNIFORM-COUPLING` | — |
+| [任意有限差测量图的精确冲突判据和恢复器](GRAPH-ENVELOPE.md) | `GRAPH-ENVELOPE` | [C54](../five-research/C.md) |
+| [共享测量边时的精确恢复与泊松临界窗口](GRAPH-SIGN-RECOVERY.md) | `GRAPH-SIGN-RECOVERY` | [C11](../five-research/C.md) |
+| [哪些环会改变最优恢复的失败率](GRAPH-TAILS.md) | `GRAPH-TAILS` | [C55](../five-research/C.md) |
+| [离散避让点数怎样转成连续时间测度](GRID-LIFT.md) | `GRID-LIFT` | — |
+| [已知和与项数时，互异格点的二阶矩能缩到多窄](GRID-MOMENT-EXTREMES.md) | `GRID-MOMENT-EXTREMES` | — |
+| [改写预算和分组方式如何改变固定排名的损失](GROUP-GAP.md) | `GROUP-GAP` | [C90](../five-research/C.md) |
+| [不等尺度、多模型与任意重复次数的联合恢复](GROUPED-LIFT.md) | `GROUPED-LIFT` | [C114](../five-research/C.md) |
+| [让首个错误标出行号，在线性长度内取回原列表成员](GUARDED-LISTS.md) | `GUARDED-LISTS` | [G06](../five-research/G.md) |
+
+[回到本页目录](README.md)
 
 <a id="file-h"></a>
 
 ## H
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [HALF-DIVISORS.md](HALF-DIVISORS.md) | 把整除条件截到平方根，损失集中在哪些补数 | [26　一般整除模型的碰撞](../INDEX.md#t26) |
-| [HALF-JUMP.md](HALF-JUMP.md) | 清空一个指定偶数的素数分拆，三角和至少要变化多少 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [HALF-PERIOD-PAIRS.md](HALF-PERIOD-PAIRS.md) | 不用逐个还原成员，也能从强度读出指定偶数的配对数 | [52　衍射、双谱与反射算子](../INDEX.md#t52) |
-| [HEXAGON-STABILITY.md](HEXAGON-STABILITY.md) | 少放几个三点形状，到最近的最优打包有多远 | [33　周期格打包与稳定性](../INDEX.md#t33) |
-| [HIDDEN-FACTOR-BRIDGES.md](HIDDEN-FACTOR-BRIDGES.md) | 预先选哪些素因子，才能对所有数据都恢复答案 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [HIDDEN-FACTOR-CUTS.md](HIDDEN-FACTOR-CUTS.md) | 有一笔补查预算，怎样选点最能收紧分拆上界 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [HIDDEN-FACTOR-TRAILS.md](HIDDEN-FACTOR-TRAILS.md) | 再查一个大素因子，究竟能消掉哪些误差 | [24　自适应补查与代价分离](../INDEX.md#t24) |
+| [把整除条件截到平方根，损失集中在哪些补数](HALF-DIVISORS.md) | `HALF-DIVISORS` | — |
+| [清空一个指定偶数的素数分拆，三角和至少要变化多少](HALF-JUMP.md) | `HALF-JUMP` | — |
+| [不用逐个还原成员，也能从强度读出指定偶数的配对数](HALF-PERIOD-PAIRS.md) | `HALF-PERIOD-PAIRS` | — |
+| [少放几个三点形状，到最近的最优打包有多远](HEXAGON-STABILITY.md) | `HEXAGON-STABILITY` | — |
+| [预先选哪些素因子，才能对所有数据都恢复答案](HIDDEN-FACTOR-BRIDGES.md) | `HIDDEN-FACTOR-BRIDGES` | — |
+| [有一笔补查预算，怎样选点最能收紧分拆上界](HIDDEN-FACTOR-CUTS.md) | `HIDDEN-FACTOR-CUTS` | — |
+| [再查一个大素因子，究竟能消掉哪些误差](HIDDEN-FACTOR-TRAILS.md) | `HIDDEN-FACTOR-TRAILS` | — |
+| [隐藏的潜在故障位置与固定排名的尖锐门槛](HIDDEN-POOL.md) | `HIDDEN-POOL` | [C85](../five-research/C.md) |
+
+[回到本页目录](README.md)
 
 <a id="file-i"></a>
 
 ## I
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [INCIDENCE-PRICES.md](INCIDENCE-PRICES.md) | 用局部权重保证每一组都拿到不同代表 | [44　横截、有限域染色与超图分拆](../INDEX.md#t44) |
-| [INCREMENT-DIMENSION.md](INCREMENT-DIMENSION.md) | 多个增量的联合分布可以集中在零维集合上 | [17　增量过程与联合分布](../INDEX.md#t17) |
-| [INCREMENT-PREDICTION.md](INCREMENT-PREDICTION.md) | 只看前一段分拆数，能把后一段预测到什么精度 | [16　带噪预测与覆盖数](../INDEX.md#t16) |
-| [INCREMENT-SPECTRUM.md](INCREMENT-SPECTRUM.md) | 三角和增量的有理频率、截断能量和无限观测 | [17　增量过程与联合分布](../INDEX.md#t17) |
-| [INDEXED-AREA.md](INDEXED-AREA.md) | 两两行列式有公因子时的半平面格点数量界 | [46　六阶能量、碰撞计数与格点](../INDEX.md#t46) |
-| [INTEGER-ERROR-FLOOR.md](INTEGER-ERROR-FLOOR.md) | 恢复连续区间里的整数，允许犯错与要求精确的代价 | [11　小模数识别与查询下界](../INDEX.md#t11) |
-| [INTEGER-MULTIPLICITY-TAIL.md](INTEGER-MULTIPLICITY-TAIL.md) | 整数重数的尾计数如何等价控制碰撞能量 | [54　跨题复用的代数与极值引理](../INDEX.md#t54) |
-| [ISOLATED-EXCEPTIONS.md](ISOLATED-EXCEPTIONS.md) | 从真素数中删去极少一部分，可以制造多孤立的例外 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [ISOLATED-JUMP-MODEL.md](ISOLATED-JUMP-MODEL.md) | 同一对替代权的孤立缺口、零点统计与分拆增量 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
+| [用局部权重保证每一组都拿到不同代表](INCIDENCE-PRICES.md) | `INCIDENCE-PRICES` | — |
+| [多个增量的联合分布可以集中在零维集合上](INCREMENT-DIMENSION.md) | `INCREMENT-DIMENSION` | — |
+| [只看前一段分拆数，能把后一段预测到什么精度](INCREMENT-PREDICTION.md) | `INCREMENT-PREDICTION` | — |
+| [三角和增量的有理频率、截断能量和无限观测](INCREMENT-SPECTRUM.md) | `INCREMENT-SPECTRUM` | — |
+| [两两行列式有公因子时的半平面格点数量界](INDEXED-AREA.md) | `INDEXED-AREA` | — |
+| [恢复连续区间里的整数，允许犯错与要求精确的代价](INTEGER-ERROR-FLOOR.md) | `INTEGER-ERROR-FLOOR` | — |
+| [整数重数的尾计数如何等价控制碰撞能量](INTEGER-MULTIPLICITY-TAIL.md) | `INTEGER-MULTIPLICITY-TAIL` | — |
+| [逐轴取分位数，在任意低阶交互背景下恢复异常](INTERACTION-RECOVERY.md) | `INTERACTION-RECOVERY` | [C03](../five-research/C.md) |
+| [用加权子集的换位界处理相关标签和排名区间](INTERVAL-MATCH.md) | `INTERVAL-MATCH` | [C83](../five-research/C.md) |
+| [从真素数中删去极少一部分，可以制造多孤立的例外](ISOLATED-EXCEPTIONS.md) | `ISOLATED-EXCEPTIONS` | — |
+| [同一对替代权的孤立缺口、零点统计与分拆增量](ISOLATED-JUMP-MODEL.md) | `ISOLATED-JUMP-MODEL` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-j"></a>
 
 ## J
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [JOINT-SEPARATION.md](JOINT-SEPARATION.md) | 两个单独失败的观测怎样共同排除零侧 | [51　整数恢复、分块与共享误差](../INDEX.md#t51) |
-| [JORDAN-REFLECTION-BOUND.md](JORDAN-REFLECTION-BOUND.md) | 补回全部约数后，反射和在对数相位上只有多项式增长 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
+| [由测量边界直接求欧氏联合恢复的最优成功率](JOINT-RAYS.md) | `JOINT-RAYS` | [C101](../five-research/C.md) |
+| [联合残差范数与逐项凸损失的恢复极限](JOINT-RESIDUAL.md) | `JOINT-RESIDUAL` | [C31](../five-research/C.md) |
+| [两个单独失败的观测怎样共同排除零侧](JOINT-SEPARATION.md) | `JOINT-SEPARATION` | — |
+| [补回全部约数后，反射和在对数相位上只有多项式增长](JORDAN-REFLECTION-BOUND.md) | `JORDAN-REFLECTION-BOUND` | — |
+
+[回到本页目录](README.md)
+
+<a id="file-k"></a>
+
+## K
+
+| 文稿 | 文件名 | 分册 |
+| --- | --- | --- |
+| [把所有可能的核方向分区，逐区证明恢复上界](KERNEL-COVER.md) | `KERNEL-COVER` | [C134](../five-research/C.md) |
+
+[回到本页目录](README.md)
 
 <a id="file-l"></a>
 
 ## L
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [LAYER-MOMENT.md](LAYER-MOMENT.md) | 大值计数到截断高阶矩的三种临界行为 | [46　六阶能量、碰撞计数与格点](../INDEX.md#t46) |
-| [LAYERED-FLOW-LOSS.md](LAYERED-FLOW-LOSS.md) | 分层选边时，边际总误差怎样直接换成路径损失 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [LAYERED-HITTING.md](LAYERED-HITTING.md) | 按共面次数分层的击中集预算 | [44　横截、有限域染色与超图分拆](../INDEX.md#t44) |
-| [LOCAL-DELETION-TESTS.md](LOCAL-DELETION-TESTS.md) | 只删点的最优量子检验，如何用有限半径邻域逼近 | [62　未知删法与素数态检验](../INDEX.md#t62) |
-| [LOCAL-WITNESSES.md](LOCAL-WITNESSES.md) | 局部检验怎样共用一个见证 | [35　覆盖、检查点与通用引理](../INDEX.md#t35) |
-| [LOCALIZED-ABSOLUTE.md](LOCALIZED-ABSOLUTE.md) | 将绝对值分解成各尺度成功概率之差，并使总成功概率有界 | [12　稀疏均值与负谱估计](../INDEX.md#t12) |
-| [LOG-DIVISOR-TRANSFER.md](LOG-DIVISOR-TRANSFER.md) | 选取因子大小作为权重，怎样缩小两个偶数的分拆增量误差 | [25　整除数据与相邻目标](../INDEX.md#t25) |
-| [LOG-FREQUENCY-GAP.md](LOG-FREQUENCY-GAP.md) | 前缀、虚轴均方与三角和稳定性之间，两条逆推都不成立 | [18　同零点改权与反推](../INDEX.md#t18) |
-| [LOG-WEIGHT-ROUNDING.md](LOG-WEIGHT-ROUNDING.md) | 奇合数上的对数权，固定模数误差与分拆空区间的最优量级 | [21　窗口等价、反推与反例](../INDEX.md#t21) |
+| [大值计数到截断高阶矩的三种临界行为](LAYER-MOMENT.md) | `LAYER-MOMENT` | — |
+| [分层选边时，边际总误差怎样直接换成路径损失](LAYERED-FLOW-LOSS.md) | `LAYERED-FLOW-LOSS` | — |
+| [按共面次数分层的击中集预算](LAYERED-HITTING.md) | `LAYERED-HITTING` | — |
+| [强制使用一个线性公式，欧氏恢复最坏会损失多少](LINEAR-PENALTY.md) | `LINEAR-PENALTY` | [C105](../five-research/C.md) |
+| [哪些线性读数可以替换或省去](LINEAR-SPLIT.md) | `LINEAR-SPLIT` | [C25](../five-research/C.md) |
+| [用至多 r 个输入点发出计数信号](LOCAL-CARDINALITY.md) | `LOCAL-CARDINALITY` | [G18](../five-research/G.md) |
+| [只删点的最优量子检验，如何用有限半径邻域逼近](LOCAL-DELETION-TESTS.md) | `LOCAL-DELETION-TESTS` | — |
+| [局部检验怎样共用一个见证](LOCAL-WITNESSES.md) | `LOCAL-WITNESSES` | — |
+| [将绝对值分解成各尺度成功概率之差，并使总成功概率有界](LOCALIZED-ABSOLUTE.md) | `LOCALIZED-ABSOLUTE` | — |
+| [选取因子大小作为权重，怎样缩小两个偶数的分拆增量误差](LOG-DIVISOR-TRANSFER.md) | `LOG-DIVISOR-TRANSFER` | — |
+| [前缀、虚轴均方与三角和稳定性之间，两条逆推都不成立](LOG-FREQUENCY-GAP.md) | `LOG-FREQUENCY-GAP` | — |
+| [奇合数上的对数权，固定模数误差与分拆空区间的最优量级](LOG-WEIGHT-ROUNDING.md) | `LOG-WEIGHT-ROUNDING` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-m"></a>
 
 ## M
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [MAGNITUDE-INVERSE.md](MAGNITUDE-INVERSE.md) | 如何由对角双谱稳定恢复全部非零模长 | [52　衍射、双谱与反射算子](../INDEX.md#t52) |
-| [MARK-DISTANCE.md](MARK-DISTANCE.md) | 一个二值读数怎样精确抬高最少双占数 | [51　整数恢复、分块与共享误差](../INDEX.md#t51) |
-| [MARK-PARITY-GAP.md](MARK-PARITY-GAP.md) | 饱和双边槽的奇偶洞和精确松弛代价 | [51　整数恢复、分块与共享误差](../INDEX.md#t51) |
-| [MARKING-EXTRAPOLATION.md](MARKING-EXTRAPOLATION.md) | 如何用两次部分标记单侧逼近全标记读数 | [53　随机删点、筛权读数与独立校验](../INDEX.md#t53) |
-| [MASKED-CONVOLUTION.md](MASKED-CONVOLUTION.md) | 端点筛选随目标改变时，怎样复用一次整数卷积 | [53　随机删点、筛权读数与独立校验](../INDEX.md#t53) |
-| [MATCHING-ENTANGLEMENT.md](MATCHING-ENTANGLEMENT.md) | 同一张匹配上的多份输入，允许纠缠能让替代态靠近多少 | [10　共享支撑下的量子判别](../INDEX.md#t10) |
-| [MATCHING-EXTRA-DELETIONS.md](MATCHING-EXTRA-DELETIONS.md) | 分拆匹配允许多删点后的精确判别距离 | [10　共享支撑下的量子判别](../INDEX.md#t10) |
-| [MATCHING-INTERPOLATION.md](MATCHING-INTERPOLATION.md) | 两套匹配怎样按任意比例接合 | [43　定长和值与多组分配](../INDEX.md#t43) |
-| [MATCHING-PRODUCT-LIMIT.md](MATCHING-PRODUCT-LIMIT.md) | 稀疏匹配的可分替代态，临界距离化为一个振幅比 | [10　共享支撑下的量子判别](../INDEX.md#t10) |
-| [MELLIN-STABILITY.md](MELLIN-STABILITY.md) | 负对数导数多出一个整函数时，怎样从竖线均方控制三角和 | [18　同零点改权与反推](../INDEX.md#t18) |
-| [MISSING-LINES.md](MISSING-LINES.md) | 点集自己确定的方向，哪些没有长直线 | [31　有限群排列与表示分类](../INDEX.md#t31) |
-| [MISSING-LOW-BAND.md](MISSING-LOW-BAND.md) | 整段低频缺失时，恢复反射总和要付指数精度 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [MIXED-STATE-CUTOFF.md](MIXED-STATE-CUTOFF.md) | 不用环境维数，用一张向量表和相对熵控制带符号混合态 | [09　短窗口的平均抵消](../INDEX.md#t09) |
-| [MIXED-STATE-SCALES.md](MIXED-STATE-SCALES.md) | 非对易混合态在所有谱截点上的平方和与总余量 | [58　目标提示与量子判号](../INDEX.md#t58) |
-| [MOBIUS-CELL-MASS.md](MOBIUS-CELL-MASS.md) | 先合并同一乘积能消掉多少绝对质量 | [13　符号判别与倍长窗编码](../INDEX.md#t13) |
-| [MOBIUS-LOW-PHASES.md](MOBIUS-LOW-PHASES.md) | 如果大偶数没有分拆，哪些非零相位必须出现大值 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [MOBIUS-PHASE-ENVELOPE.md](MOBIUS-PHASE-ENVELOPE.md) | 真实莫比乌斯反射表的相位上界，从零频一直到高频 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
-| [MOBIUS-QUERY-COST.md](MOBIUS-QUERY-COST.md) | 从原始莫比乌斯行估计负质量，稀疏性省下半个对数幂 | [12　稀疏均值与负谱估计](../INDEX.md#t12) |
-| [MOBIUS-SIGN-CHANNEL.md](MOBIUS-SIGN-CHANNEL.md) | 反射和的负质量等于多猜对的符号质量 | [13　符号判别与倍长窗编码](../INDEX.md#t13) |
-| [MOBIUS-SPARSE-ADDRESSES.md](MOBIUS-SPARSE-ADDRESSES.md) | 真莫比乌斯反射列的逐组稀疏性和可生成的地址分布 | [12　稀疏均值与负谱估计](../INDEX.md#t12) |
-| [MOMENT-CORRECTIONS.md](MOMENT-CORRECTIONS.md) | 用分散的小区间消去许多矩，保留中间一次测量 | [18　同零点改权与反推](../INDEX.md#t18) |
-| [MOMENT-NO-WRAP.md](MOMENT-NO-WRAP.md) | 离散 Fourier 矩究竟数到了哪些碰撞 | [46　六阶能量、碰撞计数与格点](../INDEX.md#t46) |
-| [MONIC-SWEEP.md](MONIC-SWEEP.md) | 交换环上用一棵首一多项式树同时验证所有取值可逆 | [49　有限查询、逐位运算与批量检验](../INDEX.md#t49) |
-| [MONOTONE-MASS-WINDOW.md](MONOTONE-MASS-WINDOW.md) | 用两个交叉端点控制全窗的平方根误差 | [50　素数幂计数与数值证书](../INDEX.md#t50) |
+| [如何由对角双谱稳定恢复全部非零模长](MAGNITUDE-INVERSE.md) | `MAGNITUDE-INVERSE` | — |
+| [一个二值读数怎样精确抬高最少双占数](MARK-DISTANCE.md) | `MARK-DISTANCE` | — |
+| [饱和双边槽的奇偶洞和精确松弛代价](MARK-PARITY-GAP.md) | `MARK-PARITY-GAP` | — |
+| [如何用两次部分标记单侧逼近全标记读数](MARKING-EXTRAPOLATION.md) | `MARKING-EXTRAPOLATION` | — |
+| [端点筛选随目标改变时，怎样复用一次整数卷积](MASKED-CONVOLUTION.md) | `MASKED-CONVOLUTION` | — |
+| [同一张匹配上的多份输入，允许纠缠能让替代态靠近多少](MATCHING-ENTANGLEMENT.md) | `MATCHING-ENTANGLEMENT` | — |
+| [分拆匹配允许多删点后的精确判别距离](MATCHING-EXTRA-DELETIONS.md) | `MATCHING-EXTRA-DELETIONS` | — |
+| [两套匹配怎样按任意比例接合](MATCHING-INTERPOLATION.md) | `MATCHING-INTERPOLATION` | — |
+| [稀疏匹配的可分替代态，临界距离化为一个振幅比](MATCHING-PRODUCT-LIMIT.md) | `MATCHING-PRODUCT-LIMIT` | — |
+| [预先设计成对测量，最少需要多少次](MEASUREMENT-DESIGN.md) | `MEASUREMENT-DESIGN` | [C16](../five-research/C.md) |
+| [预先选点对，达到目标成功率最少要测多少次](MEASUREMENT-PLAN.md) | `MEASUREMENT-PLAN` | [C18](../five-research/C.md) |
+| [负对数导数多出一个整函数时，怎样从竖线均方控制三角和](MELLIN-STABILITY.md) | `MELLIN-STABILITY` | — |
+| [百万点、95% 成功率的最小测量总数](MILLION-DESIGN.md) | `MILLION-DESIGN` | [C17](../five-research/C.md) |
+| [点集自己确定的方向，哪些没有长直线](MISSING-LINES.md) | `MISSING-LINES` | — |
+| [整段低频缺失时，恢复反射总和要付指数精度](MISSING-LOW-BAND.md) | `MISSING-LOW-BAND` | — |
+| [不用环境维数，用一张向量表和相对熵控制带符号混合态](MIXED-STATE-CUTOFF.md) | `MIXED-STATE-CUTOFF` | — |
+| [非对易混合态在所有谱截点上的平方和与总余量](MIXED-STATE-SCALES.md) | `MIXED-STATE-SCALES` | — |
+| [先合并同一乘积能消掉多少绝对质量](MOBIUS-CELL-MASS.md) | `MOBIUS-CELL-MASS` | — |
+| [如果大偶数没有分拆，哪些非零相位必须出现大值](MOBIUS-LOW-PHASES.md) | `MOBIUS-LOW-PHASES` | — |
+| [真实莫比乌斯反射表的相位上界，从零频一直到高频](MOBIUS-PHASE-ENVELOPE.md) | `MOBIUS-PHASE-ENVELOPE` | — |
+| [从原始莫比乌斯行估计负质量，稀疏性省下半个对数幂](MOBIUS-QUERY-COST.md) | `MOBIUS-QUERY-COST` | — |
+| [反射和的负质量等于多猜对的符号质量](MOBIUS-SIGN-CHANNEL.md) | `MOBIUS-SIGN-CHANNEL` | — |
+| [真莫比乌斯反射列的逐组稀疏性和可生成的地址分布](MOBIUS-SPARSE-ADDRESSES.md) | `MOBIUS-SPARSE-ADDRESSES` | — |
+| [用分散的小区间消去许多矩，保留中间一次测量](MOMENT-CORRECTIONS.md) | `MOMENT-CORRECTIONS` | — |
+| [五行有理恢复题怎样实现任意正实代数数](MOMENT-FACE.md) | `MOMENT-FACE` | [C135](../five-research/C.md) |
+| [离散 Fourier 矩究竟数到了哪些碰撞](MOMENT-NO-WRAP.md) | `MOMENT-NO-WRAP` | — |
+| [五行恢复题中的二元多项式与半正定表示障碍](MOMENT-SURFACE.md) | `MOMENT-SURFACE` | [C136](../five-research/C.md) |
+| [交换环上用一棵首一多项式树同时验证所有取值可逆](MONIC-SWEEP.md) | `MONIC-SWEEP` | — |
+| [用两个交叉端点控制全窗的平方根误差](MONOTONE-MASS-WINDOW.md) | `MONOTONE-MASS-WINDOW` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-n"></a>
 
 ## N
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [NEARBY-CELL-RECOVERY.md](NEARBY-CELL-RECOVERY.md) | 固定亏损格以后，多少邻近偶数能把配对补到封顶线 | [60　邻近偶数的反射误差与恢复](../INDEX.md#t60) |
-| [NEARBY-PHASE-AVERAGES.md](NEARBY-PHASE-AVERAGES.md) | 固定反射中心，两侧短窗的低相位有符号平均与强制跳幅 | [60　邻近偶数的反射误差与恢复](../INDEX.md#t60) |
-| [NEARBY-PRIME-LABELS.md](NEARBY-PRIME-LABELS.md) | 更短邻窗里的真配对标签，怎样边匹配矩边接近均匀抽样 | [60　邻近偶数的反射误差与恢复](../INDEX.md#t60) |
-| [NEARBY-PRIME-MATCHINGS.md](NEARBY-PRIME-MATCHINGS.md) | 一段邻近偶数的真分拆能同时覆盖多少互异素数 | [61　随机和值、匹配与删点比例](../INDEX.md#t61) |
-| [NEARBY-PRIME-STATES.md](NEARBY-PRIME-STATES.md) | 邻近偶数同时失去分拆时，素数态能以多大概率看出来 | [62　未知删法与素数态检验](../INDEX.md#t62) |
-| [NEGATIVE-SPECTRAL-MOMENTS.md](NEGATIVE-SPECTRAL-MOMENTS.md) | 用有限个谱矩估计负部，精确跳过零特征值 | [12　稀疏均值与负谱估计](../INDEX.md#t12) |
-| [NESTED-SIGN-MEANS.md](NESTED-SIGN-MEANS.md) | 先按组求均值再取负部，只用全表平均稀疏度 | [12　稀疏均值与负谱估计](../INDEX.md#t12) |
-| [NOISY-PREDICTION-LOWER.md](NOISY-PREDICTION-LOWER.md) | 用长窗恢复证明短窗的下一项仍然难预测 | [16　带噪预测与覆盖数](../INDEX.md#t16) |
-| [NORM-DOUBLING.md](NORM-DOUBLING.md) | 二次范数曲线上的双角更新只需两次平方 | [48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48) |
+| [固定亏损格以后，多少邻近偶数能把配对补到封顶线](NEARBY-CELL-RECOVERY.md) | `NEARBY-CELL-RECOVERY` | — |
+| [固定反射中心，两侧短窗的低相位有符号平均与强制跳幅](NEARBY-PHASE-AVERAGES.md) | `NEARBY-PHASE-AVERAGES` | — |
+| [更短邻窗里的真配对标签，怎样边匹配矩边接近均匀抽样](NEARBY-PRIME-LABELS.md) | `NEARBY-PRIME-LABELS` | — |
+| [一段邻近偶数的真分拆能同时覆盖多少互异素数](NEARBY-PRIME-MATCHINGS.md) | `NEARBY-PRIME-MATCHINGS` | — |
+| [邻近偶数同时失去分拆时，素数态能以多大概率看出来](NEARBY-PRIME-STATES.md) | `NEARBY-PRIME-STATES` | — |
+| [用有限个谱矩估计负部，精确跳过零特征值](NEGATIVE-SPECTRAL-MOMENTS.md) | `NEGATIVE-SPECTRAL-MOMENTS` | — |
+| [先按组求均值再取负部，只用全表平均稀疏度](NESTED-SIGN-MEANS.md) | `NESTED-SIGN-MEANS` | — |
+| [每点测量次数有上限时，怎样布图才达到最优量级](NETWORK-SCALES.md) | `NETWORK-SCALES` | [C57](../five-research/C.md) |
+| [用长窗恢复证明短窗的下一项仍然难预测](NOISY-PREDICTION-LOWER.md) | `NOISY-PREDICTION-LOWER` | — |
+| [二次范数曲线上的双角更新只需两次平方](NORM-DOUBLING.md) | `NORM-DOUBLING` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-o"></a>
 
 ## O
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [ODD-LOG-WEIGHTS.md](ODD-LOG-WEIGHTS.md) | 对数权的前缀误差为一个对数时，分拆缺口最长有多长 | [20　抽样、频谱与有符号能量](../INDEX.md#t20) |
-| [ODD-TRAIL-DUAL.md](ODD-TRAIL-DUAL.md) | 奇长迹能装下多少条，怎样证明没有漏掉 | [25　整除数据与相邻目标](../INDEX.md#t25) |
-| [OFFSET-HULL.md](OFFSET-HULL.md) | 多组等差段的组距与偏移分离 | [45　禁子集和、倒数和与证书](../INDEX.md#t45) |
-| [ONE-ENDPOINT.md](ONE-ENDPOINT.md) | 每对只抽一个端点，精确扣除重复使用符号的代价 | [34　多尺度抽样常数](../INDEX.md#t34) |
-| [ONE-SIDED-BITSET.md](ONE-SIDED-BITSET.md) | 可达和位图允许向哪一边出错 | [45　禁子集和、倒数和与证书](../INDEX.md#t45) |
-| [OPTIMAL-CHECKPOINTS.md](OPTIMAL-CHECKPOINTS.md) | 证明整段数值都合格，最少需要查哪些点 | [35　覆盖、检查点与通用引理](../INDEX.md#t35) |
-| [ORDER-FOREST.md](ORDER-FOREST.md) | 差的阶两两互素时，见证图一定是森林 | [48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48) |
-| [ORDERED-COVER.md](ORDERED-COVER.md) | 候选点有空缺时，怎样让上下两种证明共用样本 | [35　覆盖、检查点与通用引理](../INDEX.md#t35) |
-| [ORDERED-DIVISORS.md](ORDERED-DIVISORS.md) | 用最大素因子确定最后一项，精确还原素数计数 | [22　因子取整与临界精度](../INDEX.md#t22) |
+| [四方向相容测量的最优分配](OCTAGON-DESIGN.md) | `OCTAGON-DESIGN` | [C45](../five-research/C.md) |
+| [四方向的有限样本保证和相容恢复算法](OCTAGON-FINITE.md) | `OCTAGON-FINITE` | [C46](../five-research/C.md) |
+| [对数权的前缀误差为一个对数时，分拆缺口最长有多长](ODD-LOG-WEIGHTS.md) | `ODD-LOG-WEIGHTS` | — |
+| [奇长迹能装下多少条，怎样证明没有漏掉](ODD-TRAIL-DUAL.md) | `ODD-TRAIL-DUAL` | — |
+| [多组等差段的组距与偏移分离](OFFSET-HULL.md) | `OFFSET-HULL` | — |
+| [每对只抽一个端点，精确扣除重复使用符号的代价](ONE-ENDPOINT.md) | `ONE-ENDPOINT` | — |
+| [只有一条线性关系时，欧氏联合恢复最多多付多少](ONE-RELATION.md) | `ONE-RELATION` | [C102](../five-research/C.md) |
+| [可达和位图允许向哪一边出错](ONE-SIDED-BITSET.md) | `ONE-SIDED-BITSET` | — |
+| [按互补对选择筛标记，以及三种有限结构的估计](OPENAI-CONDITIONAL.md) | `OPENAI-CONDITIONAL` | [F05](../five-research/F.md) |
+| [互补约数对与短窗大谱，以及三个相关的计数问题](OPENAI-DUAL.md) | `OPENAI-DUAL` | [F04](../five-research/F.md) |
+| [从 OpenAI 数学库到数位筛、奇偶筛、恢复与配对](OPENAI-FOUR-LINES.md) | `OPENAI-FOUR-LINES` | [F01](../five-research/F.md) |
+| [带标记筛的上下界、二次根配对的精确表长与两项应用](OPENAI-MARKED.md) | `OPENAI-MARKED` | [F03](../five-research/F.md) |
+| [从截点到区间平方和，兼论斜率、图恢复和数位筛](OPENAI-VARIATION.md) | `OPENAI-VARIATION` | [F02](../five-research/F.md) |
+| [每点有上限时的全局最优首项，两个三角形之间如何分配次数](OPTIMAL-BRIDGE.md) | `OPTIMAL-BRIDGE` | [C71](../five-research/C.md) |
+| [证明整段数值都合格，最少需要查哪些点](OPTIMAL-CHECKPOINTS.md) | `OPTIMAL-CHECKPOINTS` | — |
+| [从两点限制构造精确解码器及联合凸损失](OPTIMAL-LINEAR-RECOVERY.md) | `OPTIMAL-LINEAR-RECOVERY` | [C09](../five-research/C.md) |
+| [从标签分布直接求最优解码器](OPTIMAL-QUANTILES.md) | `OPTIMAL-QUANTILES` | [C08](../five-research/C.md) |
+| [独立标签下的有限样本最优恢复](OPTIMAL-REGULAR-SIGNS.md) | `OPTIMAL-REGULAR-SIGNS` | [C12](../five-research/C.md) |
+| [任意线性背景的成功率与噪声放大曲线](OPTIMAL-SIGN-FAMILY.md) | `OPTIMAL-SIGN-FAMILY` | [C13](../five-research/C.md) |
+| [带任意异常的两参数拟合，排序求出精确最坏误差](OPTIMAL-TREND.md) | `OPTIMAL-TREND` | [C10](../five-research/C.md) |
+| [重标号测量的方差、反演与最少读数](ORBIT-MEASUREMENTS.md) | `ORBIT-MEASUREMENTS` | [C05](../five-research/C.md) |
+| [差的阶两两互素时，见证图一定是森林](ORDER-FOREST.md) | `ORDER-FOREST` | — |
+| [候选点有空缺时，怎样让上下两种证明共用样本](ORDERED-COVER.md) | `ORDERED-COVER` | — |
+| [用最大素因子确定最后一项，精确还原素数计数](ORDERED-DIVISORS.md) | `ORDERED-DIVISORS` | — |
+| [见证可能被删时，子表还能保留多少信息](ORDERED-TRACE.md) | `ORDERED-TRACE` | [G02](../five-research/G.md) |
+| [多个耦合输出，低维检验能保证到什么程度](OUTPUT-RANK.md) | `OUTPUT-RANK` | [C123](../five-research/C.md) |
+
+[回到本页目录](README.md)
 
 <a id="file-p"></a>
 
 ## P
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [PAIR-CORRELATION-PEAKS.md](PAIR-CORRELATION-PEAKS.md) | 多少个同量级的峰足以控制零点对关联的单点值 | [28　条件归约和覆盖障碍](../INDEX.md#t28) |
-| [PAIR-COVER-DUAL.md](PAIR-COVER-DUAL.md) | 一条边至多服务两团时的精确覆盖对偶 | [44　横截、有限域染色与超图分拆](../INDEX.md#t44) |
-| [PAIRED-DELETIONS.md](PAIRED-DELETIONS.md) | 给相邻分拆相反的选择，两份素数子集同时出现孤立缺口 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [PAIRED-SCALE-BLOCKS.md](PAIRED-SCALE-BLOCKS.md) | 用成对的零和块指定三角和在不同尺度的贡献 | [20　抽样、频谱与有符号能量](../INDEX.md#t20) |
-| [PARABOLA-DIFFERENCES.md](PARABOLA-DIFFERENCES.md) | 抛物线染色迫使每个非零差至少出现三次 | [44　横截、有限域染色与超图分拆](../INDEX.md#t44) |
-| [PARITY-FIBER.md](PARITY-FIBER.md) | 二元多维表固定全部少一维边际后只剩一条整数线 | [51　整数恢复、分块与共享误差](../INDEX.md#t51) |
-| [PARITY-PHASE-PROFILE.md](PARITY-PHASE-PROFILE.md) | 奇偶替代表的相位轮廓与倍长窗亏损，逐行归一化校验 | [09　短窗口的平均抵消](../INDEX.md#t09) |
-| [PATCH-COLLISIONS.md](PATCH-COLLISIONS.md) | 看完数据再选覆盖块，何时仍能用碰撞数作界 | [46　六阶能量、碰撞计数与格点](../INDEX.md#t46) |
-| [PERIODIC-CARRIES.md](PERIODIC-CARRIES.md) | 何时能用一张移位表消去所有乘法进位 | [31　有限群排列与表示分类](../INDEX.md#t31) |
-| [PERMUTATION-OBSTRUCTION.md](PERMUTATION-OBSTRUCTION.md) | 只命中一次的素数能排出多少种可区分的窗口 | [16　带噪预测与覆盖数](../INDEX.md#t16) |
-| [PERTURBATION-ENVELOPE.md](PERTURBATION-ENVELOPE.md) | 扰动总量、前缀平方和与三角和损失之间的定量关系 | [18　同零点改权与反推](../INDEX.md#t18) |
-| [PHASE-CORRECTION.md](PHASE-CORRECTION.md) | 倍频对角和一列生成步长为何能校正全体相位 | [52　衍射、双谱与反射算子](../INDEX.md#t52) |
-| [PHASE-ENERGY-THRESHOLD.md](PHASE-ENERGY-THRESHOLD.md) | 去掉零频附近一段以后，反射相位的二次积分仍有多大 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [PHASE-POLYNOMIAL-RISK.md](PHASE-POLYNOMIAL-RISK.md) | 余弦的均方误差下界，允许有偏读数和非正交的频率系数 | [05　量子振幅估计的最优常数](../INDEX.md#t05) |
-| [POSITION-BOX-AVERAGES.md](POSITION-BOX-AVERAGES.md) | 短乘积区间中真实反射端点的平均度数 | [36　位置与联合整除观测](../INDEX.md#t36) |
-| [POSITION-FINITE-CERTIFICATES.md](POSITION-FINITE-CERTIFICATES.md) | 单个报告的最优区间与所有报告的最少查询次数 | [36　位置与联合整除观测](../INDEX.md#t36) |
-| [POSITION-INTEGER-TRADES.md](POSITION-INTEGER-TRADES.md) | 单个位置区间内的整数交换与四类乘积 | [36　位置与联合整除观测](../INDEX.md#t36) |
-| [POSITION-OBSERVATIONS.md](POSITION-OBSERVATIONS.md) | 第二轮 · 位置分区能恢复多少素数结构 | [36　位置与联合整除观测](../INDEX.md#t36) |
-| [POSITION-PSEUDOPRIMES.md](POSITION-PSEUDOPRIMES.md) | 从多项式长的位置块到短块，伪素数还剩多少种排列 | [36　位置与联合整除观测](../INDEX.md#t36) |
-| [POSITIVE-PHASE-WEIGHTS.md](POSITIVE-PHASE-WEIGHTS.md) | 哥德巴赫反例迫使哪个方向偏大，非负相位权的最优常数 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [POWER-BOX.md](POWER-BOX.md) | 不展开巨幂，怎样用整数尾数认证对数 | [50　素数幂计数与数值证书](../INDEX.md#t50) |
-| [POWER-JUMPS.md](POWER-JUMPS.md) | 分段筛只存一个素因子就能恢复所有素数幂跳点 | [50　素数幂计数与数值证书](../INDEX.md#t50) |
-| [POWER-ORBITS.md](POWER-ORBITS.md) | 图上幂方程的精确解数与短关系 | [31　有限群排列与表示分类](../INDEX.md#t31) |
-| [PREDICTION-RISK.md](PREDICTION-RISK.md) | 给定逐项观测精度，下一项分拆数的最优预测误差 | [16　带噪预测与覆盖数](../INDEX.md#t16) |
-| [PREDICTION-SCREEN.md](PREDICTION-SCREEN.md) | 漏掉部分素数，怎样仍然达到预测上界 | [16　带噪预测与覆盖数](../INDEX.md#t16) |
-| [PREFIX-PATHS.md](PREFIX-PATHS.md) | 用投影和闭路切割构造前缀和互异的排列 | [31　有限群排列与表示分类](../INDEX.md#t31) |
-| [PRESCRIBED-GAPS.md](PRESCRIBED-GAPS.md) | 预先指定哪些邻近偶数没有分拆，同时保留各固定特征的零点 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [PRIME-BALANCE-PRICE.md](PRIME-BALANCE-PRICE.md) | 删除与加倍的平方代价，为什么整数补偿多付一倍 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [PRIME-BLOCK-PERTURBATIONS.md](PRIME-BLOCK-PERTURBATIONS.md) | 保留所有素数，只微调极少数对数权，中心三角和可以改变多少 | [18　同零点改权与反推](../INDEX.md#t18) |
-| [PRIME-ENDPOINT-CHAINS.md](PRIME-ENDPOINT-CHAINS.md) | 半素数链上的每个补数都可以有真实素数端点 | [23　真实端点的最大歧义](../INDEX.md#t23) |
-| [PRIME-ENDPOINT-EDITS.md](PRIME-ENDPOINT-EDITS.md) | 保持小模数总数不变，掩盖一个分拆至少要改多少行 | [23　真实端点的最大歧义](../INDEX.md#t23) |
-| [PRIME-ENDPOINT-QUADS.md](PRIME-ENDPOINT-QUADS.md) | 四因子行的六种双因子计数怎样同时抵消 | [23　真实端点的最大歧义](../INDEX.md#t23) |
-| [PRIME-ENDPOINT-RESOLUTION.md](PRIME-ENDPOINT-RESOLUTION.md) | 加上真实素数端点后，整除总数仍能漏掉多少分拆 | [23　真实端点的最大歧义](../INDEX.md#t23) |
-| [PRIME-ENDPOINT-TRAILS.md](PRIME-ENDPOINT-TRAILS.md) | 对指定偶数，哪些半素数能替换掉一行真分拆 | [23　真实端点的最大歧义](../INDEX.md#t23) |
-| [PRIME-ENDPOINT-TRIPLES.md](PRIME-ENDPOINT-TRIPLES.md) | 给三因子补数更换因子，同时保持另一端为素数 | [23　真实端点的最大歧义](../INDEX.md#t23) |
-| [PRIME-FOURIER-MODEL.md](PRIME-FOURIER-MODEL.md) | 让素数的傅里叶近似同时保留指定模数和可能的例外特征 | [19　共同目标与许可类](../INDEX.md#t19) |
-| [PRIME-HIT-COUPLING.md](PRIME-HIT-COUPLING.md) | 把一整段真实增量与独立素数余数配在一起 | [17　增量过程与联合分布](../INDEX.md#t17) |
-| [PRIME-LABEL-GAP.md](PRIME-LABEL-GAP.md) | 不同素分母标签的近碰撞何时只能来自重排 | [46　六阶能量、碰撞计数与格点](../INDEX.md#t46) |
-| [PRIME-LINEAR-TESTS.md](PRIME-LINEAR-TESTS.md) | 同一份素数权扰动，在线性检验中能有多小 | [18　同零点改权与反推](../INDEX.md#t18) |
-| [PRIME-OBSERVATION-CHANNELS.md](PRIME-OBSERVATION-CHANNELS.md) | 观测的比特数、计数熵与量子判别 | [36　位置与联合整除观测](../INDEX.md#t36) |
-| [PRIME-PHASE-CHANNEL.md](PRIME-PHASE-CHANNEL.md) | 相位信道的分辨率，每次重抽位置与保留同一位置差多少 | [56　真素数配对标签与相位信道](../INDEX.md#t56) |
-| [PRIME-POWER-BINS.md](PRIME-POWER-BINS.md) | 只数普通素数，单列高次幂，仍能夹住对数质量 | [50　素数幂计数与数值证书](../INDEX.md#t50) |
-| [PRIME-POWER-WINDOWS.md](PRIME-POWER-WINDOWS.md) | 从冯·曼戈尔特权换到素数对数权，三角和改变多少 | [20　抽样、频谱与有符号能量](../INDEX.md#t20) |
-| [PRIME-REMAINDER-BOXES.md](PRIME-REMAINDER-BOXES.md) | 看过目标再选乘积区间，七类真实候选的小模数分布 | [11　小模数识别与查询下界](../INDEX.md#t11) |
-| [PRIME-REMAINDER-DESIGNS.md](PRIME-REMAINDER-DESIGNS.md) | 同时配平全部小模数，能否保留真实整数和单位权 | [11　小模数识别与查询下界](../INDEX.md#t11) |
-| [PRIME-RESIDUE-RECOVERY.md](PRIME-RESIDUE-RECOVERY.md) | 仅从一段带误差的分拆数读回起点的小素数余数 | [16　带噪预测与覆盖数](../INDEX.md#t16) |
-| [PRIME-SMOOTHING.md](PRIME-SMOOTHING.md) | 在对数长度上平均，把前缀平方和转成三角和上界 | [18　同零点改权与反推](../INDEX.md#t18) |
-| [PRIME-STATE-COST.md](PRIME-STATE-COST.md) | 一张素数态同时失去多组分拆，能否用统一测量发现 | [10　共享支撑下的量子判别](../INDEX.md#t10) |
-| [PRIME-STATE-MATCHINGS.md](PRIME-STATE-MATCHINGS.md) | 单个偶数的分拆匹配，未知删法与多份副本 | [10　共享支撑下的量子判别](../INDEX.md#t10) |
-| [PRIME-STATE-THRESHOLDS.md](PRIME-STATE-THRESHOLDS.md) | 多个稀疏分拆目标的素数态，达到固定成功率需要多少份 | [10　共享支撑下的量子判别](../INDEX.md#t10) |
-| [PRIME-WEIGHT-PROBES.md](PRIME-WEIGHT-PROBES.md) | 只在两段素数上挪动等量权重，能反推出多强的前缀界 | [18　同零点改权与反推](../INDEX.md#t18) |
-| [PRIME-WEIGHT-TESTS.md](PRIME-WEIGHT-TESTS.md) | 只查下一项的同余类，用多行权重排除假命中 | [16　带噪预测与覆盖数](../INDEX.md#t16) |
-| [PRIMORIAL-PAIRS.md](PRIMORIAL-PAIRS.md) | 在短区间里同时指定两个素数的接近程度和第一个加数的余数类 | [19　共同目标与许可类](../INDEX.md#t19) |
-| [PRIMORIAL-SIMULTANEOUS.md](PRIMORIAL-SIMULTANEOUS.md) | 一个偶数的全部许可余数类同时有多少个接近等分的素数对 | [19　共同目标与许可类](../INDEX.md#t19) |
-| [PRIVATE-POINTS.md](PRIVATE-POINTS.md) | 用两两交数反推某一行必有多少私有点 | [47　循环覆盖与孤独跑者](../INDEX.md#t47) |
-| [PROPER-DIVISOR-POWERS.md](PROPER-DIVISOR-POWERS.md) | 全部真约数都看得见时，素数幂还能造成多大歧义 | [22　因子取整与临界精度](../INDEX.md#t22) |
+| [读出一条边两端各自的度数与叶邻居数](PAIR-ADJACENT.md) | `PAIR-ADJACENT` | [H07](../five-research/H.md) |
+| [两个奇素数相差一个符号时的三因子连续基](PAIR-ALIGNED.md) | `PAIR-ALIGNED` | [H18](../five-research/H.md) |
+| [固定两个奇素数后，三个任意幂次只需检查有限多个模数](PAIR-AXES.md) | `PAIR-AXES` | [H20](../five-research/H.md) |
+| [多少个同量级的峰足以控制零点对关联的单点值](PAIR-CORRELATION-PEAKS.md) | `PAIR-CORRELATION-PEAKS` | — |
+| [一条边至多服务两团时的精确覆盖对偶](PAIR-COVER-DUAL.md) | `PAIR-COVER-DUAL` | — |
+| [给内路安排多长，才能从无标记统计找回主干](PAIR-CYCLOTOMIC.md) | `PAIR-CYCLOTOMIC` | [H12](../five-research/H.md) |
+| [没有标记时，从两层计数分离不同装饰](PAIR-DECORATION.md) | `PAIR-DECORATION` | [H06](../five-research/H.md) |
+| [一次删点导数消去任意一对同度分枝的歧义](PAIR-DERIVATIVE.md) | `PAIR-DERIVATIVE` | [H09](../five-research/H.md) |
+| [不限制奇偶性的周期调和级数与连续双伽马函数基](PAIR-DIGAMMA.md) | `PAIR-DIGAMMA` | [H21](../five-research/H.md) |
+| [短区间余切独立性与二元整除计数的最优量级反演](PAIR-DIVISORS.md) | `PAIR-DIVISORS` | [H14](../five-research/H.md) |
+| [只用一个独立集计数恢复任意带编号图](PAIR-GRAPH.md) | `PAIR-GRAPH` | [H02](../five-research/H.md) |
+| [任意固定阶的无序整数表，一次对称乘积测量恢复](PAIR-HIGHER.md) | `PAIR-HIGHER` | [H03](../five-research/H.md) |
+| [从普通色对称函数逐层读出路径长度和两端度数](PAIR-LENGTHS.md) | `PAIR-LENGTHS` | [H08](../five-research/H.md) |
+| [非对称误差下的方向匹配与统一恢复](PAIR-MASS.md) | `PAIR-MASS` | [C80](../five-research/C.md) |
+| [一般图中的环、回路和平行路径](PAIR-NETWORK.md) | `PAIR-NETWORK` | [H10](../five-research/H.md) |
+| [三个奇素因子的连续基与固定大小的剩余检验](PAIR-ODD.md) | `PAIR-ODD` | [H19](../five-research/H.md) |
+| [任意固定小标签下，最长大标签的代价由禁差集合控制](PAIR-PACKING.md) | `PAIR-PACKING` | [H13](../five-research/H.md) |
+| [度数和发生冲突时，怎样继续恢复树](PAIR-PEEL.md) | `PAIR-PEEL` | [H05](../five-research/H.md) |
+| [连续半欧拉区间上的余切导数基与周期级数非消失](PAIR-PERIODIC.md) | `PAIR-PERIODIC` | [H16](../five-research/H.md) |
+| [三阶展开恢复任意重数的分枝](PAIR-POLES.md) | `PAIR-POLES` | [H11](../five-research/H.md) |
+| [怎样用有限次秩检查覆盖所有正整数阶](PAIR-POWER.md) | `PAIR-POWER` | [H15](../five-research/H.md) |
+| [二点割与不规则测量图的次数上界](PAIR-PRICES.md) | `PAIR-PRICES` | [C20](../five-research/C.md) |
+| [带符号方向的最优风险何时可以直接相加](PAIR-SEPARATION.md) | `PAIR-SEPARATION` | [C75](../five-research/C.md) |
+| [无序前后缀和与窗口平方和，怎样恢复整条序列](PAIR-SEQUENCE.md) | `PAIR-SEQUENCE` | [H01](../five-research/H.md) |
+| [全符号周期的零调和和：任意奇部的构造和反向判定](PAIR-SIGNS.md) | `PAIR-SIGNS` | [H22](../five-research/H.md) |
+| [赔率不同的方向何时也能精确合并](PAIR-TILT.md) | `PAIR-TILT` | [C81](../five-research/C.md) |
+| [三个素因子上的连续基与有限层归约](PAIR-TOWERS.md) | `PAIR-TOWERS` | [H17](../five-research/H.md) |
+| [两个同名标记，四列计数恢复整棵树](PAIR-TREE.md) | `PAIR-TREE` | [H04](../five-research/H.md) |
+| [给相邻分拆相反的选择，两份素数子集同时出现孤立缺口](PAIRED-DELETIONS.md) | `PAIRED-DELETIONS` | — |
+| [用成对的零和块指定三角和在不同尺度的贡献](PAIRED-SCALE-BLOCKS.md) | `PAIRED-SCALE-BLOCKS` | — |
+| [抛物线染色迫使每个非零差至少出现三次](PARABOLA-DIFFERENCES.md) | `PARABOLA-DIFFERENCES` | — |
+| [二元多维表固定全部少一维边际后只剩一条整数线](PARITY-FIBER.md) | `PARITY-FIBER` | — |
+| [奇偶替代表的相位轮廓与倍长窗亏损，逐行归一化校验](PARITY-PHASE-PROFILE.md) | `PARITY-PHASE-PROFILE` | — |
+| [在不同的有限域中共用分组，配平两种观察的次数](PARTITION-CUT-ADJACENT.md) | `PARTITION-CUT-ADJACENT` | [A20](../five-research/A.md) |
+| [同时计算外代数矩阵的核和像，控制每一阶新生成元](PARTITION-CUT-ANNIHILATOR.md) | `PARTITION-CUT-ANNIHILATOR` | [A48](../five-research/A.md) |
+| [度数偏离一半，最多要删多少条边才能二分](PARTITION-CUT-BIPARTITE.md) | `PARTITION-CUT-BIPARTITE` | [A14](../five-research/A.md) |
+| [近乎填满的二元图样，大部分必须固定同一组坐标](PARTITION-CUT-BOUNDARY.md) | `PARTITION-CUT-BOUNDARY` | [A10](../five-research/A.md) |
+| [按可保留的标记给链计价](PARTITION-CUT-CHAIN-PRICES.md) | `PARTITION-CUT-CHAIN-PRICES` | [A29](../five-research/A.md) |
+| [每列允许若干大包的跨列净覆盖](PARTITION-CUT-CHORE-BLOCKS.md) | `PARTITION-CUT-CHORE-BLOCKS` | [A35](../five-research/A.md) |
+| [大包的共同点集与有限门槛](PARTITION-CUT-CHORE-CORE.md) | `PARTITION-CUT-CHORE-CORE` | [A36](../five-research/A.md) |
+| [只记录使补包数下降的点](PARTITION-CUT-CHORE-DROP.md) | `PARTITION-CUT-CHORE-DROP` | [A38](../five-research/A.md) |
+| [两个大块以外均为二元块的净覆盖](PARTITION-CUT-CHORE-PAIRS.md) | `PARTITION-CUT-CHORE-PAIRS` | [A22](../five-research/A.md) |
+| [跨列净覆盖的主项与单调负担分配](PARTITION-CUT-CHORE-PANEL.md) | `PARTITION-CUT-CHORE-PANEL` | [A37](../five-research/A.md) |
+| [没有共同小覆盖时，从多色外幂转到集合族](PARTITION-CUT-COVER-TRANSFER.md) | `PARTITION-CUT-COVER-TRANSFER` | [A51](../five-research/A.md) |
+| [从单图稳定性推出多重集合染色的临界上界](PARTITION-CUT-CRITICAL.md) | `PARTITION-CUT-CRITICAL` | [A15](../five-research/A.md) |
+| [取度数最大的若干点后，还剩多少条边](PARTITION-CUT-DEGREE-COVER.md) | `PARTITION-CUT-DEGREE-COVER` | [A59](../five-research/A.md) |
+| [只禁止一族差集，仍能逼近中央层](PARTITION-CUT-DIFFERENCES.md) | `PARTITION-CUT-DIFFERENCES` | [A40](../five-research/A.md) |
+| [外幂的多行匹配，非平凡极值与取等空间](PARTITION-CUT-EXTERIOR-MATCHING.md) | `PARTITION-CUT-EXTERIOR-MATCHING` | [A54](../five-research/A.md) |
+| [由外幂的一块满秩坐标恢复整个子空间](PARTITION-CUT-EXTERIOR-RIGIDITY.md) | `PARTITION-CUT-EXTERIOR-RIGIDITY` | [A49](../five-research/A.md) |
+| [多组子空间的独立选取限制如何同时转成集合问题](PARTITION-CUT-EXTERIOR.md) | `PARTITION-CUT-EXTERIOR` | [A47](../five-research/A.md) |
+| [在删点后最优选择不变的方向上计数](PARTITION-CUT-FLOW.md) | `PARTITION-CUT-FLOW` | [A25](../five-research/A.md) |
+| [用不相邻的两条边控制高密度段](PARTITION-CUT-FOUR.md) | `PARTITION-CUT-FOUR` | [A18](../five-research/A.md) |
+| [耐删族每一层的精确极值与碰点曲线](PARTITION-CUT-FULL-LAYERS.md) | `PARTITION-CUT-FULL-LAYERS` | [A71](../five-research/A.md) |
+| [退化到完整逆像后，原空间能丢掉多少个完整方向](PARTITION-CUT-FULL-LIFT.md) | `PARTITION-CUT-FULL-LIFT` | [A52](../five-research/A.md) |
+| [删去任意一点仍有最大匹配时，能有多少条二元边](PARTITION-CUT-FULL-PAIRS.md) | `PARTITION-CUT-FULL-PAIRS` | [A65](../five-research/A.md) |
+| [耐删族的三元边，按任意指定点集作精确计数](PARTITION-CUT-FULL-TRIPLES.md) | `PARTITION-CUT-FULL-TRIPLES` | [A70](../five-research/A.md) |
+| [只在保留指定点的区间内限制链](PARTITION-CUT-GUARDS.md) | `PARTITION-CUT-GUARDS` | [A28](../five-research/A.md) |
+| [从题目条件选工具](PARTITION-CUT-GUIDE.md) | `PARTITION-CUT-GUIDE` | [A01](../five-research/A.md) |
+| [用点的重复出现次数估计不交选择的列数](PARTITION-CUT-HITS.md) | `PARTITION-CUT-HITS` | [A27](../five-research/A.md) |
+| [通过偏导和点覆盖控制可补齐的集合对](PARTITION-CUT-JACOBIAN.md) | `PARTITION-CUT-JACOBIAN` | [A26](../five-research/A.md) |
+| [多重并集的同时比较与可验算证书](PARTITION-CUT-JOINT-MARGIN.md) | `PARTITION-CUT-JOINT-MARGIN` | [A44](../five-research/A.md) |
+| [什么时候完整秩层同时对所有规则渐近最优](PARTITION-CUT-LAYERS.md) | `PARTITION-CUT-LAYERS` | [A33](../five-research/A.md) |
+| [把普通偏序的链上界用于逐点选择保留坐标的情形](PARTITION-CUT-LIFT.md) | `PARTITION-CUT-LIFT` | [A32](../five-research/A.md) |
+| [每列只约束自己的点，怎样控制跨列不交选择](PARTITION-CUT-LOCAL.md) | `PARTITION-CUT-LOCAL` | [A23](../five-research/A.md) |
+| [把一整类不交问题缩到第一层，并输出可逐行核验的有限证明](PARTITION-CUT-MATCHING-CORE.md) | `PARTITION-CUT-MATCHING-CORE` | [A63](../five-research/A.md) |
+| [从块内的方差推得不交匹配的数量下界](PARTITION-CUT-MATCHING-MOMENTS.md) | `PARTITION-CUT-MATCHING-MOMENTS` | [A61](../five-research/A.md) |
+| [如何把非平凡匹配的统一门槛换成单组参数检验](PARTITION-CUT-MATCHING-SAMPLES.md) | `PARTITION-CUT-MATCHING-SAMPLES` | [A56](../five-research/A.md) |
+| [非平凡匹配的两个候选，在底集充分大时确定极值和全部等号](PARTITION-CUT-MATCHING-TRANSITION.md) | `PARTITION-CUT-MATCHING-TRANSITION` | [A57](../five-research/A.md) |
+| [去掉完整点后，最高一层链接的缺失给出统一有效界](PARTITION-CUT-MISSING-STAR.md) | `PARTITION-CUT-MISSING-STAR` | [A58](../five-research/A.md) |
+| [不同大小的备用块如何一起消去](PARTITION-CUT-MIXED.md) | `PARTITION-CUT-MIXED` | [A04](../five-research/A.md) |
+| [从任意阶的团密度差额恢复划分，允许部数增大](PARTITION-CUT-MOMENTS.md) | `PARTITION-CUT-MOMENTS` | [A16](../five-research/A.md) |
+| [多重并集的精确极值与稳定性](PARTITION-CUT-MULTIPLE-UNION.md) | `PARTITION-CUT-MULTIPLE-UNION` | [A41](../five-research/A.md) |
+| [离极值还差多少时，全部成员已经落在同一个候选内](PARTITION-CUT-NEAR-BLOCK.md) | `PARTITION-CUT-NEAR-BLOCK` | [A46](../five-research/A.md) |
+| [允许缺席、删位和不同错误集合的正交计数](PARTITION-CUT-ORTHOGONAL.md) | `PARTITION-CUT-ORTHOGONAL` | [A08](../five-research/A.md) |
+| [任意域上非平凡自消去外幂空间的全部取等情形](PARTITION-CUT-PAIR-CLASSIFICATION.md) | `PARTITION-CUT-PAIR-CLASSIFICATION` | [A50](../five-research/A.md) |
+| [两件包可以补回时，怎样消去全部备用位置](PARTITION-CUT-PAIRS.md) | `PARTITION-CUT-PAIRS` | [A03](../five-research/A.md) |
+| [只在第一次分开的那一层删色](PARTITION-CUT-PREFIX.md) | `PARTITION-CUT-PREFIX` | [A21](../five-research/A.md) |
+| [包的费用不同，如何从各列方案中拼出跨列方案](PARTITION-CUT-PRICES.md) | `PARTITION-CUT-PRICES` | [A07](../five-research/A.md) |
+| [任意价格的保留坐标与独立偏序的乘积](PARTITION-CUT-PRODUCT-ORDER.md) | `PARTITION-CUT-PRODUCT-ORDER` | [A31](../five-research/A.md) |
+| [独立但不同概率抽样下的标记区间](PARTITION-CUT-PRODUCT.md) | `PARTITION-CUT-PRODUCT` | [A30](../five-research/A.md) |
+| [四元集非平凡匹配的全参数解，及逐层排除的方法](PARTITION-CUT-QUADRUPLES.md) | `PARTITION-CUT-QUADRUPLES` | [A69](../five-research/A.md) |
+| [在互不相交的随机块内重复取样](PARTITION-CUT-RANDOM-BLOCKS.md) | `PARTITION-CUT-RANDOM-BLOCKS` | [A60](../five-research/A.md) |
+| [删去一个点仍有最大匹配，线性范围内只需比较两个模型](PARTITION-CUT-RESILIENT-SHARP.md) | `PARTITION-CUT-RESILIENT-SHARP` | [A67](../five-research/A.md) |
+| [删点保持匹配数的均匀族，四元时需要二次规模](PARTITION-CUT-RESILIENT.md) | `PARTITION-CUT-RESILIENT` | [A66](../five-research/A.md) |
+| [多次观察如何组合，只用各位置的 Lovász 数就能计算](PARTITION-CUT-RULES.md) | `PARTITION-CUT-RULES` | [A11](../five-research/A.md) |
+| [非平凡匹配的显式线性范围与外幂等号](PARTITION-CUT-SHIFTED-MATCHING.md) | `PARTITION-CUT-SHIFTED-MATCHING` | [A55](../five-research/A.md) |
+| [用二次偏移控制三元观察，用二元划分补足每一对](PARTITION-CUT-SHIFTS.md) | `PARTITION-CUT-SHIFTS` | [A19](../five-research/A.md) |
+| [四元集和五元集的非平凡匹配，交替区间的有限证明](PARTITION-CUT-SHORT-LAYERS.md) | `PARTITION-CUT-SHORT-LAYERS` | [A68](../five-research/A.md) |
+| [哪些位置足以区分两个对象，何时能直接写出 Lovász 数](PARTITION-CUT-SINGLETON.md) | `PARTITION-CUT-SINGLETON` | [A12](../five-research/A.md) |
+| [只用两层切分估计集合对](PARTITION-CUT-SLICES.md) | `PARTITION-CUT-SLICES` | [A24](../five-research/A.md) |
+| [删去少数坐标后，随机差集能否落在指定族中](PARTITION-CUT-SPREAD.md) | `PARTITION-CUT-SPREAD` | [A39](../five-research/A.md) |
+| [只固定部分坐标的图样，何时能接近容量上限](PARTITION-CUT-STABILITY.md) | `PARTITION-CUT-STABILITY` | [A09](../five-research/A.md) |
+| [把多点公共颜色数转为一个顶点周围的秩界](PARTITION-CUT-STAR.md) | `PARTITION-CUT-STAR` | [A17](../five-research/A.md) |
+| [从坐标极值例的一阶方程把秩结论传回原空间](PARTITION-CUT-TANGENT.md) | `PARTITION-CUT-TANGENT` | [A53](../five-research/A.md) |
+| [奇数次区分的上界及集合染色 Ramsey 数](PARTITION-CUT-TRIANGLE.md) | `PARTITION-CUT-TRIANGLE` | [A13](../five-research/A.md) |
+| [三元集非平凡匹配问题的全参数公式](PARTITION-CUT-TRIPLES.md) | `PARTITION-CUT-TRIPLES` | [A64](../five-research/A.md) |
+| [两个相邻底集大小足以控制整段非平凡匹配问题](PARTITION-CUT-TWO-LAYERS.md) | `PARTITION-CUT-TWO-LAYERS` | [A62](../five-research/A.md) |
+| [各列独自能做到的覆盖，何时能改成每列至多选一包](PARTITION-CUT-UNIFORM.md) | `PARTITION-CUT-UNIFORM` | [A06](../five-research/A.md) |
+| [多重并集的扩大范围，允许 $sk\ge16q$](PARTITION-CUT-UNION-16.md) | `PARTITION-CUT-UNION-16` | [A42](../five-research/A.md) |
+| [多重并集的稳定性，系数 2](PARTITION-CUT-UNION-STABILITY.md) | `PARTITION-CUT-UNION-STABILITY` | [A45](../five-research/A.md) |
+| [多重并集的加权定理与同时比较](PARTITION-CUT-WEIGHTED-UNION.md) | `PARTITION-CUT-WEIGHTED-UNION` | [A43](../five-research/A.md) |
+| [把带标记的局部禁链问题化为短整数区间上的选点](PARTITION-CUT-WINDOWS.md) | `PARTITION-CUT-WINDOWS` | [A34](../five-research/A.md) |
+| [用两块之间的切分控制彩虹匹配](PARTITION-CUTS.md) | `PARTITION-CUTS` | [A02](../five-research/A.md) |
+| [看完数据再选覆盖块，何时仍能用碰撞数作界](PATCH-COLLISIONS.md) | `PATCH-COLLISIONS` | — |
+| [三组恢复与任意二元二次评分的双向转换](PATH-REDUCTION.md) | `PATH-REDUCTION` | [C95](../five-research/C.md) |
+| [零和截面上，矩阵上界与真实值相差多少](PENCIL-PROFILE.md) | `PENCIL-PROFILE` | [C131](../five-research/C.md) |
+| [何时能用一张移位表消去所有乘法进位](PERIODIC-CARRIES.md) | `PERIODIC-CARRIES` | — |
+| [任意固定改写次数下等加权度单环的最优首项](PERIODIC-RING.md) | `PERIODIC-RING` | [C62](../five-research/C.md) |
+| [只命中一次的素数能排出多少种可区分的窗口](PERMUTATION-OBSTRUCTION.md) | `PERMUTATION-OBSTRUCTION` | — |
+| [扰动总量、前缀平方和与三角和损失之间的定量关系](PERTURBATION-ENVELOPE.md) | `PERTURBATION-ENVELOPE` | — |
+| [倍频对角和一列生成步长为何能校正全体相位](PHASE-CORRECTION.md) | `PHASE-CORRECTION` | — |
+| [去掉零频附近一段以后，反射相位的二次积分仍有多大](PHASE-ENERGY-THRESHOLD.md) | `PHASE-ENERGY-THRESHOLD` | — |
+| [余弦的均方误差下界，允许有偏读数和非正交的频率系数](PHASE-POLYNOMIAL-RISK.md) | `PHASE-POLYNOMIAL-RISK` | — |
+| [多面体模型并存时的最优连续规则与全局稳定性](POLYHEDRAL-RULE.md) | `POLYHEDRAL-RULE` | [C108](../five-research/C.md) |
+| [有序多项式测量的两遍精确恢复](POLYNOMIAL-STREAM.md) | `POLYNOMIAL-STREAM` | [C33](../five-research/C.md) |
+| [短乘积区间中真实反射端点的平均度数](POSITION-BOX-AVERAGES.md) | `POSITION-BOX-AVERAGES` | — |
+| [单个报告的最优区间与所有报告的最少查询次数](POSITION-FINITE-CERTIFICATES.md) | `POSITION-FINITE-CERTIFICATES` | — |
+| [单个位置区间内的整数交换与四类乘积](POSITION-INTEGER-TRADES.md) | `POSITION-INTEGER-TRADES` | — |
+| [第二轮 · 位置分区能恢复多少素数结构](POSITION-OBSERVATIONS.md) | `POSITION-OBSERVATIONS` | — |
+| [从多项式长的位置块到短块，伪素数还剩多少种排列](POSITION-PSEUDOPRIMES.md) | `POSITION-PSEUDOPRIMES` | — |
+| [哥德巴赫反例迫使哪个方向偏大，非负相位权的最优常数](POSITIVE-PHASE-WEIGHTS.md) | `POSITIVE-PHASE-WEIGHTS` | — |
+| [不展开巨幂，怎样用整数尾数认证对数](POWER-BOX.md) | `POWER-BOX` | — |
+| [分段筛只存一个素因子就能恢复所有素数幂跳点](POWER-JUMPS.md) | `POWER-JUMPS` | — |
+| [图上幂方程的精确解数与短关系](POWER-ORBITS.md) | `POWER-ORBITS` | — |
+| [给定逐项观测精度，下一项分拆数的最优预测误差](PREDICTION-RISK.md) | `PREDICTION-RISK` | — |
+| [漏掉部分素数，怎样仍然达到预测上界](PREDICTION-SCREEN.md) | `PREDICTION-SCREEN` | — |
+| [用投影和闭路切割构造前缀和互异的排列](PREFIX-PATHS.md) | `PREFIX-PATHS` | — |
+| [预先指定哪些邻近偶数没有分拆，同时保留各固定特征的零点](PRESCRIBED-GAPS.md) | `PRESCRIBED-GAPS` | — |
+| [删除与加倍的平方代价，为什么整数补偿多付一倍](PRIME-BALANCE-PRICE.md) | `PRIME-BALANCE-PRICE` | — |
+| [保留所有素数，只微调极少数对数权，中心三角和可以改变多少](PRIME-BLOCK-PERTURBATIONS.md) | `PRIME-BLOCK-PERTURBATIONS` | — |
+| [半素数链上的每个补数都可以有真实素数端点](PRIME-ENDPOINT-CHAINS.md) | `PRIME-ENDPOINT-CHAINS` | — |
+| [保持小模数总数不变，掩盖一个分拆至少要改多少行](PRIME-ENDPOINT-EDITS.md) | `PRIME-ENDPOINT-EDITS` | — |
+| [四因子行的六种双因子计数怎样同时抵消](PRIME-ENDPOINT-QUADS.md) | `PRIME-ENDPOINT-QUADS` | — |
+| [加上真实素数端点后，整除总数仍能漏掉多少分拆](PRIME-ENDPOINT-RESOLUTION.md) | `PRIME-ENDPOINT-RESOLUTION` | — |
+| [对指定偶数，哪些半素数能替换掉一行真分拆](PRIME-ENDPOINT-TRAILS.md) | `PRIME-ENDPOINT-TRAILS` | — |
+| [给三因子补数更换因子，同时保持另一端为素数](PRIME-ENDPOINT-TRIPLES.md) | `PRIME-ENDPOINT-TRIPLES` | — |
+| [让素数的傅里叶近似同时保留指定模数和可能的例外特征](PRIME-FOURIER-MODEL.md) | `PRIME-FOURIER-MODEL` | — |
+| [把一整段真实增量与独立素数余数配在一起](PRIME-HIT-COUPLING.md) | `PRIME-HIT-COUPLING` | — |
+| [不同素分母标签的近碰撞何时只能来自重排](PRIME-LABEL-GAP.md) | `PRIME-LABEL-GAP` | — |
+| [同一份素数权扰动，在线性检验中能有多小](PRIME-LINEAR-TESTS.md) | `PRIME-LINEAR-TESTS` | — |
+| [观测的比特数、计数熵与量子判别](PRIME-OBSERVATION-CHANNELS.md) | `PRIME-OBSERVATION-CHANNELS` | — |
+| [相位信道的分辨率，每次重抽位置与保留同一位置差多少](PRIME-PHASE-CHANNEL.md) | `PRIME-PHASE-CHANNEL` | — |
+| [只数普通素数，单列高次幂，仍能夹住对数质量](PRIME-POWER-BINS.md) | `PRIME-POWER-BINS` | — |
+| [从冯·曼戈尔特权换到素数对数权，三角和改变多少](PRIME-POWER-WINDOWS.md) | `PRIME-POWER-WINDOWS` | — |
+| [看过目标再选乘积区间，七类真实候选的小模数分布](PRIME-REMAINDER-BOXES.md) | `PRIME-REMAINDER-BOXES` | — |
+| [同时配平全部小模数，能否保留真实整数和单位权](PRIME-REMAINDER-DESIGNS.md) | `PRIME-REMAINDER-DESIGNS` | — |
+| [仅从一段带误差的分拆数读回起点的小素数余数](PRIME-RESIDUE-RECOVERY.md) | `PRIME-RESIDUE-RECOVERY` | — |
+| [在对数长度上平均，把前缀平方和转成三角和上界](PRIME-SMOOTHING.md) | `PRIME-SMOOTHING` | — |
+| [一张素数态同时失去多组分拆，能否用统一测量发现](PRIME-STATE-COST.md) | `PRIME-STATE-COST` | — |
+| [单个偶数的分拆匹配，未知删法与多份副本](PRIME-STATE-MATCHINGS.md) | `PRIME-STATE-MATCHINGS` | — |
+| [多个稀疏分拆目标的素数态，达到固定成功率需要多少份](PRIME-STATE-THRESHOLDS.md) | `PRIME-STATE-THRESHOLDS` | — |
+| [只在两段素数上挪动等量权重，能反推出多强的前缀界](PRIME-WEIGHT-PROBES.md) | `PRIME-WEIGHT-PROBES` | — |
+| [只查下一项的同余类，用多行权重排除假命中](PRIME-WEIGHT-TESTS.md) | `PRIME-WEIGHT-TESTS` | — |
+| [在短区间里同时指定两个素数的接近程度和第一个加数的余数类](PRIMORIAL-PAIRS.md) | `PRIMORIAL-PAIRS` | — |
+| [一个偶数的全部许可余数类同时有多少个接近等分的素数对](PRIMORIAL-SIMULTANEOUS.md) | `PRIMORIAL-SIMULTANEOUS` | — |
+| [用两两交数反推某一行必有多少私有点](PRIVATE-POINTS.md) | `PRIVATE-POINTS` | — |
+| [相容恢复的测量分配与超临界成功率](PROPER-DESIGN.md) | `PROPER-DESIGN` | [C44](../five-research/C.md) |
+| [相容恢复的临界波动和两侧中偏差](PROPER-DEVIATIONS.md) | `PROPER-DEVIATIONS` | [C43](../five-research/C.md) |
+| [全部真约数都看得见时，素数幂还能造成多大歧义](PROPER-DIVISOR-POWERS.md) | `PROPER-DIVISOR-POWERS` | — |
+| [从相对熵冲突得到有限失败率界和相容恢复器](PROPER-ENTROPY.md) | `PROPER-ENTROPY` | [C50](../five-research/C.md) |
+| [相容输出的三个例子](PROPER-EXAMPLES.md) | `PROPER-EXAMPLES` | [C38](../five-research/C.md) |
+| [两个角色之间的分流何时可以消去](PROPER-EXCHANGE.md) | `PROPER-EXCHANGE` | [C47](../five-research/C.md) |
+| [从临界冲突图到最优成功率的可计算区间](PROPER-GAUSSIAN.md) | `PROPER-GAUSSIAN` | [C48](../five-research/C.md) |
+| [多条线性约束下，如何恢复同一组合法参数](PROPER-RECOVERY.md) | `PROPER-RECOVERY` | [C37](../five-research/C.md) |
+| [怎样删去附加比特并保留原解约束](PROPER-SIDE-INFORMATION.md) | `PROPER-SIDE-INFORMATION` | [G03](../five-research/G.md) |
+| [允许见证移动的无序子集选解](PROPER-SIDE-SHIFT.md) | `PROPER-SIDE-SHIFT` | [G04](../five-research/G.md) |
+| [多约束恢复的临界改写比例与最优失败指数](PROPER-THRESHOLD.md) | `PROPER-THRESHOLD` | [C39](../five-research/C.md) |
+| [多约束恢复在临界改写量附近的最优成功率](PROPER-WINDOW.md) | `PROPER-WINDOW` | [C40](../five-research/C.md) |
+
+[回到本页目录](README.md)
 
 <a id="file-q"></a>
 
 ## Q
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [QUADRATIC-BLOCKS.md](QUADRATIC-BLOCKS.md) | 二次相位分块使三角和小而窗口能量大 | [21　窗口等价、反推与反例](../INDEX.md#t21) |
-| [QUANTUM-SIGN-ENTROPY.md](QUANTUM-SIGN-ENTROPY.md) | 带符号矩阵的向量和能把量子判别优势压到多小 | [58　目标提示与量子判号](../INDEX.md#t58) |
-| [QUANTUM-SIGN-FEEDBACK.md](QUANTUM-SIGN-FEEDBACK.md) | 先公开一份目标提示，再发送量子态，判号需要多少总信息 | [58　目标提示与量子判号](../INDEX.md#t58) |
-| [QUANTUM-SIGN-LOSS.md](QUANTUM-SIGN-LOSS.md) | 把窗口编号编码为量子态，什么信息会损失 | [13　符号判别与倍长窗编码](../INDEX.md#t13) |
-| [QUANTUM-TAIL-QUERIES.md](QUANTUM-TAIL-QUERIES.md) | 量子补查整除表，何时判零能比计数便宜 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [QUOTA-BOX.md](QUOTA-BOX.md) | 带不对称容差的整数目标修正 | [43　定长和值与多组分配](../INDEX.md#t43) |
-| [QUOTA-PREFIX.md](QUOTA-PREFIX.md) | 不等大小的分组只要检查一条前缀链 | [43　定长和值与多组分配](../INDEX.md#t43) |
-| [QUOTIENT-DIGITS.md](QUOTIENT-DIGITS.md) | 一次输入的多个取整读数能否同时接近均匀 | [29　多层取整与曲线读数](../INDEX.md#t29) |
-| [QUOTIENT-FIBERS.md](QUOTIENT-FIBERS.md) | 固定大小的和集，怎样用两次投影迫出额外碰撞 | [31　有限群排列与表示分类](../INDEX.md#t31) |
+| [二次相位分块使三角和小而窗口能量大](QUADRATIC-BLOCKS.md) | `QUADRATIC-BLOCKS` | — |
+| [带符号矩阵的向量和能把量子判别优势压到多小](QUANTUM-SIGN-ENTROPY.md) | `QUANTUM-SIGN-ENTROPY` | — |
+| [先公开一份目标提示，再发送量子态，判号需要多少总信息](QUANTUM-SIGN-FEEDBACK.md) | `QUANTUM-SIGN-FEEDBACK` | — |
+| [把窗口编号编码为量子态，什么信息会损失](QUANTUM-SIGN-LOSS.md) | `QUANTUM-SIGN-LOSS` | — |
+| [量子补查整除表，何时判零能比计数便宜](QUANTUM-TAIL-QUERIES.md) | `QUANTUM-TAIL-QUERIES` | — |
+| [带不对称容差的整数目标修正](QUOTA-BOX.md) | `QUOTA-BOX` | — |
+| [不等大小的分组只要检查一条前缀链](QUOTA-PREFIX.md) | `QUOTA-PREFIX` | — |
+| [多条改写限额同时生效时，怎样判断两份解释能否相遇](QUOTA-RANK.md) | `QUOTA-RANK` | [C89](../five-research/C.md) |
+| [一次输入的多个取整读数能否同时接近均匀](QUOTIENT-DIGITS.md) | `QUOTIENT-DIGITS` | — |
+| [固定大小的和集，怎样用两次投影迫出额外碰撞](QUOTIENT-FIBERS.md) | `QUOTIENT-FIBERS` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-r"></a>
 
 ## R
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [RANDOM-FACTOR-QUERIES.md](RANDOM-FACTOR-QUERIES.md) | 随机选择下一项，能否少查一些素因子 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [RANDOM-LOSS-COUNT.md](RANDOM-LOSS-COUNT.md) | 从两目标联合缺失概率得到失守目标总数的精确方差 | [53　随机删点、筛权读数与独立校验](../INDEX.md#t53) |
-| [RANDOM-PAIR-LOSS.md](RANDOM-PAIR-LOSS.md) | 共用一张随机删点表时，两个和值同时消失的精确概率 | [53　随机删点、筛权读数与独立校验](../INDEX.md#t53) |
-| [RANDOM-SUM-DELETIONS.md](RANDOM-SUM-DELETIONS.md) | 随机抽多少个邻近偶数，才要删掉固定比例的中段素数 | [61　随机和值、匹配与删点比例](../INDEX.md#t61) |
-| [RANDOM-SUM-TREES.md](RANDOM-SUM-TREES.md) | 随机选取邻近和值，为什么素数分拆图局部趋向泊松树 | [61　随机和值、匹配与删点比例](../INDEX.md#t61) |
-| [RANK-MASS.md](RANK-MASS.md) | 倒数和下界怎样倒推出第几个入选下标 | [45　禁子集和、倒数和与证书](../INDEX.md#t45) |
-| [RARE-AMPLITUDES.md](RARE-AMPLITUDES.md) | 标准振幅估计取几次中位数才保住小概率的均方界 | [05　量子振幅估计的最优常数](../INDEX.md#t05) |
-| [RARE-MEAN-LAYERS.md](RARE-MEAN-LAYERS.md) | 逐组稀疏时，负部估计只付一次对数因子 | [12　稀疏均值与负谱估计](../INDEX.md#t12) |
-| [RARE-SIGNED-MEANS.md](RARE-SIGNED-MEANS.md) | 先放大稀少的正负事件，再估计各组均值的负部 | [12　稀疏均值与负谱估计](../INDEX.md#t12) |
-| [RATIONAL-FACTOR-THRESHOLD.md](RATIONAL-FACTOR-THRESHOLD.md) | 有理权的临界截断，幂次之外还能少查多少 | [22　因子取整与临界精度](../INDEX.md#t22) |
-| [RATIONAL-FACTOR-WEIGHT.md](RATIONAL-FACTOR-WEIGHT.md) | 一个光滑有理权，何时向下取整就能数出素数行 | [22　因子取整与临界精度](../INDEX.md#t22) |
-| [RATIONAL-HEIGHT.md](RATIONAL-HEIGHT.md) | 共分母下怎样证明一个新读数不能免费线性合成 | [48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48) |
-| [RATIONAL-SHIFTS.md](RATIONAL-SHIFTS.md) | 许多平移同时接近有理数，能否反推公共部分 | [02　例外斜率的维数增长](../INDEX.md#t02) |
-| [RATIONAL-TRANSFER.md](RATIONAL-TRANSFER.md) | 用一张有理式表搬动素数端点，需要多少条公式 | [28　条件归约和覆盖障碍](../INDEX.md#t28) |
-| [RECIPROCAL-ROUNDING.md](RECIPROCAL-ROUNDING.md) | 把倒数和阈值变成可复核的整数比较 | [45　禁子集和、倒数和与证书](../INDEX.md#t45) |
-| [RECTANGLE-AMPLIFICATION.md](RECTANGLE-AMPLIFICATION.md) | 有限域二阶矩能控制哪个步长？矩形放大及其边界 | [28　条件归约和覆盖障碍](../INDEX.md#t28) |
-| [REFLECTED-FACTOR-FLOWS.md](REFLECTED-FACTOR-FLOWS.md) | 从平均度数到互不重复的整数分配 | [23　真实端点的最大歧义](../INDEX.md#t23) |
-| [REFLECTED-FACTOR-SIEVE.md](REFLECTED-FACTOR-SIEVE.md) | 反射素数一侧的乘性权上界，怎样同时处理小于一和大于一的局部权 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
-| [REFLECTED-PRIME-BLOCKS.md](REFLECTED-PRIME-BLOCKS.md) | 多个反射中心共用端点时，如何平衡同余类里的删点和补偿 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [REFLECTED-PRIME-DEGREES.md](REFLECTED-PRIME-DEGREES.md) | 平均控制 $M=ab+p$ 中每个因子可选的素数端点 | [23　真实端点的最大歧义](../INDEX.md#t23) |
-| [REFLECTED-WINDOWS.md](REFLECTED-WINDOWS.md) | 把三角域的有符号和拆成反射窗口内积 | [21　窗口等价、反推与反例](../INDEX.md#t21) |
-| [REFLECTION-BLOCK-ENERGY.md](REFLECTION-BLOCK-ENERGY.md) | 看完反射表后再选分段，各段和的平方总量仍有统一上界 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
-| [REFLECTION-GAP-SAMPLING.md](REFLECTION-GAP-SAMPLING.md) | 缺失整段低频时，怎样选非等距采样点并控制噪声常数 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [REFLECTION-INFORMATION.md](REFLECTION-INFORMATION.md) | 在短窗口中猜莫比乌斯符号，量子编码要携带多少行号信息 | [09　短窗口的平均抵消](../INDEX.md#t09) |
-| [REFLECTION-LOG-INTEGRAL.md](REFLECTION-LOG-INTEGRAL.md) | 低分拆目标的相位不能在太多尺度上同时指数衰减 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [REFLECTION-PARITY.md](REFLECTION-PARITY.md) | 一次交替染色同时最小化所有窗长的反射代价 | [15　分拆间距与转移路径](../INDEX.md#t15) |
-| [REFLECTION-PHASE-MEANS.md](REFLECTION-PHASE-MEANS.md) | 实频段上的乘性权矩，怎样去掉高频附加幂 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
-| [REFLECTION-PHASE-MEASURE.md](REFLECTION-PHASE-MEASURE.md) | 若某段没有分拆，偏大的反射相位必须占多长的频带 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [REFLECTION-REBATE.md](REFLECTION-REBATE.md) | 删点破坏定和数对时怎样扣回重复损失 | [43　定长和值与多组分配](../INDEX.md#t43) |
-| [REFLECTION-SIGN-FEEDBACK.md](REFLECTION-SIGN-FEEDBACK.md) | 真反射行的符号，允许目标先发提示再编码行号 | [58　目标提示与量子判号](../INDEX.md#t58) |
-| [REMAINDER-COIN-BOUND.md](REMAINDER-COIN-BOUND.md) | 多行相干判别可以用多少枚偏硬币模拟 | [11　小模数识别与查询下界](../INDEX.md#t11) |
-| [REMAINDER-GRAM-ROUNDING.md](REMAINDER-GRAM-ROUNDING.md) | 同时配平余数格和查询二次矩的整数子集 | [11　小模数识别与查询下界](../INDEX.md#t11) |
-| [REMAINDER-IDENTIFICATION.md](REMAINDER-IDENTIFICATION.md) | 只问小模数，找回同一个整数要多少次量子查询 | [11　小模数识别与查询下界](../INDEX.md#t11) |
-| [REPEATED-PRIME-COVER.md](REPEATED-PRIME-COVER.md) | 反复命中的素数怎样限制整段覆盖 | [16　带噪预测与覆盖数](../INDEX.md#t16) |
-| [RESIDUE-HIGH-MOMENTS.md](RESIDUE-HIGH-MOMENTS.md) | 一个目标集合的许可余数能有多集中 | [01　稠密素数集的分拆损失](../INDEX.md#t01) |
-| [RESIDUE-INTERFERENCE.md](RESIDUE-INTERFERENCE.md) | 一次叠加查询能合并多少对余数的微小偏差 | [11　小模数识别与查询下界](../INDEX.md#t11) |
-| [RESIDUE-PAIR-DISTRIBUTION.md](RESIDUE-PAIR-DISTRIBUTION.md) | 在真实半素数行上，两个因子的剩余类怎样分布 | [25　整除数据与相邻目标](../INDEX.md#t25) |
-| [RESIDUE-PAIR-OBSTRUCTION.md](RESIDUE-PAIR-OBSTRUCTION.md) | 删除共同边后，同余分组对真实分拆增量要多算多少 | [25　整除数据与相邻目标](../INDEX.md#t25) |
-| [RESIDUE-SAWTOOTH.md](RESIDUE-SAWTOOTH.md) | 中心三角和在各余数类上的周期偏差 | [03　中心三角和的短区间振荡](../INDEX.md#t03) |
-| [RESIDUE-TAILS.md](RESIDUE-TAILS.md) | 余数类偏差的精确均方与双指数尾部 | [03　中心三角和的短区间振荡](../INDEX.md#t03) |
-| [RESIDUE-TRANSFER-SPECTRUM.md](RESIDUE-TRANSFER-SPECTRUM.md) | 同余分组至少漏掉多少允许的因子对 | [25　整除数据与相邻目标](../INDEX.md#t25) |
-| [RESIDUE-TRANSFER.md](RESIDUE-TRANSFER.md) | 用同一个模数给两侧的素因子分组，何时能消掉全部边误差 | [25　整除数据与相邻目标](../INDEX.md#t25) |
-| [REVERSE-WINDOW-ENERGY.md](REVERSE-WINDOW-ENERGY.md) | 知道所有三角和的上界，能反推多少窗口能量 | [21　窗口等价、反推与反例](../INDEX.md#t21) |
-| [RH-BLOCK-FIBERS.md](RH-BLOCK-FIBERS.md) | 真实分块素数计数、有限高度零点与零配对序列 | [38　零配对模型与频谱检验](../INDEX.md#t38) |
-| [ROBUST-EVEN-SUMS.md](ROBUST-EVEN-SUMS.md) | 偶数个不同整数凑定和的精确抗删除次数 | [43　定长和值与多组分配](../INDEX.md#t43) |
-| [ROBUST-SERIES.md](ROBUST-SERIES.md) | 任意比例的精确分配，固定深度与所有深度的最优解 | [32　不可拆分配与鲁棒序列](../INDEX.md#t32) |
-| [ROOT-DIFFERENCE-IDEAL.md](ROOT-DIFFERENCE-IDEAL.md) | 单位根的幂差由指数差与周期的最大公因子决定 | [54　跨题复用的代数与极值引理](../INDEX.md#t54) |
-| [ROOT-IDEMPOTENT.md](ROOT-IDEMPOTENT.md) | 单位根差生成的理想什么时候等于自己的平方 | [54　跨题复用的代数与极值引理](../INDEX.md#t54) |
-| [ROOT-PAIR-COUNT.md](ROOT-PAIR-COUNT.md) | 平方根反射块的精确分布、临界点与判存证书 | [37　平方根分块与尾项判存](../INDEX.md#t37) |
-| [ROOT-PAIR-CRITICAL.md](ROOT-PAIR-CRITICAL.md) | 首块、全局极值和临界窗口的条件预测 | [37　平方根分块与尾项判存](../INDEX.md#t37) |
-| [ROOT-PAIR-ENTROPY.md](ROOT-PAIR-ENTROPY.md) | 平方根分块的总熵积分及配对分布的对数估计 | [37　平方根分块与尾项判存](../INDEX.md#t37) |
-| [ROOT-PAIR-INFORMATION.md](ROOT-PAIR-INFORMATION.md) | 第六轮 · 平方根分块、零配对概率与最坏判存 | [37　平方根分块与尾项判存](../INDEX.md#t37) |
-| [ROUGH-COEFFICIENT-VARIANCE.md](ROUGH-COEFFICIENT-VARIANCE.md) | 从原乘性系数看缺口，先排除小素因子再量方差 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [ROUGH-PARITY.md](ROUGH-PARITY.md) | 筛后补数的重数、奇偶与两因子计数 | [26　一般整除模型的碰撞](../INDEX.md#t26) |
+| [配对选择的三种代数判据](RAINBOW-ALGEBRA.md) | `RAINBOW-ALGEBRA` | [B03](../five-research/B.md) |
+| [联合极小列的精确计数](RAINBOW-ATOM-CENSUS.md) | `RAINBOW-ATOM-CENSUS` | [B104](../five-research/B.md) |
+| [反射配对给出带标签的定长次数](RAINBOW-ATOM-DENSE.md) | `RAINBOW-ATOM-DENSE` | [B107](../five-research/B.md) |
+| [怎样把带标签的配平问题化成有限计算](RAINBOW-ATOM-GUIDE.md) | `RAINBOW-ATOM-GUIDE` | [B100](../five-research/B.md) |
+| [固定负项数时，哪些配平对能一直增加](RAINBOW-ATOM-LENGTH.md) | `RAINBOW-ATOM-LENGTH` | [B106](../five-research/B.md) |
+| [完整正步表的次高次系数和最小周期](RAINBOW-ATOM-SECOND.md) | `RAINBOW-ATOM-SECOND` | [B108](../five-research/B.md) |
+| [指定正步表的极小配平计数](RAINBOW-ATOM-STRATA.md) | `RAINBOW-ATOM-STRATA` | [B105](../five-research/B.md) |
+| [同向增补一项，什么时候所有配平选择都不变](RAINBOW-ATOM-TRANSFER.md) | `RAINBOW-ATOM-TRANSFER` | [B103](../five-research/B.md) |
+| [两行整数条件的行列式上界与可直接调用的 Lean 定理](RAINBOW-ATOMS-DETERMINANT.md) | `RAINBOW-ATOMS-DETERMINANT` | [B78](../five-research/B.md) |
+| [两档精确公式的剩余情形](RAINBOW-ATOMS-MAJORITY.md) | `RAINBOW-ATOMS-MAJORITY` | [B81](../five-research/B.md) |
+| [固定两个整数总数时第一项只有两档的精确公式](RAINBOW-ATOMS-PAIR.md) | `RAINBOW-ATOMS-PAIR` | [B82](../five-research/B.md) |
+| [固定两个整数总数，怎样把缺口限制在容量的三次方](RAINBOW-ATOMS-PLANE.md) | `RAINBOW-ATOMS-PLANE` | [B76](../five-research/B.md) |
+| [只固定一个整数总数时的精确公式](RAINBOW-ATOMS-PRICE.md) | `RAINBOW-ATOMS-PRICE` | [B74](../five-research/B.md) |
+| [从改动种类到实际可行选法](RAINBOW-ATOMS-SOLVE.md) | `RAINBOW-ATOMS-SOLVE` | [B77](../five-research/B.md) |
+| [固定两个总数，其中一个只能按指定步长变动](RAINBOW-ATOMS-STRIDE.md) | `RAINBOW-ATOMS-STRIDE` | [B79](../five-research/B.md) |
+| [极小整数零和列中的交换计数](RAINBOW-ATOMS-SWAP.md) | `RAINBOW-ATOMS-SWAP` | [B80](../five-research/B.md) |
+| [还要保持奇偶或其他余数时](RAINBOW-ATOMS-TAGS.md) | `RAINBOW-ATOMS-TAGS` | [B75](../five-research/B.md) |
+| [固定若干总数后，怎样保证中间每一个整数都能取到](RAINBOW-ATOMS.md) | `RAINBOW-ATOMS` | [B73](../five-research/B.md) |
+| [让全部许可配额失效的最低费用](RAINBOW-BANDSUM-ATTACK.md) | `RAINBOW-BANDSUM-ATTACK` | [B63](../five-research/B.md) |
+| [高重数和集、配额禁用与镜像素数程序](RAINBOW-BANDSUM-EXAMPLES.md) | `RAINBOW-BANDSUM-EXAMPLES` | [B66](../five-research/B.md) |
+| [怎样把每个分量的最坏损失合成整条曲线](RAINBOW-BANDSUM-HULL.md) | `RAINBOW-BANDSUM-HULL` | [B62](../five-research/B.md) |
+| [镜像素数四元组按间距分成两类的全部禁号门槛](RAINBOW-BANDSUM-MIRROR.md) | `RAINBOW-BANDSUM-MIRROR` | [B64](../five-research/B.md) |
+| [不同整数表相加的余类端点与缺口](RAINBOW-BANDSUM-PROOF.md) | `RAINBOW-BANDSUM-PROOF` | [B61](../five-research/B.md) |
+| [每种跨度要重复几次，余类内部才一定没有缺口](RAINBOW-BANDSUM-SHARP.md) | `RAINBOW-BANDSUM-SHARP` | [B65](../five-research/B.md) |
+| [一次从每组取一个数，怎样知道总和有没有空档](RAINBOW-BANDSUM.md) | `RAINBOW-BANDSUM` | [B60](../five-research/B.md) |
+| [共用两行时的精确构造、放大和多维推广](RAINBOW-BOX-CONSTRUCTIONS.md) | `RAINBOW-BOX-CONSTRUCTIONS` | [B21](../five-research/B.md) |
+| [每列多两格，怎样一次判定任意表长](RAINBOW-BOX-WIDTH.md) | `RAINBOW-BOX-WIDTH` | [B20](../five-research/B.md) |
+| [只核对几条顺序，怎样证明所有菜单中的最坏结果](RAINBOW-CAPACITY-CHAINS.md) | `RAINBOW-CAPACITY-CHAINS` | [B27](../five-research/B.md) |
+| [任意名额数，哪些组必须先切换](RAINBOW-CAPACITY-ORDER.md) | `RAINBOW-CAPACITY-ORDER` | [B26](../five-research/B.md) |
+| [从五百组到万亿组，怎样核定临界名额](RAINBOW-CAPACITY-THRESHOLD.md) | `RAINBOW-CAPACITY-THRESHOLD` | [B28](../five-research/B.md) |
+| [同时检查许多种换法时，可能被挡两次的候选有多少](RAINBOW-CLAW-COUNT.md) | `RAINBOW-CLAW-COUNT` | [B40](../five-research/B.md) |
+| [配对时怎样换坐标、分组和拼接](RAINBOW-COORDINATES.md) | `RAINBOW-COORDINATES` | [B04](../five-research/B.md) |
+| [极小整数零和列的互素矩形定理](RAINBOW-COPRIME-PROOF.md) | `RAINBOW-COPRIME-PROOF` | [B84](../five-research/B.md) |
+| [增减方向的线性计价、精确门槛与计算方法](RAINBOW-COPRIME-USE.md) | `RAINBOW-COPRIME-USE` | [B85](../five-research/B.md) |
+| [给定增减上限，最难拆开的配平方案有多大](RAINBOW-COPRIME.md) | `RAINBOW-COPRIME` | [B83](../five-research/B.md) |
+| [给定两边项数、总量和步长上限，怎样数完所有不可约方案](RAINBOW-COUNT.md) | `RAINBOW-COUNT` | [B93](../five-research/B.md) |
+| [按覆盖节省的名额计数](RAINBOW-COVER-GAIN.md) | `RAINBOW-COVER-GAIN` | [A05](../five-research/A.md) |
+| [正负斜率随便混，连成一圈也能选满](RAINBOW-CYCLES.md) | `RAINBOW-CYCLES` | [B05](../five-research/B.md) |
+| [每区的门店数不同，怎样用四条顺序证明全市最坏结果](RAINBOW-DISTRICT-ORDERS.md) | `RAINBOW-DISTRICT-ORDERS` | [B32](../five-research/B.md) |
+| [总量刚好达到项数乘积，或只多一时，能有哪些数列](RAINBOW-EXCESS.md) | `RAINBOW-EXCESS` | [B90](../five-research/B.md) |
+| [两套方案之间能替换多少项，换完至少要多大的批次](RAINBOW-EXCHANGE.md) | `RAINBOW-EXCHANGE` | [B35](../five-research/B.md) |
+| [查数量、生成禁号与核验实际匹配](RAINBOW-FACETS-EXAMPLES.md) | `RAINBOW-FACETS-EXAMPLES` | [B72](../five-research/B.md) |
+| [取满时的两种整数调整](RAINBOW-FACETS-FLOW.md) | `RAINBOW-FACETS-FLOW` | [B71](../five-research/B.md) |
+| [两类取满时的四条奇偶判据](RAINBOW-FACETS-PAIR.md) | `RAINBOW-FACETS-PAIR` | [B68](../five-research/B.md) |
+| [有正余量时的整数取整](RAINBOW-FACETS-ROUND.md) | `RAINBOW-FACETS-ROUND` | [B70](../five-research/B.md) |
+| [三类或四类并列最高时没有缺口](RAINBOW-FACETS-TIES.md) | `RAINBOW-FACETS-TIES` | [B69](../five-research/B.md) |
+| [四类配额的精确容错数](RAINBOW-FACETS.md) | `RAINBOW-FACETS` | [B67](../five-research/B.md) |
+| [只查两个最低子和，怎样确定整个余类](RAINBOW-FIBER-ENDS.md) | `RAINBOW-FIBER-ENDS` | [B101](../five-research/B.md) |
+| [有标签子和的查询、计数和见证恢复](RAINBOW-FIBER-SOLVE.md) | `RAINBOW-FIBER-SOLVE` | [B102](../five-research/B.md) |
+| [从每张表选一个多项式水平，避开公共根](RAINBOW-FIBERS.md) | `RAINBOW-FIBERS` | [B11](../five-research/B.md) |
+| [五百人挑一千个号码，每人可任删几对](RAINBOW-FIVE-HUNDRED.md) | `RAINBOW-FIVE-HUNDRED` | [B24](../five-research/B.md) |
+| [四条固定顺序，解决一族任意规模的公共名额问题](RAINBOW-FOUR-ORDERS.md) | `RAINBOW-FOUR-ORDERS` | [B31](../five-research/B.md) |
+| [备用数为一至九时的整数围长证明](RAINBOW-GIRTH-CERTIFICATES.md) | `RAINBOW-GIRTH-CERTIFICATES` | [B39](../five-research/B.md) |
+| [多出多少备用项，最坏要同时换多少项](RAINBOW-GIRTH.md) | `RAINBOW-GIRTH` | [B38](../five-research/B.md) |
+| [几组问题共用同一批选择，怎样保证拼得起来](RAINBOW-GLUING.md) | `RAINBOW-GLUING` | [B19](../five-research/B.md) |
+| [线性整数约束下，哪些量必定负相关](RAINBOW-INTEGER-FIBERS.md) | `RAINBOW-INTEGER-FIBERS` | [B33](../five-research/B.md) |
+| [两侧同时交换时，部分和能多占多少位置](RAINBOW-JOINT-SWAP.md) | `RAINBOW-JOINT-SWAP` | [B89](../five-research/B.md) |
+| [多层限额下，最坏的安排有多少种](RAINBOW-LAMINAR.md) | `RAINBOW-LAMINAR` | [B30](../five-research/B.md) |
+| [固定两侧项数和共同总量，什么时候只有两类解](RAINBOW-LAYERS.md) | `RAINBOW-LAYERS` | [B91](../five-research/B.md) |
+| [一侧很长时，逐个步长就能判定不可约性](RAINBOW-LONG.md) | `RAINBOW-LONG` | [B92](../five-research/B.md) |
+| [多张表的素数实例和程序用法](RAINBOW-MANY-EXAMPLES.md) | `RAINBOW-MANY-EXAMPLES` | [B43](../five-research/B.md) |
+| [从子表保证到计数下界和任意禁组](RAINBOW-MANY-PATTERNS.md) | `RAINBOW-MANY-PATTERNS` | [B42](../five-research/B.md) |
+| [多张候选表按指定人数同时配对](RAINBOW-MANY-TABLES.md) | `RAINBOW-MANY-TABLES` | [B41](../five-research/B.md) |
+| [多组同素数幂标签下，什么时候能取满乘积上界](RAINBOW-MASS-GROUPS.md) | `RAINBOW-MASS-GROUPS` | [B95](../five-research/B.md) |
+| [同一个互素点同时控制项数和总量的证明](RAINBOW-MASS-PROOF.md) | `RAINBOW-MASS-PROOF` | [B87](../five-research/B.md) |
+| [步长和标签一起配平，怎样找出全部最优方案](RAINBOW-MASS-TAGS.md) | `RAINBOW-MASS-TAGS` | [B88](../five-research/B.md) |
+| [同一张互素点表，怎样同时控制两侧项数和配平总量](RAINBOW-MASS.md) | `RAINBOW-MASS` | [B86](../five-research/B.md) |
+| [每行选一个集合，让每种资源都不超容量](RAINBOW-MENUS.md) | `RAINBOW-MENUS` | [B25](../five-research/B.md) |
+| [当场删表后如何保护未来各行](RAINBOW-ONLINE-PRICES.md) | `RAINBOW-ONLINE-PRICES` | [B18](../five-research/B.md) |
+| [两条相反的顺序，直接用整数证明最坏安排](RAINBOW-OPPOSITE-ORDERS.md) | `RAINBOW-OPPOSITE-ORDERS` | [B29](../five-research/B.md) |
+| [每人挑一对号码，五人任意混排的精确保证](RAINBOW-ORDERED-BLOCKS.md) | `RAINBOW-ORDERED-BLOCKS` | [B06](../five-research/B.md) |
+| [任意人数的混合配对，号码总数只多两个](RAINBOW-ORDERED-DENSE.md) | `RAINBOW-ORDERED-DENSE` | [B34](../five-research/B.md) |
+| [把长链压到两头，再数分叉处的选法](RAINBOW-PATHS.md) | `RAINBOW-PATHS` | [B07](../five-research/B.md) |
+| [平移集合时怎样避免多重覆盖](RAINBOW-PATTERNS.md) | `RAINBOW-PATTERNS` | [B15](../five-research/B.md) |
+| [共享容量的精确失效门槛](RAINBOW-POOL-DAMAGE.md) | `RAINBOW-POOL-DAMAGE` | [B51](../five-research/B.md) |
+| [共享池与资源分组的复算方法](RAINBOW-POOL-EXAMPLES.md) | `RAINBOW-POOL-EXAMPLES` | [B53](../five-research/B.md) |
+| [任意大小的资源组合怎样抗禁用](RAINBOW-POOL-MENUS.md) | `RAINBOW-POOL-MENUS` | [B50](../five-research/B.md) |
+| [四种间距的镜像素数组合能承受多少个禁号](RAINBOW-POOL-MIRROR.md) | `RAINBOW-POOL-MIRROR` | [B52](../five-research/B.md) |
+| [关联图无环时的精确分配与容错](RAINBOW-POOL-TREE.md) | `RAINBOW-POOL-TREE` | [B49](../five-research/B.md) |
+| [局部共享候选时怎样分配多类配额](RAINBOW-POOLS.md) | `RAINBOW-POOLS` | [B48](../five-research/B.md) |
+| [四张表的斜率是连续三次幂和一个自由数](RAINBOW-POWER-FOUR.md) | `RAINBOW-POWER-FOUR` | [B08](../five-research/B.md) |
+| [从一个非零系数到很多不同的观测值](RAINBOW-PROJECTION.md) | `RAINBOW-PROJECTION` | [B10](../five-research/B.md) |
+| [两色配对最少删几个号码会失败](RAINBOW-QUOTA-RESILIENCE.md) | `RAINBOW-QUOTA-RESILIENCE` | [B44](../five-research/B.md) |
+| [多套分组同时失效的最低费用](RAINBOW-RELAY-COVER.md) | `RAINBOW-RELAY-COVER` | [B55](../five-research/B.md) |
+| [抗禁用程序的输入、输出和复核](RAINBOW-RELAY-EXAMPLES.md) | `RAINBOW-RELAY-EXAMPLES` | [B59](../five-research/B.md) |
+| [用全色面排除多套分组同时失效](RAINBOW-RELAY-FACES.md) | `RAINBOW-RELAY-FACES` | [B56](../five-research/B.md) |
+| [四类镜像素数配额不同，能承受多少次任意禁用](RAINBOW-RELAY-MIRROR.md) | `RAINBOW-RELAY-MIRROR` | [B58](../five-research/B.md) |
+| [一条分组路径能保证哪些配额](RAINBOW-RELAY-RANGE.md) | `RAINBOW-RELAY-RANGE` | [B57](../five-research/B.md) |
+| [同一份禁用名单下，怎样保证总有一套分组能用](RAINBOW-RELAY.md) | `RAINBOW-RELAY` | [B54](../five-research/B.md) |
+| [不可撤销的逐行选择能承受多少临时删除](RAINBOW-RESERVES.md) | `RAINBOW-RESERVES` | [B17](../five-research/B.md) |
+| [不同长度禁组的计数不等式](RAINBOW-RISK-COUNT.md) | `RAINBOW-RISK-COUNT` | [B46](../five-research/B.md) |
+| [43 项的覆盖例子、四种间距的素数表和复算入口](RAINBOW-RISK-EXAMPLES.md) | `RAINBOW-RISK-EXAMPLES` | [B47](../five-research/B.md) |
+| [多张表怎样控制一组指定候选同时入选的风险](RAINBOW-RISK.md) | `RAINBOW-RISK` | [B45](../five-research/B.md) |
+| [当中心系数为零时，再看两层](RAINBOW-SECOND-MOMENTS.md) | `RAINBOW-SECOND-MOMENTS` | [B09](../five-research/B.md) |
+| [多张表怎样同时选择、计数和控制资源占用](RAINBOW-SELECTION.md) | `RAINBOW-SELECTION` | [B02](../five-research/B.md) |
+| [固定短列项数和余量，长列的计数怎样变化](RAINBOW-SERIES.md) | `RAINBOW-SERIES` | [B94](../five-research/B.md) |
+| [一种公共名额，许多小组的最坏删法](RAINBOW-SHARED-CAPACITY.md) | `RAINBOW-SHARED-CAPACITY` | [B23](../five-research/B.md) |
+| [一侧上限固定时，怎样把大总量问题降到有限交换群](RAINBOW-TAIL-QUOTIENT.md) | `RAINBOW-TAIL-QUOTIENT` | [B98](../five-research/B.md) |
+| [两个模二标签的长区间公式和全部取等列](RAINBOW-TAIL-TWO.md) | `RAINBOW-TAIL-TWO` | [B99](../five-research/B.md) |
+| [把最难安排的一批留到最后，怎样算出可删几项](RAINBOW-TERMINAL.md) | `RAINBOW-TERMINAL` | [B22](../five-research/B.md) |
+| [有限表的选择、计数与分层容量](RAINBOW-THEOREMS.md) | `RAINBOW-THEOREMS` | [B01](../five-research/B.md) |
+| [有禁差的多张表能凑出多少种总和](RAINBOW-TOTALS.md) | `RAINBOW-TOTALS` | [B12](../five-research/B.md) |
+| [留一张表自由选斜率](RAINBOW-TRANSFER.md) | `RAINBOW-TRANSFER` | [B13](../five-research/B.md) |
+| [不同次数的方程怎样分摊排除公共根的代价](RAINBOW-TRANSFERS.md) | `RAINBOW-TRANSFERS` | [B14](../five-research/B.md) |
+| [双模二标签的取等计数、任意整数计价与三坐标反查](RAINBOW-TWO-BITS-USE.md) | `RAINBOW-TWO-BITS-USE` | [B97](../five-research/B.md) |
+| [两个模二标签下，一份整数配平列什么时候能变成联合极小列](RAINBOW-TWO-BITS.md) | `RAINBOW-TWO-BITS` | [B96](../five-research/B.md) |
+| [两张匹配表的精确门槛，任意一张额外请求表](RAINBOW-TWO-MATCHINGS.md) | `RAINBOW-TWO-MATCHINGS` | [B36](../five-research/B.md) |
+| [两种指定和值在有限群中何时可以任意混用](RAINBOW-TWO-SUMS.md) | `RAINBOW-TWO-SUMS` | [B37](../five-research/B.md) |
+| [多行取位的三种精确门槛](RAINBOW-WINDOWS.md) | `RAINBOW-WINDOWS` | [B16](../five-research/B.md) |
+| [随机选择下一项，能否少查一些素因子](RANDOM-FACTOR-QUERIES.md) | `RANDOM-FACTOR-QUERIES` | — |
+| [从两目标联合缺失概率得到失守目标总数的精确方差](RANDOM-LOSS-COUNT.md) | `RANDOM-LOSS-COUNT` | — |
+| [共用一张随机删点表时，两个和值同时消失的精确概率](RANDOM-PAIR-LOSS.md) | `RANDOM-PAIR-LOSS` | — |
+| [随机符号下恢复任意幅度，所需干净位置的两侧界](RANDOM-RECOVERY.md) | `RANDOM-RECOVERY` | [C07](../five-research/C.md) |
+| [随机抽多少个邻近偶数，才要删掉固定比例的中段素数](RANDOM-SUM-DELETIONS.md) | `RANDOM-SUM-DELETIONS` | — |
+| [随机选取邻近和值，为什么素数分拆图局部趋向泊松树](RANDOM-SUM-TREES.md) | `RANDOM-SUM-TREES` | — |
+| [有理全观测恢复值的代数次数](RANK-DEGREE.md) | `RANK-DEGREE` | [C138](../five-research/C.md) |
+| [非同分布读数的固定排名何时对所有规则最优](RANK-GUARD.md) | `RANK-GUARD` | [C82](../five-research/C.md) |
+| [未知尺度下的模型数锐界与直接读数算法](RANK-LIFT.md) | `RANK-LIFT` | [C118](../five-research/C.md) |
+| [倒数和下界怎样倒推出第几个入选下标](RANK-MASS.md) | `RANK-MASS` | — |
+| [用对称矩阵证明低维恢复的精确值](RANK-PENCIL.md) | `RANK-PENCIL` | [C130](../five-research/C.md) |
+| [全观测恢复的多元多项式构造](RANK-POLYNOMIAL.md) | `RANK-POLYNOMIAL` | [C137](../five-research/C.md) |
+| [一道题在所有低维实范数中的代价](RANK-SLICE.md) | `RANK-SLICE` | [C132](../five-research/C.md) |
+| [标准振幅估计取几次中位数才保住小概率的均方界](RARE-AMPLITUDES.md) | `RARE-AMPLITUDES` | — |
+| [逐组稀疏时，负部估计只付一次对数因子](RARE-MEAN-LAYERS.md) | `RARE-MEAN-LAYERS` | — |
+| [先放大稀少的正负事件，再估计各组均值的负部](RARE-SIGNED-MEANS.md) | `RARE-SIGNED-MEANS` | — |
+| [有理权的临界截断，幂次之外还能少查多少](RATIONAL-FACTOR-THRESHOLD.md) | `RATIONAL-FACTOR-THRESHOLD` | — |
+| [一个光滑有理权，何时向下取整就能数出素数行](RATIONAL-FACTOR-WEIGHT.md) | `RATIONAL-FACTOR-WEIGHT` | — |
+| [共分母下怎样证明一个新读数不能免费线性合成](RATIONAL-HEIGHT.md) | `RATIONAL-HEIGHT` | — |
+| [许多平移同时接近有理数，能否反推公共部分](RATIONAL-SHIFTS.md) | `RATIONAL-SHIFTS` | — |
+| [用一张有理式表搬动素数端点，需要多少条公式](RATIONAL-TRANSFER.md) | `RATIONAL-TRANSFER` | — |
+| [把倒数和阈值变成可复核的整数比较](RECIPROCAL-ROUNDING.md) | `RECIPROCAL-ROUNDING` | — |
+| [接近改写临界点时的最优失效率](RECOVERY-WINDOW.md) | `RECOVERY-WINDOW` | [C32](../five-research/C.md) |
+| [有限域二阶矩能控制哪个步长？矩形放大及其边界](RECTANGLE-AMPLIFICATION.md) | `RECTANGLE-AMPLIFICATION` | — |
+| [固定测量数或独立冗余数时，线性恢复的最坏损失](REDUNDANCY-PRICE.md) | `REDUNDANCY-PRICE` | [C106](../five-research/C.md) |
+| [从平均度数到互不重复的整数分配](REFLECTED-FACTOR-FLOWS.md) | `REFLECTED-FACTOR-FLOWS` | — |
+| [反射素数一侧的乘性权上界，怎样同时处理小于一和大于一的局部权](REFLECTED-FACTOR-SIEVE.md) | `REFLECTED-FACTOR-SIEVE` | — |
+| [多个反射中心共用端点时，如何平衡同余类里的删点和补偿](REFLECTED-PRIME-BLOCKS.md) | `REFLECTED-PRIME-BLOCKS` | — |
+| [平均控制 $M=ab+p$ 中每个因子可选的素数端点](REFLECTED-PRIME-DEGREES.md) | `REFLECTED-PRIME-DEGREES` | — |
+| [把三角域的有符号和拆成反射窗口内积](REFLECTED-WINDOWS.md) | `REFLECTED-WINDOWS` | — |
+| [看完反射表后再选分段，各段和的平方总量仍有统一上界](REFLECTION-BLOCK-ENERGY.md) | `REFLECTION-BLOCK-ENERGY` | — |
+| [缺失整段低频时，怎样选非等距采样点并控制噪声常数](REFLECTION-GAP-SAMPLING.md) | `REFLECTION-GAP-SAMPLING` | — |
+| [在短窗口中猜莫比乌斯符号，量子编码要携带多少行号信息](REFLECTION-INFORMATION.md) | `REFLECTION-INFORMATION` | — |
+| [低分拆目标的相位不能在太多尺度上同时指数衰减](REFLECTION-LOG-INTEGRAL.md) | `REFLECTION-LOG-INTEGRAL` | — |
+| [一次交替染色同时最小化所有窗长的反射代价](REFLECTION-PARITY.md) | `REFLECTION-PARITY` | — |
+| [实频段上的乘性权矩，怎样去掉高频附加幂](REFLECTION-PHASE-MEANS.md) | `REFLECTION-PHASE-MEANS` | — |
+| [若某段没有分拆，偏大的反射相位必须占多长的频带](REFLECTION-PHASE-MEASURE.md) | `REFLECTION-PHASE-MEASURE` | — |
+| [删点破坏定和数对时怎样扣回重复损失](REFLECTION-REBATE.md) | `REFLECTION-REBATE` | — |
+| [真反射行的符号，允许目标先发提示再编码行号](REFLECTION-SIGN-FEEDBACK.md) | `REFLECTION-SIGN-FEEDBACK` | — |
+| [加权正则网络的失败率，何时由分块决定，何时首项相同](REGULAR-TAILS.md) | `REGULAR-TAILS` | [C56](../five-research/C.md) |
+| [任意单条线性关系的带证书近似与坐标压缩](RELATION-APPROX.md) | `RELATION-APPROX` | [C104](../five-research/C.md) |
+| [用可达残差代替全部盒角](RELATION-STATES.md) | `RELATION-STATES` | [C110](../five-research/C.md) |
+| [多行相干判别可以用多少枚偏硬币模拟](REMAINDER-COIN-BOUND.md) | `REMAINDER-COIN-BOUND` | — |
+| [同时配平余数格和查询二次矩的整数子集](REMAINDER-GRAM-ROUNDING.md) | `REMAINDER-GRAM-ROUNDING` | — |
+| [只问小模数，找回同一个整数要多少次量子查询](REMAINDER-IDENTIFICATION.md) | `REMAINDER-IDENTIFICATION` | — |
+| [重复测量中均分何时最优，何时必须调换](REPEAT-PHASE.md) | `REPEAT-PHASE` | [C78](../five-research/C.md) |
+| [限制测量方向种类时怎样分配全部读数](REPEAT-PLAN.md) | `REPEAT-PLAN` | [C76](../five-research/C.md) |
+| [读数只能追加时，预留多少余地才合适](REPEAT-PREFIX.md) | `REPEAT-PREFIX` | [C79](../five-research/C.md) |
+| [重复多项式采样的分位数恢复](REPEAT-READ.md) | `REPEAT-READ` | [C77](../five-research/C.md) |
+| [成对测量的有限概率界](REPEATED-MEASUREMENTS.md) | `REPEATED-MEASUREMENTS` | [C15](../five-research/C.md) |
+| [反复命中的素数怎样限制整段覆盖](REPEATED-PRIME-COVER.md) | `REPEATED-PRIME-COVER` | — |
+| [多条关系的最优欧氏恢复可以预先制成连续分段线性表](RESIDUAL-FAN.md) | `RESIDUAL-FAN` | [C107](../five-research/C.md) |
+| [一个目标集合的许可余数能有多集中](RESIDUE-HIGH-MOMENTS.md) | `RESIDUE-HIGH-MOMENTS` | — |
+| [一次叠加查询能合并多少对余数的微小偏差](RESIDUE-INTERFERENCE.md) | `RESIDUE-INTERFERENCE` | — |
+| [在真实半素数行上，两个因子的剩余类怎样分布](RESIDUE-PAIR-DISTRIBUTION.md) | `RESIDUE-PAIR-DISTRIBUTION` | — |
+| [删除共同边后，同余分组对真实分拆增量要多算多少](RESIDUE-PAIR-OBSTRUCTION.md) | `RESIDUE-PAIR-OBSTRUCTION` | — |
+| [只凭余类计数恢复原表](RESIDUE-RECOVERY.md) | `RESIDUE-RECOVERY` | — |
+| [中心三角和在各余数类上的周期偏差](RESIDUE-SAWTOOTH.md) | `RESIDUE-SAWTOOTH` | — |
+| [余数类偏差的精确均方与双指数尾部](RESIDUE-TAILS.md) | `RESIDUE-TAILS` | — |
+| [同余分组至少漏掉多少允许的因子对](RESIDUE-TRANSFER-SPECTRUM.md) | `RESIDUE-TRANSFER-SPECTRUM` | — |
+| [用同一个模数给两侧的素因子分组，何时能消掉全部边误差](RESIDUE-TRANSFER.md) | `RESIDUE-TRANSFER` | — |
+| [知道所有三角和的上界，能反推多少窗口能量](REVERSE-WINDOW-ENERGY.md) | `REVERSE-WINDOW-ENERGY` | — |
+| [真实分块素数计数、有限高度零点与零配对序列](RH-BLOCK-FIBERS.md) | `RH-BLOCK-FIBERS` | — |
+| [零改写环形网络的最优首项与固定分组恢复](RING-LEADING.md) | `RING-LEADING` | [C59](../five-research/C.md) |
+| [偶数个不同整数凑定和的精确抗删除次数](ROBUST-EVEN-SUMS.md) | `ROBUST-EVEN-SUMS` | — |
+| [任意比例的精确分配，固定深度与所有深度的最优解](ROBUST-SERIES.md) | `ROBUST-SERIES` | — |
+| [单位根的幂差由指数差与周期的最大公因子决定](ROOT-DIFFERENCE-IDEAL.md) | `ROOT-DIFFERENCE-IDEAL` | — |
+| [单位根差生成的理想什么时候等于自己的平方](ROOT-IDEMPOTENT.md) | `ROOT-IDEMPOTENT` | — |
+| [平方根反射块的精确分布、临界点与判存证书](ROOT-PAIR-COUNT.md) | `ROOT-PAIR-COUNT` | — |
+| [首块、全局极值和临界窗口的条件预测](ROOT-PAIR-CRITICAL.md) | `ROOT-PAIR-CRITICAL` | — |
+| [平方根分块的总熵积分及配对分布的对数估计](ROOT-PAIR-ENTROPY.md) | `ROOT-PAIR-ENTROPY` | — |
+| [第六轮 · 平方根分块、零配对概率与最坏判存](ROOT-PAIR-INFORMATION.md) | `ROOT-PAIR-INFORMATION` | — |
+| [从原乘性系数看缺口，先排除小素因子再量方差](ROUGH-COEFFICIENT-VARIANCE.md) | `ROUGH-COEFFICIENT-VARIANCE` | — |
+| [筛后补数的重数、奇偶与两因子计数](ROUGH-PARITY.md) | `ROUGH-PARITY` | [D04](../five-research/D.md) |
+
+[回到本页目录](README.md)
 
 <a id="file-s"></a>
 
 ## S
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [SAME-ZEROS.md](SAME-ZEROS.md) | 零点、重数和留数完全相同，中心三角和仍可分离 | [18　同零点改权与反推](../INDEX.md#t18) |
-| [SAMPLING-LIMITS.md](SAMPLING-LIMITS.md) | 为什么抽样间距和平均半径不能任意超过对数平方 | [20　抽样、频谱与有符号能量](../INDEX.md#t20) |
-| [SAWTOOTH-BLOCKS.md](SAWTOOTH-BLOCKS.md) | 把完整周期上的锯齿估计用于远短于周期的整数段 | [04　中心三角和的局部分布与极值](../INDEX.md#t04) |
-| [SAWTOOTH-DENSITY.md](SAWTOOTH-DENSITY.md) | 随机余数的锯齿极限具有光滑密度 | [04　中心三角和的局部分布与极值](../INDEX.md#t04) |
-| [SEMIPRIME-CHAINS.md](SEMIPRIME-CHAINS.md) | 两条半素数链给出临界模数处仍然存在的误差 | [26　一般整除模型的碰撞](../INDEX.md#t26) |
-| [SHARED-BIAS-RADIUS.md](SHARED-BIAS-RADIUS.md) | 重复测量何时完全不能降低最坏误差 | [51　整数恢复、分块与共享误差](../INDEX.md#t51) |
-| [SHARED-DELETIONS.md](SHARED-DELETIONS.md) | 两段共用一次删除清单的分支原理 | [45　禁子集和、倒数和与证书](../INDEX.md#t45) |
-| [SHARED-POWER-TABLE.md](SHARED-POWER-TABLE.md) | 一张平方表服务哪些指数，能节省多少乘法 | [48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48) |
-| [SHIFT-TABLES.md](SHIFT-TABLES.md) | 一个偏移表至少要多大，才能让每个目标都碰到多项式素值 | [35　覆盖、检查点与通用引理](../INDEX.md#t35) |
-| [SHIFTED-EDGE-WITNESSES.md](SHIFTED-EDGE-WITNESSES.md) | 一个合数有多个小因子，怎样合并证据而不重复用边 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [SHIFTED-PRIME-DEGREES.md](SHIFTED-PRIME-DEGREES.md) | 让另一目标必为合数时，每个素因子还有多少伙伴 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [SHORT-PRIME-BLOCKS.md](SHORT-PRIME-BLOCKS.md) | 只用对数幂长度的素数块检验四次对数门槛 | [18　同零点改权与反推](../INDEX.md#t18) |
-| [SHORT-REFLECTION-BOXES.md](SHORT-REFLECTION-BOXES.md) | 在每个短目标窗内，同时控制任意不交分组的反射平方和 | [09　短窗口的平均抵消](../INDEX.md#t09) |
-| [SHORT-REFLECTION-TRANSFER.md](SHORT-REFLECTION-TRANSFER.md) | 把短区间素数均方转到每个反射中心，保留左端绝对值 | [60　邻近偶数的反射误差与恢复](../INDEX.md#t60) |
-| [SHORT-SIGNED-ROWS.md](SHORT-SIGNED-ROWS.md) | 在更短的目标窗口里，每行能否长期保持同一方向 | [09　短窗口的平均抵消](../INDEX.md#t09) |
-| [SIEVE-OVERLAP.md](SIEVE-OVERLAP.md) | 多个素数条件有多少重合，怎样保留每个素数处的碰撞 | [35　覆盖、检查点与通用引理](../INDEX.md#t35) |
-| [SIEVED-BAND-RESOLUTION.md](SIEVED-BAND-RESOLUTION.md) | 筛后对数位置的带宽与误差，连续相位观测能分清什么 | [56　真素数配对标签与相位信道](../INDEX.md#t56) |
-| [SIEVED-LOG-KERNEL.md](SIEVED-LOG-KERNEL.md) | 只在可能有素数幂的位置插值，怎样缩短所需频带 | [55　筛后插值与短频带谱恢复](../INDEX.md#t55) |
-| [SIGN-COPIES.md](SIGN-COPIES.md) | 同一个组号的两次抽样能读出什么 | [13　符号判别与倍长窗编码](../INDEX.md#t13) |
-| [SIGNED-DIVISOR-TRANSFER.md](SIGNED-DIVISOR-TRANSFER.md) | 用整除次数之差给两个偶数的分拆增量作证 | [25　整除数据与相邻目标](../INDEX.md#t25) |
-| [SIGNED-ENERGY-GAP.md](SIGNED-ENERGY-GAP.md) | 三角和很小，逐窗方差合格，窗能量总和仍可多一个对数 | [20　抽样、频谱与有符号能量](../INDEX.md#t20) |
-| [SIGNED-FACTOR-CHAINS.md](SIGNED-FACTOR-CHAINS.md) | 两个不同偶数的真实变化行能否接成大量交替迹 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [SINE-CLOCK.md](SINE-CLOCK.md) | 用路径矩阵测量相位，一次取得无偏且在两端精确的概率读数 | [05　量子振幅估计的最优常数](../INDEX.md#t05) |
-| [SLOPE-COST.md](SLOPE-COST.md) | 用一个整数最小值识别取整分布的临界指数 | [02　例外斜率的维数增长](../INDEX.md#t02) |
-| [SLOT-CUTS.md](SLOT-CUTS.md) | 用一张空位匹配表同时控制配对数和各格封顶权重 | [42　跨格反射、配对容量与筛限](../INDEX.md#t42) |
-| [SLOT-PROFILE.md](SLOT-PROFILE.md) | 从单端半素数和短段素数对得到反射槽的容量 | [42　跨格反射、配对容量与筛限](../INDEX.md#t42) |
-| [SLOT-THRESHOLDS.md](SLOT-THRESHOLDS.md) | 强制一对和控制平均亏损的筛限相差多远 | [42　跨格反射、配对容量与筛限](../INDEX.md#t42) |
-| [SPECTRAL-MOMENT-LIMITS.md](SPECTRAL-MOMENT-LIMITS.md) | 只给前若干个切比雪夫矩，负部积分最多能准到哪里 | [12　稀疏均值与负谱估计](../INDEX.md#t12) |
-| [SQUARE-DIGITS.md](SQUARE-DIGITS.md) | 平方取整的两个均匀性阈值 | [29　多层取整与曲线读数](../INDEX.md#t29) |
-| [SQUARE-SHIFT-ENERGY.md](SQUARE-SHIFT-ENERGY.md) | 从单个例外到低加法能量的平方位移集合 | [27　平方位移与新分拆](../INDEX.md#t27) |
-| [SQUARE-SHIFT-SIEVE.md](SQUARE-SHIFT-SIEVE.md) | 平方位移会解开多少个原来的合数补数 | [27　平方位移与新分拆](../INDEX.md#t27) |
-| [SQUARE-SHIFT-STABILITY.md](SQUARE-SHIFT-STABILITY.md) | 对数步数铺满短区间，以及反例必须产生的合数偏差 | [27　平方位移与新分拆](../INDEX.md#t27) |
-| [SQUARED-TRACE.md](SQUARED-TRACE.md) | 平方迹的全部歧义及其消除条件 | [48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48) |
-| [SQUAREFREE-REFLECTION.md](SQUAREFREE-REFLECTION.md) | 平方自由约数的反射和，主项里的局部因子 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
-| [SQUARING-ORBITS.md](SQUARING-ORBITS.md) | 什么时候连续平方不会继续合并起点 | [48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48) |
-| [STEINER-BOUNDARY.md](STEINER-BOUNDARY.md) | 逐块计数失效的第一层，怎样分类全部取等族 | [06　Steiner 四元系的极值分类](../INDEX.md#t06) |
-| [STEINER-DENSE-PAIRS.md](STEINER-DENSE-PAIRS.md) | 对未入族的块也做条件平均，迫使一个点对几乎填满 | [06　Steiner 四元系的极值分类](../INDEX.md#t06) |
-| [STEINER-ENDPOINT.md](STEINER-ENDPOINT.md) | 四元组打包达到四分之三端点时，两组均分为何不可能 | [06　Steiner 四元系的极值分类](../INDEX.md#t06) |
-| [STEINER-OVERLAP.md](STEINER-OVERLAP.md) | 把重复覆盖的块单列出来，继续分类 Steiner 打包的取等族 | [06　Steiner 四元系的极值分类](../INDEX.md#t06) |
-| [STEINER-PACKING.md](STEINER-PACKING.md) | 平均下界取等时，四元组打包会留下什么结构 | [06　Steiner 四元系的极值分类](../INDEX.md#t06) |
-| [STEP-SPECTRAL-GAP.md](STEP-SPECTRAL-GAP.md) | 稀疏双谱列的均方误差能锁定多少 Fourier 质量 | [52　衍射、双谱与反射算子](../INDEX.md#t52) |
-| [SUBSET-EXTRACTION.md](SUBSET-EXTRACTION.md) | 从每个子集的一小块好结果推到全体，最少损失多少 | [35　覆盖、检查点与通用引理](../INDEX.md#t35) |
-| [SUFFIX-GAIN.md](SUFFIX-GAIN.md) | 一整组候选作为首行时怎样一次排除 | [47　循环覆盖与孤独跑者](../INDEX.md#t47) |
-| [SUPPORT-STATE-TESTS.md](SUPPORT-STATE-TESTS.md) | 删除位置未知时，怎样用同一次测量判别所有替代态 | [10　共享支撑下的量子判别](../INDEX.md#t10) |
-| [SWAP-DISCREPANCY.md](SWAP-DISCREPANCY.md) | 只交换数值相邻的两项，如何控制所有组的误差 | [43　定长和值与多组分配](../INDEX.md#t43) |
-| [SYMMETRIC-PRODUCT-TESTS.md](SYMMETRIC-PRODUCT-TESTS.md) | 对称纯态的统一判别，允许不同乘积因子不会进一步缩短距离 | [10　共享支撑下的量子判别](../INDEX.md#t10) |
+| [零点、重数和留数完全相同，中心三角和仍可分离](SAME-ZEROS.md) | `SAME-ZEROS` | — |
+| [从容错目标反求最少测量次数](SAMPLE-ORDER.md) | `SAMPLE-ORDER` | [C29](../five-research/C.md) |
+| [为什么抽样间距和平均半径不能任意超过对数平方](SAMPLING-LIMITS.md) | `SAMPLING-LIMITS` | — |
+| [把完整周期上的锯齿估计用于远短于周期的整数段](SAWTOOTH-BLOCKS.md) | `SAWTOOTH-BLOCKS` | — |
+| [随机余数的锯齿极限具有光滑密度](SAWTOOTH-DENSITY.md) | `SAWTOOTH-DENSITY` | — |
+| [两条半素数链给出临界模数处仍然存在的误差](SEMIPRIME-CHAINS.md) | `SEMIPRIME-CHAINS` | — |
+| [重复测量何时完全不能降低最坏误差](SHARED-BIAS-RADIUS.md) | `SHARED-BIAS-RADIUS` | — |
+| [两段共用一次删除清单的分支原理](SHARED-DELETIONS.md) | `SHARED-DELETIONS` | — |
+| [三份解释共用读数的七条整数判据](SHARED-EDITS.md) | `SHARED-EDITS` | [C99](../five-research/C.md) |
+| [一张平方表服务哪些指数，能节省多少乘法](SHARED-POWER-TABLE.md) | `SHARED-POWER-TABLE` | — |
+| [一个偏移表至少要多大，才能让每个目标都碰到多项式素值](SHIFT-TABLES.md) | `SHIFT-TABLES` | — |
+| [一个合数有多个小因子，怎样合并证据而不重复用边](SHIFTED-EDGE-WITNESSES.md) | `SHIFTED-EDGE-WITNESSES` | — |
+| [让另一目标必为合数时，每个素因子还有多少伙伴](SHIFTED-PRIME-DEGREES.md) | `SHIFTED-PRIME-DEGREES` | — |
+| [只比较相对差值时，检验少量解释的精确代价](SHORT-CYCLES.md) | `SHORT-CYCLES` | [C112](../five-research/C.md) |
+| [两个任意长的读数组之外，多少个位置会改变计算难度](SHORT-GROUPS.md) | `SHORT-GROUPS` | [C94](../five-research/C.md) |
+| [只用对数幂长度的素数块检验四次对数门槛](SHORT-PRIME-BLOCKS.md) | `SHORT-PRIME-BLOCKS` | — |
+| [在每个短目标窗内，同时控制任意不交分组的反射平方和](SHORT-REFLECTION-BOXES.md) | `SHORT-REFLECTION-BOXES` | — |
+| [把短区间素数均方转到每个反射中心，保留左端绝对值](SHORT-REFLECTION-TRANSFER.md) | `SHORT-REFLECTION-TRANSFER` | — |
+| [在更短的目标窗口里，每行能否长期保持同一方向](SHORT-SIGNED-ROWS.md) | `SHORT-SIGNED-ROWS` | — |
+| [多个素数条件有多少重合，怎样保留每个素数处的碰撞](SIEVE-OVERLAP.md) | `SIEVE-OVERLAP` | — |
+| [筛后对数位置的带宽与误差，连续相位观测能分清什么](SIEVED-BAND-RESOLUTION.md) | `SIEVED-BAND-RESOLUTION` | — |
+| [只在可能有素数幂的位置插值，怎样缩短所需频带](SIEVED-LOG-KERNEL.md) | `SIEVED-LOG-KERNEL` | — |
+| [同一个组号的两次抽样能读出什么](SIGN-COPIES.md) | `SIGN-COPIES` | — |
+| [单次合计测量为什么可能胜过拆开的两次测量](SIGN-LAYERS.md) | `SIGN-LAYERS` | [C27](../five-research/C.md) |
+| [从重复读数的首项计数到二维与多项式采样设计](SIGN-LEADING.md) | `SIGN-LEADING` | [C28](../five-research/C.md) |
+| [用两个保留记录定位候选池](SIGNATURE-POOL.md) | `SIGNATURE-POOL` | [G05](../five-research/G.md) |
+| [用整除次数之差给两个偶数的分拆增量作证](SIGNED-DIVISOR-TRANSFER.md) | `SIGNED-DIVISOR-TRANSFER` | — |
+| [三角和很小，逐窗方差合格，窗能量总和仍可多一个对数](SIGNED-ENERGY-GAP.md) | `SIGNED-ENERGY-GAP` | — |
+| [两个不同偶数的真实变化行能否接成大量交替迹](SIGNED-FACTOR-CHAINS.md) | `SIGNED-FACTOR-CHAINS` | — |
+| [用路径矩阵测量相位，一次取得无偏且在两端精确的概率读数](SINE-CLOCK.md) | `SINE-CLOCK` | — |
+| [任意多份非均匀随机子集的无交耦合](SLICE-PACKING.md) | `SLICE-PACKING` | [C84](../five-research/C.md) |
+| [按组扫描联合计数表的精确算法](SLICE-RANK.md) | `SLICE-RANK` | [C92](../five-research/C.md) |
+| [用一个整数最小值识别取整分布的临界指数](SLOPE-COST.md) | `SLOPE-COST` | — |
+| [用一张空位匹配表同时控制配对数和各格封顶权重](SLOT-CUTS.md) | `SLOT-CUTS` | — |
+| [从单端半素数和短段素数对得到反射槽的容量](SLOT-PROFILE.md) | `SLOT-PROFILE` | — |
+| [强制一对和控制平均亏损的筛限相差多远](SLOT-THRESHOLDS.md) | `SLOT-THRESHOLDS` | — |
+| [把恢复算法从一种范数迁移到另一种范数](SPACE-TRANSFER.md) | `SPACE-TRANSFER` | [C119](../five-research/C.md) |
+| [任意局部布尔测试的精确压缩去掉一个对数因子](SPARSE-WITNESS-BLOCKS.md) | `SPARSE-WITNESS-BLOCKS` | [G11](../five-research/G.md) |
+| [任意局部布尔测试的单份精确类内压缩](SPARSE-WITNESS-BOOLEAN.md) | `SPARSE-WITNESS-BOOLEAN` | [G10](../five-research/G.md) |
+| [稀疏原解与单调局部测试的精确类内压缩](SPARSE-WITNESS-EXACT.md) | `SPARSE-WITNESS-EXACT` | [G08](../five-research/G.md) |
+| [非单调局部查询的状态数与类内压缩](SPARSE-WITNESS-STATES.md) | `SPARSE-WITNESS-STATES` | [G09](../five-research/G.md) |
+| [稀疏支持上的局部布尔测试怎样用原类成员投票](SPARSE-WITNESS-VOTES.md) | `SPARSE-WITNESS-VOTES` | [G07](../five-research/G.md) |
+| [一个特殊坐标如何改变最优误差和证明长度](SPECIAL-COORDINATE.md) | `SPECIAL-COORDINATE` | [C103](../five-research/C.md) |
+| [只给前若干个切比雪夫矩，负部积分最多能准到哪里](SPECTRAL-MOMENT-LIMITS.md) | `SPECTRAL-MOMENT-LIMITS` | — |
+| [拆边后最优恢复率不会下降](SPLIT-MEASUREMENTS.md) | `SPLIT-MEASUREMENTS` | [C23](../five-research/C.md) |
+| [双向坐标范数的完整损失公式与共同均值不等式](SPOKE-RANK.md) | `SPOKE-RANK` | [C126](../five-research/C.md) |
+| [平方取整的两个均匀性阈值](SQUARE-DIGITS.md) | `SQUARE-DIGITS` | — |
+| [从单个例外到低加法能量的平方位移集合](SQUARE-SHIFT-ENERGY.md) | `SQUARE-SHIFT-ENERGY` | — |
+| [平方位移会解开多少个原来的合数补数](SQUARE-SHIFT-SIEVE.md) | `SQUARE-SHIFT-SIEVE` | — |
+| [对数步数铺满短区间，以及反例必须产生的合数偏差](SQUARE-SHIFT-STABILITY.md) | `SQUARE-SHIFT-STABILITY` | — |
+| [平方迹的全部歧义及其消除条件](SQUARED-TRACE.md) | `SQUARED-TRACE` | — |
+| [平方自由约数的反射和，主项里的局部因子](SQUAREFREE-REFLECTION.md) | `SQUAREFREE-REFLECTION` | — |
+| [什么时候连续平方不会继续合并起点](SQUARING-ORBITS.md) | `SQUARING-ORBITS` | — |
+| [含连续噪声的分组重测与整周期恢复](STABLE-HARMONIC.md) | `STABLE-HARMONIC` | [C35](../five-research/C.md) |
+| [连续扰动下，多少条测量能区分两个真值](STABLE-VISIBILITY.md) | `STABLE-VISIBILITY` | [C34](../five-research/C.md) |
+| [两组读数在任意改写预算下的阶梯规划](STAIR-RANK.md) | `STAIR-RANK` | [C91](../five-research/C.md) |
+| [事前固定保留位置会损失多少成功率](STATIC-GAP.md) | `STATIC-GAP` | [C87](../five-research/C.md) |
+| [逐块计数失效的第一层，怎样分类全部取等族](STEINER-BOUNDARY.md) | `STEINER-BOUNDARY` | — |
+| [对未入族的块也做条件平均，迫使一个点对几乎填满](STEINER-DENSE-PAIRS.md) | `STEINER-DENSE-PAIRS` | — |
+| [四元组打包达到四分之三端点时，两组均分为何不可能](STEINER-ENDPOINT.md) | `STEINER-ENDPOINT` | — |
+| [把重复覆盖的块单列出来，继续分类 Steiner 打包的取等族](STEINER-OVERLAP.md) | `STEINER-OVERLAP` | — |
+| [平均下界取等时，四元组打包会留下什么结构](STEINER-PACKING.md) | `STEINER-PACKING` | — |
+| [从最高阶交错差到打包数的奇偶公式](STEINER-PARITY.md) | `STEINER-PARITY` | [C06](../five-research/C.md) |
+| [稀疏双谱列的均方误差能锁定多少 Fourier 质量](STEP-SPECTRAL-GAP.md) | `STEP-SPECTRAL-GAP` | — |
+| [从每个子集的一小块好结果推到全体，最少损失多少](SUBSET-EXTRACTION.md) | `SUBSET-EXTRACTION` | — |
+| [一整组候选作为首行时怎样一次排除](SUFFIX-GAIN.md) | `SUFFIX-GAIN` | — |
+| [删除位置未知时，怎样用同一次测量判别所有替代态](SUPPORT-STATE-TESTS.md) | `SUPPORT-STATE-TESTS` | — |
+| [只交换数值相邻的两项，如何控制所有组的误差](SWAP-DISCREPANCY.md) | `SWAP-DISCREPANCY` | — |
+| [对称纯态的统一判别，允许不同乘积因子不会进一步缩短距离](SYMMETRIC-PRODUCT-TESTS.md) | `SYMMETRIC-PRODUCT-TESTS` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-t"></a>
 
 ## T
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [TAIL-DEGREE-PROFILE.md](TAIL-DEGREE-PROFILE.md) | 截断接近全部真约数时，未计全的合数行有多少 | [23　真实端点的最大歧义](../INDEX.md#t23) |
-| [TAIL-FLOW-CAPACITY.md](TAIL-FLOW-CAPACITY.md) | 同一批路径怎样同时控制端点用量和内部顶点负担 | [23　真实端点的最大歧义](../INDEX.md#t23) |
-| [TAIL-PAIRING-LIMIT.md](TAIL-PAIRING-LIMIT.md) | 接近全部真约数时，几乎每两个未计全的合数就能掩盖一个素数 | [23　真实端点的最大歧义](../INDEX.md#t23) |
-| [TAIL-QUERY-LOWER.md](TAIL-QUERY-LOWER.md) | 旧侧完全固定时，分段补查还要多少次 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [TAIL-QUERY-RANGE.md](TAIL-QUERY-RANGE.md) | 从平方根到全部真约数，两种补查方式相差多少 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [TAIL-SIGN-BLIND.md](TAIL-SIGN-BLIND.md) | 同一候选表的尾项、混合矩与不可见位置 | [37　平方根分块与尾项判存](../INDEX.md#t37) |
-| [TAIL-SIGN-CUTS.md](TAIL-SIGN-CUTS.md) | 一张整数表同时达到所有更高筛限的最少违规数 | [37　平方根分块与尾项判存](../INDEX.md#t37) |
-| [TAIL-SIGN-INFORMATION.md](TAIL-SIGN-INFORMATION.md) | 第七轮 · 符号恢复、尾项的不可见位置与判存成本 | [13　符号判别与倍长窗编码](../INDEX.md#t13) |
-| [TAIL-SIGN-MASS.md](TAIL-SIGN-MASS.md) | 第七轮 · 莫比乌斯尾项的符号抵消和标签选择 | [13　符号判别与倍长窗编码](../INDEX.md#t13) |
-| [THREE-SCALES.md](THREE-SCALES.md) | 只用三个窗长就能推翻全尺度常数 2 | [34　多尺度抽样常数](../INDEX.md#t34) |
-| [TIGHT-AVERAGES.md](TIGHT-AVERAGES.md) | 怎样从平均值提取局部等式和排除证书 | [06　Steiner 四元系的极值分类](../INDEX.md#t06) |
-| [TILT-ENVELOPES.md](TILT-ENVELOPES.md) | 在同一个严格凸函数中安排多段不同的例外维数增长 | [02　例外斜率的维数增长](../INDEX.md#t02) |
-| [TILT-GROWTH.md](TILT-GROWTH.md) | 光滑函数取整的例外斜率集与 Hausdorff 维数增长 | [02　例外斜率的维数增长](../INDEX.md#t02) |
-| [TILT-ONSET.md](TILT-ONSET.md) | 首次出现例外，怎样限制之后的例外维数 | [02　例外斜率的维数增长](../INDEX.md#t02) |
-| [TILT-SPECTRUM.md](TILT-SPECTRUM.md) | 光滑严格凸函数的例外维数可以连续指定 | [02　例外斜率的维数增长](../INDEX.md#t02) |
-| [TRACE-DIGITS.md](TRACE-DIGITS.md) | 用整数差的整除性判断正交性，再给出幂迹的显式下界 | [30　稀疏幂迹与共轭计数](../INDEX.md#t30) |
-| [TRACE-GROWTH.md](TRACE-GROWTH.md) | 用有限个单侧迹估计控制谱半径 | [30　稀疏幂迹与共轭计数](../INDEX.md#t30) |
-| [TRACE-HORIZON.md](TRACE-HORIZON.md) | 只知道迹的单侧界，连续查到第几次幂才够 | [30　稀疏幂迹与共轭计数](../INDEX.md#t30) |
-| [TRACE-PAIRING.md](TRACE-PAIRING.md) | 零散次数的幂迹何时必须出现正值 | [30　稀疏幂迹与共轭计数](../INDEX.md#t30) |
-| [TRACE-SPECTRUM-COUNT.md](TRACE-SPECTRUM-COUNT.md) | 共轭封闭的正交列有多少种，如何给幂迹反例去重 | [30　稀疏幂迹与共轭计数](../INDEX.md#t30) |
-| [TRANSFER-WEIGHTS.md](TRANSFER-WEIGHTS.md) | 分拆增量上界多算的每一个单位从哪里来 | [25　整除数据与相邻目标](../INDEX.md#t25) |
-| [TRIANGLE-ABEL.md](TRIANGLE-ABEL.md) | 中心三角和的单侧判据和趋近于零的短区间平均 | [03　中心三角和的短区间振荡](../INDEX.md#t03) |
-| [TRIANGLE-LOCAL-LAW.md](TRIANGLE-LOCAL-LAW.md) | 减去窗口平均后，真实三角和的数值怎样分布 | [04　中心三角和的局部分布与极值](../INDEX.md#t04) |
-| [TRIANGLE-LOCAL-MODEL.md](TRIANGLE-LOCAL-MODEL.md) | 真实中心三角和在对数幂长度内的统一局部近似 | [04　中心三角和的局部分布与极值](../INDEX.md#t04) |
-| [TRIANGLE-LONG-RUNS.md](TRIANGLE-LONG-RUNS.md) | 中心三角和的正负大值都能连续保持任意固定对数幂步 | [03　中心三角和的短区间振荡](../INDEX.md#t03) |
-| [TRIANGLE-LOWER-EDGE.md](TRIANGLE-LOWER-EDGE.md) | 连续若干步的最小累计变化及其附近的概率 | [17　增量过程与联合分布](../INDEX.md#t17) |
-| [TRIANGLE-MEANS.md](TRIANGLE-MEANS.md) | 交替余弦和截到第几项，等于把三角和平均多远 | [20　抽样、频谱与有符号能量](../INDEX.md#t20) |
-| [TRIANGLE-NEIGHBORS.md](TRIANGLE-NEIGHBORS.md) | 中心三角和在一个大跳跃左右各怎样变化 | [03　中心三角和的短区间振荡](../INDEX.md#t03) |
-| [TRIANGLE-OSCILLATION.md](TRIANGLE-OSCILLATION.md) | 同一短区间内，中心三角和能否同时取到很大的正值与负值 | [03　中心三角和的短区间振荡](../INDEX.md#t03) |
-| [TRIANGLE-SAMPLING.md](TRIANGLE-SAMPLING.md) | 按对数平方的间距抽取终点，每个终点只检查一个频段 | [20　抽样、频谱与有符号能量](../INDEX.md#t20) |
-| [TRIANGLE-SHIFT-VARIANCE.md](TRIANGLE-SHIFT-VARIANCE.md) | 中心三角和的平移均方、近似周期与平均窗误差 | [04　中心三角和的局部分布与极值](../INDEX.md#t04) |
-| [TRIANGLE-SPECTRUM.md](TRIANGLE-SPECTRUM.md) | 三角和的交替余弦展开与窗口能量 | [20　抽样、频谱与有符号能量](../INDEX.md#t20) |
-| [TRIANGLE-TYPICAL-EXTREMES.md](TRIANGLE-TYPICAL-EXTREMES.md) | 从几乎每个起点看中心三角和的正负涨落、极差与高点数 | [04　中心三角和的局部分布与极值](../INDEX.md#t04) |
-| [TRIANGLE-VARIATION.md](TRIANGLE-VARIATION.md) | 三角和的局部总变差与正负大值点数 | [03　中心三角和的短区间振荡](../INDEX.md#t03) |
-| [TURAN-PHASE-TRANSFER.md](TURAN-PHASE-TRANSFER.md) | 从 Turán 常数到有限相位列表，怎样选弧长和截断次数 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [TWISTED-PRIME-WEIGHTS.md](TWISTED-PRIME-WEIGHTS.md) | 用有理欧拉因子制造分拆缺口，同时保留每个固定特征的右半平面零点 | [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14) |
-| [TWISTED-SMALL-DIVISORS.md](TWISTED-SMALL-DIVISORS.md) | 带复相位的小约数主项与剥去小素因子的误差 | [07　逐偶数反射和的真实窗口](../INDEX.md#t07) |
-| [TWO-END-SUMS.md](TWO-END-SUMS.md) | 同时移动两个端点后的定长子集和有几段 | [43　定长和值与多组分配](../INDEX.md#t43) |
-| [TWO-SIDED-WINDOWS.md](TWO-SIDED-WINDOWS.md) | 同时估计峰值两侧，把全窗长常数降到 7.92 以下 | [34　多尺度抽样常数](../INDEX.md#t34) |
-| [TWO-WIDTH-CENTER.md](TWO-WIDTH-CENTER.md) | 两个宽度的正核怎样给中心系数最强的线性下界 | [53　随机删点、筛权读数与独立校验](../INDEX.md#t53) |
+| [截断接近全部真约数时，未计全的合数行有多少](TAIL-DEGREE-PROFILE.md) | `TAIL-DEGREE-PROFILE` | — |
+| [同一批路径怎样同时控制端点用量和内部顶点负担](TAIL-FLOW-CAPACITY.md) | `TAIL-FLOW-CAPACITY` | — |
+| [接近全部真约数时，几乎每两个未计全的合数就能掩盖一个素数](TAIL-PAIRING-LIMIT.md) | `TAIL-PAIRING-LIMIT` | — |
+| [旧侧完全固定时，分段补查还要多少次](TAIL-QUERY-LOWER.md) | `TAIL-QUERY-LOWER` | — |
+| [从平方根到全部真约数，两种补查方式相差多少](TAIL-QUERY-RANGE.md) | `TAIL-QUERY-RANGE` | — |
+| [同一候选表的尾项、混合矩与不可见位置](TAIL-SIGN-BLIND.md) | `TAIL-SIGN-BLIND` | — |
+| [一张整数表同时达到所有更高筛限的最少违规数](TAIL-SIGN-CUTS.md) | `TAIL-SIGN-CUTS` | — |
+| [第七轮 · 符号恢复、尾项的不可见位置与判存成本](TAIL-SIGN-INFORMATION.md) | `TAIL-SIGN-INFORMATION` | — |
+| [第七轮 · 莫比乌斯尾项的符号抵消和标签选择](TAIL-SIGN-MASS.md) | `TAIL-SIGN-MASS` | — |
+| [固定测量方向与输出关系，反求最难的目标](TARGET-ENVELOPE.md) | `TARGET-ENVELOPE` | [C133](../five-research/C.md) |
+| [从目标方向构造统一恢复规则](TARGET-NORMALS.md) | `TARGET-NORMALS` | [C113](../five-research/C.md) |
+| [三组可交换读数的精确计算分界](THREE-GROUPS.md) | `THREE-GROUPS` | [C93](../five-research/C.md) |
+| [只用三个窗长就能推翻全尺度常数 2](THREE-SCALES.md) | `THREE-SCALES` | — |
+| [怎样从平均值提取局部等式和排除证书](TIGHT-AVERAGES.md) | `TIGHT-AVERAGES` | — |
+| [在同一个严格凸函数中安排多段不同的例外维数增长](TILT-ENVELOPES.md) | `TILT-ENVELOPES` | — |
+| [光滑函数取整的例外斜率集与 Hausdorff 维数增长](TILT-GROWTH.md) | `TILT-GROWTH` | — |
+| [首次出现例外，怎样限制之后的例外维数](TILT-ONSET.md) | `TILT-ONSET` | — |
+| [光滑严格凸函数的例外维数可以连续指定](TILT-SPECTRUM.md) | `TILT-SPECTRUM` | — |
+| [用整数差的整除性判断正交性，再给出幂迹的显式下界](TRACE-DIGITS.md) | `TRACE-DIGITS` | — |
+| [用有限个单侧迹估计控制谱半径](TRACE-GROWTH.md) | `TRACE-GROWTH` | — |
+| [只知道迹的单侧界，连续查到第几次幂才够](TRACE-HORIZON.md) | `TRACE-HORIZON` | — |
+| [零散次数的幂迹何时必须出现正值](TRACE-PAIRING.md) | `TRACE-PAIRING` | — |
+| [共轭封闭的正交列有多少种，如何给幂迹反例去重](TRACE-SPECTRUM-COUNT.md) | `TRACE-SPECTRUM-COUNT` | — |
+| [分拆增量上界多算的每一个单位从哪里来](TRANSFER-WEIGHTS.md) | `TRANSFER-WEIGHTS` | — |
+| [等长树的最优失败概率，含整数修正和改写规模的过渡](TREE-TAILS.md) | `TREE-TAILS` | [C53](../five-research/C.md) |
+| [中心三角和的单侧判据和趋近于零的短区间平均](TRIANGLE-ABEL.md) | `TRIANGLE-ABEL` | — |
+| [减去窗口平均后，真实三角和的数值怎样分布](TRIANGLE-LOCAL-LAW.md) | `TRIANGLE-LOCAL-LAW` | — |
+| [真实中心三角和在对数幂长度内的统一局部近似](TRIANGLE-LOCAL-MODEL.md) | `TRIANGLE-LOCAL-MODEL` | — |
+| [中心三角和的正负大值都能连续保持任意固定对数幂步](TRIANGLE-LONG-RUNS.md) | `TRIANGLE-LONG-RUNS` | — |
+| [连续若干步的最小累计变化及其附近的概率](TRIANGLE-LOWER-EDGE.md) | `TRIANGLE-LOWER-EDGE` | — |
+| [交替余弦和截到第几项，等于把三角和平均多远](TRIANGLE-MEANS.md) | `TRIANGLE-MEANS` | — |
+| [中心三角和在一个大跳跃左右各怎样变化](TRIANGLE-NEIGHBORS.md) | `TRIANGLE-NEIGHBORS` | — |
+| [同一短区间内，中心三角和能否同时取到很大的正值与负值](TRIANGLE-OSCILLATION.md) | `TRIANGLE-OSCILLATION` | — |
+| [按对数平方的间距抽取终点，每个终点只检查一个频段](TRIANGLE-SAMPLING.md) | `TRIANGLE-SAMPLING` | — |
+| [中心三角和的平移均方、近似周期与平均窗误差](TRIANGLE-SHIFT-VARIANCE.md) | `TRIANGLE-SHIFT-VARIANCE` | — |
+| [三角和的交替余弦展开与窗口能量](TRIANGLE-SPECTRUM.md) | `TRIANGLE-SPECTRUM` | — |
+| [从几乎每个起点看中心三角和的正负涨落、极差与高点数](TRIANGLE-TYPICAL-EXTREMES.md) | `TRIANGLE-TYPICAL-EXTREMES` | — |
+| [三角和的局部总变差与正负大值点数](TRIANGLE-VARIATION.md) | `TRIANGLE-VARIATION` | — |
+| [临界中心的三角形常数与长圈的极值分布](TRIANGLE-WINDOW.md) | `TRIANGLE-WINDOW` | [C42](../five-research/C.md) |
+| [从 Turán 常数到有限相位列表，怎样选弧长和截断次数](TURAN-PHASE-TRANSFER.md) | `TURAN-PHASE-TRANSFER` | — |
+| [用有理欧拉因子制造分拆缺口，同时保留每个固定特征的右半平面零点](TWISTED-PRIME-WEIGHTS.md) | `TWISTED-PRIME-WEIGHTS` | — |
+| [带复相位的小约数主项与剥去小素因子的误差](TWISTED-SMALL-DIVISORS.md) | `TWISTED-SMALL-DIVISORS` | — |
+| [由两个共用顶点构造严格优于合并秩的规则](TWO-CUT.md) | `TWO-CUT` | [C64](../five-research/C.md) |
+| [同时移动两个端点后的定长子集和有几段](TWO-END-SUMS.md) | `TWO-END-SUMS` | — |
+| [两组可交换读数中，按排名取舍的最大优势](TWO-GROUP-GAP.md) | `TWO-GROUP-GAP` | [C88](../five-research/C.md) |
+| [同时估计峰值两侧，把全窗长常数降到 7.92 以下](TWO-SIDED-WINDOWS.md) | `TWO-SIDED-WINDOWS` | — |
+| [两个宽度的正核怎样给中心系数最强的线性下界](TWO-WIDTH-CENTER.md) | `TWO-WIDTH-CENTER` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-u"></a>
 
 ## U
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [UNIVERSAL-CAPACITY.md](UNIVERSAL-CAPACITY.md) | 容量事先未知时，不可拆物件最少需要多少余量 | [32　不可拆分配与鲁棒序列](../INDEX.md#t32) |
+| [随机符号误差与对抗性扰动下的统一恢复理论](UNIFORM-RECOVERY-SCOPE.md) | `UNIFORM-RECOVERY-SCOPE` | [C01](../five-research/C.md) |
+| [一条任意改写下的最短双环定理](UNIT-BICYCLE.md) | `UNIT-BICYCLE` | [C68](../five-research/C.md) |
+| [容量事先未知时，不可拆物件最少需要多少余量](UNIVERSAL-CAPACITY.md) | `UNIVERSAL-CAPACITY` | — |
+| [跨赋范空间的最优恢复与同读数解释数](UNIVERSAL-LIFT.md) | `UNIVERSAL-LIFT` | [C117](../five-research/C.md) |
+
+[回到本页目录](README.md)
+
+<a id="file-v"></a>
+
+## V
+
+| 文稿 | 文件名 | 分册 |
+| --- | --- | --- |
+| [给定目标范数，低维恢复规则怎样组合](VOLUME-RANK.md) | `VOLUME-RANK` | [C125](../five-research/C.md) |
+
+[回到本页目录](README.md)
 
 <a id="file-w"></a>
 
 ## W
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [WEIGHTED-CUTS.md](WEIGHTED-CUTS.md) | 隐藏的共同约束能把候选集压到多小 | [35　覆盖、检查点与通用引理](../INDEX.md#t35) |
-| [WEIGHTED-DETERMINANT.md](WEIGHTED-DETERMINANT.md) | 近似公共零点如何迫使整数行列式消失 | [46　六阶能量、碰撞计数与格点](../INDEX.md#t46) |
-| [WEIGHTED-DIRECTION-COVER.md](WEIGHTED-DIRECTION-COVER.md) | 按方向计费的覆盖证书与分数可行性 | [47　循环覆盖与孤独跑者](../INDEX.md#t47) |
-| [WEIL-BAND-MOMENTS.md](WEIL-BAND-MOMENTS.md) | 一份谱怎样压成分段矩，供所有整数位置共用 | [55　筛后插值与短频带谱恢复](../INDEX.md#t55) |
-| [WEIL-BAND-ROBUSTNESS.md](WEIL-BAND-ROBUSTNESS.md) | 谱记录的错位、缺失和整段损坏，如何分开计费 | [55　筛后插值与短频带谱恢复](../INDEX.md#t55) |
-| [WEIL-REFLECTION-READOUT.md](WEIL-REFLECTION-READOUT.md) | 从位置误差到反射行和与分格配对，哪些错误真的要付费 | [55　筛后插值与短频带谱恢复](../INDEX.md#t55) |
-| [WEIL-SINGLE-BAND.md](WEIL-SINGLE-BAND.md) | 从一段可平移的谱同时恢复全部冯·曼戈尔特权 | [55　筛后插值与短频带谱恢复](../INDEX.md#t55) |
-| [WINDOW-AVERAGES.md](WINDOW-AVERAGES.md) | 四种窗口判据无需黎曼猜想，最差的截断点也能定量控制 | [21　窗口等价、反推与反例](../INDEX.md#t21) |
-| [WINDOW-COVERING-NUMBERS.md](WINDOW-COVERING-NUMBERS.md) | 覆盖大多数分拆窗口需要多少条代表数列 | [16　带噪预测与覆盖数](../INDEX.md#t16) |
-| [WINDOW-ENERGY-CRITERIA.md](WINDOW-ENERGY-CRITERIA.md) | 每段选一个截断点，怎样同时控制三角和与素数计数误差 | [21　窗口等价、反推与反例](../INDEX.md#t21) |
-| [WINDOW-INTERSECTIONS.md](WINDOW-INTERSECTIONS.md) | 两条循环等差窗口的交数表及两个校验恒等式 | [47　循环覆盖与孤独跑者](../INDEX.md#t47) |
-| [WINDOW-MARTINGALE.md](WINDOW-MARTINGALE.md) | 所有窗长同时受控，把统一常数从 65 降到 10.5 以下 | [34　多尺度抽样常数](../INDEX.md#t34) |
-| [WINDOW-PRODUCTS.md](WINDOW-PRODUCTS.md) | 整数乘积比、全部窗长和二次幂窗长 | [21　窗口等价、反推与反例](../INDEX.md#t21) |
+| [未知误差半径的欧氏联合恢复](WEIGHTED-BALLS.md) | `WEIGHTED-BALLS` | [C98](../five-research/C.md) |
+| [隐藏的共同约束能把候选集压到多小](WEIGHTED-CUTS.md) | `WEIGHTED-CUTS` | — |
+| [近似公共零点如何迫使整数行列式消失](WEIGHTED-DETERMINANT.md) | `WEIGHTED-DETERMINANT` | — |
+| [按方向计费的覆盖证书与分数可行性](WEIGHTED-DIRECTION-COVER.md) | `WEIGHTED-DIRECTION-COVER` | — |
+| [一份谱怎样压成分段矩，供所有整数位置共用](WEIL-BAND-MOMENTS.md) | `WEIL-BAND-MOMENTS` | — |
+| [谱记录的错位、缺失和整段损坏，如何分开计费](WEIL-BAND-ROBUSTNESS.md) | `WEIL-BAND-ROBUSTNESS` | — |
+| [从位置误差到反射行和与分格配对，哪些错误真的要付费](WEIL-REFLECTION-READOUT.md) | `WEIL-REFLECTION-READOUT` | — |
+| [从一段可平移的谱同时恢复全部冯·曼戈尔特权](WEIL-SINGLE-BAND.md) | `WEIL-SINGLE-BAND` | — |
+| [四种窗口判据无需黎曼猜想，最差的截断点也能定量控制](WINDOW-AVERAGES.md) | `WINDOW-AVERAGES` | — |
+| [覆盖大多数分拆窗口需要多少条代表数列](WINDOW-COVERING-NUMBERS.md) | `WINDOW-COVERING-NUMBERS` | — |
+| [每段选一个截断点，怎样同时控制三角和与素数计数误差](WINDOW-ENERGY-CRITERIA.md) | `WINDOW-ENERGY-CRITERIA` | — |
+| [两条循环等差窗口的交数表及两个校验恒等式](WINDOW-INTERSECTIONS.md) | `WINDOW-INTERSECTIONS` | — |
+| [所有窗长同时受控，把统一常数从 65 降到 10.5 以下](WINDOW-MARTINGALE.md) | `WINDOW-MARTINGALE` | — |
+| [整数乘积比、全部窗长和二次幂窗长](WINDOW-PRODUCTS.md) | `WINDOW-PRODUCTS` | — |
+
+[回到本页目录](README.md)
 
 <a id="file-z"></a>
 
 ## Z
 
-| 文件 | 标题 | 专题 |
+| 文稿 | 文件名 | 分册 |
 | --- | --- | --- |
-| [ZERO-DECISION.md](ZERO-DECISION.md) | 第三轮 · 排除零模型所需的观测 | [39　判存、计数与身份分离](../INDEX.md#t39) |
-| [ZERO-DISCRETE.md](ZERO-DISCRETE.md) | 第四轮 · 判存的离散信息成本 | [39　判存、计数与身份分离](../INDEX.md#t39) |
-| [ZERO-FACTOR-FIBERS.md](ZERO-FACTOR-FIBERS.md) | 局部禁类与有限长度乘积唯一性怎样压缩零配对候选 | [38　零配对模型与频谱检验](../INDEX.md#t38) |
-| [ZERO-MASK-COST.md](ZERO-MASK-COST.md) | 每次最多合并 b 个成员位，判存、计数、定位各需多少次 | [39　判存、计数与身份分离](../INDEX.md#t39) |
-| [ZERO-MODE-CHEBYSHEV.md](ZERO-MODE-CHEBYSHEV.md) | 从相邻非零频率恢复零频，最佳误差的首项 | [08　固定频带与相位外推](../INDEX.md#t08) |
-| [ZERO-MODULAR-TREES.md](ZERO-MODULAR-TREES.md) | 自适应取模后，多少个交换还能自由指定 | [39　判存、计数与身份分离](../INDEX.md#t39) |
-| [ZERO-MOMENT-ARMS.md](ZERO-MOMENT-ARMS.md) | 用半素数链补齐局部矩交换中被全局方根看见的列 | [39　判存、计数与身份分离](../INDEX.md#t39) |
-| [ZERO-ODD-MOMENT.md](ZERO-ODD-MOMENT.md) | 奇特征二阶矩的截断、真表误差与判存半径 | [38　零配对模型与频谱检验](../INDEX.md#t38) |
-| [ZERO-OLD-TARGET.md](ZERO-OLD-TARGET.md) | 已知旧目标没有分拆，怎样利用这个额外条件 | [24　自适应补查与代价分离](../INDEX.md#t24) |
-| [ZERO-ONE-BIT.md](ZERO-ONE-BIT.md) | 1764900，七行报告的一个比特与唯一可行的单查询模数 | [39　判存、计数与身份分离](../INDEX.md#t39) |
-| [ZERO-PAIR-CHARACTERS.md](ZERO-PAIR-CHARACTERS.md) | 同一个二阶矩的两种特征预算 | [38　零配对模型与频谱检验](../INDEX.md#t38) |
-| [ZERO-PAIR-ENTROPY.md](ZERO-PAIR-ENTROPY.md) | 固定真实块计数后的零配对概率与二阶矩检验 | [38　零配对模型与频谱检验](../INDEX.md#t38) |
-| [ZERO-PAIR-INFORMATION.md](ZERO-PAIR-INFORMATION.md) | 第五轮 · 零点对关联能为哥德巴赫判存补充多少信息 | [38　零配对模型与频谱检验](../INDEX.md#t38) |
-| [ZERO-PAIR-TYPICAL.md](ZERO-PAIR-TYPICAL.md) | 零侧自信息的首项与奇特征检验的典型通过率 | [38　零配对模型与频谱检验](../INDEX.md#t38) |
-| [ZERO-PATTERN-FIBERS.md](ZERO-PATTERN-FIBERS.md) | 保留真实短程关联和截断零点检验时，仍有多少零配对串 | [38　零配对模型与频谱检验](../INDEX.md#t38) |
-| [ZERO-PHASE-TESTS.md](ZERO-PHASE-TESTS.md) | 判存、计数和身份的分离，闭噪声的临界点 | [39　判存、计数与身份分离](../INDEX.md#t39) |
-| [ZERO-PREFIX-BUDGET.md](ZERO-PREFIX-BUDGET.md) | 每个小模数独立选前缀仍会漏掉零侧交换 | [39　判存、计数与身份分离](../INDEX.md#t39) |
-| [ZERO-REFLECTED-MARGINS.md](ZERO-REFLECTED-MARGINS.md) | 反射端判存的局部边际与临界缺额 | [39　判存、计数与身份分离](../INDEX.md#t39) |
-| [ZERO-SPECTRAL-MASKS.md](ZERO-SPECTRAL-MASKS.md) | 有限个复频率、乘法相位及真实端点的零侧碰撞 | [39　判存、计数与身份分离](../INDEX.md#t39) |
-| [ZERO-SQUARE-MOMENT.md](ZERO-SQUARE-MOMENT.md) | 公布所有重底位置之后，可见底数二阶矩还值多少 | [39　判存、计数与身份分离](../INDEX.md#t39) |
+| [第三轮 · 排除零模型所需的观测](ZERO-DECISION.md) | `ZERO-DECISION` | — |
+| [第四轮 · 判存的离散信息成本](ZERO-DISCRETE.md) | `ZERO-DISCRETE` | — |
+| [局部禁类与有限长度乘积唯一性怎样压缩零配对候选](ZERO-FACTOR-FIBERS.md) | `ZERO-FACTOR-FIBERS` | — |
+| [每次最多合并 b 个成员位，判存、计数、定位各需多少次](ZERO-MASK-COST.md) | `ZERO-MASK-COST` | — |
+| [从相邻非零频率恢复零频，最佳误差的首项](ZERO-MODE-CHEBYSHEV.md) | `ZERO-MODE-CHEBYSHEV` | — |
+| [自适应取模后，多少个交换还能自由指定](ZERO-MODULAR-TREES.md) | `ZERO-MODULAR-TREES` | — |
+| [用半素数链补齐局部矩交换中被全局方根看见的列](ZERO-MOMENT-ARMS.md) | `ZERO-MOMENT-ARMS` | — |
+| [奇特征二阶矩的截断、真表误差与判存半径](ZERO-ODD-MOMENT.md) | `ZERO-ODD-MOMENT` | — |
+| [已知旧目标没有分拆，怎样利用这个额外条件](ZERO-OLD-TARGET.md) | `ZERO-OLD-TARGET` | — |
+| [1764900，七行报告的一个比特与唯一可行的单查询模数](ZERO-ONE-BIT.md) | `ZERO-ONE-BIT` | — |
+| [同一个二阶矩的两种特征预算](ZERO-PAIR-CHARACTERS.md) | `ZERO-PAIR-CHARACTERS` | — |
+| [固定真实块计数后的零配对概率与二阶矩检验](ZERO-PAIR-ENTROPY.md) | `ZERO-PAIR-ENTROPY` | — |
+| [第五轮 · 零点对关联能为哥德巴赫判存补充多少信息](ZERO-PAIR-INFORMATION.md) | `ZERO-PAIR-INFORMATION` | — |
+| [零侧自信息的首项与奇特征检验的典型通过率](ZERO-PAIR-TYPICAL.md) | `ZERO-PAIR-TYPICAL` | — |
+| [保留真实短程关联和截断零点检验时，仍有多少零配对串](ZERO-PATTERN-FIBERS.md) | `ZERO-PATTERN-FIBERS` | — |
+| [判存、计数和身份的分离，闭噪声的临界点](ZERO-PHASE-TESTS.md) | `ZERO-PHASE-TESTS` | — |
+| [每个小模数独立选前缀仍会漏掉零侧交换](ZERO-PREFIX-BUDGET.md) | `ZERO-PREFIX-BUDGET` | — |
+| [反射端判存的局部边际与临界缺额](ZERO-REFLECTED-MARGINS.md) | `ZERO-REFLECTED-MARGINS` | — |
+| [有限个复频率、乘法相位及真实端点的零侧碰撞](ZERO-SPECTRAL-MASKS.md) | `ZERO-SPECTRAL-MASKS` | — |
+| [公布所有重底位置之后，可见底数二阶矩还值多少](ZERO-SQUARE-MOMENT.md) | `ZERO-SQUARE-MOMENT` | — |
+
+[回到本页目录](README.md)

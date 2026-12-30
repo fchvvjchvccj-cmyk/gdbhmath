@@ -1,8 +1,8 @@
 # 平方位移会解开多少个原来的合数补数
 
-**Le Cao**　·　[27　平方位移与新分拆](../INDEX.md#t27)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [27　平方位移与新分拆](../INDEX.md#t27)
 
-2026-12-15 · [能量与分支](SQUARE-SHIFT-ENERGY.md) · [文献与局部增量](GOLDBACH-ENERGY-INPUTS.md) · [合数因子覆盖](FACTOR-COVER-COST.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [能量与分支](SQUARE-SHIFT-ENERGY.md) · [文献与局部增量](GOLDBACH-ENERGY-INPUTS.md) · [合数因子覆盖](FACTOR-COVER-COST.md)
 
 **结论。** 对每个充分大的偶数 $N$，可以在同一批旧补数上研究新分拆。若 $N$ 没有分拆，几乎所有局部许可的平方位移都会把大量旧合数补数变成素数，即使只看旧补数为两个或三个大素数之积的行。本篇给出基于经典无条件定理的纸面证明，不用 Droll、Wang 或零点猜想。未作 Lean 核验，不作优先权主张。[合数偏差第 7 节](SQUARE-SHIFT-STABILITY.md)也得到二、三因子的结论，但用的筛限更高，不能认为筛出的是同一批行。
 
@@ -46,7 +46,7 @@ $$
 
 为核对第一式，取 $M=2N$，$V_M(\beta)=\sum_{1\le t\le M}e(t\beta)$。按既约分数 $a/q$ 展开右模型的傅里叶变换，得到 $\mu(q)V_M(\alpha-a/q)/\varphi(q)$ 之和。各中心间隔至少 $Q^{-2}$，除最近一项，其余合计 $O(Q^4)$。在 $\|\alpha-a/q\|\le 2Q/(qM)$、$q\le Q$ 时，[Siegel–Walfisz 及分部求和](https://arxiv.org/pdf/2607.27282v2#page=13)给出同一主项和任意固定对数幂节省。具体可先对长度 $t\le M$ 的各可逆类求和，$t<\sqrt M$ 用平凡界，其余用模数 $\le(\log t)^{B+1}$ 的定理，再付出 $O(Q)$ 个类及 $O(1+M|\beta|)$ 的分部求和因子。高次素数幂和整除模数的素数贡献均可吸收。
 
-在其余弧，模型的最近项至多 $O(M q/(Q\varphi(q)))\ll M/\sqrt Q$。由 Dirichlet 逼近取分母 $\le\lfloor M/Q\rfloor$，于是既约分母必大于 $Q$。[Vinogradov–Vaughan 界，命题 4.1](https://arxiv.org/pdf/2607.27282v2#page=16)给出 $O((M/\sqrt Q+M^{4/5})\log^4 M)$。第二式用 Parseval，模型平方和的对角至多 $M\sum_{q\le Q}1/\varphi(q)\ll M\log(2Q)$，非对角至多 $O(Q^6)$，固定 $B$ 时可吸收。这里及下文可用 $n/\varphi(n)=\sum_{d\mid n}\mu^2(d)/\varphi(d)$ 和 $\sum_d1/(d\varphi(d))<\infty$。
+在其余弧，模型的最近项至多 $O(M q/(Q\varphi(q)))\ll M/\sqrt Q$。[Vinogradov–Vaughan 界，命题 4.1](https://arxiv.org/pdf/2607.27282v2#page=16)给出 $O((M/\sqrt Q+M^{4/5})\log^4 M)$。第二式用 Parseval，模型平方和的对角至多 $M\sum_{q\le Q}1/\varphi(q)\ll M\log(2Q)$，非对角至多 $O(Q^6)$，固定 $B$ 时可吸收。这里及下文可用 $n/\varphi(n)=\sum_{d\mid n}\mu^2(d)/\varphi(d)$ 和 $\sum_d1/(d\varphi(d))<\infty$。
 
 取 $|u_j|\le1$ 使各项乘 $u_j$ 后成为其绝对值，置 $T(\alpha)=\sum_{j\in J_N}u_j e(-(N+2j^2)\alpha)$。则
 

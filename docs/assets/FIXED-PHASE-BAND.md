@@ -1,8 +1,8 @@
 # 真实反射列只需固定个数的非零相位就能检验固定余量
 
-**Le Cao**　·　[08　固定频带与相位外推](../INDEX.md#t08)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [08　固定频带与相位外推](../INDEX.md#t08)
 
-2026-12-17 · [上轮的大值集](REFLECTION-PHASE-MEASURE.md) · [非负折线](POSITIVE-PHASE-WEIGHTS.md) · [算术增长估计](TWISTED-SMALL-DIVISORS.md) · [积分门槛](PHASE-ENERGY-THRESHOLD.md)
+2026-12-17 · [数学资产库](../MATH-ASSETS.md) · [上轮的大值集](REFLECTION-PHASE-MEASURE.md) · [非负折线](POSITIVE-PHASE-WEIGHTS.md) · [算术增长估计](TWISTED-SMALL-DIVISORS.md) · [积分门槛](PHASE-ENERGY-THRESHOLD.md)
 
 **改进。** 对两种实际对数标签，原判据里的 $m=O_B(\log\log M)$ 可以换成只依赖固定参数的整数。若局部分拆不足，阈值 $19/20$、大值集总长度 $1/40$ 都能保留，多个区间中同频同号的比例也变为固定正数。这里只给出存在性与选取规则，未算出可实际使用的最小整数。纸面推导，待独立复核。
 
@@ -15,7 +15,7 @@ F_r(I)=\log r\sum_{\substack{d>D\\rd\in I}}\mu(d)\Lambda(M-rd),\qquad
 C_I(y)=\sum_{2\le r\le R}F_r(I)\cos\left(2\pi y\left(\frac{\log s(r)}{\log R}-\frac12\right)\right).
 $$
 
-$G_w(I)$ 是 $p+p'=M,\ p\in I$ 的有序真素数对的 $\log p\log p'$ 加权数。由[算术增长式 (1)](TWISTED-SMALL-DIVISORS.md)以及原主项式 (1)、(3)，有
+$G_w(I)$ 是 $p+p'=M,\ p\in I$ 的有序真素数对的 $\log p\log p'$ 加权数。由[算术增长式 (1)](TWISTED-SMALL-DIVISORS.md)以及[原主项式 (1)、(3)](../research-quantum/CROSS-PAIR-DIVISOR-MAIN.md)，有
 
 $$
 C_I(0)=G_w(I)-S_I+o(S_I),\qquad
@@ -76,15 +76,19 @@ $$
 ## 4. 两个独立用法
 
 **单个足够小的频率。** 在 $|y|\le1$ 上以 $C_{**}$ 统一控制 $|C_I(y)|/S_I$，这里取复圆盘。偶性与柯西估计给
+
 $$
 |C_I(y)-C_I(0)|/S_I\le C_{**}\frac{|y|^2}{1-|y|^2}\qquad (|y|<1).
 $$
+
 故存在固定 $y_0>0$，使所有分拆不足的区间都在 $0<y\le y_0$ 上满足 $-C_I(y)>(19/20)S_I$。这一点直接保留方向，但 $y_0$ 未必达到 $1/20$，故仍需第 3 节。
 
 **预定任意固定频带。** 对 $0<u<v$，取 $q$ 个不同实点 $y_j\in[u,v]$。设 $P_{q-1}$ 对 $C_I$ 作拉格朗日插值。在半径 $3v$ 的圆上取上界 $C_{3v}S_I$。将 $C_I(z)\prod_j(-y_j)/(z\prod_j(z-y_j))$ 沿圆周积分取留数，得
+
 $$
 |C_I(0)-P_{q-1}(0)|\le C_{3v}S_I\,2^{-q}.
 $$
+
 因此只要固定误差比例，也可在任意给定的归一化频带用固定个数的点恢复总和。读数误差另乘插值系数绝对和，节点太近会严重放大误差。
 
 **剩余问题。** 对数上的实际角频率为 $2\pi y/\log R$，对任何固定 $y$ 仍趋于零。上面没有给出任何一个方向的排除性上界。这里提出的预测条件与黎曼零点的对关联函数分别作用于不同数据。若允许非等距采样并想精细控制噪声，可对照[缺失低频时的采样](REFLECTION-GAP-SAMPLING.md)。该篇使用指数 $e^{itx}$，比较前须先换相位单位。

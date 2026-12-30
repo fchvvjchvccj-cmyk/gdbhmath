@@ -1,22 +1,26 @@
 # 奇合数上的对数权，固定模数误差与分拆空区间的最优量级
 
-**Le Cao**　·　[21　窗口等价、反推与反例](../INDEX.md#t21)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [21　窗口等价、反推与反例](../INDEX.md#t21)
 
-2026-12-15 · [分块取整的来源](WINDOW-PRODUCTS.md) · [素数子集的孤立例外](ISOLATED-EXCEPTIONS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [分块取整的来源](WINDOW-PRODUCTS.md) · [素数子集的孤立例外](ISOLATED-EXCEPTIONS.md)
 
 **最简单的应用。** 存在一个只含奇合数的集合 $C$，满足以下三条性质。令 $L_X=\log(2X)$，$v(n)=\log n\,\mathbf1_C(n)-1$。
 
 1. 对每个固定的正整数 $d$，每个与 $d$ 互素的剩余类 $a$ 都有
-   $$
-   \sum_{\substack{n\le X,\ n\in C\\n\equiv a\pmod d}}\log n
+
+$$
+\sum_{\substack{n\le X,\ n\in C\\n\equiv a\pmod d}}\log n
    =\frac{X}{\varphi(d)}+O_d(L_X).
-   $$
+$$
+
    每个非互素类只有有限个成员。
 2. 对所有充分大的整数 $X$，有
-   $$
-   |T_v(X)|\ll X L_X,\qquad
+
+$$
+|T_v(X)|\ll X L_X,\qquad
    I_X(v)\asymp\mathcal B_v(X)\asymp X L_X\log(2L_X).
-   $$
+$$
+
 3. 对无穷多个 $Y$，有一段以 $Y$ 结束、长度 $\gg\log\log Y$ 的连续整数，均不能写成 $C$ 中两个数之和，允许两个加数相等。段内连续缺失的偶数目标也有 $\gg\log\log Y$ 个。第 3 节证明这个阶已经最大。
 
 这个例子可以检验从加权累加量到逐点分拆的推理。它还满足 $\#(C\cap[1,X])\sim X/\log X$。模数必须先固定，误差常数可随模数增大。关于真实素数子集的结果另见[孤立例外](ISOLATED-EXCEPTIONS.md)。本文为纸面论证，未作 Lean 核验。

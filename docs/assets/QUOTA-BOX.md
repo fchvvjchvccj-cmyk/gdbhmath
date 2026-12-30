@@ -1,6 +1,8 @@
 # 带不对称容差的整数目标修正
 
-**Le Cao**　·　[43　定长和值与多组分配](../INDEX.md#t43)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [43　定长和值与多组分配](../INDEX.md#t43)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-1)　·　[数学资产库](../MATH-ASSETS.md)
 
 给定升序整数列，每组的件数 $m_i>0$ 恰用完全集。$L(k),U(k)$ 分别为最小、最大 $k$ 项之和。记 $v(J)=\sum_{i\in J}v_i$。求整数向量 $y_i\in[l_i,u_i]$，使任意子批 $J$ 的总和落在 $[L(m(J)),U(m(J))]$。各坐标区间为非空整数区间。
 
@@ -10,4 +12,4 @@
 
 **直接用途。** 给定整数目标 $s_i$。若 $l_i=s_i-b,u_i=s_i+b$，最小整数 $b$ 是所有非空子批的上下越界量与零取大、除以子批组数后上取整的最大值。分母与组内件数无关。所得向量能否整件实现还需另证。
 
-**推导线索**　RESEARCH-THEORY §2。
+**推导线索**　[RESEARCH-THEORY](../RESEARCH-THEORY.md) §2。

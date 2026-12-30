@@ -1,8 +1,8 @@
 # 对指定偶数，哪些半素数能替换掉一行真分拆
 
-**Le Cao**　·　[23　真实端点的最大歧义](../INDEX.md#t23)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [23　真实端点的最大歧义](../INDEX.md#t23)
 
-2026-12-16 · [半素数链](PRIME-ENDPOINT-CHAINS.md) · [真约数与素数幂](PROPER-DIVISOR-POWERS.md) · [本轮总表](PRIME-ENDPOINT-RESOLUTION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [半素数链](PRIME-ENDPOINT-CHAINS.md) · [真约数与素数幂](PROPER-DIVISOR-POWERS.md) · [本轮总表](PRIME-ENDPOINT-RESOLUTION.md)
 
 **结论。** 当补数最多有两个素因子时，整除总数能掩盖的素数个数有一个精确的图论公式。它对单个目标成立，不用平均分布假设。原型是[上轮半素数链](SEMIPRIME-CHAINS.md)中交替两色的边和横截证明中的局部配对。本篇把两色平衡反推为路径分解，另给出一个真实偶数的有限例子。本文未作 Lean 核验。
 

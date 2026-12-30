@@ -1,8 +1,8 @@
 # 用同一个模数给两侧的素因子分组，何时能消掉全部边误差
 
-**Le Cao**　·　[25　整除数据与相邻目标](../INDEX.md#t25)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [25　整除数据与相邻目标](../INDEX.md#t25)
 
-2026-12-16 · [有符号增量式 (2)](SIGNED-DIVISOR-TRANSFER.md) · [二值权](TRANSFER-WEIGHTS.md) · [定量下界](RESIDUE-TRANSFER-SPECTRUM.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [有符号增量式 (2)](SIGNED-DIVISOR-TRANSFER.md) · [二值权](TRANSFER-WEIGHTS.md) · [定量下界](RESIDUE-TRANSFER-SPECTRUM.md)
 
 原项目的单位群符号表用乘法符号区分单位类。这里借用按单位类分组的想法，研究能否用同一套二值权给新旧目标的合数行计费。以下结论另作纸面证明，未作 Lean 核验。
 

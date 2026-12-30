@@ -1,8 +1,8 @@
 # 补回全部约数后，反射和在对数相位上只有多项式增长
 
-**Le Cao**　·　[07　逐偶数反射和的真实窗口](../INDEX.md#t07)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [07　逐偶数反射和的真实窗口](../INDEX.md#t07)
 
-2026-12-17 · [有限上界筛](SIEVE-OVERLAP.md) · [小约数部分](TWISTED-SMALL-DIVISORS.md) · [固定相位带](FIXED-PHASE-BAND.md)
+2026-12-17 · [数学资产库](../MATH-ASSETS.md) · [有限上界筛](SIEVE-OVERLAP.md) · [小约数部分](TWISTED-SMALL-DIVISORS.md) · [固定相位带](FIXED-PHASE-BAND.md)
 
 **用途。** 上一轮用 $\sum_r |F_r|\ll M\log^2 M$ 控制外推的尾误差。这两个对数使所需频率数随目标增长。这里先恢复被截掉的小约数，利用完整约数和的乘法结构，在归一化相位的任意固定区间上把这个损失全部消掉。此页只处理完整和，下一页再扣小约数。纸面推导，待独立复核。
 

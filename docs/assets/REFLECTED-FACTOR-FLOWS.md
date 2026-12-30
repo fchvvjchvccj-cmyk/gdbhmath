@@ -1,8 +1,8 @@
 # 从平均度数到互不重复的整数分配
 
-**Le Cao**　·　[23　真实端点的最大歧义](../INDEX.md#t23)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [23　真实端点的最大歧义](../INDEX.md#t23)
 
-2026-12-16 · [素数端点度数](REFLECTED-PRIME-DEGREES.md) · [半素数链](PRIME-ENDPOINT-CHAINS.md) · [四因子构造](PRIME-ENDPOINT-QUADS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [素数端点度数](REFLECTED-PRIME-DEGREES.md) · [半素数链](PRIME-ENDPOINT-CHAINS.md) · [四因子构造](PRIME-ENDPOINT-QUADS.md)
 
 **用途。** 一条边 $(a,b)$ 代表整数 $q=ab$，只在 $M-q$ 为素数时允许。需要许多条链，允许它们共用顶点，不许重复使用同一个整数。下面把所需的删点、分配和取整步骤分开证明。原型是项目中按整个等值类删除的引理和允许预先删除一批行的矩形引理。本文是另行推导的纸面证明。
 

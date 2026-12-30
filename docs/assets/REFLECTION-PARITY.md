@@ -1,8 +1,8 @@
 # 一次交替染色同时最小化所有窗长的反射代价
 
-**Le Cao**　·　[15　分拆间距与转移路径](../INDEX.md#t15)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [15　分拆间距与转移路径](../INDEX.md#t15)
 
-2026-12-16 · [反射窗](REFLECTED-WINDOWS.md) · [真实分拆的间距](GOLDBACH-SPACING.md) · [相邻分拆的改权](PAIRED-DELETIONS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [原始反射染色](../worklog/2026-12-13-reflection-entropy.md) · [反射窗](REFLECTED-WINDOWS.md) · [真实分拆的间距](GOLDBACH-SPACING.md) · [相邻分拆的改权](PAIRED-DELETIONS.md)
 
 **问题。** 给定一个整数 $N$，把成对位置 $p,N-p$ 染成相反的符号。一旦选定染色，能否让每个窗长的平方和同时最小？等幅情形有精确答案。先把它与三角和的局部累加量联系起来。全文为有限和的纸面推导，待独立复核。
 

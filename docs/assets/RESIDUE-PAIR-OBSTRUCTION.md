@@ -1,8 +1,8 @@
 # 删除共同边后，同余分组对真实分拆增量要多算多少
 
-**Le Cao**　·　[25　整除数据与相邻目标](../INDEX.md#t25)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [25　整除数据与相邻目标](../INDEX.md#t25)
 
-2026-12-16 · [平均类对分布](RESIDUE-PAIR-DISTRIBUTION.md) · [有限类对谱估计](RESIDUE-TRANSFER-SPECTRUM.md) · [增量证书](SIGNED-DIVISOR-TRANSFER.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [平均类对分布](RESIDUE-PAIR-DISTRIBUTION.md) · [有限类对谱估计](RESIDUE-TRANSFER-SPECTRUM.md) · [增量证书](SIGNED-DIVISOR-TRANSFER.md)
 
 **结论。** 对同一个好目标集合中的任意两个不同偶数，若它们不都模 3 余 1，那么仅在平方根附近要求素因子的二值权按小模数分组，就会让增量上界比真值至少多出常数倍的 $X/\log^3 X$。这个障碍在对应的半素数行上已经出现。允许实权时可以避开它，但权重须在特定意义下接近 $1/2$。以下是纸面推导，未作 Lean 核验。
 

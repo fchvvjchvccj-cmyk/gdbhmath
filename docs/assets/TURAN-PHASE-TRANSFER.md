@@ -1,8 +1,8 @@
 # 从 Turán 常数到有限相位列表，怎样选弧长和截断次数
 
-**Le Cao**　·　[08　固定频带与相位外推](../INDEX.md#t08)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [08　固定频带与相位外推](../INDEX.md#t08)
 
-2026-12-16 · [倒数弧长的显式常数](POSITIVE-PHASE-WEIGHTS.md) · [实际相位和](MOBIUS-LOW-PHASES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [倒数弧长的显式常数](POSITIVE-PHASE-WEIGHTS.md) · [实际相位和](MOBIUS-LOW-PHASES.md)
 
 这里把固定方向的非负权构造接到经典 Turán 极值问题。**已有结果**是有理支撑下的有限线性规划和周期折线极值函数，见 [Gorbachev 与 Manoshina，定理 2](https://arxiv.org/pdf/math/0211291#page=2)。以下另写出转成有限相位列表、控制逼近误差以及离散组号必要条件的步骤。纸面推导，未作优先权判断。
 

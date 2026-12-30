@@ -1,8 +1,8 @@
 # 一个偶数的全部许可余数类同时有多少个接近等分的素数对
 
-**Le Cao**　·　[19　共同目标与许可类](../INDEX.md#t19)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [19　共同目标与许可类](../INDEX.md#t19)
 
-2026-12-16 · [逐类平均的原结论](PRIMORIAL-PAIRS.md) · [共同目标公式](COMMON-GOLDBACH-TARGETS.md) · [例外实零点](EXCEPTIONAL-CLASS-FACTOR.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [逐类平均的原结论](PRIMORIAL-PAIRS.md) · [共同目标公式](COMMON-GOLDBACH-TARGETS.md) · [例外实零点](EXCEPTIONAL-CLASS-FACTOR.md)
 
 **量词的变化。** [原结论第 1 节](PRIMORIAL-PAIRS.md)先固定加数类，再找许多好目标。这里重新选择模数，在每个足够长的目标区间、每个偶余数类中，几乎所有目标都同时适用于全部许可加数类和全部足够长的加数区间。原证明用平均和上界。本篇另用[傅里叶模型](PRIME-FOURIER-MODEL.md)和共同例外集。以下为纸面推导，未作 Lean 核验。
 
@@ -29,23 +29,28 @@ $$
 **定理。** 有一份坏目标集 $\mathcal B_X$，同时满足以下两条。
 
 1. 任给区间 $J\subseteq(X/2,X]$，长度 $H\ge X/R$，任给偶余数 $r\bmod W$，都有
-   $$
-   \#\{n\in J:n\equiv r\pmod W,\ n\in\mathcal B_X\}
+
+$$
+\#\{n\in J:n\equiv r\pmod W,\ n\in\mathcal B_X\}
    \ll\frac{H}{W L_2}.
    \tag{2}
-   $$
+$$
+
    这个类在 $J$ 中共有 $H/W+O(1)$ 个目标。
 2. 对 $X/2<n\le X$ 中每个不在 $\mathcal B_X$ 内的偶数，任取 $a\bmod W$ 满足 $(a(n-a),W)=1$，再取任意 $I\subseteq[\eta n,(1-\eta)n]$，长度 $h\ge X/R$。记
-   $$
-   N(n;q,a,I)=\#\{(p,p')\in\mathbb P^2:p+p'=n,\ p\equiv a\pmod q,\ p\in I\}.
-   $$
+
+$$
+N(n;q,a,I)=\#\{(p,p')\in\mathbb P^2:p+p'=n,\ p\equiv a\pmod q,\ p\in I\}.
+$$
+
    则一致地有
-   $$
-   \boxed{\quad
+
+$$
+\boxed{\quad
    N(n;W,a,I)=\left(\frac{e^\gamma}2+O_\eta(1/L_2)\right)
                   \frac{hL_2}{\varphi(W)\log^2 X}.\quad}
    \tag{3}
-   $$
+$$
 
 公式计有序对，两个加数相等时只计一次。$r$ 限制目标，$a$ 限制第一个素数。即使 $r\ne0$，所有许可的 $a$ 仍有相同的主项。
 

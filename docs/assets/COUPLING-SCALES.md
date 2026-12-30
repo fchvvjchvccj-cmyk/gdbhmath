@@ -1,8 +1,8 @@
 # 精度与整段模拟长度的关系
 
-**Le Cao**　·　[16　带噪预测与覆盖数](../INDEX.md#t16)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [16　带噪预测与覆盖数](../INDEX.md#t16)
 
-2026-12-16 · [命中表比较](PRIME-HIT-COUPLING.md) · [覆盖数给出的限制](WINDOW-COVERING-NUMBERS.md) · [单点预测](PREDICTION-RISK.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [命中表比较](PRIME-HIT-COUPLING.md) · [覆盖数给出的限制](WINDOW-COVERING-NUMBERS.md) · [单点预测](PREDICTION-RISK.md)
 
 **结论。** 若逐项误差要求是 $k^{-1-\delta}$，$\delta>0$ 固定，能让随机余数模型同时逼近 $2k$ 个真实值的长度量级为 $\log X/\log\log X$。若精度放宽至 $1/(10^4 k)$，可以把可行长度延至常数乘 $\log X/\log\log\log X$。后一种精度还没有确定最佳长度。以下均为纸面推导，真实素数列依赖[增量过程篇](GOLDBACH-INCREMENT-PROCESS.md)的非有效估计。
 

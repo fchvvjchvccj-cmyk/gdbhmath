@@ -1,8 +1,11 @@
 # 抛物线染色迫使每个非零差至少出现三次
 
-**Le Cao**　·　[44　横截、有限域染色与超图分拆](../INDEX.md#t44)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-2)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [44　横截、有限域染色与超图分拆](../INDEX.md#t44)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-2)　·　[数学资产库](../MATH-ASSETS.md)
 
 在奇数阶有限域 $F$ 上令 $|F|=q\ge7$。给 $F^2$ 上无向边染色 $t\in F$。在颜色 $t$ 下，若任一端的截距 $x-(y-t)^2$ 不在预设的省略集 $J\subseteq F$，两端截距就必须相同。则
+
 $$
 \forall d\ne0,\quad |J\cap(J-d)|\ge3,\qquad |J|(|J|-1)\ge3(q-1).
 $$

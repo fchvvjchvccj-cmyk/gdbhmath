@@ -1,8 +1,8 @@
 # 同时配平全部小模数，能否保留真实整数和单位权
 
-**Le Cao**　·　[11　小模数识别与查询下界](../INDEX.md#t11)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [11　小模数识别与查询下界](../INDEX.md#t11)
 
-2026-12-16 · [无权算术估计](PRIME-REMAINDER-BOXES.md) · [相干余数判别](COHERENT-REMAINDERS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [无权算术估计](PRIME-REMAINDER-BOXES.md) · [相干余数判别](COHERENT-REMAINDERS.md) · [余数态篇](../cross-field/RESIDUE-STATES.md)
 
 取同一好目标 $N$ 的七类真实候选，$L=\log X$。固定 $B,A,R>0$，$W=\lfloor L^B\rfloor$。在每类内都可以把均匀行概率作至多 $L^{-A}$ 的相对修改，使所有 $d\le W$ 的允许余数**同时精确均匀**。还可以要求不改行权，只从每类取等量的不同整数，此时给出每格至多 $2W$ 行的偏差。两种结论都只去掉 $O(XL^{-R})$ 个目标。下文为纸面证明。
 

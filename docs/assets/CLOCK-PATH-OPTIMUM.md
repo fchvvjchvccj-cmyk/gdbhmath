@@ -1,8 +1,8 @@
 # 给相邻时钟位置重新配权，求出最小的有限长度方差
 
-**Le Cao**　·　[05　量子振幅估计的最优常数](../INDEX.md#t05)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [05　量子振幅估计的最优常数](../INDEX.md#t05)
 
-2026-12-16 · [正弦时钟](SINE-CLOCK.md) · [一般测量的下界](CLOCK-VARIANCE-LIMIT.md) · 纸面推导
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [正弦时钟](SINE-CLOCK.md) · [一般测量的下界](CLOCK-VARIANCE-LIMIT.md) · 纸面推导
 
 [正弦时钟篇](SINE-CLOCK.md)固定了相邻耦合相同的路径矩阵。这里允许同时改变制备向量和每条边的耦合，仍以一次时钟测量给出 $[0,1]$ 内的无偏读数。相位探针的背景可参见 [Berry 与 Wiseman](https://arxiv.org/abs/quant-ph/0009117)。下文用概率方差衡量误差。
 
@@ -13,7 +13,7 @@
 当 $p=0$ 时必须确定报告 0，故 $Bc=c$。反过来，若 $Bc=c$，对角相似变换 $\operatorname{diag}(c)^{-1}B\operatorname{diag}(c)$ 为随机矩阵，谱落在 $[-1,1]$。定义
 
 $$
- b_j=2B_{j,j+1}c_jc_{j+1}\quad(1\le j\le n),\qquad b_0=b_{n+1}=0.
+b_j=2B_{j,j+1}c_jc_{j+1}\quad(1\le j\le n),\qquad b_0=b_{n+1}=0.
 $$
 
 由 $Bc=c$ 有 $c_j^2=(b_{j-1}+b_j)/2$，故 $\sum_{j=1}^n b_j=1$。反过来，任意正概率列 $b$ 都以这两式唯一恢复正向量 $c$ 和路径矩阵 $B$。
@@ -21,14 +21,14 @@ $$
 直接按行展开，
 
 $$
- (Bv)_j=e^{i(j-1)\phi}\left(c_j\cos\phi+
+(Bv)_j=e^{i(j-1)\phi}\left(c_j\cos\phi+
  i\sin\phi\,\frac{b_j-b_{j-1}}{2c_j}\right).
 $$
 
 第二项与 $v$ 正交，故 $\mathbb E Y=\cos\phi$，且
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  \operatorname{Var}(\widehat p)=\eta(b)p(1-p),\qquad
  \eta(b)=\frac12\sum_{j=1}^{n+1}\frac{(b_j-b_{j-1})^2}{b_j+b_{j-1}}
  =1-2\sum_{j=1}^{n-1}\frac{b_j b_{j+1}}{b_j+b_{j+1}}.} \tag{1}
@@ -43,7 +43,7 @@ $$
 若存在零坐标且 $n>1$，必有零坐标 $i$ 邻接一正坐标。把 $b$ 换成 $(b+\epsilon e_i)/(1+\epsilon)$，新相邻项在归一化前的右导数至少为 1，归一化扣掉 $H\le1/2$，故极大点只能在内部。对正 $u,v$，方向 $(a,d)$ 上的二阶导数为
 
 $$
- \left.\frac{d^2}{dt^2}\frac{(u+ta)(v+td)}{u+v+t(a+d)}\right|_{t=0}
+\left.\frac{d^2}{dt^2}\frac{(u+ta)(v+td)}{u+v+t(a+d)}\right|_{t=0}
  =-\frac{2(va-ud)^2}{(u+v)^3}.
 $$
 
@@ -52,7 +52,7 @@ $$
 **四个位置已能严格改善。** $q=4$ 时对称列之比为 $1:x:1$，有 $H=2x/((1+x)(2+x))$。微分得最优 $x=\sqrt2$，故
 
 $$
- \eta_3=8\sqrt2-11 .
+\eta_3=8\sqrt2-11 .
 $$
 
 原正弦制备与归一化常边权路径给 $x=\sin(2\pi/5)/\sin(\pi/5)=(1+\sqrt5)/2$。由唯一性，它在每个 $0<p<1$ 都有严格更大方差。两个端点仍同样精确。两种设计的读出都在同一理想相位模型中比较。
@@ -62,21 +62,21 @@ $$
 对任意 $u,v\ge0$，
 
 $$
- \frac{(u-v)^2}{2(u+v)}
+\frac{(u-v)^2}{2(u+v)}
  =\max_{|t|\le1}\left(t(u-v)-\tfrac12t^2(u+v)\right).
 $$
 
 取任意 $t_0,\ldots,t_n\in[-1,1]$，由 (1) 逐项取 $u=b_{j+1},v=b_j$，得
 
 $$
- \eta_n\ge\min_{1\le i\le n}
+\eta_n\ge\min_{1\le i\le n}
  \left[t_{i-1}-t_i-\tfrac12(t_{i-1}^2+t_i^2)\right]. \tag{2}
 $$
 
 给定正概率列 $b$，取 $t_j=(b_{j+1}-b_j)/(b_{j+1}+b_j)$，每项均取到最大值。这时方括号是 (1) 中一次齐次和式对 $b_i$ 的偏导。内部极小点的各偏导必须相同，再与 $b_i$ 加权求和得到这个共同值就是 $\eta_n$。因此
 
 $$
- \boxed{\quad t_0=1,\quad t_n=-1,\quad
+\boxed{\quad t_0=1,\quad t_n=-1,\quad
  t_{i-1}-t_i=\eta_n+\tfrac12(t_{i-1}^2+t_i^2)
  \quad(1\le i\le n).\quad} \tag{3}
 $$

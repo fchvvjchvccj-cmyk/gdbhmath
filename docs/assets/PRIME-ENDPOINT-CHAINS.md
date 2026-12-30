@@ -1,8 +1,8 @@
 # 半素数链上的每个补数都可以有真实素数端点
 
-**Le Cao**　·　[23　真实端点的最大歧义](../INDEX.md#t23)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [23　真实端点的最大歧义](../INDEX.md#t23)
 
-2026-12-16 · [上轮的半素数链](SEMIPRIME-CHAINS.md) · [临界指数](DIVISOR-TOTALS.md) · [本轮总表](PRIME-ENDPOINT-RESOLUTION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [上轮的半素数链](SEMIPRIME-CHAINS.md) · [临界指数](DIVISOR-TOTALS.md) · [本轮总表](PRIME-ENDPOINT-RESOLUTION.md)
 
 **推进的一步。** 原构造在相邻的素数层之间使用完全二部图。现在只允许 $M-ab$ 为素数的边。用[平均度数引理](REFLECTED-PRIME-DEGREES.md)和[平衡分配引理](REFLECTED-FACTOR-FLOWS.md)，可以为几乎所有偶数在这个稀疏图上接出需要的链。下文是纸面推导，未作 Lean 核验。
 

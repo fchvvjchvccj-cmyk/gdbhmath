@@ -1,6 +1,8 @@
 # 两套匹配怎样按任意比例接合
 
-**Le Cao**　·　[43　定长和值与多组分配](../INDEX.md#t43)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [43　定长和值与多组分配](../INDEX.md#t43)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-1)　·　[数学资产库](../MATH-ASSETS.md)
 
 设两套无公共边的匹配各有 $h$ 条，染为红、蓝。其并无圈。则对每个 $0\le j\le h$，都能同时选出 $j$ 条蓝边和 $h-j$ 条红边且不共点。
 
@@ -10,4 +12,4 @@
 
 四环的两套对边无法各取一条。将整数换成有挠群时，要先检验平移的阶。
 
-**推导线索**　RESEARCH-THRESHOLD §2.2。
+**推导线索**　[RESEARCH-THRESHOLD](../RESEARCH-THRESHOLD.md) §2.2。

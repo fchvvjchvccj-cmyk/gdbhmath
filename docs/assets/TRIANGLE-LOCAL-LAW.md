@@ -1,8 +1,8 @@
 # 减去窗口平均后，真实三角和的数值怎样分布
 
-**Le Cao**　·　[04　中心三角和的局部分布与极值](../INDEX.md#t04)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [04　中心三角和的局部分布与极值](../INDEX.md#t04)
 
-2026-12-16 · [锯齿极限的密度](SAWTOOTH-DENSITY.md) · [平移均方](TRIANGLE-SHIFT-VARIANCE.md) · [局部近似](TRIANGLE-LOCAL-MODEL.md) · [极值与高点](TRIANGLE-TYPICAL-EXTREMES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [锯齿极限的密度](SAWTOOTH-DENSITY.md) · [平移均方](TRIANGLE-SHIFT-VARIANCE.md) · [局部近似](TRIANGLE-LOCAL-MODEL.md) · [极值与高点](TRIANGLE-TYPICAL-EXTREMES.md)
 
 **两种抽样。** 第一种在一个长区间里抽起点，只看它相对后面窗口平均值的偏差。第二种先固定一个典型起点，再统计这个窗口内部的全部偏差。两者有同一个对称光滑极限分布。本篇给出两种分布函数误差的上界。以下为纸面推导，依赖[局部近似](TRIANGLE-LOCAL-MODEL.md)和[密度篇](SAWTOOTH-DENSITY.md)，未作 Lean 核验，起算点非有效。
 

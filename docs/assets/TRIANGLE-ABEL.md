@@ -1,8 +1,8 @@
 # 中心三角和的单侧判据和趋近于零的短区间平均
 
-**Le Cao**　·　[03　中心三角和的短区间振荡](../INDEX.md#t03)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [03　中心三角和的短区间振荡](../INDEX.md#t03)
 
-2026-12-15 · [反射窗](REFLECTED-WINDOWS.md) · [同一区间内的正负大值](TRIANGLE-OSCILLATION.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [反射窗](REFLECTED-WINDOWS.md) · [同一区间内的正负大值](TRIANGLE-OSCILLATION.md)
 
 **可以取走两条推论。** 对真实的冯·曼戈尔特权减 1，三角和再累加一次，只要求这个累加量有单侧上界 $O_\varepsilon(X^{2+\varepsilon})$，就能反推黎曼猜想（RH）。另一方面，无须 RH，也能在无穷多段相对长度趋零的区间里，让三角和的有符号平均为 $o(X)$。第二条只涉及一列精选的终点。
 

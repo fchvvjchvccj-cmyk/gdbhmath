@@ -1,8 +1,8 @@
 # 若某段没有分拆，偏大的反射相位必须占多长的频带
 
-**Le Cao**　·　[08　固定频带与相位外推](../INDEX.md#t08)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [08　固定频带与相位外推](../INDEX.md#t08)
 
-2026-12-16 · [非负权与方向系数](POSITIVE-PHASE-WEIGHTS.md) · [有限截断](TURAN-PHASE-TRANSFER.md) · [远离零的限制](MISSING-LOW-BAND.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [非负权与方向系数](POSITIVE-PHASE-WEIGHTS.md) · [有限截断](TURAN-PHASE-TRANSFER.md) · [局部小模数主项](../research-quantum/CROSS-PAIR-DIVISOR-MAIN.md) · [远离零的限制](MISSING-LOW-BAND.md)
 
 **结论。** 反例必须在一段归一化频带内留下总长度至少 $1/40$ 的大值集。该集合可以不连通。还可以在一批局部区间上找到同一频率、同一符号的共同大值。下界来自改变读数间距和控制区间覆盖次数，不假设任何零点对关联。下文为纸面推导，沿用项目内小模数主项。
 
@@ -22,7 +22,7 @@ $$
 C_I(y)=\sum_{2\le r\le R}F_r(I)\cos(2\pi y(z_r-1/2)),\qquad S_I=\mathfrak S(M)|I| .
 $$
 
-原始组号的情形保留 $s(r)=1$。由局部公式第 1、3 节，去掉两端的高次幂在 $G_w$ 的主项公式中花费 $O(\sqrt M L^2)$，所以对固定 $A>0$ 一致有
+原始组号的情形保留 $s(r)=1$。由[局部公式第 1、3 节](../research-quantum/CROSS-PAIR-DIVISOR-MAIN.md)，去掉两端的高次幂在 $G_w$ 的主项公式中花费 $O(\sqrt M L^2)$，所以对固定 $A>0$ 一致有
 
 $$
 G_w(I)=S_I+C_I(0)+O_A(M/L^A),\qquad

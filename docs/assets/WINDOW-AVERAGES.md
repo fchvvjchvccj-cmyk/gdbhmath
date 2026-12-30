@@ -1,8 +1,8 @@
 # 四种窗口判据无需黎曼猜想，最差的截断点也能定量控制
 
-**Le Cao**　·　[21　窗口等价、反推与反例](../INDEX.md#t21)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [21　窗口等价、反推与反例](../INDEX.md#t21)
 
-2026-12-15 · [原方差判据](WINDOW-ENERGY-CRITERIA.md) · [达到损失的例子](ENDPOINT-LOSS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [原方差判据](WINDOW-ENERGY-CRITERIA.md) · [达到损失的例子](ENDPOINT-LOSS.md)
 
 **可直接复用的改进。** 原推导用 Cramér 均方界处理左右两端。改用二进分解后，对任意实序列，内部窗、选一个截断点、截断点平均、前向差分这四种 $O(X\log^2(2X))$ 上界等价。完全不需要素数或零点假设。还可以指定一组截断点，控制其平均损失。这里只证明判据之间的蕴含，没有证明真实素数满足其中任何一个上界。以下为纸面证明，未作 Lean 核验。
 
@@ -161,10 +161,12 @@ $$
 $$
 
 对每个 $H\le X$，前向差分的平方和至多
+
 $$
 A^2\left(\sum_{r=1}^H\left(\sum_{n=r}^{2H}\frac1n\right)^2+
 \sum_{r>H}\frac{H^2}{r^2}\right)\ll A^2 H,
 $$
+
 其中 $r=s+1$，用到[调和尾和恒等式](ENDPOINT-LOSS.md)式 (2)。除以 $H$ 再加总即得第一式。对 $X^{3/4}\le H\le X$ 和 $H/2\le t<H$，内部窗和为 $P(t)\gg A\log X$。这样的二次幂有 $\gg\log X$ 个，给出第二式。不同的 $X$ 采用不同输入，所以与第 4 节对同一条序列的结论相容。
 
 另有 Cramér 均方界时，[原判据](WINDOW-ENERGY-CRITERIA.md)还给出更精细的加性误差。

@@ -1,6 +1,8 @@
 # 用局部权重保证每一组都拿到不同代表
 
-**Le Cao**　·　[44　横截、有限域染色与超图分拆](../INDEX.md#t44)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-2)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [44　横截、有限域染色与超图分拆](../INDEX.md#t44)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-2)　·　[数学资产库](../MATH-ASSETS.md)
 
 有限组 $i$ 各需 $b_i$ 个代表，$b_i$ 为非负整数。候选集 $A_i$ 允许交叠，每个代表全局只能用一次。若能给每个关联 $(i,x)$ 分配非负权 $w_{ix}$，使每组权重至少 $b_i$，每点总权重至多一，就一定有整数组合。
 

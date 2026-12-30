@@ -1,6 +1,6 @@
 # 哪些有限阿贝尔群允许任意大小的均匀和表示
 
-**Le Cao**　·　[31　有限群排列与表示分类](../INDEX.md#t31)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [31　有限群排列与表示分类](../INDEX.md#t31)
 
 [数学资产索引](../MATH-ASSETS.md) · [上一轮的循环群构造](CYCLIC-SUMS.md)
 

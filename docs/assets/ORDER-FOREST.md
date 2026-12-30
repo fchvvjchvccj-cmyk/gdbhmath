@@ -1,6 +1,8 @@
 # 差的阶两两互素时，见证图一定是森林
 
-**Le Cao**　·　[48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-6)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-6)　·　[数学资产库](../MATH-ASSETS.md)
 
 交换群中给定非空有限点集 $V$。对 $m$ 个两两互素且大于一的整数，各找一对点，其差的加法阶恰为该整数。那么 $|V|\ge m+1$。
 

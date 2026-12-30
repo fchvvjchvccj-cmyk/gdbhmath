@@ -1,8 +1,8 @@
 # 整段低频缺失时，恢复反射总和要付指数精度
 
-**Le Cao**　·　[08　固定频带与相位外推](../INDEX.md#t08)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [08　固定频带与相位外推](../INDEX.md#t08)
 
-2026-12-16 · [从第一个非零相位开始](MOBIUS-LOW-PHASES.md) · [非负权的常数](POSITIVE-PHASE-WEIGHTS.md) · [相邻频率的最优误差](ZERO-MODE-CHEBYSHEV.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [从第一个非零相位开始](MOBIUS-LOW-PHASES.md) · [非负权的常数](POSITIVE-PHASE-WEIGHTS.md) · [相邻频率的最优误差](ZERO-MODE-CHEBYSHEV.md)
 
 **问题。** 从第 1 个非零相位开始可以稳定恢复零频。若希望扭转真正远离零，把起始编号改成 $K$，会怎样？下面给出相互匹配的指数级上、下界。输入为一般实列，不能据此断言真实反射列没有更好的算术工具。纸面推导，待独立复核。
 
@@ -11,20 +11,26 @@
 固定 $0<a<1/2$，$L=\log M$，$R=\lfloor(M-1)/(\lfloor M^{1/3}\rfloor+1)\rfloor$，$P=\lceil(\log_2 R+1)/a\rceil$，$x_s=\log_2 s/P\in[0,a]$。置 $e(x)=\exp(2\pi i x)$，$Z_k=\sum_{s\le R}T_s e(k x_s)$，$E=\sum |T_s|$，$V=Z_0$。给定整数 $K\ge1$。
 
 - 对 $0<\eta<1/2$，只用 $K\le k\le m$，其中 $m=O_a(K+\log(1/\eta))$，即可线性恢复 $V$，每个复读数模误差至多 $\epsilon$ 时，
-  $$
-  |\widehat V-V|\le\eta E+\exp(C_a K)\epsilon .
+
+$$
+|\widehat V-V|\le\eta E+\exp(C_a K)\epsilon .
   \tag{1}
-  $$
+$$
+
 - 固定 $C_0>0$，$1\le K\le C_0L$。即使给出所有 $K\le k\le R^{1/8}$，在
-  $$
-  (s,2310)>1\Rightarrow T_s=0,\qquad
+
+$$
+(s,2310)>1\Rightarrow T_s=0,\qquad
   |T_s|\le M\log(2s)/s
-  $$
+$$
+
   的实列上，任意恢复法的最坏误差仍至少为
-  $$
-  c_a\min\{ML^2,\exp(c_{a,C_0}K)\epsilon\}.
+
+$$
+c_a\min\{ML^2,\exp(c_{a,C_0}K)\epsilon\}.
   \tag{2}
-  $$
+$$
+
   两侧的指数常数可以不同。这里不加零和条件，否则 $V$ 已知。
 
 ## 2. 构造带有频率缺口的逼近

@@ -1,8 +1,8 @@
 # 同一组平衡符号，同时控制三角和误差与全部频率
 
-**Le Cao**　·　[14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)
 
-2026-12-16 · [成对删点](PAIRED-DELETIONS.md) · [半次跳跃](HALF-JUMP.md) · [原来的端点抽样](ONE-ENDPOINT.md) · [欧拉因子](TWISTED-PRIME-WEIGHTS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [成对删点](PAIRED-DELETIONS.md) · [半次跳跃](HALF-JUMP.md) · [原来的端点抽样](ONE-ENDPOINT.md) · [欧拉因子](TWISTED-PRIME-WEIGHTS.md)
 
 **任务。** 相邻分拆共用一个符号时，每组内部的二次贡献可精确计算。组间还要抵消。为了保留每个固定模数的数据，本篇允许同一批符号必须正负各半，明确扣除由此产生的相关项。以下为无条件的概率存在性证明，待独立复核。
 

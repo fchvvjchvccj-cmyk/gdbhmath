@@ -1,8 +1,8 @@
 # 用长窗恢复证明短窗的下一项仍然难预测
 
-**Le Cao**　·　[16　带噪预测与覆盖数](../INDEX.md#t16)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [16　带噪预测与覆盖数](../INDEX.md#t16)
 
-2026-12-16 · [分组与舍入](BAND-ENTROPY.md) · [最优误差总览](PREDICTION-RISK.md) · [基础预测界](INCREMENT-PREDICTION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [分组与舍入](BAND-ENTROPY.md) · [最优误差总览](PREDICTION-RISK.md) · [基础预测界](INCREMENT-PREDICTION.md)
 
 **命题。** 在独立余数模型中，观测前 $2k$ 个数，测量误差逐项至多 $\tau=e^{-b}/(10^4 k)$。记 $u=\log k$，$\ell=\log u$，$z_*=k(\ell+\min(b,u))/u$。存在一种允许的观测方式，使任意预测者在下一个有效位置 $j_*$ 都有
 

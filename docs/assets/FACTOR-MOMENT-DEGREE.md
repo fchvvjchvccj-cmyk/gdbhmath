@@ -1,8 +1,8 @@
 # 对数比用多少阶奇多项式才能达到整数精度
 
-**Le Cao**　·　[22　因子取整与临界精度](../INDEX.md#t22)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [22　因子取整与临界精度](../INDEX.md#t22)
 
-2026-12-16 · [奇次矩计数](FACTOR-LOG-MOMENTS.md) · [有理权取整](RATIONAL-FACTOR-WEIGHT.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [奇次矩计数](FACTOR-LOG-MOMENTS.md) · [有理权取整](RATIONAL-FACTOR-WEIGHT.md)
 
 [奇次矩篇](FACTOR-LOG-MOMENTS.md)把问题化为在 $[d,1]$ 上逼近常数 1，并在负半轴按奇函数延伸。下面用同一二项级数的一对共轭因子，给出指数率相同的构造与下界。全篇为纸面证明，未作 Lean 核验，不主张这是新的多项式逼近理论。
 

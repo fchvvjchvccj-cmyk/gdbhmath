@@ -1,25 +1,29 @@
 # 共轭封闭的正交列有多少种，如何给幂迹反例去重
 
-**Le Cao**　·　[30　稀疏幂迹与共轭计数](../INDEX.md#t30)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [30　稀疏幂迹与共轭计数](../INDEX.md#t30)
 
-[素数幂数位判据](TRACE-DIGITS.md) · [临界幂迹配对](TRACE-PAIRING.md)
+[数学资产库](../MATH-ASSETS.md) · [素数幂数位判据](TRACE-DIGITS.md) · [临界幂迹配对](TRACE-PAIRING.md)
 
 **已知基础。** Fan、Fan、Shi 在 [Compact Open Spectral Sets in $\mathbb Q_p$，定理 4.2](https://arxiv.org/pdf/1511.04837#page=21) 中刻画了有限循环群 $\mathbb Z/p^a\mathbb Z$ 的谱集与 $p$ 齐次树的等价性。[前篇](TRACE-DIGITS.md)去掉共轭限制后的存在性判据正是这一等价性的数位形式。本文用它的树结构数满足额外反射约束的集合，再处理同一个谱可由多个模数生成的问题。这里没有对后两项作原创性判断。
 
 ## 1. 不只构造一组列，数出全部可能
 
 令 $g=p^a$，$P\subseteq\mathbb Z/g$，$D=|P|\ge1$。写
+
 $$
 V=\{v_p(x-y):x,y\in P,\ x\ne y\},\qquad
 U=\{a-1-v:v\in V\},\qquad m_i=p^{\#\{u\in U:u<i\}} .
 $$
+
 选 $D$ 元集 $J\subseteq\mathbb Z/g$，令 $w_j=\exp(2\pi i(2j+1)/(2g))$。要求方阵 $(w_j^x)_{x\in P,j\in J}$ 的行正交，根集还须共轭封闭。只数列集合，不区分排列。
 
 若 $D\ne p^{|V|}$，或 $p=2$ 且 $0\notin U$，则无解。其余情况的精确个数为
+
 $$
 \boxed{C(g,P)=p^{\displaystyle\sum_{0\le i<a,\ i\notin U}
 \lfloor m_i/2\rfloor}.} \tag{1}
 $$
+
 若免去共轭要求，且 $D=p^{|V|}$，指数中的 $\lfloor m_i/2\rfloor$ 换成 $m_i$。
 
 **证明。** 由[前篇第 2 节](TRACE-DIGITS.md)，任何正交列集从低位向高位读数，在 $U$ 中各层每个已出现节点有全部 $p$ 个孩子，其余层每个节点恰有一个孩子。因此第 $i$ 层有 $m_i$ 个节点。反过来，每棵服从这个规则的树都给出正交列。对行差 $x-y$，令 $i=a-1-v_p(x-y)$，相位只依赖低 $i+1$ 位。每个第 $i$ 层节点的 $p$ 个孩子各有相同数目的最终叶子，孩子间相位比是一个非平凡的 $p$ 次单位根，故总和为零。这个理由允许不同节点独立选择后续的单个孩子。
@@ -35,13 +39,17 @@ $$
 按[临界配对定理](TRACE-PAIRING.md)，候选 $g$ 先要求 $T$ 模 $2g$ 互异且在加 $g$ 下不变。由此唯一确定一个完美匹配 $\mathcal M_g$。每对取模 $g$ 的公共余数得到 $P_g$。第二步在 $X^g+1$ 的根中取共轭封闭的 $D$ 元正交列集，个数记为 $C(g,P_g)$。非素数幂也沿用这个计数定义，$g=1$ 时只有 $D=1$、唯一根 $-1$。
 
 定义
+
 $$
 G(g)=\gcd\{|s-t|:\{s,t\}\in\mathcal M_g\}.
 $$
+
 只保留第一步通过且 $G(g)=g$ 的候选，称其集合为 $\mathcal C$。则总的不同无序反例谱数为
+
 $$
 \boxed{\sum_{g\in\mathcal C} C(g,P_g).} \tag{2}
 $$
+
 若 $\mathcal C$ 中各项都是素数幂或 1，则全程只用整数加乘、整除与数位计数。
 
 **证明。** 每条匹配差都是 $g$ 的奇数倍，所以 $G/g$ 为奇数，这里 $G=G(g)$。$T$ 模 $2G$ 仍互异，因为 $2g\mid2G$。匹配差除以 $G$ 仍全为奇数，故 $G$ 通过第一步且匹配不变。每个 $w^g=-1$ 的根也满足 $w^G=-1$，原来选出的时间代表仍可使用。因此由 $g$ 产生的每份谱都已在 $G$ 处出现。

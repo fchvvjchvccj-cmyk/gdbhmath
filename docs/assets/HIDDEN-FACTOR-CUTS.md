@@ -1,8 +1,8 @@
 # 有一笔补查预算，怎样选点最能收紧分拆上界
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [补查后的精确区间](HIDDEN-FACTOR-TRAILS.md) · [事先固定全部查询](HIDDEN-FACTOR-BRIDGES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [补查后的精确区间](HIDDEN-FACTOR-TRAILS.md) · [事先固定全部查询](HIDDEN-FACTOR-BRIDGES.md)
 
 本篇解决二部图中给定参考解时的选点问题。分别考虑查询数量受限、查询有价格和必须消掉全部额外误差三种目标。以下为纸面推导，未作 Lean 核验。
 

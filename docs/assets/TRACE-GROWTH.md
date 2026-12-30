@@ -1,10 +1,10 @@
 # 用有限个单侧迹估计控制谱半径
 
-**Le Cao**　·　[30　稀疏幂迹与共轭计数](../INDEX.md#t30)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [30　稀疏幂迹与共轭计数](../INDEX.md#t30)
 
 [数学资产索引](../MATH-ASSETS.md) · 线性递推、矩阵、闭路计数、指数和
 
-**来源。** `PrimePower.lean` 的 `tau_square_bound_of_evenTraceGrowth` 将一个二阶递推的目标化为偶次迹的单侧增长界。原分支要求对所有充分大的偶次幂有估计。下面的纸面推论适用于任意维数，给出一组足够的稀疏采样位置。这里只做归约，所需的上界仍要从问题本身取得。
+**来源。** 本地 `41d3307d8:lean/Conjectures/Goldbach/Deligne1974RamanujanPeterssonTauBound/PrimePower.lean` 的 `tau_square_bound_of_evenTraceGrowth` 将一个二阶递推的目标化为偶次迹的单侧增长界。原分支要求对所有充分大的偶次幂有估计。下面的纸面推论适用于任意维数，给出一组足够的稀疏采样位置。这里只做归约，所需的上界仍要从问题本身取得。
 
 ## 有限次幂判据
 

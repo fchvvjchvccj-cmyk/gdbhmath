@@ -1,6 +1,8 @@
 # 多组等差段的组距与偏移分离
 
-**Le Cao**　·　[45　禁子集和、倒数和与证书](../INDEX.md#t45)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-3)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [45　禁子集和、倒数和与证书](../INDEX.md#t45)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-3)　·　[数学资产库](../MATH-ASSETS.md)
 
 组号从 1 开始。第 $i$ 组有 $w_i$ 个数 $iD+a+dj$，$0\le j<w_i$，$a,d,D>0$。取若干项，记 $s$ 为组号和，$k$ 为项数。总值为 $sD+u$，其中 $u\equiv ka\pmod d$。固定 $(s,k)$ 后偏移 $u$ 的最小值 $L$ 和最大值 $U$ 完全不依赖 $D$。
 

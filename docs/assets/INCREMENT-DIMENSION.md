@@ -1,8 +1,8 @@
 # 多个增量的联合分布可以集中在零维集合上
 
-**Le Cao**　·　[17　增量过程与联合分布](../INDEX.md#t17)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [17　增量过程与联合分布](../INDEX.md#t17)
 
-2026-12-16 · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [共同平移方向](CONDITIONAL-SAWTOOTH.md) · [下端点](TRIANGLE-LOWER-EDGE.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [共同平移方向](CONDITIONAL-SAWTOOTH.md) · [下端点](TRIANGLE-LOWER-EDGE.md)
 
 **结论。** 对任意有限组整数位移，随机奇异级数 $(G_j)$ 的联合分布都有一个概率为 1 的 Hausdorff 维数零集合。固定奇偶性后，任何在至少一个有效位置上系数非零的线性组合均无原子。因此它们有奇异连续分布，尽管支撑可以含整段区间。以下给出直接证明，未作 Lean 核验。
 

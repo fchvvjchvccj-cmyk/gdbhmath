@@ -1,8 +1,8 @@
 # 按权重给素数分组，估计一行能透露多少余数信息
 
-**Le Cao**　·　[16　带噪预测与覆盖数](../INDEX.md#t16)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [16　带噪预测与覆盖数](../INDEX.md#t16)
 
-2026-12-16 · [最优误差总览](PREDICTION-RISK.md) · [预测下界](NOISY-PREDICTION-LOWER.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [最优误差总览](PREDICTION-RISK.md) · [预测下界](NOISY-PREDICTION-LOWER.md)
 
 **要点。** 可以选取一种满足逐项误差限制的舍入，使得观察者即使额外知道其他素数和每组的命中数，也难从短窗里学完一整段素数的余数。舍入后保留组间的条件独立性，便于把预测所缺的信息换算为数值误差。以下在独立余数模型内作纸面推导。
 

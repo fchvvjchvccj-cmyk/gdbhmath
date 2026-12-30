@@ -1,8 +1,8 @@
 # 一张素数态同时失去多组分拆，能否用统一测量发现
 
-**Le Cao**　·　[10　共享支撑下的量子判别](../INDEX.md#t10)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [10　共享支撑下的量子判别](../INDEX.md#t10)
 
-2026-12-16 · [删点代价](GOLDBACH-OVERLAP-COST.md) · [未知支撑定理](SUPPORT-STATE-TESTS.md) · [单目标与副本](PRIME-STATE-MATCHINGS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [删点代价](GOLDBACH-OVERLAP-COST.md) · [未知支撑定理](SUPPORT-STATE-TESTS.md) · [单目标与副本](PRIME-STATE-MATCHINGS.md)
 
 本篇把原来的删点计数变成一个量子态判别问题。关键多出一步。删点少只保证某一个替代态接近原态。若允许混合和改权，要证明更小的距离上界，需要构造一族支撑并控制每个素数被保留的概率。以下为纸面推导，沿用项目内筛法估计，待独立复核。
 
@@ -11,7 +11,7 @@
 设 $P=\pi(2X)$，原态为 $2X$ 以内所有素数的均匀纯态。$N\in[X,2X]$ 为偶数，$S_N=\{p:N-p\in\mathbb P,\ p\in\mathbb P\}$，$F(N)=N/\varphi(N)$，$L=\log(2X)$。取
 
 $$
- \mathcal G=\{N:|S_N|\ge c_0 XF(N)/L^2\},\qquad
+\mathcal G=\{N:|S_N|\ge c_0 XF(N)/L^2\},\qquad
  \lambda_K=1+\log\log(3X/K),\qquad
  b_K=\min(K/L,1/\lambda_K).
 $$
@@ -36,7 +36,7 @@ $$
 为证明第二个上界，先记两个图论事实。任意等幅图若先删去比例 $u<1$ 的点，包括所有自环，转到剩余表的均匀态只损失 $\sqrt u$。在剩余图上，设 $q_i>0$ 为某随机独立集的保留概率，$\mathbb E_i$ 是剩余坐标均值。由支撑篇式 (2)，
 
 $$
- D_{\rm free}(\mathcal A)\le \sqrt u+\mathbb E_i(q_i^{-1}-1). \tag{2}
+D_{\rm free}(\mathcal A)\le \sqrt u+\mathbb E_i(q_i^{-1}-1). \tag{2}
 $$
 
 这是因为 $1/(t+q_i)\le q_i^{-1}/(1+t)$。若随机集合可能为空，可在空时补一个顶点，只会提高对应位置的保留概率。
@@ -51,14 +51,14 @@ $$
 记 $R=X/K$。若 $R$ 有界，距离至多 1 已够。否则沿用[删点代价篇第 4 节](GOLDBACH-OVERLAP-COST.md)的 $y=c\log R,\ W=\prod_{p\le y}p\le\sqrt R$。取 $c>0$ 充分小，再令 $R$ 充分大。对每个模 $W$ 偶类 $a$ 定义
 
 $$
- P_a=\{p\le2X:p\in\mathbb P,\ (a-p,W)=1\},\qquad
+P_a=\{p\le2X:p\in\mathbb P,\ (a-p,W)=1\},\qquad
  Z_a=\{p\le2X:p\in\mathbb P,\ 2p\equiv a\bmod W\}.
 $$
 
 有 $\sum_a|P_a|\le P\varphi(W)$ 和 $\sum_a |Z_a|=P$。可使至多 $W/32$ 个类失去以下任一界
 
 $$
- |P_a|\ll P/\lambda_K,\qquad |Z_a|\ll P/W .
+|P_a|\ll P/\lambda_K,\qquad |Z_a|\ll P/W .
 $$
 
 两次 Markov 各留至多 $W/64$ 个例外即可，用了 $W/\varphi(W)\asymp\lambda_K$。坏类至多覆盖 $(W/32)(X/W+1)<X/8$ 个目标。余下某一类至少容纳 $X/(8W)\ge K$ 个合格目标，任选其 $K$ 个。
@@ -66,7 +66,7 @@ $$
 先去掉整除 $W$ 的素数和 $Z_a$。留下的边两端均在 $P_a$ 中，并落在两个不同的单位类 $r,a-r$ 中。这些二元组互不相交，故剩余图的非孤立部分是二分图。由 (2) 得
 
 $$
- D_{\rm free}\ll\sqrt{y/P+1/W}+1/\lambda_K\ll 1/\lambda_K .
+D_{\rm free}\ll\sqrt{y/P+1/W}+1/\lambda_K\ll 1/\lambda_K .
 $$
 
 最后使用 $\log W\asymp y$ 和 $y\ll\log X$。单独控制不动类 $Z_a$ 很重要，若只知其大小为 $O(P/\lambda_K)$，先删点会产生过大的平方根损失。证明不要求对增长模数调用素数等分布。
@@ -76,7 +76,7 @@ $$
 若 $K\lambda_K=o(L)$，对**任意指定**的这批合格目标，置 $f=P^{-1}\sum_{N\in\mathcal A}|S_N|$，则
 
 $$
- \boxed{\displaystyle D_{\rm free}=(1+o(1))f,\qquad
+\boxed{\displaystyle D_{\rm free}=(1+o(1))f,\qquad
  D_{\rm del}=(1+o(1))\sqrt f/2 .}\tag{3}
 $$
 
@@ -87,7 +87,7 @@ $$
 若改从 $\mathcal G$ 均匀无放回抽 $K\to\infty$ 个，则以趋于 1 的概率
 
 $$
- D_{\rm del}\asymp\sqrt{\min(K/L,1)},\qquad
+D_{\rm del}\asymp\sqrt{\min(K/L,1)},\qquad
  D_{\rm free}\asymp\min(K/L,1).
 $$
 

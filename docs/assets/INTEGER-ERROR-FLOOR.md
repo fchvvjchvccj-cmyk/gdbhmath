@@ -1,8 +1,8 @@
 # 恢复连续区间里的整数，允许犯错与要求精确的代价
 
-**Le Cao**　·　[11　小模数识别与查询下界](../INDEX.md#t11)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [11　小模数识别与查询下界](../INDEX.md#t11)
 
-2026-12-16 · [整数恢复的有界错误首项](REMAINDER-IDENTIFICATION.md) · [振幅的字符展开](COHERENT-REMAINDERS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [整数恢复的有界错误首项](REMAINDER-IDENTIFICATION.md) · [振幅的字符展开](COHERENT-REMAINDERS.md)
 
 前篇只要成功概率达到 $2/3$。这里要求在已知的 $X$ 个连续整数上恢复同一隐藏整数，并考察错误率趋零的速度。**当 $H=\lfloor(\log X)^B\rfloor$、$B>1$ 时，零错误量子查询的首项与经典相同。** 下面的证明对自适应相干算法有效，只计最坏查询次数。这里零错误要求总能给出正确答案，不允许另报“不知道”。纸面推导，待复核。
 
@@ -76,10 +76,12 @@ $$
 
 - **精确恢复。** 必须 $H^t\gg X/\log X$。在 $H=\lfloor L^B\rfloor$、$L=\log X$、$B>1$ 时，得到 $t\ge (1-o(1))L/(B\log L)$。用[前篇第 2 节](REMAINDER-IDENTIFICATION.md)的不同大素数和中国剩余定理，经典查询就达到同一首项。有界错误的量子首项为 $L/((2B-1)\log L)$。两个要求在这个模型中确实不同。
 - **固定次数的高精度。** 固定 $t\ge1$，$H=\lfloor X^\alpha\rfloor$，$1/2<t\alpha<1$。设最小最坏错误为 $\epsilon_*$。由 (1) 与[前篇式 (3)、(4)](REMAINDER-IDENTIFICATION.md)的素数子集叠加和平方根测量，
-  $$
-  \frac{X^{1-2t\alpha}}{\log X}\ll\epsilon_*
+
+$$
+\frac{X^{1-2t\alpha}}{\log X}\ll\epsilon_*
   \ll_{t,\alpha} X^{1-2t\alpha}(\log X)^t.
-  $$
+$$
+
   故 $\epsilon_*=X^{1-2t\alpha+o(1)}$。对数因子尚未配齐。平均错误的最优指数也相同。
 
 ## 3. 并行查询还有更直接的精确障碍

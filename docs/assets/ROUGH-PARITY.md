@@ -1,8 +1,8 @@
 # 筛后补数的重数、奇偶与两因子计数
 
-**Le Cao**　·　[26　一般整除模型的碰撞](../INDEX.md#t26)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D04　五次方根筛与奇偶性](../five-research/D.md) · [26　一般整除模型的碰撞](../INDEX.md#t26)
 
-2026-12-15 · [筛后行数](FACTOR-COVER-COST.md) · [见证匹配](FACTOR-MATCHING.md) · [异常传播](EXCEPTION-PROPAGATION.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [筛后行数](FACTOR-COVER-COST.md) · [见证匹配](FACTOR-MATCHING.md) · [异常传播](EXCEPTION-PROPAGATION.md)
 
 **用途。** 在每个偶数上，把素数分拆数写成筛后总数、单个素数幂整除次数、两个素数幂同时整除次数的线性组合。选在四次方根处，公式精确。把阈值向下放宽，公式只多算一类补数，其总量可得三次方误差界。这样可以检查一条平均估计究竟还缺多少精度。
 

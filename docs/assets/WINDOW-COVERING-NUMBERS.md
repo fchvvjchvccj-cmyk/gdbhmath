@@ -1,8 +1,8 @@
 # 覆盖大多数分拆窗口需要多少条代表数列
 
-**Le Cao**　·　[16　带噪预测与覆盖数](../INDEX.md#t16)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [16　带噪预测与覆盖数](../INDEX.md#t16)
 
-2026-12-16 · [重复命中](REPEATED-PRIME-COVER.md) · [单次命中](PERMUTATION-OBSTRUCTION.md) · [整段耦合](COUPLING-SCALES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [重复命中](REPEATED-PRIME-COVER.md) · [单次命中](PERMUTATION-OBSTRUCTION.md) · [整段耦合](COUPLING-SCALES.md)
 
 **结论。** 模型中给定固定的成功比例，所需代表数列条数的对数可以确定到常数倍。低精度的下界来自一批反复命中的素数，高精度的下界来自只命中一次的素数。上界可用同一套代表数列覆盖模型和大多数整数样本。下文为纸面推导，未作 Lean 核验。
 

@@ -1,6 +1,8 @@
 # 什么时候连续平方不会继续合并起点
 
-**Le Cao**　·　[48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-6)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-6)　·　[数学资产库](../MATH-ASSETS.md)
 
 有限循环乘法群阶为 $N=2^e u$，$u$ 为奇数。经过 $a$ 次平方后，每个可达值恰有 $2^{\min(a,e)}$ 个原像，像集大小为 $N/2^{\min(a,e)}$。取生成元并写指数，映射等于模 $N$ 乘 $2^a$，核与像的大小立即得到。
 

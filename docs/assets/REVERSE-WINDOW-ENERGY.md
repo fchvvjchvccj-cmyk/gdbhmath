@@ -1,8 +1,8 @@
 # 知道所有三角和的上界，能反推多少窗口能量
 
-**Le Cao**　·　[21　窗口等价、反推与反例](../INDEX.md#t21)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [21　窗口等价、反推与反例](../INDEX.md#t21)
 
-2026-12-15 · [反射窗](REFLECTED-WINDOWS.md) · [达到上界的二次相位构造](QUADRATIC-BLOCKS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [反射窗](REFLECTED-WINDOWS.md) · [达到上界的二次相位构造](QUADRATIC-BLOCKS.md)
 
 [反射窗式 (3)](REFLECTED-WINDOWS.md) 给出 $\max_{N\le X}|T(N)|\le I_X$。反过来，若实序列逐项绝对值不超过 1，且对每个 $N$ 都有 $|T(N)|\ll N\log^2(2N)$，则
 

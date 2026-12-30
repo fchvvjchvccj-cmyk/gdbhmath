@@ -1,8 +1,8 @@
 # 用约数恒等式的均方偏差识别分拆缺口
 
-**Le Cao**　·　[14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)
 
-2026-12-16 · [三角和与前缀](PRIME-SMOOTHING.md) · [主特征的留数](TWISTED-PRIME-WEIGHTS.md) · [临界线均方](CRITICAL-DEFECT-MEAN.md) · [弱二阶尾](DIVISOR-DEFECT-TAILS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [三角和与前缀](PRIME-SMOOTHING.md) · [主特征的留数](TWISTED-PRIME-WEIGHTS.md) · [临界线均方](CRITICAL-DEFECT-MEAN.md) · [弱二阶尾](DIVISOR-DEFECT-TAILS.md)
 
 **出发点。** 真正的冯·曼戈尔特函数满足 $\sum_{d\mid n}\Lambda(d)=\log n$，见 [DLMF 27.5.5](https://dlmf.nist.gov/27.5#E5)。若只要求这条式子在整数上平均准确，能把[指定缺口模型](PRESCRIBED-GAPS.md)排除到什么程度？下文给出保留取整项的恒等渐近式。全文为纸面推导，待独立复核。
 

@@ -1,8 +1,8 @@
 # 固定一个偶数，连续多份分拆的间距向量有多少种
 
-**Le Cao**　·　[15　分拆间距与转移路径](../INDEX.md#t15)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [15　分拆间距与转移路径](../INDEX.md#t15)
 
-2026-12-16 · [相邻间距与适用目标](GOLDBACH-SPACING.md) · [有限筛](SIEVE-OVERLAP.md) · [缺口模型中的对应增量](ISOLATED-JUMP-MODEL.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [相邻间距与适用目标](GOLDBACH-SPACING.md) · [有限筛](SIEVE-OVERLAP.md) · [缺口模型中的对应增量](ISOLATED-JUMP-MODEL.md)
 
 **观察方式。** 固定目标 $N$，将它的真实无序素数分拆按小端点排序，在同一张表内均匀抽取起始行。不随机选取素数，不假设相邻间距独立。以下是纸面推导，待独立复核。
 

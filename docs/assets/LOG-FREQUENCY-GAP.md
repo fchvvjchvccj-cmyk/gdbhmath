@@ -1,8 +1,8 @@
 # 前缀、虚轴均方与三角和稳定性之间，两条逆推都不成立
 
-**Le Cao**　·　[18　同零点改权与反推](../INDEX.md#t18)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [18　同零点改权与反推](../INDEX.md#t18)
 
-2026-12-16 · [梅林判据](MELLIN-STABILITY.md) · [消矩引理](MOMENT-CORRECTIONS.md) · [比值受限的反推](BOUNDED-QUOTIENT.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [梅林判据](MELLIN-STABILITY.md) · [消矩引理](MOMENT-CORRECTIONS.md) · [比值受限的反推](BOUNDED-QUOTIENT.md)
 
 **用途。** [梅林篇](MELLIN-STABILITY.md)给出了从虚轴到前缀再到三角和的充分条件。这里用两份真实素数改权检验其逆命题。构造没有使用 RH。以下为纸面证明，待独立复核。
 

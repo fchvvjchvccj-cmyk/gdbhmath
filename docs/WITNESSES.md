@@ -4,7 +4,7 @@
 
 每份 JSON 均与对应笔记配套。为保留原有校验值，署名和说明列在这里，数据文件保持原始字节。校验时请使用 GitHub 上的原始文件，换行符转换也会改变摘要。
 
-## [C0005-03-WITNESS.json](assets/C0005-03-WITNESS.json)
+## C0005-03-WITNESS.json
 
 **作者　Le Cao**　·　[真表所在的量化报告能否保证 51%](assets/C0005-03-FINITE.md)
 
@@ -12,7 +12,7 @@
 
 SHA-256　`f34e4c83dab6c95a006f26ec131da8b5b17ca0f51a2419186f67022c6ba28f90`
 
-## [C0006-C-WITNESS.json](assets/C0006-C-WITNESS.json)
+## C0006-C-WITNESS.json
 
 **作者　Le Cao**　·　[选择步长的一位信息](assets/C0006-C.md)
 
@@ -20,7 +20,7 @@ SHA-256　`f34e4c83dab6c95a006f26ec131da8b5b17ca0f51a2419186f67022c6ba28f90`
 
 SHA-256　`dc426bd7563df79a98c95ffd8c50cfde8f648cd2d2981728f22149c95363f6f8`
 
-## [C0006-C10-WITNESS.json](assets/C0006-C10-WITNESS.json)
+## C0006-C10-WITNESS.json
 
 **作者　Le Cao**　·　[分段奇偶读数的极值与恢复精度](assets/C0006-C10.md)
 
@@ -28,7 +28,7 @@ SHA-256　`dc426bd7563df79a98c95ffd8c50cfde8f648cd2d2981728f22149c95363f6f8`
 
 SHA-256　`a499d7a6d70ed55350010bcb375fe919137dcb852dc20cb33c2379fdd138e872`
 
-## [C0006-C11-WITNESS.json](assets/C0006-C11-WITNESS.json)
+## C0006-C11-WITNESS.json
 
 **作者　Le Cao**　·　[联合读数能排除哪些低素数质量分布](assets/C0006-C11.md)
 

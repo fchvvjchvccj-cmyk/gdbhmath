@@ -1,8 +1,8 @@
 # 从冯·曼戈尔特权换到素数对数权，三角和改变多少
 
-**Le Cao**　·　[20　抽样、频谱与有符号能量](../INDEX.md#t20)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [20　抽样、频谱与有符号能量](../INDEX.md#t20)
 
-2026-12-15 · [反射窗恒等式](REFLECTED-WINDOWS.md) · [加法方差](WINDOW-ENERGY-CRITERIA.md) · [交替余弦展开](TRIANGLE-SPECTRUM.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [反射窗恒等式](REFLECTED-WINDOWS.md) · [加法方差](WINDOW-ENERGY-CRITERIA.md) · [交替余弦展开](TRIANGLE-SPECTRUM.md)
 
 **用途。** 若只想研究素数的配对，可以在中心三角和里去掉高次素数幂。下面先给出无条件的能量代价，再在黎曼猜想（RH）下写出修正项。关键一步是把开方后长度随位置变化的窗口，交给固定长度的均方估计处理。本文为纸面推导，未作 Lean 核验。
 

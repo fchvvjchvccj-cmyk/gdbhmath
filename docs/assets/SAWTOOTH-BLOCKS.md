@@ -1,8 +1,8 @@
 # 把完整周期上的锯齿估计用于远短于周期的整数段
 
-**Le Cao**　·　[04　中心三角和的局部分布与极值](../INDEX.md#t04)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [04　中心三角和的局部分布与极值](../INDEX.md#t04)
 
-2026-12-16 · [周期偏差](RESIDUE-SAWTOOTH.md) · [余数鞅](RESIDUE-TAILS.md) · [真实三角和的局部近似](TRIANGLE-LOCAL-MODEL.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [周期偏差](RESIDUE-SAWTOOTH.md) · [余数鞅](RESIDUE-TAILS.md) · [真实三角和的局部近似](TRIANGLE-LOCAL-MODEL.md)
 
 **用途。** 只看小素因子时，周期可能短于样本段。为提高精度加入更多素数后，周期可能超过整个研究范围。本篇把锯齿和按约数截断，对固定阶矩中真正同时出现的模数取最小公倍数。这样仍能在指定余数类内估计一整段平移的最大误差。以下为纸面推导，未作 Lean 核验。
 

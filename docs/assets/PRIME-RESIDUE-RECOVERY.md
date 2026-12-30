@@ -1,8 +1,8 @@
 # 仅从一段带误差的分拆数读回起点的小素数余数
 
-**Le Cao**　·　[16　带噪预测与覆盖数](../INDEX.md#t16)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [16　带噪预测与覆盖数](../INDEX.md#t16)
 
-2026-12-16 · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [短段耦合](PRIME-HIT-COUPLING.md) · [外推误差](INCREMENT-PREDICTION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [短段耦合](PRIME-HIT-COUPLING.md) · [外推误差](INCREMENT-PREDICTION.md)
 
 **问题。** 隐去整数起点，只给 $2k$ 个相邻的归一化分拆数。能够确定哪些素数整除哪些位置？下面给出一条允许逐项误差的确定性规则，并据此检验随机余数模型能逼近多长的整段。本文为纸面推导，未作 Lean 核验，未判断文献优先权。
 

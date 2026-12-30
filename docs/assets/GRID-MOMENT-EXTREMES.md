@@ -1,6 +1,8 @@
 # 已知和与项数时，互异格点的二阶矩能缩到多窄
 
-**Le Cao**　·　[54　跨题复用的代数与极值引理](../INDEX.md#t54)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-12)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [54　跨题复用的代数与极值引理](../INDEX.md#t54)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-12)　·　[数学资产库](../MATH-ASSETS.md)
 
 从 $b,b+q,\dots,b+Mq$ 中取 $C\ge1$ 个不同点，$q>0$，总和 $S$ 可行。按升序写成 $t_i=b+q(i-1+w_i)$。则 $w_i$ 为非降整数，介于 0 与 $U=M-C+1$，总量 $T=(S-Cb)/q-\binom C2$。
 
@@ -10,4 +12,4 @@
 
 例取 $4,11,18,25,32,39$ 中两点和 50。平方和从 $18^2+32^2=1348$ 到 $11^2+39^2=1642$。正格点上的对数和因凹性方向相反。若还限制素性，两端仍是安全界，未必可达。
 
-**推导线索**　RESEARCH-METHODS §2。
+**推导线索**　[RESEARCH-METHODS](../RESEARCH-METHODS.md) §2。

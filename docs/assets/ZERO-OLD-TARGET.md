@@ -1,8 +1,8 @@
 # 已知旧目标没有分拆，怎样利用这个额外条件
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [原二倍截断](PRIME-ENDPOINT-EDITS.md) · [自适应查询下界的限制](ADAPTIVE-PRIME-QUERIES.md) · [例外点传播](EXCEPTION-PROPAGATION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [原二倍截断](PRIME-ENDPOINT-EDITS.md) · [自适应查询下界的限制](ADAPTIVE-PRIME-QUERIES.md) · [例外点传播](EXCEPTION-PROPAGATION.md)
 
 **用途。** 旧目标零表示时，不能再从旧侧删掉一个真素数来补平总数。这里直接把零表示写成合数必须占满旧侧的约束。用一个有符号整数和两类合数的计数上界，得到一条适用于指定偶数的传播判据。以下为纸面推导，未作 Lean 核验。
 

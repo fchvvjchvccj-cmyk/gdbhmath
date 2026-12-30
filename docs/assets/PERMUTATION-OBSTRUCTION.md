@@ -1,8 +1,8 @@
 # 只命中一次的素数能排出多少种可区分的窗口
 
-**Le Cao**　·　[16　带噪预测与覆盖数](../INDEX.md#t16)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [16　带噪预测与覆盖数](../INDEX.md#t16)
 
-2026-12-16 · [耦合长度](COUPLING-SCALES.md) · [用小素数余数限制长度](PRIME-RESIDUE-RECOVERY.md) · [随机余数模型](GOLDBACH-INCREMENT-PROCESS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [耦合长度](COUPLING-SCALES.md) · [用小素数余数限制长度](PRIME-RESIDUE-RECOVERY.md) · [随机余数模型](GOLDBACH-INCREMENT-PROCESS.md)
 
 **用途。** 给定至多 $N$ 条确定数列，随机余数模型能否以指定逐项误差落在其中某一条附近？下面先证明一个与算术起点无关的覆盖界，再取 $N\le X$。关键是同时计算哪些行被单个素数命中，以及这些素数如何在行之间排列。本文为纸面推导，未作 Lean 核验。
 

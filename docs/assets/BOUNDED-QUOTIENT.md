@@ -1,8 +1,8 @@
 # 比值可以任意接近 1，交叉项稳定性等价于多强的素数计数误差界
 
-**Le Cao**　·　[18　同零点改权与反推](../INDEX.md#t18)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [18　同零点改权与反推](../INDEX.md#t18)
 
-2026-12-16 · [同零点篇第 8 节](SAME-ZEROS.md) · [两段扰动](PRIME-WEIGHT-PROBES.md) · [消矩引理](MOMENT-CORRECTIONS.md) · [竖线均方判据](MELLIN-STABILITY.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [同零点篇第 8 节](SAME-ZEROS.md) · [两段扰动](PRIME-WEIGHT-PROBES.md) · [消矩引理](MOMENT-CORRECTIONS.md) · [竖线均方判据](MELLIN-STABILITY.md)
 
 **上轮余下的问题。** 若在 $\Re s\ge1/2$ 上把同零点函数与 ζ 的比值限制在常数以内，原来同向放大的二次项会消失到目标精度以下。剩下的交叉项能否仅凭这一条件控制？本篇在黎曼猜想（RH）下将这种普遍稳定性精确归约为素数计数误差的逐点上界。以下是条件等价关系的纸面证明，待独立复核。没有从 RH 单独证明任一更强的逐点上界。
 

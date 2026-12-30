@@ -1,8 +1,11 @@
 # 一个二值读数怎样精确抬高最少双占数
 
-**Le Cao**　·　[51　整数恢复、分块与共享误差](../INDEX.md#t51)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-9)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [51　整数恢复、分块与共享误差](../INDEX.md#t51)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-9)　·　[数学资产库](../MATH-ASSETS.md)
 
 独立块由若干槽组成，每槽左、右各至多一个可选位置，至少一侧可用。每块两侧各有固定可行配额。记 $G$ 为双占槽总数，$T$ 是所选位置上任意固定零一标记的和。设 $g=\min G$，$E$ 是全部最小层实现的读数集。则对任意可行整数 $t$，
+
 $$
 \min_{T=t}G=g+\min_{e\in E}|t-e|.
 $$
@@ -13,4 +16,4 @@ $$
 
 有额外耦合约束时，单侧交换可能越界。两个读数的距离也不能直接相加，重复读同一行就会对同一双占重复计费。
 
-**推导线索**　BLOCK-OPTIMUM §1。
+**推导线索**　[BLOCK-OPTIMUM](../research-geometry/BLOCK-OPTIMUM.md) §1。

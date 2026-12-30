@@ -1,8 +1,8 @@
 # 第二轮 · 位置分区能恢复多少素数结构
 
-**Le Cao**　·　[36　位置与联合整除观测](../INDEX.md#t36)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [36　位置与联合整除观测](../INDEX.md#t36)
 
-2026-12-16 · [第一轮](CROSS-CUBE-SIEVE.md) · [真实整数交换](POSITION-INTEGER-TRADES.md) · [幂次区间的平均](POSITION-BOX-AVERAGES.md) · [有限最小证书](POSITION-FINITE-CERTIFICATES.md) · [伪素数分块](POSITION-PSEUDOPRIMES.md)
+2026-12-16 · [第一轮](CROSS-CUBE-SIEVE.md) · [真实整数交换](POSITION-INTEGER-TRADES.md) · [幂次区间的平均](POSITION-BOX-AVERAGES.md) · [有限最小证书](POSITION-FINITE-CERTIFICATES.md) · [伪素数分块](POSITION-PSEUDOPRIMES.md) · [有限核验](../worklog/2026-12-16-info-partitions.md)
 
 **结论与复核范围。** 区间行数即使细分到幂次量级，仍可能隐藏与原六项同阶的计数差。局部整除与局部联合读数必须分开看。前者给出哪些标签出现在哪一段，后者决定同一行上两类标签是否相遇。本文独立核对了并行联合筛法的局部上界。对数长度分区上的四类乘积关系和匹配阶也见同轮 `CROSS-PAIR-LOCAL.md`、`CROSS-PAIR-CYCLES.md`。这里另证有界大小的独立交换、幂次区间平均、自适应查询与条件熵，并复核固定报告的限制。均为纸面推导，尚未形式化。
 
@@ -59,47 +59,59 @@
 ## 3. 什么时候能删去两边的素数
 
 设两侧在区间 $j$ 中的素数之差为 $v_j$。区内等量删除只可把它们化为 $(v_j)_+$ 与 $(-v_j)_+$。若 $v$ 有异号坐标，第一轮全局等量删除不能使一侧全为合数。对实际的整数核，把合数列差记作 $h$，每坐标在 $\{-1,0,1\}$ 中，所有非行数的观测差必须为 0。令 $n_j$ 为本段可用素数行数，$v_j=-\sum_{q\in I_j}h_q$。则
+
 $$
- \Delta=\max_{|v_j|\le n_j}\sum_j v_j,\qquad
+\Delta=\max_{|v_j|\le n_j}\sum_j v_j,\qquad
  \Delta^0=\max_{0\le v_j\le n_j}\sum_j v_j .\tag{1}
 $$
+
 最大值均限于上述合数核。必要性直接计数，充分性用不同的素数补足。把三值换成 $[-1,1]$ 得到实权盒松弛，分解正负部仍可行，但不保证整数解。
 
 对本文 $O_{\rm full}$，全局读数都是逐段读数的和。各区间可先互换正负侧使 $v_j\ge0$，再作等量删除。因此逐个 $M,K$ 有
+
 $$
- \boxed{\Delta_{\rm full}=\Delta_{\rm full}^0
+\boxed{\Delta_{\rm full}=\Delta_{\rm full}^0
        =\sum_j\Delta(\text{第 }j\text{ 段的局部报告映射}).}
 $$
+
 若只读整体的六项或一个局部跨组总量，各段的非零差可能相互消掉，局部翻转不一定合法。[有限证书](POSITION-FINITE-CERTIFICATES.md)给出三种失败实例。最大值的恒等不适用于固定一份读数的纤维。
 
 ## 4. 分段对偶权及更宽的逐点范围
 
 令 $c=C$ 或 $C_j$，$Y_j=A_j/D_j$。在第 $j$ 段用
+
 $$
- \ell_j(c)=F_j(1)-\sum_{z\le p\le D_j}F_j(p)
+\ell_j(c)=F_j(1)-\sum_{z\le p\le D_j}F_j(p)
    +\sum_{z\le a<b,\ ab<Y_j}F_j(ab)+T_j(D_j,c).\tag{2}
 $$
+
 字母 $p,a,b$ 只取素数。全段只需要最后一项的总和。设 $h(q)$ 是半约数 Möbius 和，$x_c(q)$ 数 $a\le c<b\le\sqrt q$ 且 $ab\mid q$ 的异底素数对。按第一轮逐行分解，
+
 $$
- \ell_j(c;q)\le h(q)+x_c(q)\le h(q)+x_{q^{1/3}}(q)
+\ell_j(c;q)\le h(q)+x_c(q)\le h(q)+x_{q^{1/3}}(q)
  \le\mathbf1_{\mathbb P}(q).
 $$
 
 第一步的余量为 $\sqrt q<p\le D_j$ 的命中数，加 $Y_j\le ab\le\sqrt q$ 的命中数，减去把 $\sqrt q$ 提到 $D_j$ 多出的跨组数。最后的扣减只可能来自一个三因子行上的大底数 $p>\sqrt q$。一条边由 $p$ 本身支付，若有两条，另两个底数互异且 $Y_j\le q/p<\sqrt q$，再支付一条。保留严格的 $ab<Y_j$。第二步的余量非零只在三个计重底数都不大于 $c$ 且不全相等时出现。末步余量是第一轮的 $j(q)\in\{0,1\}$。
 
 **短段筛界。** 若 $d$ 的所有素因子至少为 $z$，长度 $V$ 的任意区间内满足 $d\mid q$ 的真实行数，在 $V/d\ge M^\epsilon$ 时为
+
 $$
- \ll_\epsilon W V/(d L^2).\tag{3}
+\ll_\epsilon W V/(d L^2).\tag{3}
 $$
+
 写 $q=dn$，对小素数筛掉 $n=0$ 和 $dn=M$ 两类（均按模该小素数）。重合只在整除 $M$ 时发生。取筛限 $M^{\min(.24,\epsilon)/12}$，补回反射素数低于筛限的例外，用[有限筛第 1、2 节](SIEVE-OVERLAP.md)的两份调和和下界，筛余项和例外均可吸收。端点区间只需包入长度 $V$ 的区间。
 
 **先固定模数再数区间。** 第一项余量中的 $d=p$ 或 $ab$ 必在 $[D/2,D]$ 且 $|q-d^2|\ll M/K$。固定 $d$ 后，即使有 $K$ 段，也只需查一条这样的短窗。对 $1\le K\le M^{1/2-\epsilon}$ 用 (3)，再用
+
 $$
- \sum_{D/2\le p\le D}1/p+\sum_{D/2\le ab\le D,\ a,b\ge z}1/(ab)\ll1/L
+\sum_{D/2\le p\le D}1/p+\sum_{D/2\le ab\le D,\ a,b\ge z}1/(ab)\ll1/L
 $$
+
 得 $O_\epsilon(U/(KL))$。后式对每个 $a$ 固定，$b$ 只有定比宽度。过渡到 $K\asymp\sqrt M$ 时不能继续假设每个模数在短窗内都有对数节省。
 
 固定 $C$ 的立方根缺口如第一轮一样为 $O(U/L^2)$。移动 $C_j$ 时三个底数都在 $[A_j/C_j^2,C_j]$。固定一个 $a$，则 $|q-a^3|\ll M/K$，且 $a\asymp C$。由 (3) 已有 $O_\epsilon(U/(KL))$。若 $K\le M^{1/3-\epsilon}$，可再固定另一不同底数 $b$，需 $|b-a|\ll C/K$。一维短区间上界筛得这类 $b$ 的倒数和 $\ll_\epsilon1/(KL)$，再对 $ab$ 用 (3) 就有 $O_\epsilon(U/(K^2 L^2))$。重因子由 $\sum_{z\le p<M^{1/4}}F_R(p^2)\ll U/(zL)$ 控制。综上对所有充分大偶数，
+
 $$
 \begin{aligned}
  \Delta_{\rm cross}&\ll_\epsilon U/(KL)+U/L^2+U/(zL),\\
@@ -107,6 +119,7 @@ $$
  \qquad K\le M^{1/2-\epsilon}.
 \end{aligned}\tag{4}
 $$
+
 用同一份下界比较时，最多损失一侧的余量。对更大的 $K$，上式的 $K$ 可替成 $\min(K,M^{1/2-\epsilon})$，因为各短窗可扩大。特别地，固定 $\epsilon=1/10$，超过该范围时 $U/(M^{.4}L)$ 已由 $U/(zL)$ 吸收。因此 (4) 中两条带重因子余项的上界对**任意正整数 $K$** 都成立。此论证不需要不同 $K$ 的分区彼此嵌套。
 
 ## 5. 误差恰好为零的充分区间数
@@ -134,9 +147,11 @@ $$
 整个子集的平均互信息为报告熵。$O_{\rm pos}$ 相对 $O_1$ 新增 $\Theta((K-1)L)$ 比特。上界只数 $K-1$ 个独立总量。下界揭示所有合数位后，$O_1$ 只额外给素数总数。分区内独立二项变量的熵之和扣掉总数熵即得。对增长的 $K$ 用固定正比例的内段和每段 $\gg U/K$ 个素数。有限小 $K>1$ 在至少两段内各取紧内段，可用短和证明。$O_{\rm div}$ 至 $O_{\rm full}$ 的总报告熵为 $\Theta(KD)$。上界因每区最多 $O(D/L)$ 个可见非零坐标，各至多 $O(L)$ 比特。下界取 $p$ 在 $(.69D,.70D)$ 的素数，在中心位于 $(.78M,.82M)$ 的分区配 $\ell>D$ 的素数使 $p\ell$ 合格。按[短区间篇](POSITION-BOX-AVERAGES.md)的素数格度数估计，有 $\gg KD/L$ 个不同 $(j,p)$ 各有 $\gg U/(KD)$ 行。只隐藏这些行，所读 $F_j(p)$ 是独立平移二项量。固定小 $K$ 用一段固定内格。故存储整份候选的平均剩余熵为 $|R|-\mathrm H(O)$。报告泄露的位置比特可能大增，而计数熵只变化常数。
 
 **最坏比特与精度。** 在同份报告上翻任意个独立组就有 $\gg m$ 个不同计数。上界按对偶余量的整数编码。要从 $O_1$ 的直径压到 $O(m)$，需至少 $\log_2((U/L)/m)-O(1)$ 个额外最坏比特。对应的合法算术编码为
+
 $$
- Z=\sum_j\ell_j(c)-\mathcal L,
+Z=\sum_j\ell_j(c)-\mathcal L,
 $$
+
 其中 $\mathcal L$ 为第一轮固定权。两份下界距真实值均 $O(U/L)$，故 $|Z|\ll U/L$。将 $Z$ 按宽 $\asymp m$ 向下量化即可达到上述位数加常数。$Z$ 的计算仍依赖同一行的因子关系。给定 $O_{\rm div}$ 时也可只传局部跨组总和与旧跨组总和之差，差异只来自含 $p\in[D/\sqrt2,D]$ 的行及立方根附近的行，尺度 $O(U/L)$，由 (3) 的全长版本得到。精确整数读数容许严格小于 $1/2$ 的逐坐标绝对误差。聚合下界若有误差 $\eta$，同报告计数差上界再加 $2\eta$。对任意合法观测矩阵 $B$，噪声集合 $E$ 下精确分离的充要条件是每个目标差非零的合法旧核向量 $h$ 都满足 $Bh\notin E-E$。独立对称闭区间噪声时即 $\|Bh\|_\infty>2\eta$。
 
 **查询。** 允许已知支撑和相干成员位查询时，精确计数查所有余量非零的行即可。反向每个独立组选择一侧，准确计数可恢复方向位重量的奇偶。由[多项式方法](https://arxiv.org/pdf/quant-ph/9802049#page=5)给 $\Omega(m)$。容许绝对误差 $0\le e\le c m$ 时，重复地址的余量表和相邻重量对抗法如第一轮信息篇给 $\Theta(m/(1+e))$。

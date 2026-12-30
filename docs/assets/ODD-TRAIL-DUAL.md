@@ -1,8 +1,8 @@
 # 奇长迹能装下多少条，怎样证明没有漏掉
 
-**Le Cao**　·　[25　整除数据与相邻目标](../INDEX.md#t25)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [25　整除数据与相邻目标](../INDEX.md#t25)
 
-2026-12-16 · [原始问题](PRIME-ENDPOINT-TRAILS.md) · [匹配公式](CAPACITATED-MATCHING.md) · [固定数据](FIXED-DIVISOR-DATA.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [原始问题](PRIME-ENDPOINT-TRAILS.md) · [匹配公式](CAPACITATED-MATCHING.md) · [固定数据](FIXED-DIVISOR-DATA.md)
 
 以下为纸面证明，未作 Lean 核验。目标是让一份短的上界证书与具体的奇长迹集合互相核对。
 

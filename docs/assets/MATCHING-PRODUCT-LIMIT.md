@@ -1,21 +1,21 @@
 # 稀疏匹配的可分替代态，临界距离化为一个振幅比
 
-**Le Cao**　·　[10　共享支撑下的量子判别](../INDEX.md#t10)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [10　共享支撑下的量子判别](../INDEX.md#t10)
 
-2026-12-16 · [四种输入与记号](MATCHING-ENTANGLEMENT.md) · [素数态样本常数](PRIME-STATE-THRESHOLDS.md) · 纸面推导，待独立复核
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [四种输入与记号](MATCHING-ENTANGLEMENT.md) · [素数态样本常数](PRIME-STATE-THRESHOLDS.md) · 纸面推导，待独立复核
 
 ## 1. 极限和唯一参数
 
 取 $P$ 个等幅坐标，$r$ 条互不相交的普通边，$l$ 个自环，$h=P-2r-l$ 个孤立点。原态为全表均匀向量的 $m$ 次张量幂。各份共用一个未知独立集。假设
 
 $$
- r\to\infty,\quad f=2r/P\to0,\quad mf\to\lambda\in(0,\infty),\quad ml/P\to0 .
+r\to\infty,\quad f=2r/P\to0,\quad mf\to\lambda\in(0,\infty),\quad ml/P\to0 .
 $$
 
 记 $\beta=\lambda/2$，对 $c\ge0$ 设
 
 $$
- \begin{aligned}
+\begin{aligned}
  A(c)&=e^{-\beta(1+(c-1)^2)},\qquad B(c)=e^{-\beta c^2/2},\\
  T(c)&=\frac{1-B(c)+\sqrt{(1+B(c))^2-4A(c)}}2,\qquad C(c)=T(c)+B(c).
  \end{aligned}
@@ -24,7 +24,7 @@ $$
 对于[四种承诺](MATCHING-ENTANGLEMENT.md)，有
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  D_{\rm sep}=D_{\rm iid}\ \longrightarrow\
  T_P(\lambda)=\min_{1\le c\le2}T(c)=T(c_*),
  \qquad T_J(\lambda)<T_P(\lambda)<T(1).} \tag{1}
@@ -33,7 +33,7 @@ $$
 其中 $T_J$ 为允许任意联合态的极限，$T(1)$ 为只删点的极限。最优振幅比 $c_*\in(1,2)$ 是下式的唯一根
 
 $$
- 2(c-1)T(c)=(2-c)B(c). \tag{2}
+2(c-1)T(c)=(2-c)B(c). \tag{2}
 $$
 
 这意味着在每条边随机保留一端，将端点振幅调至孤立点振幅的 $c_*$ 倍，然后制备同一纯态的 $m$ 份副本，已经在极限中达到最坏表现。有限份数下只证明了[两种可分模型的等价](SYMMETRIC-PRODUCT-TESTS.md)，没有要求有限最优输入也只有两档振幅。
@@ -45,7 +45,7 @@ $$
 由 $(1-T)C=A$，
 
 $$
- (2T+B-1)T'=\beta(1-T)[2(c-1)T+(c-2)B].
+(2T+B-1)T'=\beta(1-T)[2(c-1)T+(c-2)B].
 $$
 
 方括号在 1 为负，在 2 为正。在任一内点零点有 $T'=0$，方括号的导数为 $2T+B+(c-2)B'>0$。所以只有一个零点，且 $T(c_*)<T(1)$。$A/B=e^{-\beta(c-2)^2/2}\le1$，特别地 $C\ge1$。
@@ -55,13 +55,13 @@ $$
 固定 $1<c<2$，令 $a$ 为原向量，$v_m=\mathbb E_I u_{I,c}^{\otimes m}$ 为所有极大集对应的改权向量均值，$C_m=t_m(c)+B_m(c)$。由[共同内积公式](EQUAL-MASS-DELETIONS.md)，候选族的最优检验投影到
 
 $$
- w=a-\frac{\sqrt{A_m(c)}}{C_m}v_m,\qquad \|w\|\ge\langle a,w\rangle=t_m(c)\to T(c)>0 .
+w=a-\frac{\sqrt{A_m(c)}}{C_m}v_m,\qquad \|w\|\ge\langle a,w\rangle=t_m(c)\to T(c)>0 .
 $$
 
 固定一个极大集 $I$。在 $I^m$ 中，设元组有 $k$ 次落在所选端点，其中碰到 $d$ 条不同的边。相应坐标为
 
 $$
- (P_{I^m}w)_Z=P^{-m/2}(1-K_m c^k 2^{-d}),\qquad
+(P_{I^m}w)_Z=P^{-m/2}(1-K_m c^k 2^{-d}),\qquad
  K_m=\frac1{C_m}\left(\frac{h+rc}{h+rc^2}\right)^m
  \longrightarrow \frac{e^{-\beta c(c-1)}}{C(c)} .
 $$
@@ -69,7 +69,7 @@ $$
 独立均匀选方向时，容纳该元组只需满足 $d$ 个方向约束。把 $d$ 换成 $k$，得坐标非负的对称张量
 
 $$
- (\widetilde w_I)_Z=P^{-m/2}(1-K_m(c/2)^k),\qquad
+(\widetilde w_I)_Z=P^{-m/2}(1-K_m(c/2)^k),\qquad
  \|\widetilde w_I-P_{I^m}w\|=o(1). \tag{3}
 $$
 
@@ -82,14 +82,14 @@ $$
 把两个张量幂分别求内积，得到
 
 $$
- F_{m,c}(z)=\sqrt{A_m(z)}
+F_{m,c}(z)=\sqrt{A_m(z)}
  \left[1-K_m\left(\frac{h+rcz/2}{h+rz}\right)^m\right].
 $$
 
 在每个有界区间上一致趋于
 
 $$
- F_c(z)=\sqrt{A(z)}
+F_c(z)=\sqrt{A(z)}
  \left[1-\frac{e^{-\beta c(c-1)}}{C(c)}e^{-\beta(1-c/2)z}\right]. \tag{4}
 $$
 
@@ -98,7 +98,7 @@ $$
 函数 $F_c$ 正且严格对数凹。其对数是严格凹二次式加 $\log(1-b e^{-dz})$，其中 $0<b<1,d>0$。在 $z=c$ 处，
 
 $$
- F_c(c)=\sqrt{A(c)}\,T(c)/C(c),\qquad
+F_c(c)=\sqrt{A(c)}\,T(c)/C(c),\qquad
  F_c'(c)=\sqrt{A(c)}\,\beta\left(1-c+\frac{cB(c)}{2C(c)}\right).
 $$
 

@@ -1,8 +1,8 @@
 # 只看前一段分拆数，能把后一段预测到什么精度
 
-**Le Cao**　·　[16　带噪预测与覆盖数](../INDEX.md#t16)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [16　带噪预测与覆盖数](../INDEX.md#t16)
 
-2026-12-16 · [余数恢复](PRIME-RESIDUE-RECOVERY.md) · [增量模型](GOLDBACH-INCREMENT-PROCESS.md) · [无限序列的频谱](INCREMENT-SPECTRUM.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [余数恢复](PRIME-RESIDUE-RECOVERY.md) · [增量模型](GOLDBACH-INCREMENT-PROCESS.md) · [无限序列的频谱](INCREMENT-SPECTRUM.md)
 
 **问题。** 隐去起点，只给前 $2k$ 个位置的归一化数值。读出小素数余数之后，可以预测后面任意指定位置，还能控制下一段累计误差。独立余数模型中，即使把过去每个素数的命中位置都交给预测者，仍有一项不可消掉的误差。本篇区分这两种输入。以下是纸面推导，未作 Lean 核验。
 
@@ -45,6 +45,7 @@ $U$ 与 $G_j^{[z]}$ 独立。截断值的固定阶矩一致有界。对尾部，
 $$
 \mathbb E U-1=\prod_{p>z}(1+c_p/p)-1\ll\frac1{z\log z},
 $$
+
 $$
 \frac{\mathbb E U^2}{(\mathbb E U)^2}
 =\prod_{p>z}\left(1+\frac{c_p^2(1/p-1/p^2)}{(1+c_p/p)^2}\right)

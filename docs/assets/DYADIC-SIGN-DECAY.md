@@ -1,15 +1,15 @@
 # 每个偶数的倍长窗符号信息都趋于零，独立副本数的统一下界
 
-**Le Cao**　·　[07　逐偶数反射和的真实窗口](../INDEX.md#t07)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [07　逐偶数反射和的真实窗口](../INDEX.md#t07)
 
-2026-12-17 · [逐格质量](MOBIUS-CELL-MASS.md) · [窗口能量](DYADIC-TRUE-ENERGY.md) · [副本判别](SIGN-COPIES.md)
+2026-12-17 · [数学资产库](../MATH-ASSETS.md) · [逐格质量](MOBIUS-CELL-MASS.md) · [窗口能量](DYADIC-TRUE-ENERGY.md) · [副本判别](SIGN-COPIES.md)
 
 ## 1. 传递到量子信息模型的两个指数
 
 令 $M$ 为充分大的偶数，$L=\log M$，$\mathfrak S=\mathfrak S(M)$，$D=\lfloor M^{1/3}\rfloor$。固定有限素数集 $S$，$Q=\prod_{p\in S}p$。沿用[符号通道](MOBIUS-SIGN-CHANNEL.md)的抽样顺序。在每个 $(s,n)$ 格内先合并为
 
 $$
- a_{sn}=\Lambda(M-n)
+a_{sn}=\Lambda(M-n)
  \sum_{\substack{rd=n,\ d>D\\s(r)=s}}\mu(d)\log r,\qquad
  W_s=\sum_{n<M}|a_{sn}|,\quad W=\sum_s W_s .
 $$
@@ -17,14 +17,14 @@ $$
 按 $|a_{sn}|/W$ 抽一格，符号 $B=\operatorname{sgn}a_{sn}$，只输出窗口编号 $J=j$，条件概率为 $\alpha_j\mathbf1_{s\le j<2s}$，$\alpha_j=\log_2(1+1/j)$。令
 
 $$
- A_j=\sum_{s\le j<2s} W_s,\quad
+A_j=\sum_{s\le j<2s} W_s,\quad
  P_j=\alpha_j A_j/W,\qquad b_j=\mathbb E(B\mid J=j)=U_j^{(1)}/A_j .
 $$
 
 $A_j=0$ 的项约定为零。$U_j^{(h)}$ 用[窗口能量篇](DYADIC-TRUE-ENERGY.md)的记号。则对每个充分大的偶数，置 $\sigma=3/2-4/\pi>0$，有
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  u=\sum_j P_j|b_j|\ll_S\mathfrak S^2 L^{-\sigma},\qquad
  I_2=\sum_jP_j b_j^2\ll_S\mathfrak S^4 L^{-2\sigma}.} \tag{1}
 $$
@@ -36,7 +36,7 @@ $$
 存在充分大的常数 $C=C(S)$，使下列区间上一致有
 
 $$
- e^{\sqrt L}\le j\le \sqrt M/L^C
+e^{\sqrt L}\le j\le \sqrt M/L^C
  \quad\Longrightarrow\quad
  A_j\gg_S \frac{M\log j}{\mathfrak S}. \tag{2}
 $$
@@ -44,7 +44,7 @@ $$
 只保留 $j/2<s\le j$、$(s,MQ)=1$ 和 $(n,Q)=1$ 的格。在这样的格内 $r=s$，只有一项，所以
 
 $$
- A_j\ge\sum_{\substack{j/2<s\le j\\(s,MQ)=1}}\log s
+A_j\ge\sum_{\substack{j/2<s\le j\\(s,MQ)=1}}\log s
        \sum_{\substack{D<d<M/s\\(d,Q)=1}}\mu^2(d)\Lambda(M-sd).
 $$
 
@@ -52,14 +52,14 @@ $$
 $\mu^2(d)\mathbf1_{(d,Q)=1}=\sum_{e\mid(d,Q)}\mu(e)\sum_{a^2\mid d,\,(a,Q)=1}\mu(a)$。
 截到 $a\le L^6$，尾部至多 $\ll_S ML\sum_{a>L^6}a^{-2}\sum_{j/2<s\le j}1/s\ll_S M/L^5$。
 
-实际模数为 $q=sea^2$。对固定 $e,a$，随 $s$ 单射，有 $O_S(L^6)$ 套。非单位时反射端只能是 $M$ 的素因子幂，给 $M^{o(1)}$。取 $C$ 足够大，用最大前缀分布定理预留至少 10 次对数精度，整个计数可换成单位模数的 $M/\varphi(q)$ 之和，误差 $O_S(M/L^3)$，端点亦可吸收。将 $a$ 的主项补回无穷，因
+实际模数为 $q=sea^2$。对固定 $e,a$，随 $s$ 单射，有 $O_S(L^6)$ 套。非单位时反射端只能是 $M$ 的素因子幂，给 $M^{o(1)}$。取 $C$ 足够大，用[最大前缀分布定理](../research-quantum/CROSS-PAIR-DIVISOR-MAIN.md)预留至少 10 次对数精度，整个计数可换成单位模数的 $M/\varphi(q)$ 之和，误差 $O_S(M/L^3)$，端点亦可吸收。将 $a$ 的主项补回无穷，因
 $\varphi(sea^2)\ge\varphi(s)\varphi(e)\varphi(a^2)$，
 $\sum_{a>Y}1/\varphi(a^2)\ll 1/Y$ 和 $\sum_{j/2<s\le j}1/\varphi(s)\ll1$，费用 $O_S(M/L^6)$。两条调和估计由 $m/\varphi(m)=\sum_{h\mid m}\mu^2(h)/\varphi(h)$ 在二倍段求和即得。
 
 每个 $s$ 的完整主项为
 
 $$
- \frac{M}{\varphi(s)}
+\frac{M}{\varphi(s)}
  \prod_{\substack{p\mid Q\\p\nmid M}}\left(1-\frac1{p-1}\right)
  \prod_{p\nmid MQ}\left(1-\frac{\varphi(s)}{\varphi(sp^2)}\right)
  \gg_S M/s.
@@ -78,7 +78,7 @@ $j\sum_{h>k}(\sum_{p\le L^3}1/p)^h/h!\ll j/L^3$。
 由[真实逐列上界](MOBIUS-SPARSE-ADDRESSES.md)对 $r\le M^{2/3}$ 有 $\sum_{d<M/r}\Lambda(M-rd)\ll M/\varphi(r)$。写 $r=sv,\ v\mid S^\infty$。因 $\sum_{v\mid S^\infty}(1+\log v)/\varphi(v)<\infty$，且 $(s,v)=1$，得到
 
 $$
- A_j\ll_S M(1+\log j),\qquad
+A_j\ll_S M(1+\log j),\qquad
  |U_j^{(1)}-(\log j) U_j^{(0)}|\ll_S M . \tag{3}
 $$
 
@@ -87,7 +87,7 @@ $$
 在 (2) 的范围，
 
 $$
- \sum_j\alpha_j\frac{|U_j^{(1)}|^2}{A_j}
+\sum_j\alpha_j\frac{|U_j^{(1)}|^2}{A_j}
  \ll_S\frac{\mathfrak S}{M}
  \left(L\sum_j\alpha_j |U_j^{(0)}|^2+
  M^2\sum_j\frac{\alpha_j}{\log j}\right)
@@ -100,7 +100,7 @@ $$
 
 * $j<e^{\sqrt L}$ 由 (3) 求和给 $O_S(ML)$。
 * $\sqrt M/L^C<j\le 2\sqrt M L^{C'}$ 的对数长度为 $O_S(\log L)$，同理给 $O_S(ML\log L)$。
-* $j>2\sqrt M L^{C'}$，用小模数篇式 (4)对两端尾和相减。取 $C'$ 足够大使 $|U_j^{(1)}|\ll_S M/L^3$，再以 $\sum_{j<2R}\alpha_j\ll L$ 求和。
+* $j>2\sqrt M L^{C'}$，用[小模数篇式 (4)](../research-quantum/CROSS-PAIR-DIVISOR-MAIN.md)对两端尾和相减。取 $C'$ 足够大使 $|U_j^{(1)}|\ll_S M/L^3$，再以 $\sum_{j<2R}\alpha_j\ll L$ 求和。
 
 因 $2\nu-1>1$，全部可吸收。除以 $W$ 即得 (1)。
 
@@ -109,7 +109,7 @@ $$
 由于 $\mathfrak S\ll1+\log L$，两个上界都一致趋零。特别地，仅给 $J$ 时最优猜对率是 $1/2+O_S(\mathfrak S^2 L^{-\sigma})$。由[副本篇第 1、2 节](SIGN-COPIES.md)，条件熵缺口 $1-H(B\mid J)\le I_2$。区分真实联合分布 $(J,B)$ 和同一标签边际配独立公平符号，给定等先验，达到 $2/3$ 的成功率至少需要
 
 $$
- \boxed{\displaystyle m\gg_S L^{3-8/\pi}/\mathfrak S^4}
+\boxed{\displaystyle m\gg_S L^{3-8/\pi}/\mathfrak S^4}
 $$
 
 份独立样本。编码为对角量子态后允许任意联合测量仍然如此。若只把 $J$ 再编码成固定量子态，由[非对易损失篇](QUANTUM-SIGN-LOSS.md)第 2 节或直接数据处理，信息不能增加。对于 $M=4^k$，$\mathfrak S$ 为常数。

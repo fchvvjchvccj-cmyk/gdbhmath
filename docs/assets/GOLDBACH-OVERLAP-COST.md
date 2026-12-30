@@ -1,8 +1,8 @@
 # 同时清空多个偶数的全部素数分拆，最少要删多少素数
 
-**Le Cao**　·　[01　稠密素数集的分拆损失](../INDEX.md#t01)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [01　稠密素数集的分拆损失](../INDEX.md#t01)
 
-2026-12-16 · [有限筛](SIEVE-OVERLAP.md) · [单目标的分拆间距](GOLDBACH-SPACING.md) · [接近最省时的同余结构](GOLDBACH-LOSS-INVERSE.md) · [给定相对位置的构造](PRESCRIBED-GAPS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [有限筛](SIEVE-OVERLAP.md) · [单目标的分拆间距](GOLDBACH-SPACING.md) · [接近最省时的同余结构](GOLDBACH-LOSS-INVERSE.md) · [给定相对位置的构造](PRESCRIBED-GAPS.md)
 
 **问题。** 删除一个素数会同时影响许多目标。固定目标个数 $K$，允许事后从分拆充足的偶数中选出最容易一起清空的 $K$ 个。下面给出整个 $K$ 范围内相差常数倍的上下界。论证涉及真实素数，未使用黎曼猜想。以下为纸面推导，待独立复核，未判断文献优先权。
 

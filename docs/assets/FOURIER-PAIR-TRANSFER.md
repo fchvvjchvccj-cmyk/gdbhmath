@@ -1,8 +1,8 @@
 # 一份傅里叶误差同时控制所有区间和同模余数类的配对
 
-**Le Cao**　·　[19　共同目标与许可类](../INDEX.md#t19)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [19　共同目标与许可类](../INDEX.md#t19)
 
-2026-12-16 · [反射窗](REFLECTED-WINDOWS.md) · [素数的傅里叶近似](PRIME-FOURIER-MODEL.md) · [共同目标公式](COMMON-GOLDBACH-TARGETS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [反射窗](REFLECTED-WINDOWS.md) · [素数的傅里叶近似](PRIME-FOURIER-MODEL.md) · [共同目标公式](COMMON-GOLDBACH-TARGETS.md)
 
 **用途。** 对每个目标 $n$，先看数据再挑一个区间和一个模 $q$ 的余数类，检查其中 $x+(n-x)=n$ 的配对数。若替换前后两列的傅里叶和接近，一条均方估计可以同时处理所有这些选择。对区间只付出一个对数，对固定模数下的全部单个余数类不再付出 $q$ 倍。模数改变时，第 3 节另行计算代价。
 

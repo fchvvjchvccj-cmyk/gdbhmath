@@ -1,15 +1,15 @@
 # 在交替标签上匹配两套矩，同时限制每个点的概率
 
-**Le Cao**　·　[56　真素数配对标签与相位信道](../INDEX.md#t56)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [56　真素数配对标签与相位信道](../INDEX.md#t56)
 
-2026-12-18 · [真素数的交替段](GOLDBACH-PRIME-RUNS.md) · [频带分辨率](SIEVED-BAND-RESOLUTION.md) · [相位信道](PRIME-PHASE-CHANNEL.md)
+2026-12-18 · [数学资产库](../MATH-ASSETS.md) · [真素数的交替段](GOLDBACH-PRIME-RUNS.md) · [频带分辨率](SIEVED-BAND-RESOLUTION.md) · [相位信道](PRIME-PHASE-CHANNEL.md)
 
 ## 1. 既要矩相同，也要避免质量集中
 
 给定有序点 $x_1<\cdots<x_m$ 和交替标签 $s_i=(-1)^{i+1}$。设 $V$ 为包含常数的 $d$ 维实连续函数空间，定义在覆盖全部点的区间上。假定每个非零函数至多有 $d-1$ 个不同零点，$d<m$。则存在分别仅落在正标签、负标签上的概率分布 $P,Q$，使
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  \mathbb E_P f=\mathbb E_Q f\quad(f\in V),\qquad
  \max_i\{P_i,Q_i\}\le\frac{2}{m-d}.}                           \tag{1}
 $$
@@ -21,7 +21,7 @@ $$
 令 $0\le w_i\le1$，要求 $\sum_i s_i w_i f(x_i)=0$ 对全部 $f\in V$ 成立。只需在一组基上列出等式。最大化 $\sum_i w_i$ 的最优值为
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  R=\min_{f\in V}\sum_{i=1}^m(1-s_i f(x_i))_+.}                  \tag{2}
 $$
 
@@ -34,14 +34,14 @@ $$
 对正位置 $p_i$ 取 $x_i=\log p_i$。任给非负整数 $r,s$，可选
 
 $$
- V=\operatorname{span}\{1,x,\ldots,x^r,e^x,e^{2x},\ldots,e^{sx}\},
+V=\operatorname{span}\{1,x,\ldots,x^r,e^x,e^{2x},\ldots,e^{sx}\},
  \qquad d=r+s+1 .
 $$
 
 若指数项有非零系数，求 $r+1$ 次导后得到 $e^x$ 乘一个关于 $e^x$ 的次数至多 $s-1$ 的非零多项式，至多有 $s-1$ 个不同零点。反复用罗尔定理，原函数至多有 $r+s$ 个不同零点。若没有指数项，直接用多项式的次数。这也证明了所列函数线性无关。因此只要 $r+s+1<m$，就能让两分布同时满足
 
 $$
- \mathbb E_P(\log p)^j=\mathbb E_Q(\log p)^j\quad(0\le j\le r),
+\mathbb E_P(\log p)^j=\mathbb E_Q(\log p)^j\quad(0\le j\le r),
  \qquad \mathbb E_P p^j=\mathbb E_Q p^j\quad(0\le j\le s).
 $$
 
@@ -52,20 +52,20 @@ $$
 由 (2) 知 $m-R=\max_{f\in V}\sum_i\min(1,s_i f(x_i))$。把每个 $f(x_i)$ 截到 $[-1,1]$ 得 $y_i$。于是 $\min(1,s_i f(x_i))\le s_i y_i$。对任意 $t\in(-1,1)$，除去有限个临界值，$y_i>t$ 的指示序列至多切换 $d-1$ 次，因为 $f-t\in V$。由层积分，
 
 $$
- \sum_{i<m}|y_{i+1}-y_i|\le2(d-1).
+\sum_{i<m}|y_{i+1}-y_i|\le2(d-1).
 $$
 
 分部求和保留端点项。由交替性，
 
 $$
- 2\sum_{i=1}^m s_i y_i
+2\sum_{i=1}^m s_i y_i
    =s_1y_1+s_my_m+\sum_{i<m}s_i(y_i-y_{i+1})\le2d.
 $$
 
 于是有
 
 $$
- \boxed{\quad R\ge m-d,\qquad
+\boxed{\quad R\ge m-d,\qquad
              \max_i\{P_i,Q_i\}\le\frac{2}{m-d}.\quad}            \tag{3}
 $$
 

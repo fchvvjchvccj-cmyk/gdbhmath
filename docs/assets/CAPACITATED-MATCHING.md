@@ -1,8 +1,8 @@
 # 只看顶点分组，怎样核对带容量的最大匹配
 
-**Le Cao**　·　[25　整除数据与相邻目标](../INDEX.md#t25)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [25　整除数据与相邻目标](../INDEX.md#t25)
 
-2026-12-16 · [奇长迹](ODD-TRAIL-DUAL.md) · [固定整除总数](FIXED-DIVISOR-DATA.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [奇长迹](ODD-TRAIL-DUAL.md) · [固定整除总数](FIXED-DIVISOR-DATA.md)
 
 给出一个选边方案，再给出一个同值的顶点分组，就能证明它达到最大值。两份证书都可逐项计数核对。以下是经典匹配理论在本项目所需记号下的纸面推导，未作 Lean 核验。
 

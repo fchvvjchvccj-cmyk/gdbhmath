@@ -1,6 +1,6 @@
 # 只用三个窗长就能推翻全尺度常数 2
 
-**Le Cao**　·　[34　多尺度抽样常数](../INDEX.md#t34)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [34　多尺度抽样常数](../INDEX.md#t34)
 
 [数学资产索引](../MATH-ASSETS.md) · [原猜想及常数 65 的上界](ALL-SCALES.md)
 

@@ -1,6 +1,8 @@
 # 分段筛只存一个素因子就能恢复所有素数幂跳点
 
-**Le Cao**　·　[50　素数幂计数与数值证书](../INDEX.md#t50)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-8)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [50　素数幂计数与数值证书](../INDEX.md#t50)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-8)　·　[数学资产库](../MATH-ASSETS.md)
 
 对整数段 $[a,b]$，依次用每个 $p\le\sqrt b$ 的素数标记其段内倍数，从 $\max(p^2,\lceil a/p\rceil p)$ 开始。每格只存最近一次的标记。对 $n\ge2$，无标记时取因子 $f=n$，有标记时取所存 $f$。反复整除掉因子 $f$，剩下的商为 1 才记录跳点 $(n,f)$。
 

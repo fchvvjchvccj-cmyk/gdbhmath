@@ -1,8 +1,8 @@
 # 两条半素数链给出临界模数处仍然存在的误差
 
-**Le Cao**　·　[26　一般整除模型的碰撞](../INDEX.md#t26)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [26　一般整除模型的碰撞](../INDEX.md#t26)
 
-2026-12-15 · [小模数总数](DIVISOR-TOTALS.md) · [置换构造](CYCLE-COLLISIONS.md) · [匹配与多重分配](FACTOR-MATCHING.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [小模数总数](DIVISOR-TOTALS.md) · [置换构造](CYCLE-COLLISIONS.md) · [匹配与多重分配](FACTOR-MATCHING.md)
 
 **目的。** [置换构造](CYCLE-COLLISIONS.md)要求降低模数上限。恰好取 $M^{1-1/k}$ 时，还能否让两组整除总数完全相同，却有不同的素数个数？只用素数和两个不同素数的乘积便能做到，差距达 $M/\log^2 M$ 量级。
 

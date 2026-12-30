@@ -1,8 +1,8 @@
 # 交替余弦和截到第几项，等于把三角和平均多远
 
-**Le Cao**　·　[20　抽样、频谱与有符号能量](../INDEX.md#t20)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [20　抽样、频谱与有符号能量](../INDEX.md#t20)
 
-2026-12-15 · [交替余弦展开](TRIANGLE-SPECTRUM.md) · [反射窗](REFLECTED-WINDOWS.md) · [分频段估计的限度](BAND-CANCELLATION-TEST.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [交替余弦展开](TRIANGLE-SPECTRUM.md) · [反射窗](REFLECTED-WINDOWS.md) · [分频段估计的限度](BAND-CANCELLATION-TEST.md)
 
 **用途。** 固定 $N$ 建立的余弦展开只看到前 $N-1$ 项。把三角和的终点从 $N$ 移到 $N+t$ 却要用到更多项。第 1 节给出两者之间的精确修正。它允许在同一组频率上研究许多不同半径的局部平均。
 

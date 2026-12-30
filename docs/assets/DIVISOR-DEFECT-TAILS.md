@@ -1,8 +1,8 @@
 # 约数偏差的尾部，为什么每个低于二阶的矩都可能漏掉缺口
 
-**Le Cao**　·　[14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)
 
-2026-12-16 · [二阶恒等式](DIVISOR-DEFECT.md) · [指定缺口](PRESCRIBED-GAPS.md) · [多目标成本](GOLDBACH-OVERLAP-COST.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [二阶恒等式](DIVISOR-DEFECT.md) · [指定缺口](PRESCRIBED-GAPS.md) · [多目标成本](GOLDBACH-OVERLAP-COST.md)
 
 令 $e=u-\Lambda$，$0\le u\le 2\Lambda$，$H(n)=\sum_{d\mid n}e(d)$。以 $\mathbb P_X,\mathbb E_X$ 表示在 $1,\ldots,X$ 上的均匀概率和平均，$X$ 为正整数。下文的尾界对所有截点同时成立。以下为纸面推导，待独立复核。
 

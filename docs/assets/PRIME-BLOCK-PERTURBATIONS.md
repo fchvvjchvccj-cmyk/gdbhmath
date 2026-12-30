@@ -1,8 +1,8 @@
 # 保留所有素数，只微调极少数对数权，中心三角和可以改变多少
 
-**Le Cao**　·　[18　同零点改权与反推](../INDEX.md#t18)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [18　同零点改权与反推](../INDEX.md#t18)
 
-2026-12-16 · [成对零和块](PAIRED-SCALE-BLOCKS.md) · [线性检验](PRIME-LINEAR-TESTS.md) · [扰动的上界](PERTURBATION-ENVELOPE.md) · [两段扰动](PRIME-WEIGHT-PROBES.md) · [保留全部零点的变体](SAME-ZEROS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [成对零和块](PAIRED-SCALE-BLOCKS.md) · [线性检验](PRIME-LINEAR-TESTS.md) · [扰动的上界](PERTURBATION-ENVELOPE.md) · [两段扰动](PRIME-WEIGHT-PROBES.md) · [保留全部零点的变体](SAME-ZEROS.md)
 
 **检验目的。** 若一条证明只使用素数的位置、正权、若干分布估计和逐窗方差，它能否自动处理与 $\log p$ 非常接近的权？这里保持每一个素数的位置，让所有合数上的未中心化权仍为零。只在约平方根个素数上作趋于零的相对改变，已经足以使中心三角和超过 $N\log^2 N$ 的量级。
 

@@ -1,8 +1,8 @@
 # 分层选边时，边际总误差怎样直接换成路径损失
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [已有整数流构造](REFLECTED-FACTOR-FLOWS.md) · [两目标交替链](SIGNED-FACTOR-CHAINS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [已有整数流构造](REFLECTED-FACTOR-FLOWS.md) · [两目标交替链](SIGNED-FACTOR-CHAINS.md)
 
 [原分配篇](REFLECTED-FACTOR-FLOWS.md)先删掉局部度数不合适的点，再逐段归一化。若只需要大量路径和可控的首末点负担，可以直接估计每个割。以下为独立的有限图纸面证明，未作 Lean 核验。
 

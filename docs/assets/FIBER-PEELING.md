@@ -1,6 +1,8 @@
 # 坏纤维可以反复删，损失却只按投影数计
 
-**Le Cao**　·　[46　六阶能量、碰撞计数与格点](../INDEX.md#t46)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-4)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [46　六阶能量、碰撞计数与格点](../INDEX.md#t46)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-4)　·　[数学资产库](../MATH-ASSETS.md)
 
 有限集 $S$ 有有限多个投影 $f_i$。每一类 $i$ 对非空子集有自己的好坏判据。假设对每个 $U\subseteq S$，一旦该投影在 $U$ 中的所有非空纤维都坏，就有 $|U|\le B_i$。那么存在 $D\subseteq S$，损失至多 $\sum_i B_i$，所有投影在 $D$ 上的非空纤维同时为好。
 

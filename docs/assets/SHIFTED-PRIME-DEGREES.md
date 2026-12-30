@@ -1,8 +1,8 @@
 # 让另一目标必为合数时，每个素因子还有多少伙伴
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [原平均度数](REFLECTED-PRIME-DEGREES.md) · [双坐标类对分布](RESIDUE-PAIR-DISTRIBUTION.md) · [组合多种合数证据](SHIFTED-EDGE-WITNESSES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [原平均度数](REFLECTED-PRIME-DEGREES.md) · [双坐标类对分布](RESIDUE-PAIR-DISTRIBUTION.md) · [组合多种合数证据](SHIFTED-EDGE-WITNESSES.md)
 
 **目标。** 对素数 $a,b$ 要求 $Y-ab$ 为素数，同时让另一个大整数 $Y'-ab$ 有指定的小素因子。只知道某个区间里这样的乘积很多，还不能保证跨越许多层的路径能接上。下文估计每个乘数的加权度数，另行处理同余条件依赖这个乘数的问题。以下为纸面推导，未作 Lean 核验。
 

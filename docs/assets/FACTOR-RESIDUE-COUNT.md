@@ -1,8 +1,8 @@
 # 只看到平方根，如何用同一行的联合余数精确数出素数
 
-**Le Cao**　·　[11　小模数识别与查询下界](../INDEX.md#t11)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [11　小模数识别与查询下界](../INDEX.md#t11)
 
-2026-12-16 · [三次有理权](RATIONAL-FACTOR-WEIGHT.md) · [整除区间](DIVISOR-TAIL-OBSERVATIONS.md) · [局部量子补查](QUANTUM-TAIL-QUERIES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [三次有理权](RATIONAL-FACTOR-WEIGHT.md) · [整除区间](DIVISOR-TAIL-OBSERVATIONS.md) · [局部量子补查](QUANTUM-TAIL-QUERIES.md)
 
 **结论。** 对整数 $M\ge16$，给定 $\mathcal A\subseteq[M/2,M)\cap\mathbb N$，每行最小素因子至少 $M^{1/3}$。已知总行数和素数平方行数。下面给一族预先确定的整数求和公式，只用可见素因子 $v\le\sqrt M$。每个模数至多 $O(\log^2 M)$，只交付一个精确模余数，全部答案共 $O(\log^2 M)$ 比特，就可恢复素数行数 $P$。不限制 $M-q$，没有目标例外集。
 

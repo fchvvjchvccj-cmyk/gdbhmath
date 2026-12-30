@@ -1,8 +1,8 @@
 # 余数类偏差的精确均方与双指数尾部
 
-**Le Cao**　·　[03　中心三角和的短区间振荡](../INDEX.md#t03)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [03　中心三角和的短区间振荡](../INDEX.md#t03)
 
-2026-12-15 · [周期偏差公式](RESIDUE-SAWTOOTH.md) · [项目中的分层鞅方法](WINDOW-MARTINGALE.md) · [三角和振荡](TRIANGLE-OSCILLATION.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [周期偏差公式](RESIDUE-SAWTOOTH.md) · [项目中的分层鞅方法](WINDOW-MARTINGALE.md) · [三角和振荡](TRIANGLE-OSCILLATION.md)
 
 **问题。** 把一段三角和按余数类分开，最大的偏差能随模数增大。多少个余数类能达到一个给定的高值？这里的概率只指在模 $q$ 的全部余数中等概率抽一类。素数序列本身完全确定。
 

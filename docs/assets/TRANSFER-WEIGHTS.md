@@ -1,8 +1,8 @@
 # 分拆增量上界多算的每一个单位从哪里来
 
-**Le Cao**　·　[25　整除数据与相邻目标](../INDEX.md#t25)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [25　整除数据与相邻目标](../INDEX.md#t25)
 
-2026-12-16 · [有符号数据与记号](SIGNED-DIVISOR-TRANSFER.md) · [带容量匹配](CAPACITATED-MATCHING.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [有符号数据与记号](SIGNED-DIVISOR-TRANSFER.md) · [带容量匹配](CAPACITATED-MATCHING.md)
 
 以下为纸面推导，未作 Lean 核验。沿用有符号数据篇的 $A,B,h,g,H,t,J_*$。先从真实变化行出发，解释上界的全部余量。再从观测者一侧出发，比较实权、半整数权和逐分量取整。
 

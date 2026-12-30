@@ -1,8 +1,8 @@
 # 倍长窗相位有误差时，平方根损失能否消去
 
-**Le Cao**　·　[08　固定频带与相位外推](../INDEX.md#t08)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [08　固定频带与相位外推](../INDEX.md#t08)
 
-2026-12-16 · [负谱矩阵上界](DYADIC-PHASE-MATRIX.md) · [线性读数下界](DYADIC-LINEAR-LIMIT.md) · [单窗抽样](DYADIC-POINT-QUERIES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [负谱矩阵上界](DYADIC-PHASE-MATRIX.md) · [线性读数下界](DYADIC-LINEAR-LIMIT.md) · [单窗抽样](DYADIC-POINT-QUERIES.md)
 
 **答案。** 在项目的零和实列类上，若每一个相位和都可能有绝对误差 $\epsilon$，则负谱法中 $\sqrt{\log M}$ 的误差放大量级是必要的。甚至同时给出一整段连续频率的带误差读数，也有相同的噪声下界。这里只讨论一致的最坏误差，未假设噪声独立。纸面推导，待复核。
 

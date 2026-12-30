@@ -1,8 +1,8 @@
 # 用一张有理式表搬动素数端点，需要多少条公式
 
-**Le Cao**　·　[28　条件归约和覆盖障碍](../INDEX.md#t28)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [28　条件归约和覆盖障碍](../INDEX.md#t28)
 
-2026-12-15 · [因子覆盖代价](FACTOR-COVER-COST.md) · [自由匹配](FACTOR-MATCHING.md) · [异常传播](EXCEPTION-PROPAGATION.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [因子覆盖代价](FACTOR-COVER-COST.md) · [自由匹配](FACTOR-MATCHING.md) · [异常传播](EXCEPTION-PROPAGATION.md)
 
 **问题。** 把新偶数 $M$ 的候选素数 $p$ 换成旧偶数 $N$ 的素数 $p'$，希望 $M-p$ 和 $N-p'$ 有公共素因子。若每一行都能按数据任意选一条有理式，一张很短的公式表够不够？
 

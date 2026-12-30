@@ -1,8 +1,11 @@
 # 单色团外缺失的颜色必须由外部边支付
 
-**Le Cao**　·　[44　横截、有限域染色与超图分拆](../INDEX.md#t44)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-2)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [44　横截、有限域染色与超图分拆](../INDEX.md#t44)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-2)　·　[数学资产库](../MATH-ASSETS.md)
 
 完全图用 $r\ge2$ 色染边，每个 $r+1$ 点集都看见全部颜色。取大小 $2\le k\le r$ 的单色团 $C$，团色为 $c$。对外点 $v$，令 $M_v$ 为从 $v$ 到团的边中缺失的非 $c$ 颜色集。任取 $r+1-k$ 个外点组成 $B$，有
+
 $$
 \left|\bigcap_{v\in B}M_v\right|\le \binom{|B|}{2}.
 $$

@@ -1,8 +1,8 @@
 # 将绝对值分解成各尺度成功概率之差，并使总成功概率有界
 
-**Le Cao**　·　[12　稀疏均值与负谱估计](../INDEX.md#t12)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [12　稀疏均值与负谱估计](../INDEX.md#t12)
 
-2026-12-16 · [单侧谱矩](NEGATIVE-SPECTRAL-MOMENTS.md) · [分层应用](RARE-MEAN-LAYERS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [单侧谱矩](NEGATIVE-SPECTRAL-MOMENTS.md) · [原始反射积](../research-quantum/QUANTUM-MOBIUS.md) · [分层应用](RARE-MEAN-LAYERS.md)
 
 **目标。** 设可生成实标量 $x\in[-1,1]$ 的自伴酉压缩，即工作零态上的矩阵元为 $x$，且该酉的平方为恒等。想用每层 $O(m)$ 次调用生成概率 $P_m^\pm(x)$，其中 $m=1,2,4,\ldots$。除收敛的系数外，还要求所有尺度的两种概率之和有绝对常数上界。这样才能使用[无偏读数的方差](SINE-CLOCK.md)。
 
@@ -11,27 +11,27 @@
 写 $x=\sin\theta$，令
 
 $$
- K_n(x)=\left(\frac{\sin n\theta}{n\sin\theta}\right)^2
+K_n(x)=\left(\frac{\sin n\theta}{n\sin\theta}\right)^2
  =\frac1n+\frac2{n^2}\sum_{k=1}^{n-1}(n-k)\cos(2k\theta).
 $$
 
 $K_n(0)=1$，$K_1=1$，且 $0\le K_n\le1$。由逐项积分，$|\sin\theta|=2/\pi-\sum_{k\ge1} a_k\cos(2k\theta)$，其中 $a_k=4/(\pi(4k^2-1))$。定义
 
 $$
- w_n=\frac{n^2}{2}(a_{n-1}-2a_n+a_{n+1}),\qquad n\ge2 .
+w_n=\frac{n^2}{2}(a_{n-1}-2a_n+a_{n+1}),\qquad n\ge2 .
 $$
 
 有 $w_n>0$ 且 $w_n\asymp n^{-2}$。例如将 $a_k$ 视为连续变量的函数，其二阶导数在 $k\ge1$ 为正且与 $k^{-4}$ 同阶。对二阶差分求和两次得
 
 $$
- \sum_{n>k}2(n-k)w_n/n^2=a_k,\qquad
+\sum_{n>k}2(n-k)w_n/n^2=a_k,\qquad
  \boxed{\displaystyle |x|=\sum_{n\ge2}w_n(1-K_n(x)).}\tag{1}
 $$
 
 两边各余弦系数相同，常数项由在 0 处同为零确定。绝对一致收敛保证交换合法。记 $W_m=\sum_{n>m}w_n\asymp1/m$。实际取样不需要无限求和，由移项得到
 
 $$
- W_m=\tfrac12\left((m+1)^2a_m+(2-m^2)a_{m+1}
+W_m=\tfrac12\left((m+1)^2a_m+(2-m^2)a_{m+1}
                           +2\sum_{k\ge m+2}a_k\right),\qquad
  \sum_{k\ge h}a_k=\frac2{\pi(2h-1)} .
 $$
@@ -41,7 +41,7 @@ $$
 对每个 $n$，将 $1-K_n$ 写成沿二次幂的望远镜和。第 $m$ 层只在 $n>m$ 时有贡献，取 $r=\min(n,2m)$，增量为 $K_m-K_r$。条件于 $n>m$，以概率 $w_r/W_m$ 选 $m<r<2m$，以剩余概率 $W_{2m-1}/W_m$ 取 $r=2m$。写
 
 $$
- P_m^+(x)=\mathbb E_r[K_m(1-K_r)],\qquad
+P_m^+(x)=\mathbb E_r[K_m(1-K_r)],\qquad
  P_m^-(x)=\mathbb E_r[K_r(1-K_m)] .
 $$
 
@@ -57,7 +57,7 @@ $$
 第一式也可先截到 $m<M$，$M$ 为二次幂。此时右侧为 $\sum_{n\ge2}w_n(1-K_{\min(n,M)})$，误差至多 $W_M$。第二式用
 
 $$
- K_j(x)\le\min(1,(j|x|)^{-2}),\qquad
+K_j(x)\le\min(1,(j|x|)^{-2}),\qquad
  1-K_j(x)\le 2 j^2x^2 .
 $$
 

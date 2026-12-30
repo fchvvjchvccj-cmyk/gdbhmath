@@ -1,8 +1,8 @@
 # 用最大素因子确定最后一项，精确还原素数计数
 
-**Le Cao**　·　[22　因子取整与临界精度](../INDEX.md#t22)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [22　因子取整与临界精度](../INDEX.md#t22)
 
-2026-12-15 · [平方根截断](HALF-DIVISORS.md) · [只给各模数的总数](DIVISOR-TOTALS.md) · [小模数不能区分的两批数](CYCLE-COLLISIONS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [平方根截断](HALF-DIVISORS.md) · [只给各模数的总数](DIVISOR-TOTALS.md) · [小模数不能区分的两批数](CYCLE-COLLISIONS.md)
 
 **问题。** 上轮平方根截断对三个不同素因子都小于平方根的补数给出 $-2$。需要把哪些整除条件加回来？本篇先给出至多三、四个素因子时可以直接用的公式，再给出任意固定阶的递推。所有因子个数均计重数。下面是纸面推导，未作 Lean 核验。
 

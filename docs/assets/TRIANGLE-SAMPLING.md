@@ -1,8 +1,8 @@
 # 按对数平方的间距抽取终点，每个终点只检查一个频段
 
-**Le Cao**　·　[20　抽样、频谱与有符号能量](../INDEX.md#t20)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [20　抽样、频谱与有符号能量](../INDEX.md#t20)
 
-2026-12-15 · [局部平均的精确修正](TRIANGLE-MEANS.md) · [抽样尺度的反例](SAMPLING-LIMITS.md) · [只用素数的余弦公式](TRIANGLE-SPECTRUM.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [局部平均的精确修正](TRIANGLE-MEANS.md) · [抽样尺度的反例](SAMPLING-LIMITS.md) · [只用素数的余弦公式](TRIANGLE-SPECTRUM.md)
 
 **可直接用的判据。** 记 $R(x)=\log^2(2x)$。对中心化素数对数权，在黎曼猜想（RH）下，要把每个 $T(n)$ 控制到 $O(nR(n))$，只需在
 $N=\lfloor k\log^2(2k)\rfloor$ 这些终点上，各估计一个确定的交替余弦和。每个和只用前 $O(N/R(N))$ 项。第 4 节给出只含素数的完整公式。

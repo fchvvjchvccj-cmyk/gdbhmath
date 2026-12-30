@@ -1,8 +1,8 @@
 # 三角和增量的有理频率、截断能量和无限观测
 
-**Le Cao**　·　[17　增量过程与联合分布](../INDEX.md#t17)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [17　增量过程与联合分布](../INDEX.md#t17)
 
-2026-12-16 · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [有限命中条件下的光滑密度](CONDITIONAL-SAWTOOTH.md) · [有限段余数恢复](PRIME-RESIDUE-RECOVERY.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [有限命中条件下的光滑密度](CONDITIONAL-SAWTOOTH.md) · [有限段余数恢复](PRIME-RESIDUE-RECOVERY.md)
 
 **要分开的两个概念。** 单个随机变量 $B_0$ 有光滑密度。沿整数平移研究二阶相关时，过程的谱却全部落在有理频率。本篇列出每一条频率的系数，计算按分母截断后剩余的均方，并说明无限多未来增量怎样确定整体高度。以下为纸面论证，未作 Lean 核验。
 
@@ -14,6 +14,7 @@ $$
 F_j=\sum_\alpha c_F(\alpha)e(\alpha r)e(\alpha j)
 \quad\text{在 }L^2\text{ 中收敛},
 $$
+
 $$
 \boxed{\qquad
 c_{G-1}(a/q)=\frac1{\varphi(q)^2},\qquad
@@ -41,6 +42,7 @@ $$
 f_1(q)=\mu^2(q)(q/\varphi(q))^3,\qquad
 f_2(q)=\mu^2(q)(q/\varphi(q))^4\prod_{p\mid q}(1-p^{-2}),
 $$
+
 $$
 A_i=\prod_p(1-1/p)(1+f_i(p)/p)>0.
 $$

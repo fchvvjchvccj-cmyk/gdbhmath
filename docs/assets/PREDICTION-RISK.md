@@ -1,8 +1,8 @@
 # 给定逐项观测精度，下一项分拆数的最优预测误差
 
-**Le Cao**　·　[16　带噪预测与覆盖数](../INDEX.md#t16)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [16　带噪预测与覆盖数](../INDEX.md#t16)
 
-2026-12-16 · [基础预测界](INCREMENT-PREDICTION.md) · [筛选上界](PREDICTION-SCREEN.md) · [信息下界](NOISY-PREDICTION-LOWER.md) · [整段模拟](COUPLING-SCALES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [基础预测界](INCREMENT-PREDICTION.md) · [筛选上界](PREDICTION-SCREEN.md) · [信息下界](NOISY-PREDICTION-LOWER.md) · [整段模拟](COUPLING-SCALES.md)
 
 **结论。** 在共享随机余数模型里，读完 $2k$ 项后，预测接下来第一个偶数位置的值。若每项允许 $1/(10^4k)$ 的任意误差，最优平均绝对误差的量级为 $1/(k\log\log k)$。若误差小到 $k^{-1-\delta}$，$\delta>0$ 固定，最优量级变成 $1/(k\log k)$。下面给出中间精度的同阶上下界和转给整数样本时的范围。均为纸面推导，待独立复核，未作 Lean 核验。
 

@@ -1,8 +1,8 @@
 # 用路径矩阵测量相位，一次取得无偏且在两端精确的概率读数
 
-**Le Cao**　·　[05　量子振幅估计的最优常数](../INDEX.md#t05)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [05　量子振幅估计的最优常数](../INDEX.md#t05)
 
-2026-12-16 · [标准读数的九次中位数](RARE-AMPLITUDES.md) · [负部估计的分层应用](RARE-MEAN-LAYERS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [标准读数的九次中位数](RARE-AMPLITUDES.md) · [负部估计的分层应用](RARE-MEAN-LAYERS.md)
 
 [标准相位读数篇](RARE-AMPLITUDES.md)给出偶时钟、独立取中位数时的均方误差门槛。这里同时改制备和测量。正弦型探针态有[Berry 与 Wiseman 的先例](https://arxiv.org/pdf/quant-ph/0009117#page=2)，无偏估计也有[既有研究](https://arxiv.org/pdf/2301.00528#page=2)。下面直接推导这一组观测的有限方差公式，未作优先权判断。
 
@@ -13,7 +13,7 @@
 取任意整数 $q\ge2$，置 $\alpha=\pi/(q+1)$。用 $q$ 个时钟位置
 
 $$
- c_j=\sqrt{2/(q+1)}\,\sin(j\alpha),\quad 1\le j\le q,
+c_j=\sqrt{2/(q+1)}\,\sin(j\alpha),\quad 1\le j\le q,
  \qquad c_0=c_{q+1}=0 .
 $$
 
@@ -21,13 +21,13 @@ $$
 $(Bv)_j=(v_{j-1}+v_{j+1})/2$，两端外补零。若测得第 $k$ 个本征值 $\cos(k\alpha)$，报告
 
 $$
- \widehat p=\frac{1-\cos(k\alpha)/\cos\alpha}{2}\in[0,1].
+\widehat p=\frac{1-\cos(k\alpha)/\cos\alpha}{2}\in[0,1].
 $$
 
 本征向量为 $\sqrt{2/(q+1)}(\sin(jk\alpha))_{j=1}^q$，可作第一型离散正弦变换后读位置。在理想模型中，**不论 $q$ 奇偶**，
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  \mathbb E\widehat p=p,\qquad
  \operatorname{Var}(\widehat p)=
  \frac{q-1}{q+1}\tan^2\!\frac{\pi}{q+1}\ p(1-p).}\tag{1}
@@ -40,7 +40,7 @@ $$
 给定特征相位 $\phi$，时钟向量是 $v_j=c_j e^{i(j-1)\phi}$。令 $\lambda=\cos\alpha$，利用 $Bc=\lambda c$ 得
 
 $$
- (Bv)_j=e^{i(j-1)\phi}
+(Bv)_j=e^{i(j-1)\phi}
  \left(\lambda\cos\phi\,c_j+
  i\sin\phi\,\frac{c_{j+1}-c_{j-1}}2\right).
 $$
@@ -48,7 +48,7 @@ $$
 后一列与 $v$ 正交，因为 $\sum_j c_j(c_{j+1}-c_{j-1})=0$。它的平方范数为
 
 $$
- \sin^2\phi\,\frac{2\sin^2\alpha}{q+1}
+\sin^2\phi\,\frac{2\sin^2\alpha}{q+1}
       \sum_{j=1}^q\cos^2(j\alpha)
  =\sin^2\phi\sin^2\alpha\,\frac{q-1}{q+1}.
 $$

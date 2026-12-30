@@ -1,8 +1,8 @@
 # 从很少的删点反推共同余数，及随机目标的对照
 
-**Le Cao**　·　[01　稠密素数集的分拆损失](../INDEX.md#t01)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [01　稠密素数集的分拆损失](../INDEX.md#t01)
 
-2026-12-16 · [同时删点的最小代价](GOLDBACH-OVERLAP-COST.md) · [有限筛](SIEVE-OVERLAP.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [同时删点的最小代价](GOLDBACH-OVERLAP-COST.md) · [有限筛](SIEVE-OVERLAP.md)
 
 **问题。** 同余目标可以共用删点。反过来，若一批目标的共同删点代价特别小，能否读回某种同余信息？沿用[删点代价篇](GOLDBACH-OVERLAP-COST.md)的 $X,L,F,\ell,\mathcal G,S_N$。本篇为纸面推导，待独立复核。
 

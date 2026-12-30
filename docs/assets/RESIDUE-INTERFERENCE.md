@@ -1,8 +1,8 @@
 # 一次叠加查询能合并多少对余数的微小偏差
 
-**Le Cao**　·　[11　小模数识别与查询下界](../INDEX.md#t11)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [11　小模数识别与查询下界](../INDEX.md#t11)
 
-2026-12-16 · [重访同一行](COHERENT-RESIDUES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [重访同一行](COHERENT-RESIDUES.md) · [独立抽样](../cross-field/RESIDUE-STATES.md)
 
 **结论。** 在 $m$ 个模数的菜单上，若每对模数的联合分布相对共同参照的偏差至多 $\delta$，一次相干查询的等先验优势至多 $\delta\sqrt m/2$。这个平方根不能一般地去掉。下面给出只用普通整数余数加法的达到同阶的例子。它是有限分布的纸面构造，没有要求整数为真素数。
 
@@ -11,13 +11,13 @@
 允许任意共同参照分布 $U$，无须乘积性。设两种隐藏分布 $P_0,P_1$ 对任意地址 $d,e$（包括相同地址）都满足
 
 $$
- |P_{j,de}(a,b)-U_{de}(a,b)|\le\delta U_{de}(a,b),\qquad j=0,1 .
+|P_{j,de}(a,b)-U_{de}(a,b)|\le\delta U_{de}(a,b),\qquad j=0,1 .
 $$
 
 下标 $de$ 在本篇表示**联合**余数 $(q\bmod d,q\bmod e)$，等价于模 $[d,e]$。若可跳过查询，把空地址 1 也计入 $m$。一次查询保留地址，在各地址内做依赖相应余数的酉变换。则查询后两种平均态的迹距离满足
 
 $$
- \boxed{\displaystyle D\le
+\boxed{\displaystyle D\le
  \frac12\max_e\left(\sum_d\|K_{de}\|_{\rm op}^2\right)^{1/2}
  \le\delta\sqrt m,\quad
  K_{de}(a,b)=\frac{P_{0,de}(a,b)-P_{1,de}(a,b)}
@@ -27,7 +27,7 @@ $$
 去掉零边际项。将条件输入纯化，各地址权为 $p_d$，余数为 $a$ 时地址 $d$ 内的输出单位向量为 $v_{d,a}$，辅助寄存器包含在内。令 $V_d$ 的第 $a$ 列为 $\sqrt{U_d(a)}v_{d,a}$，$B=\bigoplus_d\sqrt{p_d} V_d$。两平均态之差就是 $BKB^*$。因为 $\|V_d\|_{\rm HS}=1$，
 
 $$
- \|BKB^*\|_1\le\|B\|_{\rm HS}\|KB^*\|_{\rm HS},\qquad
+\|BKB^*\|_1\le\|B\|_{\rm HS}\|KB^*\|_{\rm HS},\qquad
  \|KB^*\|_{\rm HS}^2=\sum_e p_e\sum_d\|K_{de}V_e^*\|_{\rm HS}^2 .
 $$
 
@@ -38,13 +38,13 @@ $$
 取 $r=2^k$，$m=2r$。取 $r$ 阶 Walsh 矩阵 $H$，元素为 $\pm1$，$H^\top H=rI$。取独立公平符号 $X_1,\ldots,X_r$。隐藏类别为 $\sigma=\pm1$，令
 
 $$
- Y_j=\sigma\,\operatorname{sgn}\left(\sum_i H_{ij}X_i\right).
+Y_j=\sigma\,\operatorname{sgn}\left(\sum_i H_{ij}X_i\right).
 $$
 
 遇到零和时，对每一列另用独立公平符号作符号值。全部单个符号公平。两个不同的 $X$ 相互独立，两个不同的 $Y$ 也相互独立。对 $Y_j,Y_k$，将 $H_{ij}X_i$ 当作新符号。两列的相对符号有一半为正、一半为负。交换两半保持第一列的和，使第二列的和变号，平局独立随机化保持此对称。左右各取一个符号则有
 
 $$
- \mathbb E_\sigma X_i Y_j=\sigma H_{ij}\gamma_r,\qquad
+\mathbb E_\sigma X_i Y_j=\sigma H_{ij}\gamma_r,\qquad
  \gamma_r=\frac{\mathbb E|X_1+\cdots+X_r|}{r}\asymp r^{-1/2}.
 $$
 
@@ -55,14 +55,14 @@ $$
 一次相干查询时用均匀地址，答案寄存器置于使余数加法产生相位 $e^{2\pi i q/p}$ 的傅里叶本征态。可在查询后按地址撤销该已知本征态。条件于某地址符号 $x$，其相位均值为
 
 $$
- \alpha_p+i\beta_p x,\qquad \alpha_p=-1/(p-1),\qquad
+\alpha_p+i\beta_p x,\qquad \alpha_p=-1/(p-1),\qquad
  \beta_p=\cot(\pi/(2p))/(p-1)\ge1/2 .
 $$
 
 等式由有限三角和，下界用 $\cos(\pi/(2p))\ge\sqrt3/2$ 及 $\sin u\le u$。两平均态之差在左右地址的交叉块为
 
 $$
- C_{ij}=\frac{\gamma_r}{r}H_{ij}\beta_i\beta'_j .
+C_{ij}=\frac{\gamma_r}{r}H_{ij}\beta_i\beta'_j .
 $$
 
 用特征值为 $\pm1$ 的可观测量

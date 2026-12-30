@@ -1,8 +1,8 @@
 # 同余分组至少漏掉多少允许的因子对
 
-**Le Cao**　·　[25　整除数据与相邻目标](../INDEX.md#t25)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [25　整除数据与相邻目标](../INDEX.md#t25)
 
-2026-12-16 · [剩余类判据](RESIDUE-TRANSFER.md) · [增量中的两类代价](SIGNED-DIVISOR-TRANSFER.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [剩余类判据](RESIDUE-TRANSFER.md) · [增量中的两类代价](SIGNED-DIVISOR-TRANSFER.md)
 
 本篇在有限剩余类上证明一个统一下界。分母是每侧由互素条件允许的有序类对数。全部推导在纸面上完成，未作 Lean 核验。
 

@@ -1,8 +1,8 @@
 # 逐次补查整除次数，为什么通常至少要查剩余素因子的一半
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [带符号的真实交替链](SIGNED-FACTOR-CHAINS.md) · [有限查询模型](HIDDEN-FACTOR-TRAILS.md) · [异常传播](EXCEPTION-PROPAGATION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [带符号的真实交替链](SIGNED-FACTOR-CHAINS.md) · [有限查询模型](HIDDEN-FACTOR-TRAILS.md) · [异常传播](EXCEPTION-PROPAGATION.md)
 
 **先说范围。** 这里研究用整除统计作证时，能否区分完整的真实变化行与允许逐行删减的候选集合。目标是排除一类只靠稀少补查就把整数上界压到真值的方案。结论没有给计算哥德巴赫分拆数的一般算法设下界。以下为纸面推导，未作 Lean 核验。
 

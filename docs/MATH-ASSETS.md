@@ -1,14 +1,118 @@
-# 按问题查找数学方法
+# 数学资产库
 
-**Le Cao**　·　[首页](../README.md)　·　[全部专题](INDEX.md)　·　[文件名索引](assets/README.md)
+整理　**Le Cao**　·　[首页](../README.md) · [总索引](README.md) · [专题综述与选题](contents/overview.md)
 
-先找与手头条件最接近的问题，再看最后一栏的适用范围。这里保留了分轮推导的顺序，同一篇可能出现多次。要逐篇查找，请用[专题索引](INDEX.md)。未收入本版的研究记录、脚本与形式化模块仅保留文字指引。
+2026-12-15 · [首页](../README.md) · [按课题阅读](RESEARCH.md) · [工作日志与历史裁决](worklog/README.md)
 
-## 80 篇独立引理与应用方法
+遇到新问题时，先按手上已有的条件选一行。每篇笔记给出可复用的命题、推导、原始材料和容易误用的边界。**各轮新推论为纸面论证，均待独立复核。** 其中引用的 Lean 定理只担保原文件中的声明。这里没有作外部文献优先权判断。
 
-[图谱与逐篇复核要点](MATH-ASSET-ATLAS.md) · [有限复核范围](MATH-ASSET-ATLAS.md#finite)
+[49 篇笔记的选题与复核清单](MATH-ASSET-REVIEW.md)给出逐篇建议。按本科选题的工作量初筛，21 篇可考虑独立选题，12 篇宜与相关内容合写，16 篇宜先拆小。清单另列证明状态、文献先例与答辩时值得追问的步骤。
 
-从研究笔记、论文、证明和计算方法中整理出以下专题。正文给出推导与使用边界，图谱列出纸面复核要点。本轮未执行有限检验或重编 Lean。
+## 压缩样本时保留全局可行性
+
+2026-12-30 · [来源、查重和验证范围](worklog/2026-12-30-witness-votes.md)
+
+| 手上的条件 | 建议读法 |
+|---|---|
+| 已有 $k$ 条记录和 $b$ 比特可选出合法解，希望只交无序子集 | [整段平移与保留原列表的选解方法](assets/PROPER-SIDE-SHIFT.md)、[常数较小的直接选端点法](assets/PROPER-SIDE-INFORMATION.md)，适用于任意符合关系 |
+| 短样本有统一小候选池，或可用少量禁位保证整批记录 | [用两个保留记录定位候选池](assets/SIGNATURE-POOL.md)，无限域、任意可行解约束，主定理已通过 Lean |
+| 每个原解至多选 $r$ 个位置，查询至多看 $k$ 位 | [单调测试与短样本候选池](assets/SPARSE-WITNESS-EXACT.md)、[非单调测试的最小状态数](assets/SPARSE-WITNESS-STATES.md)、[任意布尔测试的分块改进](assets/SPARSE-WITNESS-BLOCKS.md) |
+| 每块删一行后，仍能靠更早的行识别当前位置 | [见证也会被删时的信息量下界](assets/ORDERED-TRACE.md)，允许交错提问，已通过 Lean |
+| 解码器已按固定顺序取首个符合者，每行可取回答的一侧至多有 $k$ 个 | [临时记录与固定首选投票](assets/FIRST-CHOICE-VOTES.md)，任意解集，平方根级锚点，已通过 Lean |
+| 列表的正确键可避开每组两端，或允许位置可在保留整组后辨认 | [用首错定位各组](assets/GUARDED-LISTS.md)，固定组长和线性个初始组时，去比特后仍为线性长度，已通过 Lean |
+| 按固定顺序检查，输入遗漏某个约束，需要少数输入点触发外部检查 | [首个未命中集合](assets/FIRST-MISSED-SET.md)，两点足够且最优，含 [总输出控制](assets/FIRST-MISSED-GROWTH.md) |
+| 每个检查点需由有限个输入触发，还要约束不同检查点的总数 | [二点表按底集计费的对数阶匹配界](assets/FIRST-MISSED-RATIO.md)，已通过 Lean。[四点表按输入长度计费](assets/FIRST-MISSED-LOCAL.md)，同阶下界适用于任意固定点数 |
+| 改变单次触发点数，想知道何时所有输入的总费用才能统一线性 | [触发点数的对数门槛和变化范围](assets/FIRST-MISSED-WIDTH.md)。[局部计数表](assets/LOCAL-CARDINALITY.md)对任意嵌套清单的最坏倍数有统一的 $N^{1/r}$ 阶上界，要求亮齐初段时达到该阶 |
+| 只能用单点格检查，想知道最坏表容量及原、对偶条件的区别 | [单点最坏容量](assets/FIRST-MISSED-UNARY.md) 为对数平方阶，[原维和对偶维为一的分界](assets/FIRST-MISSED-DIMENSION-ONE.md)，均有 Lean 证明 |
+| 位置只在某个局部区域稀疏，允许多张合法选票 | [保留份数、类型和逐点正确率](assets/SPARSE-WITNESS-VOTES.md)，包括清单有界歧义的情形与同阶下界 |
+
+## 任意多行的并集、子空间和与净覆盖
+
+2026-12-29 · [从题型选方法](assets/PARTITION-CUT-GUIDE.md) · [复核记录](worklog/2026-12-28-partition-cuts.md)
+
+| 问题中的条件 | 可直接使用的结果 |
+|---|---|
+| $k$ 元集任取 $s$ 行，并的大小至多 $q$，$n>q\ge k$ | [$sk\ge16q$ 时的精确极值](assets/PARTITION-CUT-UNION-16.md)和全部取等族。[极值、取等和压缩稳定性](assets/PARTITION-CUT-UNION-STABILITY.md)已经 Lean 检查。 |
+| 允许多种大小同时参与，要比较不同抽样率 | [按大小加权及同时比较](assets/PARTITION-CUT-WEIGHTED-UNION.md)。[越界补偿与系数 $33/17$](assets/PARTITION-CUT-JOINT-MARGIN.md)允许所有权重共用同一组候选比例。另有[$s$ 重交的独立抽样范围](assets/PARTITION-CUT-UNION-16.md)。 |
+| 每组是不同颜色的子空间，各有可丢失的维数，需要联合取直和 | [同时转成集合选择](assets/PARTITION-CUT-EXTERIOR.md)，保留每类外积秩。附原始基向量回代、原始行数所需的局部条件和反链版本。 |
+| 已知外幂投影满秩，想从坐标族恢复所有取等空间 | [恢复唯一底空间](assets/PARTITION-CUT-EXTERIOR-RIGIDITY.md)，含多个次数和两行共同内乘的完整取等分类。程序能反向给出原始行上的非零外积。 |
+| 投影不满秩，或只知道离最大值差多少 | [缺行后仍有整体包含](assets/PARTITION-CUT-NEAR-BLOCK.md)给原始集合、外幂空间的同一门槛与大底集上的非平凡间隔。程序从边界层解出底空间。 |
+| 同时控制外代数矩阵核、像的关系或给多种外积禁令降次 | [核和像的共同计数](assets/PARTITION-CUT-ANNIHILATOR.md)与整数秩估计，只依赖输入次数表的分次界。 |
+| 多色、不同次数、各位置单独收缩，要求无公共小覆盖 | [沿分次记录追踪覆盖](assets/PARTITION-CUT-COVER-TRANSFER.md)，同时转移全部维数下界。附算法和证书。 |
+| 极值坐标族已知，但原始空间是否只有换基自由度 | [带符号的图](assets/PARTITION-CUT-TANGENT.md)可构造真的额外解。[完整逆像的损失](assets/PARTITION-CUT-FULL-LIFT.md)只在商空间解方程，有统一的精确门槛和损失任意维的反例。 |
+| $s$ 行外积恒为零，排除由 $s-1$ 维空间覆盖的解 | [显式线性范围和全部等号](assets/PARTITION-CUT-SHIFTED-MATCHING.md)、[逐参数样本检验](assets/PARTITION-CUT-MATCHING-SAMPLES.md)、[任意域的两行分类](assets/PARTITION-CUT-PAIR-CLASSIFICATION.md)及[原来的秩证明](assets/PARTITION-CUT-EXTERIOR-MATCHING.md)。程序恢复整块、中间构造或完整逆像。 |
+| 无 $s$ 匹配且无 $s-1$ 点覆盖，要最大大小和全部等号 | [三元集](assets/PARTITION-CUT-TRIPLES.md)与[四元集的全参数公式](assets/PARTITION-CUT-QUADRUPLES.md)、[更高次数的有限系列](assets/PARTITION-CUT-SHORT-LAYERS.md)及[任意行长的有效上界](assets/PARTITION-CUT-MISSING-STAR.md)。[大底集的纸面证明](assets/PARTITION-CUT-MATCHING-TRANSITION.md)使用近期预印本。 |
+| 删一点仍有最大匹配，或要求各色各选一行且互不相交 | [任意指定点集的分层极值和多色判据](assets/PARTITION-CUT-FULL-LAYERS.md)、[二元层](assets/PARTITION-CUT-FULL-PAIRS.md)、[四元交点](assets/PARTITION-CUT-RESILIENT.md)及[两种构造的分类](assets/PARTITION-CUT-RESILIENT-SHARP.md)。计数与构造给出实际选取或明确标明未判定。 |
+| 想把固定匹配大小和行长的无限问题变成有限问题 | [统一压缩和两层递推](assets/PARTITION-CUT-TWO-LAYERS.md)及[只读第一层的分支证明](assets/PARTITION-CUT-MATCHING-CORE.md)。证书检查器可脱离生成器运行。 |
+| 已有权重、点度或部分共同度，要匹配数或实际覆盖点 | [随机分块](assets/PARTITION-CUT-RANDOM-BLOCKS.md)、[匹配概率的可算下界](assets/PARTITION-CUT-MATCHING-MOMENTS.md)与[高点度覆盖](assets/PARTITION-CUT-DEGREE-COVER.md)。 |
+| 只禁止某些短差集 | [初等链估计](assets/PARTITION-CUT-DIFFERENCES.md)和[少量坐标的删除](assets/PARTITION-CUT-SPREAD.md)。在密度至少为多项式倒数且长度足够时，把反链的相对误差控制到 $O((1+\log(1/\rho))/n)$。 |
+| 各列任意重叠的包都能单独净省 $d$ | [第三列补差集与主项](assets/PARTITION-CUT-CHORE-PANEL.md)给出无解最多列数的相对误差 $O(\log d/d)$。[有限门槛](assets/PARTITION-CUT-CHORE-CORE.md)把单调负担分配的保证值缩到相邻两数。 |
+
+## 只限制局部链长、删点与备用匹配
+
+2026-12-29 · [按题型查条件](assets/PARTITION-CUT-GUIDE.md) · [查重与验证](worklog/2026-12-28-partition-cuts.md)
+
+| 问题中的条件 | 方法与边界 |
+|---|---|
+| 每个集合只要求在保留它所指定的少量点时限制链 | [分层分解与反向构造](assets/PARTITION-CUT-GUARDS.md)处理任意非负层权、任意对取子集封闭的允许秩集。上界与下界相差至多 $e$ 倍，适用于布尔格、部分赋值和子空间格 |
+| 各坐标独立但概率不同，或要估算可随样本改变中心的命中概率 | [整数区间选点](assets/PARTITION-CUT-WINDOWS.md)、[非均匀乘积的尺度](assets/PARTITION-CUT-PRODUCT.md)及[完整层的必要充分判据](assets/PARTITION-CUT-LAYERS.md)。只知道总均值与方差可能相差无界倍 |
+| 保留坐标分别付费，坐标内部还有不同可比关系 | [小偏序上的点覆盖](assets/PARTITION-CUT-PRODUCT-ORDER.md)和[带标记的辅助链流](assets/PARTITION-CUT-LIFT.md)分别估计整体量级与相对损失。逐点收益也可用[有理链价格](assets/PARTITION-CUT-CHAIN-PRICES.md)给出有限上界 |
+| 删去未被使用的点不改变最优选择 | [删点后换元](assets/PARTITION-CUT-FLOW.md)把各最优值层的反链一起计数。图匹配特例利用成对交换，给出精确二阶矩和未匹配点的加权上界 |
+| 每个供应者能靠至多两个大包及任意多个二元包达标 | [二元备用包](assets/PARTITION-CUT-CHORE-PAIRS.md)允许不同供应者使用不同点集，得到这个范围内负担分配多出件数的第二项。整体论证为纸面证明 |
+| 每个方案允许有限个任意大的包，另有随参数增长的三元包 | [极小改盖](assets/PARTITION-CUT-CHORE-DROP.md)同时用例外包数及剩余每包超出两点的总量，后者为 $O(\sqrt d)$ 时保住平方根。另有[配对、外点和多条路的合并](assets/PARTITION-CUT-CHORE-BLOCKS.md)。局部费用比较及条件链上界有 Lean 证明 |
+
+## 多次观察、图的组合和多重集合染色
+
+2026-12-28 · [按题型选工具](assets/PARTITION-CUT-GUIDE.md) · [证明、查重与运行记录](worklog/2026-12-28-partition-cuts.md)。每个位置对哪些对象可以区分给出一张图。可以先用图参数，也可直接用三元组和取整。
+
+| 问题中的条件 | 方法及可用的结论 |
+|---|---|
+| 各位置混淆规则不同，允许缺席、删项或不同的误差集 | [各图样的正交分解](assets/PARTITION-CUT-ORTHOGONAL.md)给容量估计，保留不正交时的交叉项 |
+| 成功位置集合只需符合任意向上封闭规则 | [双向压缩与还原](assets/PARTITION-CUT-RULES.md)将组合图的 Lovász 数转为位置集上的线性规划。类别变体给出矩阵形式 |
+| 希望跳过上述线性规划 | [只看最贵的失败](assets/PARTITION-CUT-SINGLETON.md)给出一个倒数和条件以及不同阈值的等号判别 |
+| 每轮都不许三个点两两成功，要求每对至少成功奇数 $d$ 次 | [逐组三点取整与邻域递推](assets/PARTITION-CUT-TRIANGLE.md)给出 $R(3;2d,d)$ 的奇数上界，并证明 $d=3,5,7,9$ 的精确值。[度数平方和与二分](assets/PARTITION-CUT-BIPARTITE.md)另给渐近系数 $54/23$ 和可执行的带权单图算法 |
+| 所有边恰有 $s$ 种颜色，要估计 $k$ 点公共颜色接近临界值时的点数 | [总编辑误差与矩阵秩](assets/PARTITION-CUT-CRITICAL.md)对固定 $k$ 的临界窄带给出线性上界 |
+| 部数随颜色数增大，用色比例允许趋近 1 | [团密度差额和分组算法](assets/PARTITION-CUT-MOMENTS.md)控制两个局部误差。[用一个顶点的缺色集合计秩](assets/PARTITION-CUT-STAR.md)给临界上界 $r+O_k(r-s)$，三角形折点有独立的 Lean 证明 |
+| $k\ge4$，需要在高密度段再降一个量级 | [四个点的三种配对](assets/PARTITION-CUT-FOUR.md)在正重复预算的临界窄带给出 $O_k(b+r/\sqrt b)$，$b=r-s$。预算为零时给精确值 |
+| 构造大量点，同时控制每对的颜色下限与每组三点的公共颜色上限 | [二次偏移、二元补偿](assets/PARTITION-CUT-SHIFTS.md)和[相邻素数幂的构造](assets/PARTITION-CUT-ADJACENT.md)在相应线段内给出 $\Omega(r/(\log r)^2)$ 的临界下界。[前缀层与三坐标进位](assets/PARTITION-CUT-PREFIX.md)进一步提高到 $\Omega(r/\log r)$，无需附加整除条件 |
+
+## 每列至多选一个集合与图样计数
+
+[可补回点对的精确计数](assets/PARTITION-CUT-PAIRS.md)适合希望选出的包两两不交，且每列除了两块都能用其他列的点对补回的情形。[混合大小的备用块](assets/PARTITION-CUT-MIXED.md)允许在同一次消元中使用奇数块和偶数块，给出只需部分位置保证是点对的结果。完整 Lean 证明覆盖从原始列到统一门槛的推导。计算工具支持用 `--least-pairs` 反求每列所需的点对数。
+
+[偏导和点覆盖](assets/PARTITION-CUT-JACOBIAN.md)适用于允许自由补入若干块的交叉集合对。每个点只看一个优先块，再用可补齐关系构造二分图点覆盖。$116\le k\le d$ 时，只要每列有 $k-2$ 个大小为 2 或 3 的块就得到二分门槛，允许完全没有二元块。Lean 入口 · 带费用的纸面公式与证书程序。
+
+[按点的重复出现次数计数](assets/PARTITION-CUT-HITS.md)对 $d\ge k\ge9902$ 去掉短块数量假设，仍要求每块至少两点。另得所有 $k$ 一致的 $104$ 倍界及覆盖码上下界至多相差 7 行的推论。原始列定理已通过内核重放。由单调物品分配的等价式得到 $n+\log_2 n+\frac12\log_2\log_2 n+O(1)$，其中余项有界。可用程序查询物品数、指定点上界和实际命中行。可单独使用条件概率单调时的反链上界和指定点分别命中不同块的计数。
+
+[每一列可各自选点](assets/PARTITION-CUT-LOCAL.md)。给定 $k$ 块每列合计至多 $k+d$ 个点，允许所有列的并集任意大。文中还给出对有依赖布尔变量的一般估计，图样只指定部分坐标时直接使用各自的长度。
+
+[两层切分](assets/PARTITION-CUT-SLICES.md)在公共底集上给出覆盖码五行、单调物品分配五件的误差界。每块至少两点、$d\ge k\ge4002$ 时无解列数至多 $0.9B(d)$，允许单点时为 $\max\{k-1,\min(30B(d),B(d+5))\}$。不同底集上的无解列数在纸面证明下至多 $\max\{k-1,49B(d)\}$。边际证书允许有零概率的单词，一般定理只比较各图样自己的边际。
+
+2026-12-28 · [复核、先例与适用边界](worklog/2026-12-28-partition-cuts.md)。下面按事先能保证的条件区分。共同点是先确定哪些选择可以留到最后，再把未能替换的选择编码，让两个编码相容时直接拼出解。
+
+| 输入或目标 | 可复用工具 |
+|---|---|
+| 每列单独能做到并集大小减包数至少 $d$，允许重叠 | [跨列覆盖](assets/PARTITION-CUT-UNIFORM.md)给出 $N>927\cdot2^d$ 的充分条件、单调负担分配及完整 Lean 证明。[更紧的界](assets/RAINBOW-COVER-GAIN.md)另给严格改进和求解器。 |
+| 每包有自己的正整数费用，或按张成维数计收益 | [变价与子空间](assets/PARTITION-CUT-PRICES.md)控制总费用，也给出不能脱去线性条件的反例。 |
+| 要求所选集合不交，或所选子空间构成直和 | [保留单点、按块切分和上下影](assets/PARTITION-CUTS.md)同时处理不同底集，另给覆盖数组的一段精确值。 |
+| 图样只填入部分坐标，不同图样的删项数和纠错半径不同 | [按同一顺序删项](assets/PARTITION-CUT-STABILITY.md)给出容量界，附 Lean 证明。二元情形还可控制接近等号时的支撑。 |
+| 完全图的每对顶点需被分开两次，成本按参加次数计 | [立方体边界与奇偶投影](assets/PARTITION-CUT-BOUNDARY.md)给出最优量级的支撑稳定性，以及整次幂附近一段精确阶梯。 |
+
+## 多表配对与同时凑和
+
+2026-12-27 · [按输入选择方法](assets/RAINBOW-SELECTION.md) · [Lean、求解器与研究台对照](worklog/2026-12-27-rainbow-selection.md)。每行选一个候选，哪些行互相影响、选完要观察什么，决定了适用的计数方法。各篇分别标明形式化范围与纸面推导。
+
+- 选不共点的对或整组根可用[二点矩与积和式同余](assets/RAINBOW-ALGEBRA.md)、[多元公共根](assets/RAINBOW-FIBERS.md)、[任意次数的结式与容量分配](assets/RAINBOW-TRANSFERS.md)。
+- 统计不同结果可用[有禁差时的和值数](assets/RAINBOW-TOTALS.md)和[多种观测与整体平移类](assets/RAINBOW-PROJECTION.md)。
+- 允许每种资源多次使用可用[平移模式计数](assets/RAINBOW-PATTERNS.md)和[抗删构造与逐资源计价](assets/RAINBOW-MENUS.md)。
+- 先后顺序和临时删项会影响可选性时，见[在线策略、最坏余量和分层](assets/RAINBOW-RESERVES.md)。
+- 连续区间、带孔平移和固定行数下的三种精确保留量，见[窗口与形状](assets/RAINBOW-WINDOWS.md)。
+
+## 全项目提炼，80 篇可独立查阅的数学笔记
+
+2026-12-18 · Le Cao · [专题图谱与逐篇复核要点](MATH-ASSET-ATLAS.md) · [原始材料和 Lean 声明目录](asset-sources/README.md) · [有限复核方案](MATH-ASSET-ATLAS.md#finite)
+
+从研究笔记、论文、证明和计算方法中整理出以下专题。正文给出推导与使用边界，图谱列出纸面复核要点。有限复核脚本待计算环境执行，本轮未重编 Lean。
 
 - [定长和值与多组分配](MATH-ASSET-ATLAS.md#group-1)，8 篇。选读[偶数个不同整数凑定和的精确抗删除次数](assets/ROBUST-EVEN-SUMS.md)。
 - [横截、有限域染色与超图分拆](MATH-ASSET-ATLAS.md#group-2)，7 篇。选读[抛物线染色迫使每个非零差至少出现三次](assets/PARABOLA-DIFFERENCES.md)。
@@ -30,8 +134,8 @@
 | 手上的问题 | 可以取走什么 | 复用时要检查什么 |
 | --- | --- | --- |
 | [能否看完配对情况再挑左端](assets/SHORT-REFLECTION-TRANSFER.md) | 对完整约数核做二点上筛，把短区间素数均方转为每个中心的绝对误差和 | 先沿邻居求和，左端可逐位置取绝对值。截断核须先补全 |
-| [低相位能在两侧持续越界吗](assets/NEARBY-PHASE-AVERAGES.md) | 若 [C0006 专题](INDEX.md#t41) 所选首频超过 $47/50$，两侧各有正比例邻居下降超过 $11/25$。另有整段相位的均方跳幅式 | 保留奇异级数权。每个频率单独得到的邻居集合不能直接取交 |
-| [原来亏损的格子会怎样变化](assets/NEARBY-CELL-RECOVERY.md) | [C0007 专题](INDEX.md#t42) 原格平均为 $35/12$。除占比趋零的格外，每格两侧都有正比例邻居越过 $23/12$ | 固定原格。改用邻居自己的格须处理块长变化和尾格 |
+| [低相位能在两侧持续越界吗](assets/NEARBY-PHASE-AVERAGES.md) | 若 [C0006](conjectures/C0006.md) 所选首频超过 $47/50$，两侧各有正比例邻居下降超过 $11/25$。另有整段相位的均方跳幅式 | 保留奇异级数权。每个频率单独得到的邻居集合不能直接取交 |
+| [原来亏损的格子会怎样变化](assets/NEARBY-CELL-RECOVERY.md) | [C0007](conjectures/C0007.md) 原格平均为 $35/12$。除占比趋零的格外，每格两侧都有正比例邻居越过 $23/12$ | 固定原格。改用邻居自己的格须处理块长变化和尾格 |
 | [更短邻窗还能配平真配对标签吗](assets/NEARBY-PRIME-LABELS.md) | 固定模数后正比例邻居有均匀负例对照。两侧微调权重还能精确配平增长阶数的位置矩和对数矩 | 两类补数素性相反。指数查询下界限改权后独立重抽 |
 | [剔除少量和值还剩多少不共端点的配对](assets/NEARBY-PRIME-MATCHINGS.md) | 任意剔除 $o(T)$ 种和值，仍有约 $T/L$ 份互不重复用边的匹配，每份覆盖几乎所有中段素数 | 每份可混用许多和值，不能指定某个和值必须出现 |
 | [整批抽取一个和值的所有分拆](assets/RANDOM-SUM-TREES.md) | 无放回抽 $K\sim\lambda L/2$ 个和值，素数图局部趋于均值 $\lambda$ 的泊松分枝树。用固定森林与短环分开核对同色影响 | 素数表固定。事后挑选和值不享有同一极限 |
@@ -56,9 +160,9 @@
 | [向量抵消对量子判号有什么用](assets/QUANTUM-SIGN-ENTROPY.md) | $B\ge\Gamma_1$ 时 Holevo 信息至少为 $2d(B\Vert\Gamma_1)$ | 编码者只看地址。正交字符表验证常数 |
 | [怎样共用所有谱截点](assets/MIXED-STATE-SCALES.md) | 主项的加权平方和有绝对上界，正余项总迹由一次相对熵控制 | 有限维混合态，参照态覆盖支撑 |
 | [目标先发提示是否有帮助](assets/QUANTUM-SIGN-FEEDBACK.md) | 提示与消息合计信息至少为 $2B\log(1/\Gamma_2)-O(1)$，独立乘积符号的 $\Gamma_2$ 相乘 | 一次经典提示后发量子态，计入先验关联 |
-| [真反射行上的两种抽样](assets/REFLECTION-SIGN-FEEDBACK.md) | [C0001](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-mobius-reflection-l1) 和 [C0005 专题](INDEX.md#t40) 的单格与整行试验均有提示费用下界 | 整行另需总质量下界，仍有例外目标 |
+| [真反射行上的两种抽样](assets/REFLECTION-SIGN-FEEDBACK.md) | [C0001](conjectures/C0001.md) 和 [C0005](conjectures/C0005.md) 的单格与整行试验均有提示费用下界 | 整行另需总质量下界，仍有例外目标 |
 | [按数据自行选区间和模数](assets/C0007-ADAPTIVE-GRIDS.md) | 短窗内估计向量权替换误差和逐格素数对主项，分格可随目标改变 | 固定向量权，区间数和模数受限，按目标平均 |
-| [公开格子后分辨真素数对与预筛样本](assets/C0007-PAIR-TEST.md) | 免费给出 [C0007 专题](INDEX.md#t42) 的块号、余类和两个区间，条件互信息 $O(\log L)$ 时成功率为 $1/2+o(1)$ | 好目标上的公平试验。给出完整位置后成功率趋于 1 |
+| [公开格子后分辨真素数对与预筛样本](assets/C0007-PAIR-TEST.md) | 免费给出 [C0007](conjectures/C0007.md) 的块号、余类和两个区间，条件互信息 $O(\log L)$ 时成功率为 $1/2+o(1)$ | 好目标上的公平试验。给出完整位置后成功率趋于 1 |
 
 ## 专题，筛后谱恢复、真素数的配对标记与量子判别
 
@@ -70,7 +174,7 @@
 | [正频率的一段够不够恢复整张表](assets/WEIL-SINGLE-BAND.md) | 单段宽 $O(M/\log W)$，同一份谱对所有位置的误差可达 $e^{-AK}$ | ζ 零点按重数，单给纵坐标须知道带内实部。局部谱须正定并带权 |
 | [允许多少错位、缺测和整段损坏](assets/WEIL-BAND-ROBUSTNESS.md) | 部分质量配对给出位置误差界，多频段的中位数容许少于一半的坏带 | 权重总误差与读数计算误差分开付费 |
 | [如何为所有位置共用一张摘要表](assets/WEIL-BAND-MOMENTS.md) | 按整数大小分层并移去公共相位，只存 $O(M/\log W)$ 个分段矩 | 每个复数需 $O(K)$ 位的充分精度，构造时仍要访问原谱 |
-| [读数差多少会影响原猜想](assets/WEIL-REFLECTION-READOUT.md) | 筛后约数矩控制 [C0005 专题](INDEX.md#t40) 的逐行误差，未决位置按 [C0007 专题](INDEX.md#t42) 各格剩余额度计费 | 尚未获得固定幂次截断或逐偶数配对下界 |
+| [读数差多少会影响原猜想](assets/WEIL-REFLECTION-READOUT.md) | 筛后约数矩控制 [C0005](conjectures/C0005.md) 的逐行误差，未决位置按 [C0007](conjectures/C0007.md) 各格剩余额度计费 | 尚未获得固定幂次截断或逐偶数配对下界 |
 | [两种标签能否匹配大量矩而保持分散](assets/ALTERNATING-MOMENT-MATCHING.md) | $m$ 个交替点、$d$ 维切比雪夫空间，单点概率可压到 $2/(m-d)$，另有精确线性规划对偶 | 必须含常数，普通矩与对数矩可同时匹配，允许实权重 |
 | [真素数的补数多久从素数变成合数](assets/GOLDBACH-PRIME-RUNS.md) | 在原短段例外界下，多数可用格中沿同余子列合计至少有常数倍 $\sqrt M/L^2$ 次下降 | 对目标和格子分别留例外，模数可按对数幂增长 |
 | [带噪连续相位能分辨多细](assets/SIEVED-BAND-RESOLUTION.md) | 对预筛候选上的任意分布，给定指数精度时恢复带宽量级为 $M/\log W$ | 模型给出特征函数，不能移作真实零点清单下界 |
@@ -80,7 +184,7 @@
 
 ## 专题，反射跨格时的整数配对与两条筛限
 
-2026-12-18 · 从 [C0007 专题](INDEX.md#t42) 的分格配额中提取。第一篇适用于任意有限对合。后两篇保留模 35 每格人数和双端避 3 人数。均为纸面推导，待独立复核。
+2026-12-18 · 从 [C0007](conjectures/C0007.md) 的分格配额中提取。第一篇适用于任意有限对合。后两篇保留模 35 每格人数和双端避 3 人数。均为纸面推导，待独立复核。
 
 | 手上的问题 | 可以取走什么 | 复用时要检查什么 |
 | --- | --- | --- |
@@ -90,7 +194,7 @@
 
 ## 专题，逐偶数的反射相位、倍长窗与符号判别
 
-2026-12-17 · 十篇纸面推导，待独立复核。令 $L=\log M$，$\nu=4/\pi$，$\mathfrak S=\mathfrak S(M)$。先看[真实窗口估计](assets/DYADIC-TRUE-ENERGY.md)和[猜想 C0002](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-mobius-reflection-dyadic-deficit)比较目标，再按需要查证明。这里的频率作用于剥去固定素因子后的组号对数。整组估计没有假设黎曼零点的对关联猜想。
+2026-12-17 · 十篇纸面推导，待独立复核。令 $L=\log M$，$\nu=4/\pi$，$\mathfrak S=\mathfrak S(M)$。先看[真实窗口估计](assets/DYADIC-TRUE-ENERGY.md)和[猜想 C0002](conjectures/C0002.md)比较目标，再按需要查证明。这里的频率作用于剥去固定素因子后的组号对数。整组估计没有假设黎曼零点的对关联猜想。
 
 | 手上的问题 | 可以取走什么 | 复用时要检查什么 |
 | --- | --- | --- |
@@ -124,7 +228,7 @@
 
 ## 专题，反射相位的固定频带、短窗口与量子行号信息
 
-2026-12-17 · 十一篇纸面推导，待独立复核，未作 Lean 核验或优先权判断。查逐偶数充分条件先读前两行，查平均估计读第五至七行，查信息量限制读第八、九行。末两行解释平均检验可能漏掉什么。同步修正预筛局部因子和两批标记表主系数，原有量级保留。
+2026-12-17 · 十一篇纸面推导，待独立复核，未作 Lean 核验或优先权判断。查逐偶数充分条件先读前两行，查平均估计读第五至七行，查信息量限制读第八、九行。末两行解释平均检验可能漏掉什么。同步修正[预筛局部因子](research-diffraction/REFLECTION-SIEVE.md)和[两批标记表主系数](research-diffraction/REFLECTION-MASK.md)，原有量级保留。
 
 | 手上的问题 | 可以取走什么 | 复用时要检查什么 |
 | --- | --- | --- |
@@ -160,7 +264,7 @@
 
 ## 专题，从量子相位读数到反射亏损、整数判别与异常传播
 
-2026-12-16 · 十篇纸面推导，待独立复核，未作 Lean 验证或文献优先权判断。接续量子相位研究、跨学科余数态和[真实分拆间距](assets/GOLDBACH-SPACING.md)。前三篇以 $L=\log M$ 计。相位是组号对数的傅里叶频率。没有把它们当成黎曼零点，也没有证明逐点反射猜想。
+2026-12-16 · 十篇纸面推导，待独立复核，未作 Lean 验证或文献优先权判断。接续[量子相位研究](research-quantum/README.md)、[跨学科余数态](cross-field/RESIDUE-STATES.md)和[真实分拆间距](assets/GOLDBACH-SPACING.md)。前三篇以 $L=\log M$ 计。相位是组号对数的傅里叶频率。没有把它们当成黎曼零点，也没有证明逐点反射猜想。
 
 | 手上的问题 | 可以取走什么 | 复用时要检查什么 |
 | --- | --- | --- |
@@ -201,7 +305,7 @@
 
 ## 专题，莫比乌斯反射的符号信息、倍长窗和量子读数
 
-2026-12-16 · 十篇纸面推导，待独立复核，未作 Lean 核验或优先权判断。接续量子相位第七轮、负质量对偶与[尾项信息](assets/TAIL-SIGN-INFORMATION.md)。记 $L=\log M$，$D=\lfloor M^{1/3}\rfloor$。$W(S)$ 在同组同乘积相消后取绝对值，$E_S$ 等到不同乘积也在组内相消才取绝对值。$\mathcal D_2$ 再把倍长窗口内的组相加后取负部。
+2026-12-16 · 十篇纸面推导，待独立复核，未作 Lean 核验或优先权判断。接续[量子相位第七轮](research-quantum/README.md)、[负质量对偶](research-geometry/GROUP-FLOW.md)与[尾项信息](assets/TAIL-SIGN-INFORMATION.md)。记 $L=\log M$，$D=\lfloor M^{1/3}\rfloor$。$W(S)$ 在同组同乘积相消后取绝对值，$E_S$ 等到不同乘积也在组内相消才取绝对值。$\mathcal D_2$ 再把倍长窗口内的组相加后取负部。
 
 | 手上的问题 | 可以取走什么 | 复用时要检查什么 |
 | --- | --- | --- |
@@ -501,11 +605,11 @@
 | [一个反例必须在合数行上留下什么](assets/SQUARE-SHIFT-STABILITY.md) | 筛后总量的逐点稳定性、合数乘积的大筛估计、式 (15a) 与 (16)。每层可走零至三步时，平方位移的四分支判据可容许单步增加 $n/\log^5 n$ | 这些归约只用经典结果。四分支要求多个赋值尺度，合数偏差的局部估计未证 |
 | [沿平方位移能保留原合数覆盖吗](assets/SQUARE-SHIFT-SIEVE.md) | 对每个大偶数，除任意固定对数幂比例的下标外有大量新分拆。中心少表示且模 3 许可时，可要求原补数是二或三个不同大素数之积 | 用线性筛和傅里叶替换。剩余下标仍足以容纳幂次稀疏的异常 |
 | [需要多少不同终点才有能量矛盾](assets/SQUARE-SHIFT-ENERGY.md) | 整段平方的二阶界、短段三阶界、带指定因子的 $B_k$ 构造、允许不同节点选不同位移的分支能量界 | $29/450$ 和 $29/675$ 依赖 Droll。增长阶与少表示点另用 Wang。均须找到真实后继 |
-| [解析输入、量词与反模型](assets/GOLDBACH-ENERGY-INPUTS.md) | 四篇指定来源及后续工作的核对、八项工具的适用范围、短步允许增量的指数 $<25/33$、强化的孤立缺口构造与有限核验记录 | 预印本声明与本轮核验分列。少表示个数上界不能替换能量下界 |
+| [解析输入、量词与反模型](assets/GOLDBACH-ENERGY-INPUTS.md) | 四篇指定来源及后续工作的核对、八项工具的适用范围、短步允许增量的指数 $<25/33$、强化的孤立缺口构造与计算环境复现记录 | 预印本声明与本轮核验分列。少表示个数上界不能替换能量下界 |
 
 ## 专题，中心三角和、对关联与逐点分拆
 
-2026-12-15 · 本专题十三篇独立编排。文中的推广与归约是纸面证明，未作 Lean 核验。
+2026-12-15 · 本专题十三篇独立编排。涉及素性证书仓库时，均以 原版本 为准。文中的推广与归约是纸面证明，未作 Lean 核验。
 
 [中心三角和题面](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/c6a5a42cd0b842eec733443a0beacaa839792dba/research/problems/goldbach/routes/rh-grh-windows/tasks/L-goldbach-centered-triangle-log-saving.json)要求在黎曼猜想（RH）下，把 $z(n)=\Lambda(n)-1$ 的累加量 $T(N)=\sum_{a,b\ge1,\ a+b\le N}z(a)z(b)$ 控制在 $O(N\log^2 N)$。若只关心这道题，先看反射窗。若还想控制 $\psi(N)-N$，先看方差判据。若关心每个偶数的表示，从合数折叠读到异常传播与孤立例外。
 
@@ -643,13 +747,13 @@
 | --- | --- | --- |
 | 每组独立可行，共同选择会冲突 | 跨组冲突度至多 1 时，孤点与冲突边各压成一份资源。每组有至少两个候选即可用 Hall 取独立横截 | Erdős 617 的 Lean 引理 |
 | 要用尽量少的块分拆超图 | 单边之外只许用 $r+1$ 点完全块时，每个边不交大块节省 $r$ 个块。先把最小分拆转成最大打包 | Erdős 719 的双向归约 |
-| 要证明最坏反例一定很密 | 最大化达标组数 $F$ 与 $\binom nd$ 的比，取最小极值集。只要删一点损失 $l$ 且 $nl\le dF$ 就能继续删，须有 $n>d$ | 临界重数层的纸面推导 |
-| 子集条件数量指数增长 | 若右端只依赖总质量且为凹函数，按单位质量收益排序查前缀。若要构造整数点，再用次模函数取等集合对并封闭 | 分组理论第 2 节 |
-| 连续局部交换会重复使用位置 | 保留交换占用的原始位置，沿互异标签的简单路径只传播至多两个可选位置 | 端点归约第 6 节 |
-| 想用一小段覆盖控制无限尾部 | 若正差避开 $[1,q-1]$ 和 $[H,W-1]$，每个长 $W$ 的整数窗至多容纳 $\lceil H/q\rceil$ 项。倒数尾和另需原题的集合条件 | 区间容量与尾和模块 |
-| 只保存少量统计量，担心精度不足 | 先用向内、向外交换求可行乘积的两个端点。若端点跨过判定线，再补矩。$d$ 项的前 $d$ 个精确幂和能恢复乘积 | 格点端点与牛顿恒等式 |
-| 平均估计很好，仍要排除每个例外 | 在稀疏的尺度抹去目标所需的全部候选，再算统计量变化。若原上界仍成立，就找到了该组信息的局限 | 离散均方的删项反例 |
-| 想用少数幂差区分许多素数 | 在同一指数表中，以两项之差的加法阶逐一代表不同素数时，指数数目至少比标签多 1 | `LucasForest.forest`及适用边界 |
+| 要证明最坏反例一定很密 | 最大化达标组数 $F$ 与 $\binom nd$ 的比，取最小极值集。只要删一点损失 $l$ 且 $nl\le dF$ 就能继续删，须有 $n>d$ | [临界重数层的纸面推导](RESEARCH-TRANSFER.md) |
+| 子集条件数量指数增长 | 若右端只依赖总质量且为凹函数，按单位质量收益排序查前缀。若要构造整数点，再用次模函数取等集合对并封闭 | [分组理论第 2 节](RESEARCH-THEORY.md) |
+| 连续局部交换会重复使用位置 | 保留交换占用的原始位置，沿互异标签的简单路径只传播至多两个可选位置 | [端点归约第 6 节](RESEARCH-ENDS.md) |
+| 想用一小段覆盖控制无限尾部 | 若正差避开 $[1,q-1]$ 和 $[H,W-1]$，每个长 $W$ 的整数窗至多容纳 $\lceil H/q\rceil$ 项。倒数尾和另需原题的集合条件 | [区间容量](RESEARCH-METHODS.md)与尾和模块 |
+| 只保存少量统计量，担心精度不足 | 先用向内、向外交换求可行乘积的两个端点。若端点跨过判定线，再补矩。$d$ 项的前 $d$ 个精确幂和能恢复乘积 | [格点端点](RESEARCH-TRANSFER.md)与[牛顿恒等式](RESEARCH-DISK-TRANSFER.md) |
+| 平均估计很好，仍要排除每个例外 | 在稀疏的尺度抹去目标所需的全部候选，再算统计量变化。若原上界仍成立，就找到了该组信息的局限 | [离散均方的删项反例](worklog/2026-12-12-twice-prime-order-density.md) |
+| 想用少数幂差区分许多素数 | 在同一指数表中，以两项之差的加法阶逐一代表不同素数时，指数数目至少比标签多 1 | `LucasForest.forest`及[适用边界](RESEARCH-PRIME-BRIDGES.md) |
 
 ## 可以继续检验的问题
 
@@ -659,3 +763,7 @@
 4. **立方取整的总变差。** [原猜想](assets/SQUARE-DIGITS.md)要求 $q\le B^{1/2-\epsilon}$ 时，给定任意输入余数，立方读数都趋于均匀。[曲线取整](assets/CURVED-ROWS.md)已给出这个范围内几乎所有余数的结论。[对偶相位估计](assets/DUAL-CURVATURE.md)将逐行范围扩大到 $q=o(B^{6/17})$。剩余问题是让不同频率共用同一线性项，控制它们的平方和。
 5. **例外维数的剩余范围。** $E_\nu$ 非空时，[首次例外与维数](assets/TILT-ONSET.md)在 $2\nu+c_*\le1$ 时给出 $2\nu-D(\nu)\ge c_*$，[已有构造](assets/TILT-SPECTRUM.md)可取等。若 $2\nu+c_*>1$，能否用大量斜率同时满足逼近的条件改进[逐对上界](assets/FAREY-OVERLAP.md)中的平均项，或构造一个反例？
 6. **两个点对同时出现时怎样分类。** [均分端点](assets/STEINER-ENDPOINT.md)处理了 $v\ge88,\ k=3(v-4)/4$。[对缺失块的条件平均](assets/STEINER-DENSE-PAIRS.md)将 $v\ge10004$ 时的分类推进到 $k\le v-5$。在 $k=v-4$，两份点对族的不交并给出无完整星的反例。允许这种第三类后，是否穷尽该层取等族？还可以研究如何降低对 $v$ 的要求。
+
+## 复用记录如何追溯
+
+主仓的相对链接可直接打开。模和集、无序表示、矩阵迹、Eisenstein 三元表示、位置博弈、群上排列和中心化莫比乌斯和来自主仓 Git 历史。E0a 记录位于 ，E3 记录位于 。完整命题的核验、历史回执与新推论的状态须分别查证。

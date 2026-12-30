@@ -1,8 +1,11 @@
 # 只交换数值相邻的两项，如何控制所有组的误差
 
-**Le Cao**　·　[43　定长和值与多组分配](../INDEX.md#t43)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [43　定长和值与多组分配](../INDEX.md#t43)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-1)　·　[数学资产库](../MATH-ASSETS.md)
 
 升序不同整数的相邻间距至多 $\Delta$。将其全部分入 $h\ge2$ 组，各组的正件数固定。整数目标的总和正确，每批组的目标和均不低于同样多件中最小者的和。则有一种分组满足
+
 $$
 \max_i |e_i|\le \lfloor(h-1)\Delta/2\rfloor,\qquad e_i=\text{实际和}_i-\text{目标和}_i .
 $$
@@ -13,4 +16,4 @@ $$
 
 **取等。** 奇数个连续整数各自成组，每个目标都是中位数，任何分组都达到界。若每组至少两项，这个取等例便不适用。
 
-**推导线索**　RESEARCH-EXCHANGE §3。
+**推导线索**　[RESEARCH-EXCHANGE](../RESEARCH-EXCHANGE.md) §3。

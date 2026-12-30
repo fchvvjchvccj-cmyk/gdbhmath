@@ -1,8 +1,8 @@
 # 同一个偶数的不同素数分拆，端点能挤得多近
 
-**Le Cao**　·　[15　分拆间距与转移路径](../INDEX.md#t15)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [15　分拆间距与转移路径](../INDEX.md#t15)
 
-2026-12-16 · [有限筛](SIEVE-OVERLAP.md) · [局部乘积](TRIANGLE-VARIATION.md) · [反射奇偶公式](REFLECTION-PARITY.md) · [半次跳跃](HALF-JUMP.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [有限筛](SIEVE-OVERLAP.md) · [局部乘积](TRIANGLE-VARIATION.md) · [反射奇偶公式](REFLECTION-PARITY.md) · [半次跳跃](HALF-JUMP.md)
 
 **用途。** 全文使用真实素数。先对每个指定的偶数给出近距离端点数的上界，再说明分拆数达到正常量级时，哪些间距占主要部分。正下界只对有足够分拆的目标使用。以下为纸面推导，待独立复核。
 

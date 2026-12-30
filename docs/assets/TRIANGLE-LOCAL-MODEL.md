@@ -1,8 +1,8 @@
 # 真实中心三角和在对数幂长度内的统一局部近似
 
-**Le Cao**　·　[04　中心三角和的局部分布与极值](../INDEX.md#t04)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [04　中心三角和的局部分布与极值](../INDEX.md#t04)
 
-2026-12-16 · [邻点增量](TRIANGLE-NEIGHBORS.md) · [有限段锯齿估计](SAWTOOTH-BLOCKS.md) · [长段正负大值](TRIANGLE-LONG-RUNS.md) · [典型区间的极差](TRIANGLE-TYPICAL-EXTREMES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [邻点增量](TRIANGLE-NEIGHBORS.md) · [有限段锯齿估计](SAWTOOTH-BLOCKS.md) · [长段正负大值](TRIANGLE-LONG-RUNS.md) · [典型区间的极差](TRIANGLE-TYPICAL-EXTREMES.md)
 
 **结论速读。** 在一个很长的样本段中任选一个整数 $n$，也可以先指定它所在的一个余数类。沿 $n$ 两侧走至多 $(\log X)^A$ 步，中心三角和相对于起点的全部变化，除以 $n$ 后，可同时用一个周期函数相对于起点的变化来近似。误差取整段最大值后，其类内平均仍趋于零。$A$ 可以是任意固定正常数。本文为纸面推导，依赖[共同目标公式](COMMON-GOLDBACH-TARGETS.md)，未作 Lean 核验。
 

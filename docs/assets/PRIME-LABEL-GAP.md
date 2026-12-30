@@ -1,6 +1,8 @@
 # 不同素分母标签的近碰撞何时只能来自重排
 
-**Le Cao**　·　[46　六阶能量、碰撞计数与格点](../INDEX.md#t46)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-4)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [46　六阶能量、碰撞计数与格点](../INDEX.md#t46)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-4)　·　[数学资产库](../MATH-ASSETS.md)
 
 每个标签 $p$ 带值 $a_p/p$，其中分母为互异素数，$p\nmid a_p$。取两列长度 $h$ 的标签，允许重复。把各标签重数之差记为 $c_p$，令 $D$ 是 $c_p\ne0$ 的分母之积。若两列分数和之差的绝对值小于 $1/D$，且 $|c_p|<p$，则两列重数完全相同。
 

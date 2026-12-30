@@ -1,8 +1,8 @@
 # 清空一个指定偶数的素数分拆，三角和至少要变化多少
 
-**Le Cao**　·　[14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)
 
-2026-12-16 · [分拆间距](GOLDBACH-SPACING.md) · [相邻分拆](PAIRED-DELETIONS.md) · [同时误差界](BALANCED-TRIANGLE-ERROR.md) · [总表](ISOLATED-JUMP-MODEL.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [分拆间距](GOLDBACH-SPACING.md) · [相邻分拆](PAIRED-DELETIONS.md) · [同时误差界](BALANCED-TRIANGLE-ERROR.md) · [总表](ISOLATED-JUMP-MODEL.md)
 
 **要区分的量。** 本文讨论允许把部分真素数的权降到零、其余权至多加倍时，中心三角和相对原值的最小变化。下界适用于任意指定的充分大偶数，上界也可先指定目标再选权。另一条关于影响宽度的下界只用于成对的正负改权。以下为无条件纸面推导，待独立复核。
 

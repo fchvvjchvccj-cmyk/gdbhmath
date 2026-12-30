@@ -1,6 +1,8 @@
 # 从接近最小的子批和值锁定必须使用的物件
 
-**Le Cao**　·　[43　定长和值与多组分配](../INDEX.md#t43)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [43　定长和值与多组分配](../INDEX.md#t43)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-1)　·　[数学资产库](../MATH-ASSETS.md)
 
 从 $1,\ldots,n$ 中选 $m$ 项，和为 $T_m+d$，$T_m=m(m+1)/2$。升序记为 $a_i$。向量 $(a_i-i)$ 单调不减，非负，最大不超过 $n-m$，总和为 $d$。反过来每个这样的向量都唯一给出一个候选集合。
 
@@ -10,4 +12,4 @@
 
 余下多项时，总余量不唯一决定余项集合。仍可将它作为一组，与小偏移的另一批分别枚举上述分拆并检查交叠。
 
-**推导线索**　RESEARCH-TARGETS §1。
+**推导线索**　[RESEARCH-TARGETS](../RESEARCH-TARGETS.md) §1。

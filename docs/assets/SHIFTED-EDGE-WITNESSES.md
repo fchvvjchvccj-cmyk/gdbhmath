@@ -1,8 +1,8 @@
 # 一个合数有多个小因子，怎样合并证据而不重复用边
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [带同余条件的度数](SHIFTED-PRIME-DEGREES.md) · [两目标交替链](SIGNED-FACTOR-CHAINS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [带同余条件的度数](SHIFTED-PRIME-DEGREES.md) · [两目标交替链](SIGNED-FACTOR-CHAINS.md)
 
 目的在于同时做到两件事。每条边确实只出现在一个目标里。每个相邻层上的边质量又要接近两端指定的素数分布，不能让有很多合数证据的整数占用过多流量。以下为纸面推导，未作 Lean 核验。
 

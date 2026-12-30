@@ -1,8 +1,8 @@
 # 用整除次数之差给两个偶数的分拆增量作证
 
-**Le Cao**　·　[25　整除数据与相邻目标](../INDEX.md#t25)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [25　整除数据与相邻目标](../INDEX.md#t25)
 
-2026-12-16 · [上一轮增量界](PRIME-ENDPOINT-EDITS.md) · [匹配证书](CAPACITATED-MATCHING.md) · [异常传播](EXCEPTION-PROPAGATION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [上一轮增量界](PRIME-ENDPOINT-EDITS.md) · [匹配证书](CAPACITATED-MATCHING.md) · [异常传播](EXCEPTION-PROPAGATION.md)
 
 **用途。** 给定两个偶数，选一份顶点分组即可得到分拆增量上界。取全部分组中的最小值，可以准确读出只保留有符号整除次数和候选合数标签时还剩多少不确定性。以下为纸面证明，未作 Lean 核验。
 

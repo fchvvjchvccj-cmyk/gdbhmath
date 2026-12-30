@@ -1,8 +1,8 @@
 # 保留至少 1−δ 比例的素数，最多能让多少偶数失去分拆
 
-**Le Cao**　·　[01　稠密素数集的分拆损失](../INDEX.md#t01)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [01　稠密素数集的分拆损失](../INDEX.md#t01)
 
-2026-12-16 · [有限尺度删点代价](GOLDBACH-OVERLAP-COST.md) · [指数平滑转移](ABEL-PRIME-TRANSFER.md) · [余数高阶矩](RESIDUE-HIGH-MOMENTS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [有限尺度删点代价](GOLDBACH-OVERLAP-COST.md) · [指数平滑转移](ABEL-PRIME-TRANSFER.md) · [余数高阶矩](RESIDUE-HIGH-MOMENTS.md)
 
 **文献起点。** [Alsetri 与 Shao，Acta Arithmetica 218 (2025)](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/218/3/115837/density-versions-of-the-binary-goldbach-problem) 给出相对密度任意接近 1 而两两和漏掉正比例偶数的素数子集。其[定理 1.1 及第 2 节](https://arxiv.org/pdf/2405.18576#page=3)使用了局部余数障碍。本篇追问最大的遗漏比例如何依赖于删点比例，并同时考虑分拆损失一部分的情形。下列首项是项目内的纸面推导，待独立复核，未作优先权判断。
 

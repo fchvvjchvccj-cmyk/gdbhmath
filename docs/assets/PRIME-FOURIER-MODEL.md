@@ -1,8 +1,8 @@
 # 让素数的傅里叶近似同时保留指定模数和可能的例外特征
 
-**Le Cao**　·　[19　共同目标与许可类](../INDEX.md#t19)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [19　共同目标与许可类](../INDEX.md#t19)
 
-2026-12-16 · [上一轮的选模方法](RESIDUE-SAWTOOTH.md) · [配对误差](FOURIER-PAIR-TRANSFER.md) · [共同目标公式](COMMON-GOLDBACH-TARGETS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [上一轮的选模方法](RESIDUE-SAWTOOTH.md) · [配对误差](FOURIER-PAIR-TRANSFER.md) · [共同目标公式](COMMON-GOLDBACH-TARGETS.md)
 
 **目标。** 已经指定模数 $q$ 时，若把一个素因子从 $q$ 中删去，原来区分的余数类可能合并。这里保留完整的 $q$，把可能出现的一个例外实特征写进模型。在模型以外的素数处使用截断的 Ramanujan 和。下面只估计单列的傅里叶误差。模型本身可以带符号，不能把它当作素数集合。全文为纸面推导，未作 Lean 核验。
 

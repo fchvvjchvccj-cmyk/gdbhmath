@@ -1,8 +1,8 @@
 # 一个光滑有理权，何时向下取整就能数出素数行
 
-**Le Cao**　·　[22　因子取整与临界精度](../INDEX.md#t22)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [22　因子取整与临界精度](../INDEX.md#t22)
 
-2026-12-16 · [区间计数](DIVISOR-TAIL-OBSERVATIONS.md) · [临界截断](RATIONAL-FACTOR-THRESHOLD.md) · [可分离的对数矩](FACTOR-LOG-MOMENTS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [区间计数](DIVISOR-TAIL-OBSERVATIONS.md) · [临界截断](RATIONAL-FACTOR-THRESHOLD.md) · [可分离的对数矩](FACTOR-LOG-MOMENTS.md)
 
 **用途。** [按约数选区间](ORDERED-DIVISORS.md)已给出硬截断的逐行计数。这里让两个因子的权精确互补，保留一个符号确定、可量化的余项。在 $D$ 为 $M^{2/3}$ 的固定正比例时，只用三次有理权就能使这个余项一致趋于零。下面为纸面推导，未作 Lean 核验。
 

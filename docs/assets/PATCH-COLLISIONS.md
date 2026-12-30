@@ -1,8 +1,11 @@
 # 看完数据再选覆盖块，何时仍能用碰撞数作界
 
-**Le Cao**　·　[46　六阶能量、碰撞计数与格点](../INDEX.md#t46)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-4)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [46　六阶能量、碰撞计数与格点](../INDEX.md#t46)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-4)　·　[数学资产库](../MATH-ASSETS.md)
 
 有限点集 $V$ 带非负权 $w_x$，固定有序关系 $R$。选至多 $d$ 个块，每块的任意有序点对都满足 $R$，包括自身。令 $U$ 为其并，则
+
 $$
 w(U)^2\le d\sum_{(x,y)\in R}w_xw_y.
 $$

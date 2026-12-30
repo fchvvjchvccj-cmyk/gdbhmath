@@ -1,8 +1,8 @@
 # 覆盖一批补数，至少要动用多少种大素因子
 
-**Le Cao**　·　[28　条件归约和覆盖障碍](../INDEX.md#t28)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [28　条件归约和覆盖障碍](../INDEX.md#t28)
 
-2026-12-15 · [前一轮的因子替换问题](EXCEPTION-PROPAGATION.md) · [自由匹配](FACTOR-MATCHING.md) · [有理式表](RATIONAL-TRANSFER.md) · [奇偶与重数](ROUGH-PARITY.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [前一轮的因子替换问题](EXCEPTION-PROPAGATION.md) · [自由匹配](FACTOR-MATCHING.md) · [有理式表](RATIONAL-TRANSFER.md) · [奇偶与重数](ROUGH-PARITY.md)
 
 **用途。** 若要用合数因子证明某个偶数没有素数分拆，先允许免费处理带小因子的补数。剩余候选中，一种大素因子能处理多少？本篇证明，想处理固定正比例的剩余候选，所用素数的倒数和必须有固定正下界。这个约束允许看完全部数据再选因子。
 

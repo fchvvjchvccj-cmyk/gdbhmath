@@ -1,8 +1,8 @@
 # 平方取整的两个均匀性阈值
 
-**Le Cao**　·　[29　多层取整与曲线读数](../INDEX.md#t29)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [29　多层取整与曲线读数](../INDEX.md#t29)
 
-[多层取整的局部盒方法](QUOTIENT-DIGITS.md)
+[数学资产库](../MATH-ASSETS.md) · [多层取整的局部盒方法](QUOTIENT-DIGITS.md) · [原始商信息问题](../worklog/2026-12-15-lucas-dual-freq.md) · [频率与相位圆弧](../worklog/2026-12-08-sixth-energy-astra-spectral-arcs.md)
 
 从整数 $0,\ldots,B-1$ 中等概率取 $X$。已知 $X\bmod q$ 后，能多好地预测 $\lfloor X^2/B\rfloor\bmod q$？这里 $1\le q\le B$ 为整数，两者可以有公因子，$q$ 不必整除 $B$。本篇取完整输入区间，给出两个不同的临界指数。全部推导为纸面证明。
 
@@ -81,11 +81,12 @@ $$
 
 * **逐格。** 直接乘系数上界，得 $\max_b|T_b(H)|\le N^{1-1/P+o(1)}$。
 * **整行。** 先对 $b$ 用正交性。相同模 $q$ 频率合并，每组至多 $O(1+H/q)$ 项。组内用 Cauchy 不等式，得
-  $$
-  \sum_b |T_b(H)|^2
+
+$$
+\sum_b |T_b(H)|^2
   \ll q(1+H/q)\min(1/q,1/H)^2 H N^{2-2/P+o(1)}
   \ll N^{2-2/P+o(1)}.
-  $$
+$$
 
 分段数 $O_m(\log(2N))$ 可吸收。分别对最大范数、二范数用三角不等式，后一项再用 $\sum_b|T_b|\le\sqrt q\,\|T\|_2$。最终
 

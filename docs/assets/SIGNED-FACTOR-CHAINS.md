@@ -1,8 +1,8 @@
 # 两个不同偶数的真实变化行能否接成大量交替迹
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [原来的半素数链](PRIME-ENDPOINT-CHAINS.md) · [多种合数证据](SHIFTED-EDGE-WITNESSES.md) · [补查次数](ADAPTIVE-PRIME-QUERIES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [原来的半素数链](PRIME-ENDPOINT-CHAINS.md) · [多种合数证据](SHIFTED-EDGE-WITNESSES.md) · [补查次数](ADAPTIVE-PRIME-QUERIES.md)
 
 **要推进的一步。** 上轮在一个目标里任选正负两组半素数。本篇的每条正边必须只在新目标中出现，每条负边必须只在旧目标中出现，符号由两个实际素数条件决定。路径还要尽量均匀地使用隐藏的大素因子。以下为纸面推导，未作 Lean 核验。
 

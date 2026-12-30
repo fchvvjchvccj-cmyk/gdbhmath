@@ -1,8 +1,8 @@
 # 扰动总量、前缀平方和与三角和损失之间的定量关系
 
-**Le Cao**　·　[18　同零点改权与反推](../INDEX.md#t18)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [18　同零点改权与反推](../INDEX.md#t18)
 
-2026-12-16 · [反射窗](REFLECTED-WINDOWS.md) · [三角和反推能量](REVERSE-WINDOW-ENERGY.md) · [达到上界的素数分块](PRIME-BLOCK-PERTURBATIONS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [反射窗](REFLECTED-WINDOWS.md) · [三角和反推能量](REVERSE-WINDOW-ENERGY.md) · [达到上界的素数分块](PRIME-BLOCK-PERTURBATIONS.md)
 
 **主结论。** 写 $M=\sqrt X\log(2X)$。若素数权的改变量总和至多为 $Mg$，且前缀平方和、逐窗能量分别受 $M^3$、$M^2$ 控制，则改变量自身的三角和至多为 $O(M^2\log(2g))$。在 $4\le g\le X^{1/6}$ 的范围内，有支撑在真实素数上的例子达到这个尺度。对原权与改变量的交叉项，第 2 节另给出条件上界。
 

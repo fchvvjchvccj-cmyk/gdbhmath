@@ -1,8 +1,8 @@
 # 只知道迹的单侧界，连续查到第几次幂才够
 
-**Le Cao**　·　[30　稀疏幂迹与共轭计数](../INDEX.md#t30)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [30　稀疏幂迹与共轭计数](../INDEX.md#t30)
 
-[原来的正核估计和递推式来源](TRACE-GROWTH.md)
+[数学资产库](../MATH-ASSETS.md) · [原来的正核估计和递推式来源](TRACE-GROWTH.md)
 
 **结论。** 固定任意正整数 $N$。设 $A$ 是 $d$ 阶矩阵，谱半径为 $R$，$d\ge1$。若希望对每个这样的矩阵总能找到 $1\le k\le M$ 使
 

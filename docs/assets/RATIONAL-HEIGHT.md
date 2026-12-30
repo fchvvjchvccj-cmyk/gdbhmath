@@ -1,6 +1,8 @@
 # 共分母下怎样证明一个新读数不能免费线性合成
 
-**Le Cao**　·　[48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-6)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [48　Lucas 递推、幂表与代数恒等式](../INDEX.md#t48)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-6)　·　[数学资产库](../MATH-ASSETS.md)
 
 在域 $K$ 的有理函数域中，既约式 $p/q$ 的高度为分子分母次数的最大值，零函数高度取零。若 $p/q=r/s$，$q,s$ 非零且 $p,q$ 互素，则 $q\mid s$，写 $s=qh$ 即有 $r=ph$。故既约表示高度最小。
 

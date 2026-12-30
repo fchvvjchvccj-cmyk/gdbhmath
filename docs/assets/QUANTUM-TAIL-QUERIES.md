@@ -1,8 +1,8 @@
 # 量子补查整除表，何时判零能比计数便宜
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [经典补查范围](TAIL-QUERY-RANGE.md) · [成员查询模型](PRIME-OBSERVATION-CHANNELS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [经典补查范围](TAIL-QUERY-RANGE.md) · [成员查询模型](PRIME-OBSERVATION-CHANNELS.md) · [量子查询与重新分配](../research-quantum/QUERIES.md)
 
 **问题。** [真实半素数路径](TAIL-QUERY-LOWER.md)能产生许多独立替换。若从全合数基准只翻一条，量子算法可能用搜索省去平方根。下面把基准改到路径数的中间层，保持免费报告相同，得到整个参数段上的匹配上下界。结论取决于是否可以直接查询素数行的入选位。以下是纸面推导，沿用前篇的真实路径供给。
 

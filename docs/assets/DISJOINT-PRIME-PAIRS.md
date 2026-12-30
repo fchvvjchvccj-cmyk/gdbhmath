@@ -1,8 +1,8 @@
 # 一段连续偶数的分拆可以怎样避免重复使用素数
 
-**Le Cao**　·　[19　共同目标与许可类](../INDEX.md#t19)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [19　共同目标与许可类](../INDEX.md#t19)
 
-2026-12-16 · [因子匹配](FACTOR-MATCHING.md) · [共同目标公式](COMMON-GOLDBACH-TARGETS.md) · [统一分拆下界](EXCEPTIONAL-CLASS-FACTOR.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [因子匹配](FACTOR-MATCHING.md) · [共同目标公式](COMMON-GOLDBACH-TARGETS.md) · [统一分拆下界](EXCEPTIONAL-CLASS-FACTOR.md)
 
 **用途。** [因子匹配篇](FACTOR-MATCHING.md)中，一个选项占用一个素数。这里每次选一个分拆，同时占用两个素数。固定目标以后，每个素数的补数唯一，可以直接核算旧选择挡住多少新选择。以下为纸面推导，未作 Lean 核验。
 

@@ -1,8 +1,8 @@
 # 对数权的前缀误差为一个对数时，分拆缺口最长有多长
 
-**Le Cao**　·　[20　抽样、频谱与有符号能量](../INDEX.md#t20)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [20　抽样、频谱与有符号能量](../INDEX.md#t20)
 
-2026-12-15 · [合数折叠](FOLDED-MODULI.md) · [真素数子集中的孤立例外](ISOLATED-EXCEPTIONS.md) · [三角和与能量的差距](SIGNED-ENERGY-GAP.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [合数折叠](FOLDED-MODULI.md) · [真素数子集中的孤立例外](ISOLATED-EXCEPTIONS.md) · [三角和与能量的差距](SIGNED-ENERGY-GAP.md)
 
 **答案。** 若一个集合的对数总权在每个 $X$ 都等于 $X+O(\log X)$，那么 $X$ 附近连续没有两数分拆的长度至多为 $O(\log\log X)$。这个量级能达到。每个充分大的二次幂两侧都能出现这样的缺口。第 5 节给出更强的构造，在每个 $[X,2X]$ 内同时安排 $\gg\log X/\log\log X$ 段这样的缺口，并保持每个固定模数上的互素类分布。
 

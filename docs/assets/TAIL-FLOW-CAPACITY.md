@@ -1,8 +1,8 @@
 # 同一批路径怎样同时控制端点用量和内部顶点负担
 
-**Le Cao**　·　[23　真实端点的最大歧义](../INDEX.md#t23)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [23　真实端点的最大歧义](../INDEX.md#t23)
 
-2026-12-16 · [分层流的割估计](LAYERED-FLOW-LOSS.md) · [真实端点度数](TAIL-DEGREE-PROFILE.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [分层流的割估计](LAYERED-FLOW-LOSS.md) · [真实端点度数](TAIL-DEGREE-PROFILE.md)
 
 [上轮流量估计](LAYERED-FLOW-LOSS.md)只给首末点加容量。这次允许观察任一素因子名下的全部行，所以内部顶点也要限流。下文将逐层容量和首末供给不足统一计算。以下为纸面推导，未作 Lean 核验。
 

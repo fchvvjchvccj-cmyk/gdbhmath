@@ -1,10 +1,10 @@
 # 第七轮 · 符号恢复、尾项的不可见位置与判存成本
 
-**Le Cao**　·　[13　符号判别与倍长窗编码](../INDEX.md#t13)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [13　符号判别与倍长窗编码](../INDEX.md#t13)
 
 续篇见[第八轮整行符号的信息下界](C0005-03-INFORMATION.md)，采用 C0005 共用加权分数和量化观测。
 
-2026-12-16 · [第六轮](ROOT-PAIR-INFORMATION.md) · [分组与真实算术](TAIL-SIGN-MASS.md) · [混合矩与反例](TAIL-SIGN-BLIND.md) · [多筛限定理](TAIL-SIGN-CUTS.md)
+2026-12-16 · [第六轮](ROOT-PAIR-INFORMATION.md) · [分组与真实算术](TAIL-SIGN-MASS.md) · [混合矩与反例](TAIL-SIGN-BLIND.md) · [多筛限定理](TAIL-SIGN-CUTS.md) · [验证记录](../worklog/2026-12-16-info-tail.md)
 
 **本轮结论。** 先合并再取绝对值确实能增加抵消，收益在真实 $M=4^7$ 上就不满足次模性。候选版本还存在与符号无关的障碍，凡反射到真素数的列都消失在整个尾项向量中。在 $4^{11}$ 和 $4^{21}$ 的临界前一档，完整尾项存在判存碰撞，真候选分支却可以由单个精确绝对读数排除全部零实现。后一个读数的成本必须含精度。这里没有证明或反驳真实 $\Lambda$ 的 $E=o(M)$ 或最终 $N_{\{3,5,7,11\}}\le M$。
 
@@ -17,27 +17,34 @@
 ### 固定真实表也可作的符号判别实验
 
 另有一个把代数抵消与比特严格联系起来的抽样方式。固定任意非零向量 $F$，按 $\Pr(I=r)=|F_r|/E$ 抽取行号。只透露 $U=I_S$，预测被抽中行的符号 $V=\operatorname{sgn}F_I$。抽样对象是行号，真表没有随机化。由[质量公式](TAIL-SIGN-MASS.md)立即得到
+
 $$
- P_{\rm err}^{\rm Bayes}(V\mid U)=\frac{\Delta_S}{2E},\qquad
+P_{\rm err}^{\rm Bayes}(V\mid U)=\frac{\Delta_S}{2E},\qquad
  H(V\mid U)=\sum_{s:P_s+Q_s>0}\frac{P_s+Q_s}{E}
        H_2\left(\frac{P_s}{P_s+Q_s}\right),
 $$
+
 $$
- \boxed{\frac{\Delta_S}{E}\le H(V\mid U)\le H_2\left(\frac{\Delta_S}{2E}\right).}
+\boxed{\frac{\Delta_S}{E}\le H(V\mid U)\le H_2\left(\frac{\Delta_S}{2E}\right).}
 $$
+
 左界用 $H_2(x)\ge2\min(x,1-x)$，右界用凹性。组内或纯或各半可达左界，组内少数比例相同可达右界。观察完整行号后符号熵为零，所以这也是从 $I$ 压到 $I_S$ 损失的符号互信息范围。再剥去 $p$，额外损失恰为 $I(V;I_S\mid I_{S\cup\{p\}})$。即使分组质量的边际抵消为零，该信息损失也可以严格为正，例如合并正负质量分别为 $(3,1)$ 和 $(2,1)$ 的两组。两组多数符号一样，条件概率不同。这个实验不测量隐藏表判存变量 $Y$ 的熵。
 
 ## 2. 已知振幅还缺多少符号
 
 条件于 $a$，有 $m$ 个非零振幅，故 $H(\sigma\mid a)=m$ 比特，$\sum |F_r|$ 和全部绝对值都没有新增符号信息。对分组和 $T_s$，令
+
 $$
- n_s(t)=\#\{\epsilon\in\{-1,1\}^{m_s}:\sum_{r_S=s}a_r\epsilon_r=t\}.
+n_s(t)=\#\{\epsilon\in\{-1,1\}^{m_s}:\sum_{r_S=s}a_r\epsilon_r=t\}.
 $$
+
 给定可行的精确报告 $t$，后验在 $\prod_s n_s(t_s)$ 个点上均匀，
+
 $$
- H(\sigma\mid a,T=t)=\sum_s\log_2 n_s(t_s),\qquad
+H(\sigma\mid a,T=t)=\sum_s\log_2 n_s(t_s),\qquad
  I(\sigma;T\mid a)=\sum_s H(T_s\mid a).
 $$
+
 后式取条件均值。给定该报告后，定长无误恢复全符号还需且只需 $\lceil\log_2\prod_s n_s(t_s)\rceil$ 位，用可行编号即可。统一最坏成本再取最大。若限逐个查符号，该编号上界未必可用。
 
 * 组内等幅为 $a_0>0$ 时，$n_s(t_s)=\binom{m_s}{(m_s+t_s/a_0)/2}$。组和只给二项分布的熵，至多 $\log_2(m_s+1)$ 位。即便正负质量完全抵消，仍可能有 $\binom{m_s}{m_s/2}$ 种符号。
@@ -48,28 +55,36 @@ $$
 ## 3. 统一观测菜单与精确计数
 
 $D=\lfloor M^{1/3}\rfloor,\ R=\lfloor(M-1)/(D+1)\rfloor,\ L=\log M$。令
+
 $$
- v_r(q)=\log r\log q\ \mu((M-q)/r)\,\mathbf1_{r\mid M-q,\ (M-q)/r>D},\quad
+v_r(q)=\log r\log q\ \mu((M-q)/r)\,\mathbf1_{r\mid M-q,\ (M-q)/r>D},\quad
  w(q)=\Lambda(M-q)\log q
 $$
+
 （无效分母下直接取 0）。以向量 $v(q)$ 附加 $w(q)$ 为最后一个坐标。用符号 $e[u]$ 记可加向量的形式单项式，乘法 $e[u]e[v]=e[u+v]$，不假设对数乘积有任何未证的独立性。对反射对 $n,q=M-n$，$\ell,r$ 为两侧合法位，轨道因子为
+
 $$
- 1+\ell x e[v(n)]+ r y e[v(q)]+\ell r xy z e[v(n)+v(q)] .
+1+\ell x e[v(n)]+ r y e[v(q)]+\ell r xy z e[v(n)+v(q)] .
 $$
+
 逐块乘完取本块的 $[x^ay^d]$，再乘全部块，得 $\sum h(g,u)z^g e[u]$。任意下列菜单 $f$ 与报告 $t$ 的**确切**计数为
+
 $$
- Z_f(t)=\sum_{u:f(u)=t}\sum_g h(g,u),\qquad Z_{0,f}(t)=\sum_{u:f(u)=t}h(0,u).       \tag{1}
+Z_f(t)=\sum_{u:f(u)=t}\sum_g h(g,u),\qquad Z_{0,f}(t)=\sum_{u:f(u)=t}h(0,u).       \tag{1}
 $$
+
 固定量化也可并入 $f$。这是有限恒等式，不保证对任意实代数表达式能高效判等。任一非空报告的候选熵 $\log_2 Z_f(t)$，零侧非空才定义零侧熵 $\log_2 Z_{0,f}(t)$。令 $Y=\mathbf1_{G_X>0}$，$p=Z_0/Z$，则
+
 $$
- I(Y;f\mid\mathcal O)=H_2(p)-\sum_{t:Z_f(t)>0}\frac{Z_f(t)}Z H_2\!\left(\frac{Z_{0,f}(t)}{Z_f(t)}\right),\qquad
+I(Y;f\mid\mathcal O)=H_2(p)-\sum_{t:Z_f(t)>0}\frac{Z_f(t)}Z H_2\!\left(\frac{Z_{0,f}(t)}{Z_f(t)}\right),\qquad
  H(X\mid f,\mathcal O)=\log_2 Z-H(f\mid\mathcal O).
 $$
+
 $\mathcal O$ 固定基准报告。若另加一位 $W$ 在零侧必为 1，$s=\Pr(W=1)>0$，则 $I(Y;W\mid\mathcal O)=H_2(p)-sH_2(p/s)$。当 $s$ 固定而 $p$ 很小时约为 $p\log_2(1/s)$。例如 $k=11,cH=690$ 的 $W=X_{4192297}$ 有 $s=43/57$ 且 $2^{-41419}<p<2^{-41418}$。真值 0 排除全部零表。这个 $W$ 又能从[绝对振幅的一个素因子标记](TAIL-SIGN-BLIND.md)得到。
 
 ### 精确小表和大规模的成本
 
-取 $M=16$、$0<cH<2$。枚举全部 72 张表，零表 12 张。表中数字是**仅给该行菜单**并取真候选报告所得的 $(Z_f,Z_{0,f})$，下一列为该分支的剩余比特。$b_\eta=O(\log_2(2+ML^3/\eta))$ 指以绝对精度 $\eta$ 量化一项的传输上界，非判存所需精度的保证。$n_S=\#\{r_S:2\le r\le R\}$。单符号按负、零、正三值编码。
+取 $M=16$、$0<cH<2$。计算环境枚举全部 72 张表，零表 12 张。表中数字是**仅给该行菜单**并取真候选报告所得的 $(Z_f,Z_{0,f})$，下一列为该分支的剩余比特。$b_\eta=O(\log_2(2+ML^3/\eta))$ 指以绝对精度 $\eta$ 量化一项的传输上界，非判存所需精度的保证。$n_S=\#\{r_S:2\le r\le R\}$。单符号按负、零、正三值编码。
 
 |新增菜单|$M=16$ 真报告|剩余表熵|一般生成与精度|
 |---|---:|---:|---|
@@ -94,9 +109,11 @@ $M=16$ 时 $D=2$。例如真表 $\{2,3,5,7,11,13\}$ 与零表 $\{2,3,5,7,12,15\}
 ## 4. 哪些下界真的适用于算术候选
 
 **熵下界。** 固定 $0<c<1$ 时第六轮已得 $H(X\mid\mathcal O)\sim B(c) M\log_2 L/L^2$。即使联合公布全部符号以及上表所有尾项和组和至任意固定逆多项式精度，定长报告总预算 $O(M^{2/3}L)$，故
+
 $$
- H(X\mid f,\mathcal O)\ge H(X\mid\mathcal O)-O(M^{2/3}L)=(1-o(1))H(X\mid\mathcal O).
+H(X\mid f,\mathcal O)\ge H(X\mid\mathcal O)-O(M^{2/3}L)=(1-o(1))H(X\mid\mathcal O).
 $$
+
 在零侧非空的均匀先验下也可从 $\log_2 Z_0$ 减去相同绝对预算。对任意 $\delta>0$，若菜单总共至多 $2^b$ 种消息，先验概率至少 $1-\delta$ 的报告有 $Z_f(t)\ge\delta Z 2^{-b}$，因为小类总大小至多 $2^b$ 乘其大小上限。这不约束每个指定真报告，也不从位置熵自动推出判存困难。
 
 **真正的判存碰撞。** [混合矩与反例](TAIL-SIGN-BLIND.md)给出完整 $F$ 相同的真配额子族。在 $k=11,cH=690$ 时，每种尾项菜单至少有一个报告满足 $Z_f\ge2^{16380}, Z_{0,f}\ge2^{8190}$。在 $k=21,cH=957262$ 时至少为 $2^{2K},2^K$，$K=918583969$。这两个报告可以随 $k$ 选定后保持对全部尾项菜单相同。若再给线性混合矩，要求统一判存的精度受该篇式 (3) 约束。若用多个附加预设有限精度仿射读数，按该篇式 (4) 的左部分箱容量计，确定性下界分别至少 8190 位、918583969 位。随机预设和确定性自适应分别见式 (4)、(5)。这里没有限制任意非线性判存器的输出位数。

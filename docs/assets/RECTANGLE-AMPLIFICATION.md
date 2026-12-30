@@ -1,8 +1,8 @@
 # 有限域二阶矩能控制哪个步长？矩形放大及其边界
 
-**Le Cao**　·　[28　条件归约和覆盖障碍](../INDEX.md#t28)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [28　条件归约和覆盖障碍](../INDEX.md#t28)
 
-2026-12-15 · [有符号反射窗](REFLECTED-WINDOWS.md) · [截断点与方差判据](WINDOW-ENERGY-CRITERIA.md) · [零点与频率峰值](PAIR-CORRELATION-PEAKS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [有符号反射窗](REFLECTED-WINDOWS.md) · [截断点与方差判据](WINDOW-ENERGY-CRITERIA.md) · [零点与频率峰值](PAIR-CORRELATION-PEAKS.md)
 
 **适用问题。** 若能算出全部步长的平方和，怎样估计指定步长？先检查某个大值是否迫使许多不同步长上同时出现大值。第 2 节给出了带误差的矩形判据。第 4 节把整数窗口无损地放入有限域。第 5 节说明，素数权经过大多数缩放后，连允许整体相位的近似复制也做不到。只复制窗口能量的可能性仍需另行研究。
 
@@ -241,17 +241,17 @@ $$
 
 ## 6. 原始定理与复用条件
 
-下表按模块名列出原有定理与上文的关系。
+以下路径相对于素性证书仓库 `prime-certificates-bit-complexity` 的版本 原版本。矩形与短种子系列的路径前缀是 `BitRace/Replay/`。原有定理与上文的关系如下。
 
 | 原文件与声明 | 可复用的内容及前提 |
 |---|---|
 | `OffsetMoment.lean` 的 `cross`、`total` | 有限域、有理值函数、零总和。给出第 1 节完整步长的等式。复值版要用共轭。 |
-| `OffsetRectangle.lean` 的 `local_lower`、`rectangle`、`trivial` | 逐格条件下把不同 $j$ 变成同一步长的不同起点，要求零点处为零、正质量及 $y\ne0$。原结论为 $ab\le q$。应用见 `OffsetRace.md`。 |
+| `OffsetRectangle.lean` 的 `local_lower`、`rectangle`、`trivial` | 逐格条件下把不同 $j$ 变成同一步长的不同起点，要求零点处为零、正质量及 $y\ne0$。原结论为 $ab\le q$。应用见 `docs/OffsetRace.md`。 |
 | `SeedMoment.lean` 的 `cross`、`moment`、`total` | `moment` 需要每个非对角差在每个起点上的步长和为零。`total` 用 $1,\ldots,L$ 都与模数互素作充分条件。第 3 节给出了类和不为零时的修正项。 |
 | `SeedColor.lean`、`SeedFiber.lean` 的 `cancel`、`SeedSaturation.lean` 的 `long_moment` | 乘法子群的两个指示函数之差，在所有真因子上满足生成条件时消去非零差。长窗的下标在模数内互异。 |
-| `SeedSignal.lean` 的 `signed`、`SeedLong.lean` 的 `long_signed`、`SeedFill.lean` 的 `rows_lower` 与 `fill` | 指定小整数生成假设和光滑数计数保证同向下界，再用单位乘法的单射性累加。原有参数和整除条件见 `SeedRace.md`。 |
-| `CubicEnergy.lean` 的 `energy`、`shortMean` 与 `CubicCover.lean` 的 `energyCut` | 相关行和上限作为输入。若峰值附近的下降速度受限，总平方和可限制指定位置。原数论应用见 `E0a-symbol.md` 第 6.2 节。 |
-| `LucasDigit.lean` 的 `variance` 与 `line` | 已知 $d$ 个交数满足 $\sum k_i=n+1$ 和 $\sum k_i(k_i-1)=(n^2+n+1)/d-1$ 时，平方偏差和为 $n(1-1/d)$。配对计数须另证。 |
+| `SeedSignal.lean` 的 `signed`、`SeedLong.lean` 的 `long_signed`、`SeedFill.lean` 的 `rows_lower` 与 `fill` | 指定小整数生成假设和光滑数计数保证同向下界，再用单位乘法的单射性累加。原有参数和整除条件见 `docs/SeedRace.md`。 |
+| `tools/e0a/CubicEnergy.lean` 的 `energy`、`shortMean` 与 `tools/e0a/CubicCover.lean` 的 `energyCut` | 相关行和上限作为输入。若峰值附近的下降速度受限，总平方和可限制指定位置。原数论应用见 `docs/E0a-symbol.md` 第 6.2 节。 |
+| `lean/LucasDigit.lean` 的 `variance` 与 `line` | 已知 $d$ 个交数满足 $\sum k_i=n+1$ 和 $\sum k_i(k_i-1)=(n^2+n+1)/d-1$ 时，平方偏差和为 $n(1-1/d)$。配对计数须另证。 |
 
 **如何检查相关行和。** 对复数组 $b_{x,i}$，$0\le x<P_0$，$0\le i<L$，若每个 $i$ 都满足
 $\sum_{j,x}\operatorname{Re}(b_{x,i}\overline{b_{x,j}})\le T$，那么 $A_x=|\sum_i b_{x,i}|$ 满足 $\sum_x A_x^2\le LT$，由展开即得。若 $1\le h\le P_0$ 且 $A_i\ge A_0-Di$ 对 $0\le i<h$ 成立，$D\ge0$，则

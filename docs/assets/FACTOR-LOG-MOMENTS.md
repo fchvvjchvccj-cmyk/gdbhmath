@@ -1,8 +1,8 @@
 # 用对数比的奇次矩消掉全部双因子命中
 
-**Le Cao**　·　[22　因子取整与临界精度](../INDEX.md#t22)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [22　因子取整与临界精度](../INDEX.md#t22)
 
-2026-12-16 · [有理权方案](RATIONAL-FACTOR-WEIGHT.md) · [多项式次数下界](FACTOR-MOMENT-DEGREE.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [有理权方案](RATIONAL-FACTOR-WEIGHT.md) · [多项式次数下界](FACTOR-MOMENT-DEGREE.md)
 
 如果只能处理 $q$ 和 $v$ 分别带权的和，可以把有理权换成多项式。下面给出只使用非负系数合并观测的方案。本文为纸面证明，未作 Lean 核验。
 

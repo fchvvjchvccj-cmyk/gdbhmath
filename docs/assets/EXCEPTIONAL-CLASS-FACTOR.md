@@ -1,8 +1,8 @@
 # 例外实零点怎样影响指定余数类里的素数分拆
 
-**Le Cao**　·　[19　共同目标与许可类](../INDEX.md#t19)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [19　共同目标与许可类](../INDEX.md#t19)
 
-2026-12-16 · [共同目标公式](COMMON-GOLDBACH-TARGETS.md) · [素数连乘模数](PRIMORIAL-SIMULTANEOUS.md) · [不重复用素数的选取](DISJOINT-PRIME-PAIRS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [共同目标公式](COMMON-GOLDBACH-TARGETS.md) · [素数连乘模数](PRIMORIAL-SIMULTANEOUS.md) · [不重复用素数的选取](DISJOINT-PRIME-PAIRS.md)
 
 **要解决的问题。** 加权主项为正，还要证明它足以压过加性误差。下文给出两种估计。小本原模数用实特征部分和，大本原模数用一个未被同余条件固定的素因子。两种估计都保留给定的完整模数。本文为纸面推导，未作 Lean 核验。
 

@@ -1,8 +1,8 @@
 # 已知一份整除计数，能确定多少个素数
 
-**Le Cao**　·　[25　整除数据与相邻目标](../INDEX.md#t25)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [25　整除数据与相邻目标](../INDEX.md#t25)
 
-2026-12-16 · [带容量匹配](CAPACITATED-MATCHING.md) · [两个偶数之差](SIGNED-DIVISOR-TRANSFER.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [带容量匹配](CAPACITATED-MATCHING.md) · [两个偶数之差](SIGNED-DIVISOR-TRANSFER.md)
 
 [奇长迹公式](ODD-TRAIL-DUAL.md)允许任意选择一份总数。本篇固定已经读到的数据，求所有与它相容的素数个数。以下是有限模型的纸面证明，未作 Lean 核验。
 

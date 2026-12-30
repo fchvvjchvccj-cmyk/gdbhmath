@@ -1,8 +1,8 @@
 # 同一批偶数同时适用的模数、余数类和加数区间
 
-**Le Cao**　·　[19　共同目标与许可类](../INDEX.md#t19)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [19　共同目标与许可类](../INDEX.md#t19)
 
-2026-12-16 · [傅里叶近似](PRIME-FOURIER-MODEL.md) · [区间与同余的共同误差](FOURIER-PAIR-TRANSFER.md) · [局部因子下界](EXCEPTIONAL-CLASS-FACTOR.md) · [同时成立的分拆渐近式](PRIMORIAL-SIMULTANEOUS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [傅里叶近似](PRIME-FOURIER-MODEL.md) · [区间与同余的共同误差](FOURIER-PAIR-TRANSFER.md) · [局部因子下界](EXCEPTIONAL-CLASS-FACTOR.md) · [同时成立的分拆渐近式](PRIMORIAL-SIMULTANEOUS.md)
 
 **核心量词。** 固定尺度 $X$ 后，先删去一份例外偶数集。对留下来的每个 $n$，可以再挑模数 $q$、第一个素数的余数类 $a$、第一个加数允许的区间 $I$。三个选择可以相互依赖。这里给出带可能的实零点修正的加权主项。后两篇分别说明如何得到处处为正的下界，以及在什么条件下可以省去修正。
 

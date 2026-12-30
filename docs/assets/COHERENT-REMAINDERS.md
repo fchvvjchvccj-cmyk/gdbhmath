@@ -1,8 +1,8 @@
 # 同一行能相干读多少次，恰好决定了要保留哪些余数
 
-**Le Cao**　·　[11　小模数识别与查询下界](../INDEX.md#t11)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [11　小模数识别与查询下界](../INDEX.md#t11)
 
-2026-12-16 · [恢复整数的查询次数](REMAINDER-IDENTIFICATION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [余数态与独立抽样](../cross-field/RESIDUE-STATES.md) · [精确余数表的秩](../research-quantum/OBSERVATIONS.md) · [恢复整数的查询次数](REMAINDER-IDENTIFICATION.md)
 
 设程序可以在模数上做量子叠加，每次回答都来自同一个隐藏整数。下面给出区分两种行分布的充要条件。证明直接展开有限傅里叶级数。与同期 [相干余数篇](COHERENT-RESIDUES.md) 的概率上界互补，本篇另给反向的两分支构造和恢复整数所需的频率维数。群字符的背景可对照 [Zhandry 的阿贝尔群预言机分类](https://arxiv.org/abs/1510.08352)和 [Copeland、Pommersheim 的对称预言机研究](https://quantum-journal.org/papers/q-2021-03-07-403/)。这里允许真实整数只占整个周期中很短的一段。纸面推导，待独立复核。
 

@@ -1,8 +1,8 @@
 # 每一段都小，各段绝对值相加仍会多一个对数
 
-**Le Cao**　·　[20　抽样、频谱与有符号能量](../INDEX.md#t20)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [20　抽样、频谱与有符号能量](../INDEX.md#t20)
 
-2026-12-15 · [余弦和与局部平均](TRIANGLE-MEANS.md) · [成对零和块](PAIRED-SCALE-BLOCKS.md) · [反射窗](REFLECTED-WINDOWS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [余弦和与局部平均](TRIANGLE-MEANS.md) · [成对零和块](PAIRED-SCALE-BLOCKS.md) · [反射窗](REFLECTED-WINDOWS.md)
 
 **要检验的推理。** [交替余弦篇第 5 节](TRIANGLE-SPECTRUM.md)提出一个充分条件，在每个倍频段的每个子区间内都省下一个对数。这里证明，对一般替代权，原三角和上界即使配上前缀均方、固定模数分布和逐窗方差界，也无法反推这个充分条件。损失可以同时出现在与 $\log N$ 同阶的多个频段上。
 

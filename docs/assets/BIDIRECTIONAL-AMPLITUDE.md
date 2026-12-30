@@ -1,28 +1,28 @@
 # 正反两向使用反射积，Q 次制备查询覆盖 Q+1 个时钟位置
 
-**Le Cao**　·　[05　量子振幅估计的最优常数](../INDEX.md#t05)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [05　量子振幅估计的最优常数](../INDEX.md#t05)
 
-2026-12-16 · [原正弦读数](SINE-CLOCK.md) · [路径最优列](CLOCK-PATH-OPTIMUM.md) · [有偏估计的下界](PHASE-POLYNOMIAL-RISK.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [原正弦读数](SINE-CLOCK.md) · [路径最优列](CLOCK-PATH-OPTIMUM.md) · [有偏估计的下界](PHASE-POLYNOMIAL-RISK.md)
 
 ## 1. 把制备和逆制备分别计费
 
 给定未知酉门 $U$、已知零态和已知的非平凡投影 $\Pi$，估计
 
 $$
- p=\|\Pi U|0\rangle\|^2.
+p=\|\Pi U|0\rangle\|^2.
 $$
 
 每用一次 $U$ 或 $U^\dagger$ 都付一次查询，预算 $Q\ge1$ 是每条执行路径上的上限。其他不依赖 $U$ 的操作免费，可用辅助系统。上界不要求黑箱本身可受控。下界也允许受控调用和中间测量，调用时没有额外的参数信息。对所有 $U$ 取最坏情形。记
 
 $$
- \mathcal R_Q=\inf_{\text{算法}}\ \sup_{U:\,0<p<1}
+\mathcal R_Q=\inf_{\text{算法}}\ \sup_{U:\,0<p<1}
                 \frac{\mathbb E_U(\widehat p-p)^2}{p(1-p)} .
 $$
 
 **纸面结论，待独立复核。** 允许有偏估计仍有
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  \frac{\pi^2}{(Q+1)^2}-O((Q+1)^{-3})
  \ \le\ \mathcal R_Q\ \le\ \eta_Q
  \ \le\ \frac{Q}{Q+2}\tan^2\frac{\pi}{Q+2} .} \tag{1}
@@ -35,7 +35,7 @@ $$
 令
 
 $$
- \psi=U|0\rangle,\qquad R_0=2|0\rangle\langle0|-I,\quad
+\psi=U|0\rangle,\qquad R_0=2|0\rangle\langle0|-I,\quad
  R=UR_0U^\dagger,\quad S=I-2\Pi,\quad G=RS.
 $$
 
@@ -44,7 +44,7 @@ $$
 **奇数预算 $Q=2m+1$。** 先用一次 $U$ 制备 $\psi$。令时钟控制
 
 $$
- k=-m-1,-m,\ldots,-1,0,\ldots,m .
+k=-m-1,-m,\ldots,-1,0,\ldots,m .
 $$
 
 因 $R\psi=\psi$，有 $G^{-1}\psi=S\psi$。对 $k<0$ 先免费作用一次 $S$，此后只须做 $-k-1$ 次 $G^{-1}$。对 $k\ge0$ 做 $k$ 次 $G$。每个分支最多需要 $m$ 轮。
@@ -54,7 +54,7 @@ $$
 **偶数预算 $Q=2m$。** 改在零态上使用共轭的反射积
 
 $$
- G'=U^\dagger G U=R_0 T,\qquad T=U^\dagger S U,\qquad k=-m,\ldots,m.
+G'=U^\dagger G U=R_0 T,\qquad T=U^\dagger S U,\qquad k=-m,\ldots,m.
 $$
 
 因 $(G')^k|0\rangle=U^\dagger G^k\psi$，丢弃系统后的时钟统计完全相同。不需初始制备。每轮先仅在逆向活动分支上做 $R_0$，再在活动分支上做 $T$，最后仅在正向活动分支上做 $R_0$。中间依次使用无条件 $U$、受控 $S$、无条件 $U^\dagger$，共 $2m$ 次查询。
@@ -70,13 +70,13 @@ $$
 目标在 $\theta$ 与 $\theta+\pi$ 相同。取两种输入的等权混合，每个事件的平方和中奇、偶指数之间的交叉项全消，最坏归一化风险不会增加。乘上共同的 $z^Q$ 将原指数平移到 $0,\ldots,2Q$，分成
 
 $$
- P(z^2)+z\,H(z^2),\quad \deg P\le Q,\quad\deg H\le Q-1 .
+P(z^2)+z\,H(z^2),\quad \deg P\le Q,\quad\deg H\le Q-1 .
 $$
 
 平均后的平方模就是 $|P(z^2)|^2+|H(z^2)|^2$。设 $\phi=2\theta$，对 $Y=1-2\widehat p$，所有事件都满足[余弦下界篇式 (1)](PHASE-POLYNOMIAL-RISK.md)，长度恰可取 $Q+1$。由该篇式 (2) 和
 
 $$
- \frac{\mathbb E(Y-\cos\phi)^2}{\sin^2\phi}
+\frac{\mathbb E(Y-\cos\phi)^2}{\sin^2\phi}
  =\frac{\mathbb E(\widehat p-p)^2}{p(1-p)}
 $$
 

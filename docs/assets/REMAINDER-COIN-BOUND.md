@@ -1,8 +1,8 @@
 # 多行相干判别可以用多少枚偏硬币模拟
 
-**Le Cao**　·　[11　小模数识别与查询下界](../INDEX.md#t11)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [11　小模数识别与查询下界](../INDEX.md#t11)
 
-2026-12-16 · [同一行的频率展开](COHERENT-REMAINDERS.md) · [真实整数子集](REMAINDER-GRAM-ROUNDING.md) · [每行只查一次](FRESH-REMAINDER-QUERIES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [同一行的频率展开](COHERENT-REMAINDERS.md) · [真实整数子集](REMAINDER-GRAM-ROUNDING.md) · [每行只查一次](FRESH-REMAINDER-QUERIES.md)
 
 **结论。** 对两个候选分布，在查询能生成的振幅空间上比较二次矩。若相对差为 $\rho$，任意允许的 $b$ 行实验的最终输出，都能由 $b$ 枚偏差为 $\pm\rho$ 的独立硬币作同一个随机后处理得到。于是常数优势要求 $\Omega(\rho^{-2})$ 行。证明允许跨行量子记忆，甚至允许交错访问各行。以下为纸面推导，待独立复核。
 

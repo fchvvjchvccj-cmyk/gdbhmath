@@ -1,8 +1,8 @@
 # 只在两段素数上挪动等量权重，能反推出多强的前缀界
 
-**Le Cao**　·　[18　同零点改权与反推](../INDEX.md#t18)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [18　同零点改权与反推](../INDEX.md#t18)
 
-2026-12-16 · [扰动上界](PERTURBATION-ENVELOPE.md) · [前缀与方差判据](WINDOW-ENERGY-CRITERIA.md) · [多尺度扰动](PRIME-BLOCK-PERTURBATIONS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [扰动上界](PERTURBATION-ENVELOPE.md) · [前缀与方差判据](WINDOW-ENERGY-CRITERIA.md) · [多尺度扰动](PRIME-BLOCK-PERTURBATIONS.md)
 
 **问题。** 设某个三角和证明对短区间内的素数权微调也能给出统一误差。仅凭这种稳定性，可以反推出什么？下面只允许在两个等长区间内分别按比例增权和减权。用不同的间距，可以精确识别两种前缀要求。
 

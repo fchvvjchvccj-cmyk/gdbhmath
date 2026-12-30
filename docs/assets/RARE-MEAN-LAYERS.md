@@ -1,19 +1,19 @@
 # 逐组稀疏时，负部估计只付一次对数因子
 
-**Le Cao**　·　[12　稀疏均值与负谱估计](../INDEX.md#t12)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [12　稀疏均值与负谱估计](../INDEX.md#t12)
 
-2026-12-16 · [反函数](RARE-SIGNED-MEANS.md) · [无偏时钟](SINE-CLOCK.md) · [绝对值分层](LOCALIZED-ABSOLUTE.md) · [真实地址](MOBIUS-SPARSE-ADDRESSES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [反函数](RARE-SIGNED-MEANS.md) · [无偏时钟](SINE-CLOCK.md) · [绝对值分层](LOCALIZED-ABSOLUTE.md) · [真实地址](MOBIUS-SPARSE-ADDRESSES.md)
 
 **结论。** 采用[稀少事件篇第 1 节](RARE-SIGNED-MEANS.md)的相干模型。给定外层分布 $\pi$，同组重抽的 $z\in[-1,1]$ 满足**逐组** $\mathbb E(|z|\mid s)\le\gamma$。令 $p_s^\pm=\mathbb E((\pm z)_+\mid s)$。对 $0<\epsilon\le\gamma/16$ 和 $0<\beta<1/2$，估计
 
 $$
- A=\mathbb E_s(p_s^--p_s^+)_+
+A=\mathbb E_s(p_s^--p_s^+)_+
 $$
 
 到加性误差 $\epsilon$、失败概率至多 $\beta$，理想相干调用数有纸面上界
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  O\left(\frac{\sqrt\gamma}{\epsilon}
        \log\frac{2\gamma}{\epsilon}\log\frac1\beta\right).}\tag{1}
 $$
@@ -25,14 +25,14 @@ $$
 当 $\gamma\le1/64$ 时，按[反函数篇式 (2)](RARE-SIGNED-MEANS.md)取统一奇数 $b\asymp\gamma^{-1/2}$。省略组下标。放大两种事件所得概率为
 
 $$
- u=\sin^2(b\arcsin\sqrt{p^+}),\qquad
+u=\sin^2(b\arcsin\sqrt{p^+}),\qquad
  v=\sin^2(b\arcsin\sqrt{p^-}),\qquad 0\le u,v\le1/4 .
 $$
 
 每次成功标志及反算用 $O(b)$ 次原始调用。$F_b(u)=b^2p^+$，$F_b(v)=b^2p^-$，$F_b(z)=\sum_{k\ge1}c_k z^k$，$c_k\ge0$，$\sum c_k\le\pi^2/4$。令 $x=u-v$。因 $F_b$ 单调，
 
 $$
- b^2|p^+-p^-|=|x|\sum_{k\ge1}d_k h_k(u,v),\qquad
+b^2|p^+-p^-|=|x|\sum_{k\ge1}d_k h_k(u,v),\qquad
  d_k=k c_k,\quad h_k=\frac1k\sum_{i=0}^{k-1}u^i v^{k-1-i}. \tag{2}
 $$
 
@@ -45,20 +45,20 @@ $$
 用同一组内分别制备的正、负标志之差作为 $\{-1,0,1\}$ 值，均值即 $x$。按[反函数篇第 2 节](RARE-SIGNED-MEANS.md)的条件反射构造其自伴酉压缩，每次用 $O(b)$ 次原始调用。由[绝对值分层式 (2)](LOCALIZED-ABSOLUTE.md)，有权 $W_m\ll1/m$ 和两种标志 $P_m^\pm(x)$，满足
 
 $$
- |x|=\sum_{m=1,2,4,\ldots}W_m(P_m^+-P_m^-),\qquad
+|x|=\sum_{m=1,2,4,\ldots}W_m(P_m^+-P_m^-),\qquad
  \sum_m(P_m^++P_m^-)\ll1 .
 $$
 
 截到 $m<M_0$，其中 $M_0$ 是与 $1/\eta$ 同阶的充分大二次幂。乘回 $\sum_{k\le K}d_k h_k$ 后截断误差仍可取至 $\eta/8$。定义
 
 $$
- P_{km}^\pm=\mathbb E_s\big[h_k(u_s,v_s)P_m^\pm(x_s)\big].
+P_{km}^\pm=\mathbb E_s\big[h_k(u_s,v_s)P_m^\pm(x_s)\big].
 $$
 
 在外层同一地址控制下，用两组独立工作位实现两种事件的交。对地址不测量，保留全部分支及逆制备。一次制备及其逆各需 $O(b(k+m))$ 次原始调用。于是
 
 $$
- \sum_{m<M_0}\left(P_{km}^++P_{km}^-\right)\ll 4^{1-k}. \tag{3}
+\sum_{m<M_0}\left(P_{km}^++P_{km}^-\right)\ll 4^{1-k}. \tag{3}
 $$
 
 期望取过外层地址后仍有这个总和界。这一步把每层可能为常数的误差换成了所有层共享的方差上界。
@@ -68,7 +68,7 @@ $$
 对每个 $k,m,\pm$ 使用独立的[正弦时钟](SINE-CLOCK.md)，长度取
 
 $$
- q_{km}=\max\left(2,\left\lceil\frac{C 2^{-k/2}}{\eta m}\right\rceil\right).
+q_{km}=\max\left(2,\left\lceil\frac{C 2^{-k/2}}{\eta m}\right\rceil\right).
 $$
 
 每项读数无偏，方差 $\ll P_{km}^\pm/q_{km}^2$。设 $Y$ 为按 $d_k W_m$ 合并正负两种读数的和。其期望与 $b^2\mathbb E_s|p_s^+-p_s^-|$ 的差至多 $\eta/4$。式 (3) 给
@@ -103,7 +103,7 @@ $$
 取[逐组真实地址式 (2) 至 (4)](MOBIUS-SPARSE-ADDRESSES.md)的 $z'$ 与 $\pi$。固定 $S$，$L=\log M$，$\gamma=c_S/L$，$\epsilon=\delta/(2 C_y J C_S L^2)$。对充分大偶数、$0<\delta\le1$，估计 $N_S=\sum_s(-T_s)_+$ 或 $\sum_s|T_s|$ 到误差 $\delta M$，充分的受控及逆 $\mu,\Lambda$ 调用总数为
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  O_S\left(\frac{L^{5/2}}{\delta}\log\frac{2L^2}{\delta}
                               \log\frac1\beta\right).}\tag{5}
 $$
@@ -115,14 +115,14 @@ $$
 取[倍长窗](DYADIC-SIGN-WINDOWS.md)的 $Y_j=\alpha_j\sum_{s\le j<2s} T_s$，其中 $\alpha_j=\log_2(1+1/j)$，$\mathcal D_2=\sum_j(-Y_j)_+$。写 $i(s)=\lfloor\log_2 s\rfloor$。按[平均稀疏度篇第 3 节](MOBIUS-QUERY-COST.md)先均匀取 $0,\ldots,J$ 中一层，再在该层均匀取 $j$。给定 $j$ 后均匀取 $1\le s\le j$。用[真实地址篇第 1 节](MOBIUS-SPARSE-ADDRESSES.md)未经除权的 $z_s$，非法地址置零。返回
 
 $$
- Z_j=[s\le j<2s]\,\frac{j\alpha_j}{3} 2^{i(j)-i(s)} z_s .
+Z_j=[s\le j<2s]\,\frac{j\alpha_j}{3} 2^{i(j)-i(s)} z_s .
 $$
 
 有效层号差最多为 1，$j\alpha_j\le1/\log 2$，故 $|Z_j|\le1$。由组内期望公式
 $\mathcal D_2=3(J+1)C_S M L^2\,\mathbb E_j(-\mathbb E(Z_j\mid j))_+$。这次以窗口为外层，**每个窗口**都满足
 
 $$
- \mathbb E(|Z_j|\mid j)
+\mathbb E(|Z_j|\mid j)
  \ll \frac1{j L}\sum_{s\le j}\frac{s}{\varphi(s)}
  \ll \frac1L .
 $$
@@ -130,10 +130,12 @@ $$
 末步展开 $s/\varphi(s)=\sum_{a\mid s}\mu(a)^2/\varphi(a)$，用 $\sum_{a\ge1}\mu(a)^2/(a\varphi(a))<\infty$。所以固定 $S$ 时 (5) 也适用于 $\mathcal D_2$，不需对每个窗口单独估计。这里对 $s$ 的平均发生在**取负部以前**。
 
 若 $\prod_{p\in S}p\le L^A$ 且 $A$ 固定，三种目标都可取查询上界
+
 $$
- O_A\left(\frac{C_S L^{5/2}}{\delta}
+O_A\left(\frac{C_S L^{5/2}}{\delta}
        \log\frac{2 C_S L^2}{\delta}\log\frac1\beta\right).
 $$
+
 因为真实地址篇式 (2) 中与 $S$ 有关的乘积除以原始归一化因子 $C_S$ 后为
 $\prod_{p\in S}(1+1/(p(p-1)))=O(1)$，逐组和逐窗的稀疏常数都能取绝对常数。几何指数制备按实际标签数另付门数。这里保留 $C_S$，没有声称保留同期平均稀疏度篇的 $\sqrt{C_S\kappa_S}$。两条上界在共同适用时可取小。
 

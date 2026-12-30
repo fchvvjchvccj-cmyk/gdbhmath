@@ -1,8 +1,11 @@
 # 可达和位图允许向哪一边出错
 
-**Le Cao**　·　[45　禁子集和、倒数和与证书](../INDEX.md#t45)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-3)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [45　禁子集和、倒数和与证书](../INDEX.md#t45)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-3)　·　[数学资产库](../MATH-ASSETS.md)
 
 将正整数候选严格升序排列并全部限制在 $C$ 以下。保留位集 $R\subset[0,C)$，最初至少含零。读入 $x$ 时先要求 $x\notin R$，再让新位集包含
+
 $$
 (R\cup(R+x))\cap[0,C).
 $$

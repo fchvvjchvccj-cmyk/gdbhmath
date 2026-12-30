@@ -1,15 +1,15 @@
 # 筛后对数位置的带宽与误差，连续相位观测能分清什么
 
-**Le Cao**　·　[56　真素数配对标签与相位信道](../INDEX.md#t56)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [56　真素数配对标签与相位信道](../INDEX.md#t56)
 
-2026-12-18 · [筛后插值核](SIEVED-LOG-KERNEL.md) · [交替标签](ALTERNATING-MOMENT-MATCHING.md) · [相位信道](PRIME-PHASE-CHANNEL.md)
+2026-12-18 · [数学资产库](../MATH-ASSETS.md) · [筛后插值核](SIEVED-LOG-KERNEL.md) · [交替标签](ALTERNATING-MOMENT-MATCHING.md) · [相位信道](PRIME-PHASE-CHANNEL.md)
 
 ## 1. 先固定观测模型
 
 令 $L=\log M$，$L\log L\le W\le M^{1/3}$，$K=\lceil W/\log W\rceil$，$z=W^{1/12}$，$\mathcal A_z$ 取[插值篇](SIEVED-LOG-KERNEL.md)的候选集。令 $P$ 为支撑于 $[M/3,M/2]\cap\mathcal A_z$ 的未知概率，给出
 
 $$
- \Phi_P(t)=\sum_m P_m e^{it\log m},\qquad |t|\le T,
+\Phi_P(t)=\sum_m P_m e^{it\log m},\qquad |t|\le T,
 $$
 
 读数可带统一绝对误差 $\delta$。只关心最坏情形的稳定性。以下两条界给出相同的带宽量级。
@@ -24,7 +24,7 @@ $$
 取 $h=W/M$，用[插值篇](SIEVED-LOG-KERNEL.md)的 $f_n$。由傅里叶反演，
 
 $$
- P_n=\sum_m P_m f_n(\log(m/n)/h)
+P_n=\sum_m P_m f_n(\log(m/n)/h)
      =\frac h{2\pi}\int_{\mathbb R}
           \widehat f_n(ht)n^{it}\Phi_P(-t)\,dt .
 $$
@@ -36,7 +36,7 @@ $$
 有
 
 $$
- \#([M/3,M/2]\cap\mathcal A_z)\asymp M/\log W .                  \tag{1}
+\#([M/3,M/2]\cap\mathcal A_z)\asymp M/\log W .                  \tag{1}
 $$
 
 上界由[单剩余类上筛](SIEVE-OVERLAP.md)取筛权上限 $\lfloor z\rfloor$，再放回 $O(zL)$ 个小底数幂。下界取 $a\le M^{1/3}$，限制 $a$ 无不超过 $z$ 的素因子，允许 $a=1$。对每个这样的 $a$，由[素数定理](https://dlmf.nist.gov/27.12)在 $[M/(3a),M/(2a)]$ 中有 $\gg M/(aL)$ 个素数 $p$。乘积 $ap$ 的这枚大素因子超过 $\sqrt M$，故没有重复。
@@ -44,7 +44,7 @@ $$
 将每个整数唯一分成小素数部分与剩余部分（小素数取至 $z$），得到
 
 $$
- \sum_{m\le M^{1/3}}\frac1m
+\sum_{m\le M^{1/3}}\frac1m
  \le \prod_{p\le z}(1-1/p)^{-1}
        \sum_{\substack{a\le M^{1/3}\\p\mid a\ \Rightarrow\ p>z}}\frac1a .
 $$
@@ -56,7 +56,7 @@ $$
 按自然顺序把 (1) 中的 $m_0$ 个候选交替标为正、负。用[交替矩匹配式 (3)](ALTERNATING-MOMENT-MATCHING.md)，在两色取概率 $P,Q$，令 $r=\lfloor m_0/2\rfloor$。两表匹配 $\log m$ 的 $0,\ldots,r-1$ 次矩，各点质量至多 $4/m_0$。将变量中心化为 $x_m=\log(3m/M)$，有 $0\le x_m\le\log(3/2)$。对实变量展开 $e^{itx}$，用积分余项得
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  \sup_{|t|\le T}|\Phi_P(t)-\Phi_Q(t)|
        \le 2\frac{(T\log(3/2))^r}{r!}
        \le 2\left(\frac{eT\log(3/2)}r\right)^r.}                \tag{2}

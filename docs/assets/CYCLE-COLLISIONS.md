@@ -1,8 +1,8 @@
 # 用置换的循环构造两批小模数计数完全相同的整数
 
-**Le Cao**　·　[26　一般整除模型的碰撞](../INDEX.md#t26)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [26　一般整除模型的碰撞](../INDEX.md#t26)
 
-2026-12-15 · [整除总数的精度](DIVISOR-TOTALS.md) · [半素数链](SEMIPRIME-CHAINS.md) · [异常传播](EXCEPTION-PROPAGATION.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [整除总数的精度](DIVISOR-TOTALS.md) · [半素数链](SEMIPRIME-CHAINS.md) · [异常传播](EXCEPTION-PROPAGATION.md)
 
 **要检验的推理。** 如果两批补数对每个小模数都有相同的整除总数，其中一批全为合数，另一批是否也全为合数？下面构造相反的例子，还可以让所有补数都落在一个事先给定的固定模数的同一互素类中。构造要求补数为筛后整数，不要求它们与某个素数相加恰为 $M$。
 

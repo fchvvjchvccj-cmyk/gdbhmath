@@ -1,8 +1,8 @@
 # 漏掉部分素数，怎样仍然达到预测上界
 
-**Le Cao**　·　[16　带噪预测与覆盖数](../INDEX.md#t16)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [16　带噪预测与覆盖数](../INDEX.md#t16)
 
-2026-12-16 · [最优误差总览](PREDICTION-RISK.md) · [权重检验](PRIME-WEIGHT-TESTS.md) · [整段耦合](PRIME-HIT-COUPLING.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [最优误差总览](PREDICTION-RISK.md) · [权重检验](PRIME-WEIGHT-TESTS.md) · [整段耦合](PRIME-HIT-COUPLING.md)
 
 **目标。** 对[总览](PREDICTION-RISK.md)中的模型和三个整数输入，给出同一条数值规则，使 $s=1,2$ 时
 

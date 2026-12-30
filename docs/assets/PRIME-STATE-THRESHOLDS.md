@@ -1,15 +1,15 @@
 # 多个稀疏分拆目标的素数态，达到固定成功率需要多少份
 
-**Le Cao**　·　[10　共享支撑下的量子判别](../INDEX.md#t10)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [10　共享支撑下的量子判别](../INDEX.md#t10)
 
-2026-12-16 · [多目标单份结果](PRIME-STATE-COST.md) · [匹配的联合态](MATCHING-ENTANGLEMENT.md) · [可分极限](MATCHING-PRODUCT-LIMIT.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [多目标单份结果](PRIME-STATE-COST.md) · [匹配的联合态](MATCHING-ENTANGLEMENT.md) · [可分极限](MATCHING-PRODUCT-LIMIT.md)
 
 ## 1. 三条判别曲线
 
 设 $P=\pi(2X)$，原态为 $2X$ 以内全部素数的均匀纯态的 $m$ 份副本。写 $L=\log(2X)$、$F(N)=N/\varphi(N)$。给定公开的一组 $K$ 个不同偶数 $\mathcal A\subset[X,2X]$，假设对固定 $c_0>0$ 有
 
 $$
- S_N=\{p\in\mathbb P:N-p\in\mathbb P\},\quad
+S_N=\{p\in\mathbb P:N-p\in\mathbb P\},\quad
  |S_N|\ge c_0 XF(N)/L^2\quad(N\in\mathcal A),\qquad
  K\lambda_K=o(L),\quad\lambda_K=1+\log\log(3X/K).
 $$
@@ -17,7 +17,7 @@ $$
 以 $p+q\in\mathcal A$ 连边，计入自环。替代者须在同一个独立集上制备输入，允许对选择作经典混合。采用[四种输入承诺](MATCHING-ENTANGLEMENT.md)，检验方可联合测量。设
 
 $$
- f=\frac1P\sum_{N\in\mathcal A}|S_N|,\qquad mf\to\lambda\in(0,\infty).
+f=\frac1P\sum_{N\in\mathcal A}|S_N|,\qquad mf\to\lambda\in(0,\infty).
 $$
 
 **推论。** 对每一列满足以上假设的目标，最优等先验成功率趋于 $(1+T)/2$，其中 $T$ 取下表相应值。记 $t(A,B)=(1-B+\sqrt{(1+B)^2-4A})/2$。
@@ -35,7 +35,7 @@ $$
 [删点代价篇第 2、3 节](GOLDBACH-OVERLAP-COST.md)给出
 
 $$
- |S_N|\ll XF(N)/L^2,\qquad
+|S_N|\ll XF(N)/L^2,\qquad
  \left|S_N\cap\bigcup_{M\in\mathcal A,\ M\ne N} S_M\right|
  \ll_{c_0}|S_N|\,K\lambda_K/L .
 $$
@@ -43,13 +43,13 @@ $$
 由素数定理、$K\le L$ 和 $F(N)\ll1+\log\log(3X)\ll\lambda_K$ 得 $K/L\ll f\ll K\lambda_K/L=o(1)$。去掉有公共端点的整条边，每个目标损失的普通端点数至多为该目标公共端点数的两倍。另去掉至多 $K=o(fP)$ 个自环。剩余的每条边在原图都是一个独立的连通分量。记其总数为 $r$，其余非孤立顶点占全表比例为 $\delta$，则
 
 $$
- 2r/P=(1-o(1))f,\qquad r\to\infty,\qquad \delta=o(f).
+2r/P=(1-o(1))f,\qquad r\to\infty,\qquad \delta=o(f).
 $$
 
 下界只要求破坏这 $r$ 条边，将其他顶点全算作孤立点。这放宽了替代族。上界先删掉那 $\delta P$ 个顶点，余下图恰为 $r$ 条边和一些孤立点。此时合法的替代态嵌回全表后仍然合法，等幅删点也保持等幅。两个原态的迹距离是 $\sqrt{1-(1-\delta)^m}\le\sqrt{m\delta}=o(1)$。因此，若 $D(P',r)$ 表示相同承诺和份数下的无自环匹配距离，
 
 $$
- D(P,r)\ \le\ D(\mathcal A)\ \le\
+D(P,r)\ \le\ D(\mathcal A)\ \le\
  D(P(1-\delta),r)+\sqrt{1-(1-\delta)^m}.
 $$
 
@@ -60,7 +60,7 @@ $$
 取成功率 $2/3$，令 $m_i$ 为达到该值的最少份数，$i=D,P,J$。则
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  m_i=(\lambda_i+o(1))/f,\qquad T_i(\lambda_i)=1/3,
  \qquad 0<\lambda_D<\lambda_P<\lambda_J.} \tag{1}
 $$
@@ -68,7 +68,7 @@ $$
 其中
 
 $$
- \lambda_D=4\log\frac{3}{1+\sqrt3}.
+\lambda_D=4\log\frac{3}{1+\sqrt3}.
 $$
 
 确实令 $B=e^{-\lambda/4}$，则 $A=B^2$，解 $(2/3)(1/3+B)=B^2$ 即可。可分情形也只需解[一元极小条件](MATCHING-PRODUCT-LIMIT.md)与 $T=1/3$。
@@ -78,7 +78,7 @@ $$
 对另外两类，沿用可分极限篇的 $A,B,T$，取 $\beta=\lambda/2$。固定 $1\le c\le2$，求导得
 
 $$
- (2T+B-1)\partial_\beta T
+(2T+B-1)\partial_\beta T
  =(1-T)\left((1+(c-1)^2)T+\frac{(c-2)^2}2 B\right)>0.
 $$
 

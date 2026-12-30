@@ -1,8 +1,8 @@
 # 中心三角和在各余数类上的周期偏差
 
-**Le Cao**　·　[03　中心三角和的短区间振荡](../INDEX.md#t03)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [03　中心三角和的短区间振荡](../INDEX.md#t03)
 
-2026-12-15 · [实半径与短区间平均](TRIANGLE-ABEL.md) · [正负大值](TRIANGLE-OSCILLATION.md) · [真实素数分拆](PRIMORIAL-PAIRS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [实半径与短区间平均](TRIANGLE-ABEL.md) · [正负大值](TRIANGLE-OSCILLATION.md) · [真实素数分拆](PRIMORIAL-PAIRS.md)
 
 **结果。** 把同一段连续整数内的中心三角和按模 $q$ 分组。每组相对于全体平均的偏差，可以用若干个周期为 $d\mid q$ 的锯齿函数的非负加权和表示，外加一个由原序列分布误差控制的余项。主项最大值恰在余数 0，最小值恰在余数 $-1$。对真实 $\Lambda-1$，可无条件让这两个极值的绝对值达到 $(e^\gamma/4+o(1))\log\log X$，其中 $\gamma$ 为欧拉常数。
 

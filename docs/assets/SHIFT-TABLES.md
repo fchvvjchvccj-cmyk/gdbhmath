@@ -1,24 +1,27 @@
 # 一个偏移表至少要多大，才能让每个目标都碰到多项式素值
 
-**Le Cao**　·　[35　覆盖、检查点与通用引理](../INDEX.md#t35)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [35　覆盖、检查点与通用引理](../INDEX.md#t35)
 
 [数学资产索引](../MATH-ASSETS.md) · 中国剩余定理、筛法、有限模板的局限
 
-**推导来源。** `EisensteinTernaryBoundary.lean` 的 `no_fixed_shift_cover` 和 `no_fixed_first_two_cover` 排除了 $t^2+t+1$ 的固定有限偏移表。同一提交的 `EisensteinTernaryLocalDensity.lean` 计算了局部根数和三项表示密度。下面把“固定表最终失效”加强为**表可以按区间重选，长度仍有下界**。以下是纸面推导，对数均为自然对数。
+**本地来源。** `357ddc8bf:lean/EisensteinTernaryBoundary.lean` 的 `no_fixed_shift_cover` 和 `no_fixed_first_two_cover` 排除了 $t^2+t+1$ 的固定有限偏移表。同一提交的 `EisensteinTernaryLocalDensity.lean` 计算了局部根数和三项表示密度。下面把“固定表最终失效”加强为**表可以按区间重选，长度仍有下界**。以下是纸面推导，对数均为自然对数。
 
 ## 1. 两个结论
 
 给定非恒定 $f\in\mathbb Z[X]$ 以及整数区间 $I$，长度按整数个数 $X$ 计算。允许看过整个区间后任意选有限集 $S\subset\mathbb Z$。称它覆盖 $I$，若对每个 $b\in I$，都能选 $s\in S$ 使 $|f(b-s)|$ 为素数。允许取绝对值、负下标和任意大偏移会放宽覆盖条件。
 
 * 若 $f$ 有一个次数为 $r\ge1$ 的非常数不可约整系数因子，则任何覆盖表都满足
-  $$
-  |S|\ \ge\ \left(\frac1r-o(1)\right)\frac{\log X}{\log\log X}.
-  $$
+
+$$
+|S|\ \ge\ \left(\frac1r-o(1)\right)\frac{\log X}{\log\log X}.
+$$
+
   可以选次数最小的因子。此结论不假设 $f$ 本身取到无穷多个素值。
 * 对 $f(t)=t^2+t+1$，利用小素数先处理一批偏移，有更强的
-  $$
-  \boxed{|S|\ \ge\ (1/8-o(1))\log X.}
-  $$
+
+$$
+\boxed{|S|\ \ge\ (1/8-o(1))\log X.}
+$$
 
 极限均为 $X\to\infty$，固定多项式，界对区间位置和偏移值统一。若没有覆盖表，则必要条件自动成立。常数未证最优。
 

@@ -1,11 +1,15 @@
 # 用两个交叉端点控制全窗的平方根误差
 
-**Le Cao**　·　[50　素数幂计数与数值证书](../INDEX.md#t50)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-8)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [50　素数幂计数与数值证书](../INDEX.md#t50)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-8)　·　[数学资产库](../MATH-ASSETS.md)
 
 设 $F$ 非负非减，$0<l\le r$，$0\le L\le F(l)$，$U\ge F(r)$，$d>0,C\ge0$。只要
+
 $$
 (dU-l)_+^2\le C^2d^2l,\qquad(r-dL)_+^2\le C^2d^2r,
 $$
+
 就对全窗有 $|F(x)-x/d|\le C\sqrt x$。
 
 **两侧的最坏点不同。** 偏高方向用 $U/\sqrt x-\sqrt x/d$，它随 $x$ 下降。偏低方向用 $\sqrt x/d-L/\sqrt x$，它随 $x$ 上升。分别在左端和右端代入并乘以正数后，只需检查正部。若 $F$ 只在离散点列定义，相同论证仍然成立。

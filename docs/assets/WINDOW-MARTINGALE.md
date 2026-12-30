@@ -1,10 +1,10 @@
 # 所有窗长同时受控，把统一常数从 65 降到 10.5 以下
 
-**Le Cao**　·　[34　多尺度抽样常数](../INDEX.md#t34)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [34　多尺度抽样常数](../INDEX.md#t34)
 
 [数学资产索引](../MATH-ASSETS.md) · [原有最大前缀估计](ALL-SCALES.md) · [三尺度反例](THREE-SCALES.md)
 
-**来源。** `2026-12-10-aquila-centered-mobius-polylog.md` 的“滑动窗口把界转回主弧”把窗口平方和化成卷积能量。反射染色记录给出单窗均值。以下把同一统计量写成平移分区的平方和，按层合并后使用鞅估计。没有用到原分支的解析数论假设。以下为纸面证明。
+**来源。** 本地 `77f7e5a5b:docs/worklog/2026-12-10-aquila-centered-mobius-polylog.md` 的“滑动窗口把界转回主弧”把窗口平方和化成卷积能量。[反射染色记录](../worklog/2026-12-13-reflection-entropy.md)给出单窗均值。以下把同一统计量写成平移分区的平方和，按层合并后使用鞅估计。没有用到原分支的解析数论假设。以下为纸面证明。
 
 ## 1. 结论和适用条件
 

@@ -1,8 +1,8 @@
 # 同一份素数权扰动，在线性检验中能有多小
 
-**Le Cao**　·　[18　同零点改权与反推](../INDEX.md#t18)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [18　同零点改权与反推](../INDEX.md#t18)
 
-2026-12-16 · [素数上的成对分块](PRIME-BLOCK-PERTURBATIONS.md) · [抽样判据](TRIANGLE-SAMPLING.md) · [余弦频段的限度](BAND-CANCELLATION-TEST.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [素数上的成对分块](PRIME-BLOCK-PERTURBATIONS.md) · [抽样判据](TRIANGLE-SAMPLING.md) · [余弦频段的限度](BAND-CANCELLATION-TEST.md)
 
 **问题。** 已经把支撑限制为全部真实素数，再加入剩余类、傅里叶和与逐点加权配对的近似，能否消除[成对分块](PRIME-BLOCK-PERTURBATIONS.md)产生的三角和偏差？本篇量化哪些精度仍然容许这个例子。以下为无条件的纸面推导，未作 Lean 核验。
 

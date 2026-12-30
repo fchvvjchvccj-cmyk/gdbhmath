@@ -1,8 +1,8 @@
 # 用有理欧拉因子制造分拆缺口，同时保留每个固定特征的右半平面零点
 
-**Le Cao**　·　[14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)
 
-2026-12-16 · [删点和分批规则](PAIRED-DELETIONS.md) · [较早的整函数改权](SAME-ZEROS.md) · [前缀判据](PRIME-SMOOTHING.md) · [结论总表](ISOLATED-JUMP-MODEL.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [删点和分批规则](PAIRED-DELETIONS.md) · [较早的整函数改权](SAME-ZEROS.md) · [前缀判据](PRIME-SMOOTHING.md) · [结论总表](ISOLATED-JUMP-MODEL.md)
 
 **与较早构造的区别。** 这里允许个别素数的权降到零，且该素数的所有正次幂一起消失。每个欧拉因子是局部变量的有理函数。得到的解析延拓只要求在 $\Re s>0$ 内成立，覆盖全部非平凡零点。没有得到同一函数方程、全平面延拓或有限阶性质。以下为纸面推导，待独立复核。
 

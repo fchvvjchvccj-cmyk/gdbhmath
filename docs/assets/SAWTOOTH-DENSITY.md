@@ -1,8 +1,8 @@
 # 随机余数的锯齿极限具有光滑密度
 
-**Le Cao**　·　[04　中心三角和的局部分布与极值](../INDEX.md#t04)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [04　中心三角和的局部分布与极值](../INDEX.md#t04)
 
-2026-12-16 · [余数鞅与偏差尾部](RESIDUE-TAILS.md) · [约数截断](SAWTOOTH-BLOCKS.md) · [真实三角和的局部分布](TRIANGLE-LOCAL-LAW.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [余数鞅与偏差尾部](RESIDUE-TAILS.md) · [约数截断](SAWTOOTH-BLOCKS.md) · [真实三角和的局部分布](TRIANGLE-LOCAL-LAW.md)
 
 **结论。** 把每个素数处的余数独立均匀地取出，逐步加入[周期偏差篇](RESIDUE-SAWTOOTH.md)的锯齿和。极限的分布关于零对称，支撑为整个实轴，有 Schwartz 类密度，即密度及其各阶导数都比任意负幂衰减得快。本篇只用有限模数上的计算和极限，不依赖素数分拆公式、RH 或 Siegel 定理。这是纸面推导，待独立复核，未作 Lean 核验，未判断文献优先权。
 
@@ -88,10 +88,12 @@ $$
 以下先估计未乘 $\nu_{\{p\}}$ 的和。需防止许多较大的约数抵消小约数的贡献。
 
 **小约数。** 当 $d\le p/8$ 时，
+
 $$
 \frac{i\,e(-r_d/p)}{1-e(-d/p)}
 =\frac{\exp(\pi i(d-2r_d)/p)}{2\sin(\pi d/p)}.
 $$
+
 实部至少为常数乘 $p/d$。因此将和乘 $i$ 后，这些项的实部均非负。单是 $d=2$ 一项就给出 $\gg p$，因为 $2\mid M$ 且 $\lambda_{M,2}\ge\prod_{q>2,\ q\ {\rm prime}}(1-1/(q-1)^2)>0$。
 
 **中等约数。** 令 $V=\exp((\log T)^2)$。对 $p/8<d\le V$，有 $\lambda_{M,d}\le1/\varphi(d)^2$，故 $d\lambda_{M,d}\ll\log^4 T/d$。写 $\|d\|_p=\min_{j\in\mathbb Z}|d-jp|$，由正弦界，这部分和的绝对值至多为常数乘

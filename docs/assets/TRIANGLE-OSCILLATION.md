@@ -1,8 +1,8 @@
 # 同一短区间内，中心三角和能否同时取到很大的正值与负值
 
-**Le Cao**　·　[03　中心三角和的短区间振荡](../INDEX.md#t03)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [03　中心三角和的短区间振荡](../INDEX.md#t03)
 
-2026-12-15 · [实半径判据](TRIANGLE-ABEL.md) · [余数类偏差](RESIDUE-SAWTOOTH.md) · [真实素数分拆](PRIMORIAL-PAIRS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [实半径判据](TRIANGLE-ABEL.md) · [余数类偏差](RESIDUE-SAWTOOTH.md) · [真实素数分拆](PRIMORIAL-PAIRS.md)
 
 **对象。** 本文只讨论 $z(n)=\Lambda(n)-1$，其中 $\Lambda$ 保留素数幂。定义
 

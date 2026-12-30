@@ -1,8 +1,8 @@
 # 对称纯态的统一判别，允许不同乘积因子不会进一步缩短距离
 
-**Le Cao**　·　[10　共享支撑下的量子判别](../INDEX.md#t10)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [10　共享支撑下的量子判别](../INDEX.md#t10)
 
-2026-12-16 · [统一测量](SUPPORT-STATE-TESTS.md) · [匹配上的纠缠差距](MATCHING-ENTANGLEMENT.md) · 纸面推导
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [统一测量](SUPPORT-STATE-TESTS.md) · [匹配上的纠缠差距](MATCHING-ENTANGLEMENT.md) · 纸面推导
 
 ## 1. 一个与匹配无关的有限维结论
 
@@ -15,7 +15,7 @@
 三个凸包依次包含于下一个。记 $D_1,D_{\rm iid},D_{\rm sep}$ 为 $aa^*$ 到它们的最小迹距离，迹距离取迹范数的一半。则对任意正整数 $m$，
 
 $$
- \boxed{D_1=D_{\rm iid}=D_{\rm sep}.} \tag{1}
+\boxed{D_1=D_{\rm iid}=D_{\rm sep}.} \tag{1}
 $$
 
 而且第一个问题存在一个最优检验，同时解决全部三个问题。即使 $m=2$，凸包本身也可能不同。例如 $H_I=\mathbb C^2$ 时第一个凸包只占对称子空间，第三个包含正交基向量的有序乘积。
@@ -25,7 +25,7 @@ $$
 对任意对称张量 $v\in H^{\otimes m}$ 和固定子空间 $K\ne0$，
 
 $$
- \max_{\substack{x_i\in K\\\|x_i\|=1}}
+\max_{\substack{x_i\in K\\\|x_i\|=1}}
  |\langle v,x_1\otimes\cdots\otimes x_m\rangle|
  =
  \max_{\substack{x\in K\\\|x\|=1}}|\langle v,x^{\otimes m}\rangle|. \tag{2}
@@ -36,14 +36,14 @@ $$
 在达到左边最大值 $L$ 的元组中取使 $\sum_{i<j}|\langle x_i,x_j\rangle|^2$ 最大的一个。若有两个因子 $x,y$ 不共线，固定其余因子，剩下一个对称双线性形式 $B$。由极化和单位球上界，
 
 $$
- 4L=|B(x+y,x+y)-B(x-y,x-y)|
+4L=|B(x+y,x+y)-B(x-y,x-y)|
  \le L(\|x+y\|^2+\|x-y\|^2)=4L .
 $$
 
 故可将两个位置都换成 $u_+=(x+y)/\|x+y\|$，或都换成 $u_-=(x-y)/\|x-y\|$，两种均保持最优。按概率 $\|x\pm y\|^2/4$ 选择。对任一其余因子 $z$，
 
 $$
- \mathbb E\,2|\langle z,u_\pm\rangle|^2
+\mathbb E\,2|\langle z,u_\pm\rangle|^2
  =|\langle z,x\rangle|^2+|\langle z,y\rangle|^2 .
 $$
 

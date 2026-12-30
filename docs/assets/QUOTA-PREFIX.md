@@ -1,6 +1,8 @@
 # 不等大小的分组只要检查一条前缀链
 
-**Le Cao**　·　[43　定长和值与多组分配](../INDEX.md#t43)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [43　定长和值与多组分配](../INDEX.md#t43)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-1)　·　[数学资产库](../MATH-ASSETS.md)
 
 有 $N$ 个数 $a_1\le\cdots\le a_N$，组大小为正整数 $m_i$，总计 $N$，目标和为 $s_i$。允许物件分割，份额既按比例计件也按比例计值。令 $L(k)=\sum_{1\le j\le k}a_j$，特别地 $L(0)=0$。
 
@@ -10,4 +12,4 @@
 
 **边界。** 两件 $1,3$ 各组一件，目标 $(2,2)$ 通过，但无法整件分配。检查按目标平均数排序，优化线性费用时则按费用系数排序。
 
-**推导线索**　RESEARCH-EXCHANGE §2。
+**推导线索**　[RESEARCH-EXCHANGE](../RESEARCH-EXCHANGE.md) §2。

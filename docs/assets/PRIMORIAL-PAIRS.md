@@ -1,8 +1,8 @@
 # 在短区间里同时指定两个素数的接近程度和第一个加数的余数类
 
-**Le Cao**　·　[19　共同目标与许可类](../INDEX.md#t19)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [19　共同目标与许可类](../INDEX.md#t19)
 
-2026-12-15 · [余数类与选模](RESIDUE-SAWTOOTH.md) · [筛重合上界](SIEVE-OVERLAP.md) · [三角和振荡](TRIANGLE-OSCILLATION.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [余数类与选模](RESIDUE-SAWTOOTH.md) · [筛重合上界](SIEVE-OVERLAP.md) · [三角和振荡](TRIANGLE-OSCILLATION.md)
 
 **结论速读。** 对每个充分大的 $X$，令 $L=\sqrt{\log X}$，可取某个绝对常数 $\kappa>0$。在长度约为 $Xe^{-\kappa L}$、右端为 $X$ 的区间内，有 $\gg Xe^{-2\kappa L}$ 个不同的偶数 $n$，每个都有
 
@@ -47,11 +47,12 @@ $$
 1. 对每个互素类 $a$，有 $\displaystyle\frac1M\sum_{n\in\mathcal N}n\,\frac{R(n,a)}{U(n)}=c_0+o(1)$。
 2. 对每个 $n,a$，有 $R(n,a)\le C_\eta U(n)$。所以给定 $0<c<c_0$，对**每个**互素类 $a$，至少 $\gg_{\eta,c}H/q$ 个 $n$ 满足 $R(n,a)\ge cU(n)$。
 3. 至少 $\gg_{\eta,c}H/q$ 个 $n$ 同时满足
-   $$
-   \sum_{(a,q)=1}R(n,a)\ge c\,\frac{\delta n\ell}{\log^2 X},
+
+$$
+\sum_{(a,q)=1}R(n,a)\ge c\,\frac{\delta n\ell}{\log^2 X},
    \qquad
    \#\{a\bmod q:(a,q)=1,\ R(n,a)\ge (c/2)U(n)\}\gg_{\eta,c}\Phi .
-   $$
+$$
 
 第 2 条中好目标集合可随 $a$ 变化。第 3 条只保证同一目标覆盖正比例的类，不能把这两条合并为所有互素类共用同一个好目标。$H,[u,v]$ 改变时也可得到不同的目标集合。
 

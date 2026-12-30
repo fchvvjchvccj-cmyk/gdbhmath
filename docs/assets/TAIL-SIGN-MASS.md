@@ -1,30 +1,36 @@
 # 第七轮 · 莫比乌斯尾项的符号抵消和标签选择
 
-**Le Cao**　·　[13　符号判别与倍长窗编码](../INDEX.md#t13)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [13　符号判别与倍长窗编码](../INDEX.md#t13)
 
-[信息对照表](TAIL-SIGN-INFORMATION.md) · [候选表及混合矩](TAIL-SIGN-BLIND.md)
+[信息对照表](TAIL-SIGN-INFORMATION.md) · [候选表及混合矩](TAIL-SIGN-BLIND.md) · [计算环境复核](../worklog/2026-12-16-info-tail.md)
 
 ## 1. 同一张符号表的四个量
 
 $M$ 为偶数，$L=\log M$，$D=\lfloor M^{1/3}\rfloor$，$R=\lfloor(M-1)/(D+1)\rfloor$。对实权 $a$ 写
+
 $$
- C_r=\sum_{D<d,\ rd<M}\mu(d)a(M-rd),\qquad F_r=\log r\, C_r,\qquad B=\sum_{r=2}^R F_r .
+C_r=\sum_{D<d,\ rd<M}\mu(d)a(M-rd),\qquad F_r=\log r\, C_r,\qquad B=\sum_{r=2}^R F_r .
 $$
+
 $F_1=0$。本篇真实算术量取 $a=\Lambda$，候选篇取 $a(q)=X_q\log q$。前者对固定 $M$ 全部确定。第 1、2 节适用于任何有限实向量。
 
 剥去素数集 $S$ 中各素数的全重数得 $r_S$。记同一 $s$ 内的正质量和负质量分别为 $P_s=\sum_{r_S=s}[F_r]_+$、$Q_s=\sum_{r_S=s}[-F_r]_+$，$T_s=P_s-Q_s$。写 $E=E_\varnothing=\sum|F_r|$，$E_S=\sum_s|T_s|$，$N_S=\sum_s[-T_s]_+$。逐组展开即有
+
 $$
- |B|\le E_S\le E,\qquad
+|B|\le E_S\le E,\qquad
  \boxed{\Delta_S=E-E_S=2\sum_s\min(P_s,Q_s)},\qquad
  \boxed{N_S=(E_S-B)/2=N_\varnothing-\Delta_S/2}.             \tag{1}
 $$
+
 等价地 $E_S=\max_{|u_s|\le1}\sum_r u_{r_S}F_r$，$N_S=\max_{0\le v_s\le1}-\sum_r v_{r_S}F_r$。此处“恢复抵消”指在取绝对值之前允许更多行合并，显示出的带符号抵消更多。若把完整的逐行读数压为组和，候选的可识别性只会减弱。
 
 加一个未用素数 $p$，同一新组的老组是 $s,ps,p^2s,\ldots$，$s$ 与 $p$ 及 $S$ 互素。**边际收益**恰为
+
 $$
- \Delta_{S\cup\{p\}}-\Delta_S=
+\Delta_{S\cup\{p\}}-\Delta_S=
  2\sum_s\min\left(\sum_{j\ge0}[T_{p^js}]_+,\sum_{j\ge0}[-T_{p^js}]_+\right).       \tag{2}
 $$
+
 严格增加当且仅当至少一条链有异号的非零老组。已知 $T$ 可按链直接求值。只有老组绝对值时不能按 (2) 确定收益，例如两个等幅老组的相对符号可以使收益在 0 和两倍振幅间变化。
 
 * $\Delta_S$ 单调不减，$E_S,N_S$ 单调不增。不同顺序的最终结果一致，因为 $(r_S)_U=r_{S\cup U}$。每一步分给哪个素数的收益可以不同。
@@ -34,12 +40,14 @@ $$
 ## 2. 边际收益递减和次模性都失败
 
 令 $f(S)=\Delta_S$。次模性要求
+
 $$
- f(S\cup\{p,q\})-f(S\cup\{p\})-f(S\cup\{q\})+f(S)\le0.
+f(S\cup\{p,q\})-f(S\cup\{p\})-f(S\cup\{q\})+f(S)\le0.
 $$
+
 左边等于 $E_{S+p}+E_{S+q}-E_S-E_{S+p+q}$。一般向量 $F_2=1,F_{30}=-1$ 其余零时，只剥 3 或 5 都无用，两个合用收益为 2。若 $F_2=1,F_6=F_{10}=-1$，两者单独或同时剥都收益为 2。故也没有相反方向的普遍不等式。
 
-**真实 $\Lambda$ 的同一反例。** $M=4^7=16384$。下表每项给 $1000 E_S$ 的严格整数下界，上界是所列整数加 1。由两种求和次序、试除及整数对数区间复核，见验证记录。
+**真实 $\Lambda$ 的同一反例。** $M=4^7=16384$。下表每项给 $1000 E_S$ 的严格整数下界，上界是所列整数加 1。由两种求和次序、试除及整数对数区间复核，见[验证记录](../worklog/2026-12-16-info-tail.md)。
 
 |$S$|$\lfloor 1000 E_S\rfloor$|
 |---|---:|
@@ -59,31 +67,41 @@ $$
 ## 3. 算术上弱条件为什么有用
 
 定义
+
 $$
- A(a)=\sum_{d\le D}\mu(d)\sum_{rd<M}\log r\,a(M-rd),\qquad
+A(a)=\sum_{d\le D}\mu(d)\sum_{rd<M}\log r\,a(M-rd),\qquad
  W(a)=A(a)+B(a).
 $$
+
 逐个 $n=rd$ 用 $\mu*\log=\Lambda$，得 $W(a)=\sum_{n<M}\Lambda(n)a(M-n)$。特别 $W(\Lambda)$ 是真实有序加权计数，含素数幂。若
+
 $$
- A(\Lambda)-N_S(\Lambda)>2 L\sum_{\nu\ge2,\ p^\nu<M}\log p,                  \tag{3}
+A(\Lambda)-N_S(\Lambda)>2 L\sum_{\nu\ge2,\ p^\nu<M}\log p,                  \tag{3}
 $$
+
 则至少有一对真素数。证明用 $B\ge-N_S$，并从两端各付一次高次幂的上界。右边 $O(\sqrt M L)$，由 Chebyshev 上界及 $\nu\ge3$ 的平凡估计得到。若还要求互异素数可再扣 $L^2$。
 
 这里列出小模数主项的核算以说明缺口。对任意固定 $J>0$，充分大偶数上一致有
+
 $$
- A(\Lambda)=\mathfrak S(M)M+O_J(M/L^J),\quad
+A(\Lambda)=\mathfrak S(M)M+O_J(M/L^J),\quad
  \mathfrak S(M)=2C_2\prod_{p\mid M,\ p>2}\frac{p-1}{p-2}.
 $$
+
 若 $(d,M)>1$，反射端只能是 $M$ 的素因子的幂，合计平凡付 $O(DL^3)$。其余模数对反射端 $u$ 用 [Bombieri–Vinogradov 的最大前缀形式](https://wiki.math.ntnu.no/_media/ma3001/2025h/analyticnumbertheory/bombieri--vinogradov.pdf#page=15) 和变化量 $\le L$ 的权 $\log((M-u)/d)$，得主项
+
 $$
- \sum_{\substack{d\le D\\(d,M)=1}}\frac{\mu(d)}{\varphi(d)}
+\sum_{\substack{d\le D\\(d,M)=1}}\frac{\mu(d)}{\varphi(d)}
  \left[M(\log(M/d)-1)+d\right].
 $$
+
 积分从 0 到 $M-d$，末点权为零。$+d$ 项用 $d/\varphi(d)\le\tau(d)$ 求和。前两项可由下列卷积求出。对 $\Re s>0$ 写
+
 $$
- \sum_{(d,M)=1}\frac{\mu(d)d^{-s}}{\varphi(d)}=\zeta(1+s)^{-1}U_M(s),\qquad
+\sum_{(d,M)=1}\frac{\mu(d)d^{-s}}{\varphi(d)}=\zeta(1+s)^{-1}U_M(s),\qquad
  U_M(s)=\prod_p\frac{1-\mathbf1_{p\nmid M}p^{-s}/(p-1)}{1-p^{-1-s}} .
 $$
+
 $U_M(0)=\mathfrak S(M)$。令 $u_m$ 为其 Dirichlet 系数，$\epsilon=1/\log L$。对充分大 $M$，$\sum |u_m|m^\epsilon\ll(\log L)^{O(1)}$。在 $p\nmid M$ 处非恒定项绝对和 $\ll p^{-2+\epsilon}$。在 $p\mid M$ 处用 $\prod(1-p^{-1+\epsilon})^{-1}$，分到 $L^2$ 用素数倒数和，更大的素因子至多 $O(L)$ 个。故 $m>\sqrt D$ 的卷积尾即使乘 $O(L^2)$ 也有任意对数节省。其余项用[经典 Mertens 函数界及显式版本](https://arxiv.org/abs/2208.06141)分部求和，
 $\sum_{j\le x}\mu(j)/j=O_K(\log^{-K}x)$、
 $\sum_{j\le x}\mu(j)\log j/j=-1+O_K(\log^{-K}x)$，常数项来自 $1/\zeta(1+s)=s+O(s^2)$。取 $x=D/m$，得所称主项。此推导只用固定截点 $D$。

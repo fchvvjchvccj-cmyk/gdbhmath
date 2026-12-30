@@ -1,8 +1,8 @@
 # 用分散的小区间消去许多矩，保留中间一次测量
 
-**Le Cao**　·　[18　同零点改权与反推](../INDEX.md#t18)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [18　同零点改权与反推](../INDEX.md#t18)
 
-2026-12-16 · [两段改权](PRIME-WEIGHT-PROBES.md) · [同零点构造](SAME-ZEROS.md) · [一致有界的比值](BOUNDED-QUOTIENT.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [两段改权](PRIME-WEIGHT-PROBES.md) · [同零点构造](SAME-ZEROS.md) · [一致有界的比值](BOUNDED-QUOTIENT.md)
 
 **用途。** 想在一个窄区间测量很大的前缀，同时让改变量消去许多低次矩。若逐次取差分，系数绝对和可能急剧增大。下面把中间一次测量表示为其他区间平均的线性组合，代价有绝对常数上界。第二个引理再把消矩换成前缀平方和上界。两条均为有限维纸面推导，待独立复核。
 

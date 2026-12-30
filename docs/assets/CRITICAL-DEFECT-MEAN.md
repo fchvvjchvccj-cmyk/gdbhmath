@@ -1,8 +1,8 @@
 # 临界线上，商的对数与它的导数能区分哪些缺口
 
-**Le Cao**　·　[14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)
 
-2026-12-16 · [前缀的梅林判据](MELLIN-STABILITY.md) · [约数偏差](DIVISOR-DEFECT.md) · [指定缺口](PRESCRIBED-GAPS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [前缀的梅林判据](MELLIN-STABILITY.md) · [约数偏差](DIVISOR-DEFECT.md) · [指定缺口](PRESCRIBED-GAPS.md)
 
 **观察对象。** 若两函数零点与极点阶数相同，取负对数导数之差后，这些点的主部抵消。下面测量余下的全纯函数。测量不带 $1/s$ 因子，因而与前文虚轴附近的梅林判据不同。以下为纸面推导，待独立复核。
 

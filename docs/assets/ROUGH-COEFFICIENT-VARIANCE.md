@@ -1,8 +1,8 @@
 # 从原乘性系数看缺口，先排除小素因子再量方差
 
-**Le Cao**　·　[14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)
 
-2026-12-16 · [同零点改权](TWISTED-PRIME-WEIGHTS.md) · [指定缺口](PRESCRIBED-GAPS.md) · [约数恒等式](DIVISOR-DEFECT.md) · [临界线均方](CRITICAL-DEFECT-MEAN.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [同零点改权](TWISTED-PRIME-WEIGHTS.md) · [指定缺口](PRESCRIBED-GAPS.md) · [约数恒等式](DIVISOR-DEFECT.md) · [临界线均方](CRITICAL-DEFECT-MEAN.md)
 
 **问题。** 若只能看到狄利克雷级数的原系数 $a(n)$，不直接观察负对数导数，怎样识别后者的分拆损失？以下为纸面推导，待独立复核。
 

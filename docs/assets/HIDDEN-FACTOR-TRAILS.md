@@ -1,8 +1,8 @@
 # 再查一个大素因子，究竟能消掉哪些误差
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [上一轮的交替迹](TRANSFER-WEIGHTS.md) · [222 与 224](LOG-DIVISOR-TRANSFER.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [上一轮的交替迹](TRANSFER-WEIGHTS.md) · [222 与 224](LOG-DIVISOR-TRANSFER.md)
 
 **结论。** 补查一个因子，只禁止把它用作歧义的端点。经过它的交替迹仍可能保留。由此可以精确计算一组补查对上界和下界的作用。以下为有限模型的纸面推导，未作 Lean 核验。
 

@@ -1,6 +1,6 @@
 # 逐块计数失效的第一层，怎样分类全部取等族
 
-**Le Cao**　·　[06　Steiner 四元系的极值分类](../INDEX.md#t06)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [06　Steiner 四元系的极值分类](../INDEX.md#t06)
 
 [数学资产索引](../MATH-ASSETS.md) · [原四元组打包定理](STEINER-PACKING.md) · [十六项交错和](TIGHT-AVERAGES.md)
 

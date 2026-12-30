@@ -1,8 +1,8 @@
 # 选取因子大小作为权重，怎样缩小两个偶数的分拆增量误差
 
-**Le Cao**　·　[25　整除数据与相邻目标](../INDEX.md#t25)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [25　整除数据与相邻目标](../INDEX.md#t25)
 
-2026-12-16 · [有符号增量](SIGNED-DIVISOR-TRANSFER.md) · [交替迹](TRANSFER-WEIGHTS.md) · [同余分组的限制](RESIDUE-PAIR-OBSTRUCTION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [有符号增量](SIGNED-DIVISOR-TRANSFER.md) · [交替迹](TRANSFER-WEIGHTS.md) · [同余分组的限制](RESIDUE-PAIR-OBSTRUCTION.md)
 
 **用途。** 对指定的一对偶数，给出一个按因子大小选择的连续权重和一个只需要按乘积区间统计的误差界。无需假设剩余类均匀。最后用 222 与 224 说明，多观察一个素数的命中次数能使上界精确到个位。以下为纸面证明，未作 Lean 核验。
 

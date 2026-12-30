@@ -1,8 +1,8 @@
 # 平均控制 $M=ab+p$ 中每个因子可选的素数端点
 
-**Le Cao**　·　[23　真实端点的最大歧义](../INDEX.md#t23)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [23　真实端点的最大歧义](../INDEX.md#t23)
 
-2026-12-16 · [平衡分配](REFLECTED-FACTOR-FLOWS.md) · [真实端点下的结论](PRIME-ENDPOINT-RESOLUTION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [平衡分配](REFLECTED-FACTOR-FLOWS.md) · [真实端点下的结论](PRIME-ENDPOINT-RESOLUTION.md)
 
 **要解决的问题。** 只知道有很多 $M=ab+p$ 还不能把半素数排成链。必须知道对固定 $M$，在一整段 $a$ 上，哪些 $a$ 能找到足够多的 $b$ 使 $p=M-ab$ 为素数。下面证明除去很少的偶数后，几乎每个 $a$ 的带权选择数都接近同一个主项。$a,b$ 也可以各自为指定区间中若干个素数的乘积。
 

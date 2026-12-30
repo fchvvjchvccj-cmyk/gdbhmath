@@ -1,8 +1,8 @@
 # 同一组随机余数怎样给出整列三角和增量
 
-**Le Cao**　·　[17　增量过程与联合分布](../INDEX.md#t17)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [17　增量过程与联合分布](../INDEX.md#t17)
 
-2026-12-16 · [单点密度](SAWTOOTH-DENSITY.md) · [局部近似](TRIANGLE-LOCAL-MODEL.md) · [整段耦合](PRIME-HIT-COUPLING.md) · [联合分布](CONDITIONAL-SAWTOOTH.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [单点密度](SAWTOOTH-DENSITY.md) · [局部近似](TRIANGLE-LOCAL-MODEL.md) · [整段耦合](PRIME-HIT-COUPLING.md) · [联合分布](CONDITIONAL-SAWTOOTH.md)
 
 **用途。** 上一轮先分别研究一个位置的偏差与两个位置之差的均方。本篇将所有位置放在同一个概率空间里。固定位置的联合极限、真实算术增量的近似以及整段的概率耦合有不同精度，下文逐一说明。以下为纸面论证，真实素数部分沿用上轮调用 Siegel 定理的估计，起算点非有效，未作 Lean 核验。
 
@@ -21,6 +21,7 @@ $$
 C_2=\prod_{p>2}\left(1-\frac1{(p-1)^2}\right),\qquad
 w_p=\log\left(1+\frac1{p-2}\right)\quad(p>2),
 $$
+
 $$
 G_j=2C_2\mathbf1_{2\mid r+j}
 \exp\left(\sum_{\substack{p>2\\p\mid r+j}}w_p\right).

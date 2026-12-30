@@ -1,8 +1,8 @@
 # 中心三角和在一个大跳跃左右各怎样变化
 
-**Le Cao**　·　[03　中心三角和的短区间振荡](../INDEX.md#t03)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [03　中心三角和的短区间振荡](../INDEX.md#t03)
 
-2026-12-16 · [总变差](TRIANGLE-VARIATION.md) · [余数类振荡](TRIANGLE-OSCILLATION.md) · [共同目标](PRIMORIAL-SIMULTANEOUS.md) · [例外因子](EXCEPTIONAL-CLASS-FACTOR.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [总变差](TRIANGLE-VARIATION.md) · [余数类振荡](TRIANGLE-OSCILLATION.md) · [共同目标](PRIMORIAL-SIMULTANEOUS.md) · [例外因子](EXCEPTIONAL-CLASS-FACTOR.md)
 
 **出发点。** [总变差篇第 2 节](TRIANGLE-VARIATION.md)给出某些偶数处的单步大跳跃。用新的分拆公式可以同时估计它左右两段的有符号变化。下文将大跳跃安排在许多小素数的公倍数上。离开该点 $j$ 步后，几乎所有小素数只看 $j$ 的整除性。这个事实使两个方向的累计变化有相同的主项。以下为纸面推导，未作 Lean 核验，未判断文献优先权。
 
@@ -33,7 +33,7 @@ T(n-1)-T(n-1-k)&=-\tfrac n2\log k+O\big(n\log^{2/3}(2k)\big).
 \tag{2}
 $$
 
-可取同一批中心 $n$ 同时满足[全部许可加数类的分拆渐近式](PRIMORIAL-SIMULTANEOUS.md)。两端向外隔开后，中心跳跃的一部分被左右两段的负变化抵消。具体地，
+可取同一批中心 $n$ 同时满足[全部许可加数类的分拆渐近式](PRIMORIAL-SIMULTANEOUS.md)。具体地，
 
 $$
 T(n+k)-T(n-1-k)

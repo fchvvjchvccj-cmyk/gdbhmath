@@ -1,8 +1,8 @@
 # 固定截断点最多损失两个对数，这个阶可以达到
 
-**Le Cao**　·　[21　窗口等价、反推与反例](../INDEX.md#t21)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [21　窗口等价、反推与反例](../INDEX.md#t21)
 
-2026-12-15 · [任意截断点集合的上界](WINDOW-AVERAGES.md) · [前缀取整](LOG-WEIGHT-ROUNDING.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [任意截断点集合的上界](WINDOW-AVERAGES.md) · [前缀取整](LOG-WEIGHT-ROUNDING.md)
 
 **两个结论。** 沿用[窗口判据](WINDOW-AVERAGES.md)记号。$P(t)$ 是序列的前缀，$I_X$ 对每个二次幂 $H\le X$ 只计终点 $1\le t\le X$ 的窗，$\mathcal B(M)$ 则把序列截到 $M$ 再补零，计入所有终点。两者都对窗和的平方除以 $H$ 再累加。
 

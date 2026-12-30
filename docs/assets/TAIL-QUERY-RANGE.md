@@ -1,8 +1,8 @@
 # 从平方根到全部真约数，两种补查方式相差多少
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [区间恒等式](DIVISOR-TAIL-OBSERVATIONS.md) · [靠近上端的一半界限](TAIL-QUERY-LOWER.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [区间恒等式](DIVISOR-TAIL-OBSERVATIONS.md) · [靠近上端的一半界限](TAIL-QUERY-LOWER.md)
 
 本篇把[原来的半素数链](SEMIPRIME-CHAINS.md)与[每层点容量](TAIL-FLOW-CAPACITY.md)结合，比较两种不同观测的次数。项目中允许事后选重叠集合的计数引理也区分每组覆盖量与全部覆盖量。这里直接控制每个查询最多能看见多少个可独立翻转的组。以下为纸面推导，未作 Lean 核验。
 

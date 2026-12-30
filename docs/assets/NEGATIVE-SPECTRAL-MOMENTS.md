@@ -1,10 +1,10 @@
 # 用有限个谱矩估计负部，精确跳过零特征值
 
-**Le Cao**　·　[12　稀疏均值与负谱估计](../INDEX.md#t12)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [12　稀疏均值与负谱估计](../INDEX.md#t12)
 
-2026-12-16 · [匹配下界](SPECTRAL-MOMENT-LIMITS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [莫比乌斯分组负谱](../research-quantum/QUANTUM-MOBIUS.md) · [匹配下界](SPECTRAL-MOMENT-LIMITS.md)
 
-第七轮的切比雪夫截断给出负部的一致误差。若许多组恰好消零，或零附近的非零谱很少，可把误差集中到这些少量非零位置。下文给两种用法，一种只需已给出的矩和确知消零的质量，另一种使用近零非零质量的上界。均为纸面推导。
+[第七轮的切比雪夫截断](../research-quantum/QUANTUM-MOBIUS.md)给出负部的一致误差。若许多组恰好消零，或零附近的非零谱很少，可把误差集中到这些少量非零位置。下文给两种用法，一种只需已给出的矩和确知消零的质量，另一种使用近零非零质量的上界。均为纸面推导。
 
 ## 1. 一侧逼近和测量误差
 
@@ -22,7 +22,7 @@ $$
 **构造。** 在圆周归一化测度 $dt/(2\pi)$ 上令
 
 $$
- K(t)=Z^{-1}\left(\frac{\sin(nt/2)}{n\sin(t/2)}\right)^{2s},
+K(t)=Z^{-1}\left(\frac{\sin(nt/2)}{n\sin(t/2)}\right)^{2s},
  \qquad \int K=1,\quad
  S(\theta)=\big(K*\operatorname{sgn}(\sin(\cdot))\big)(\theta).
 $$
@@ -34,7 +34,7 @@ $$
 设 $b_j=a_j/j$（正奇数 $j$）。直接积分方波的正弦系数，在乘 $x$ 后将 $\cos(2k\theta)=(-1)^k T_{2k}(x)$ 代入，得到有限式
 
 $$
- p(x)=-x/2+\frac1\pi\left(b_1+
+p(x)=-x/2+\frac1\pi\left(b_1+
        \sum_{k\ge1}(-1)^k(b_{2k+1}-b_{2k-1})T_{2k}(x)\right).
 $$
 
@@ -45,14 +45,14 @@ $$
 设已独立确认 $\nu(\{0\})\ge z_0$，没有信息时取 0。对 $0<a\le1$ 取 $m=\lfloor1/a\rfloor$，令
 
 $$
- H_m(x)=\left(\frac{\sin(m\theta)}{m\sin\theta}\right)^2
+H_m(x)=\left(\frac{\sin(m\theta)}{m\sin\theta}\right)^2
  =\frac1{m^2}\left(m+2\sum_{k=1}^{m-1}(m-k)(-1)^k T_{2k}(x)\right).
 $$
 
 $H_m(0)=1$，非负且切比雪夫系数绝对值和为 1。若 $|x|\le a$，取 $|\theta|=\arcsin|x|$，则 $m|\theta|\le\pi/2$，故 $H_m\ge4/\pi^2$。因此
 
 $$
- \nu(0<|x|\le a)\le U(a):=
+\nu(0<|x|\le a)\le U(a):=
  \min\left\{1,\frac{\pi^2}{4}\left(\int H_m\,d\nu-z_0\right)\right\}. \tag{2}
 $$
 
@@ -61,7 +61,7 @@ $$
 置 $J=\lceil\log_2 n\rceil$，$a_j'=\min(1,2^j/n)$，$E_0=1/n$，$E_j=a_j'\min(1,C_s 2^{(1-2s)(j-1)})$（$j\ge1$）。先取 $(0,1/n]$，再取相邻半径之间的各层，式 (1) 对每层都给出误差上界 $E_j$。于是
 
 $$
- \boxed{\displaystyle \int p\,d\nu\le A\le \int p\,d\nu+
+\boxed{\displaystyle \int p\,d\nu\le A\le \int p\,d\nu+
                          \sum_{j=0}^J E_j U(a_j').} \tag{3}
 $$
 
@@ -72,13 +72,13 @@ $$
 若某些固定 $\alpha\ge0,C>0$ 满足
 
 $$
- \nu(0<|x|\le a)\le C a^\alpha\qquad(0<a\le1),
+\nu(0<|x|\le a)\le C a^\alpha\qquad(0<a\le1),
 $$
 
 在上面逐层证明中直接用 $C(a_j')^\alpha$ 替换 $U(a_j')$。选 $2s>\alpha+2$，几何级数收敛，得到
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
   0\le A-\int p\,d\nu\ll_{\alpha,s,C} n^{-1-\alpha}.}\tag{4}
 $$
 
@@ -86,10 +86,10 @@ $$
 
 ## 4. 对本项目负谱的含义
 
-按原构造第 2 节，此处改用 $T_s^{\rm grp}$ 表示余因子组的有符号和，避免与多项式下标混同。写
+按[原构造第 2 节](../research-quantum/QUANTUM-MOBIUS.md)，此处改用 $T_s^{\rm grp}$ 表示余因子组的有符号和，避免与多项式下标混同。写
 
 $$
- x_s=T_s^{\rm grp}/B_s,\quad B=\sum_sB_s,\quad
+x_s=T_s^{\rm grp}/B_s,\quad B=\sum_sB_s,\quad
  \nu=\sum_s(B_s/B)\,\delta_{x_s},\qquad N_S=B A .
 $$
 

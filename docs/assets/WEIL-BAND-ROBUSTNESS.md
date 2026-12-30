@@ -1,15 +1,15 @@
 # 谱记录的错位、缺失和整段损坏，如何分开计费
 
-**Le Cao**　·　[55　筛后插值与短频带谱恢复](../INDEX.md#t55)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [55　筛后插值与短频带谱恢复](../INDEX.md#t55)
 
-2026-12-18 · [单频带恢复](WEIL-SINGLE-BAND.md) · [分段矩](WEIL-BAND-MOMENTS.md) · [C0007 专题](../INDEX.md#t42)
+2026-12-18 · [数学资产库](../MATH-ASSETS.md) · [单频带恢复](WEIL-SINGLE-BAND.md) · [分段矩](WEIL-BAND-MOMENTS.md) · [C0007](../conjectures/C0007.md)
 
 ## 1. 先让频带边界连续
 
 采用[单频带篇](WEIL-SINGLE-BAND.md)的 $L,W,K$、谱参数 $\lambda$ 和正权 $b_\lambda$。取 $h=W/M$，中心 $|\omega|\le M^D$。选择 $B=C_{A,D}K/h$，常数预留两倍宽和额外的指数精度。令 $\chi$ 在 $[-1/2,1/2]$ 上为 1，在区间外线性降至 $\pm1$ 处的 0，再向外恒为零。将该篇式 (5) 中每个谱项换为
 
 $$
- H_n(\lambda)=\sqrt n\,h\,n^{i\lambda}
+H_n(\lambda)=\sqrt n\,h\,n^{i\lambda}
        \widehat f_n(h(\lambda-\omega))
        \chi((\Re\lambda-\omega)/B) .
 $$
@@ -21,13 +21,13 @@ $$
 输入清单允许有重复和漏项。真记录和报告记录之间任选部分质量配对，配上的质量块为 $m_j$，位置分别为 $\lambda_j,\lambda'_j$。同一原子可拆分，未配上的两边总质量之和为 $U$。约定所有输入位置在 $|\Im\lambda|\le1/2$ 的条带内，条带外的报告可先投影。只需核对参与本带的有限记录，带外与带外的移动不计。记
 
 $$
- \Delta=U+\sum_j m_j\min\{1,(1+L)|\lambda_j-\lambda'_j|\}.
+\Delta=U+\sum_j m_j\min\{1,(1+L)|\lambda_j-\lambda'_j|\}.
 $$
 
 未配上的带外记录也可从 $U$ 中去掉，因为其系数为零。令 $\widetilde R_n$ 为加窗后的报告读数。另将解析项、函数求值和求和的最终绝对误差合计为 $\epsilon_{\rm eval}$。则同一份配对给出
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  \max_{2\le n\le M}|\widetilde R_n-\Lambda(n)|
  \le e^{-AK}/2+C M h\,e^{CK}\Delta+\epsilon_{\rm eval}.}        \tag{1}
 $$
@@ -39,18 +39,18 @@ $$
 若清单完整、权重准确，每个谱坐标偏差至多 $\delta\le1$，由单位带质量界，影响本带的总质量为 $O_D(BL)$。对实谱，(1) 中的坐标误差项至多
 
 $$
- O_D\!\left(\sqrt M K L^2 e^{CK}\delta\right)
+O_D\!\left(\sqrt M K L^2 e^{CK}\delta\right)
 $$
 
 其中固定的带宽常数也计入隐常数。对复谱换 $\sqrt M$ 为 $M$。因 $K\gg L$，取 $\delta\le e^{-C'K}$、$C'$ 足够大，即可满足 $e^{-AK}/4$ 的预算。局部谱权重可按所有绝对误差之和另付 $U$。这说明 $O_{A,D}(K)$ 位小数精度足以描述坐标，尚须另行保证权重、谱表生成与求值精度。
 
 ## 3. 固定原高度范围内可容忍多少个坏频段
 
-在 [C0007 专题](../INDEX.md#t42) 的正频率区间
+在 [C0007 式 (1)](../conjectures/C0007.md) 的正频率区间
 $[T_0,T_1)=[M^{1/3},ML^4)$ 内，放置完整频段
 
 $$
- [B+2jB,\ B+2(j+1)B),\qquad
+[B+2jB,\ B+2(j+1)B),\qquad
  0\le j<J=\left\lfloor\frac{T_1-B}{2B}\right\rfloor .
 $$
 

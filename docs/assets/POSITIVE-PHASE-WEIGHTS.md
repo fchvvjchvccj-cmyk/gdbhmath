@@ -1,8 +1,8 @@
 # 哥德巴赫反例迫使哪个方向偏大，非负相位权的最优常数
 
-**Le Cao**　·　[08　固定频带与相位外推](../INDEX.md#t08)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [08　固定频带与相位外推](../INDEX.md#t08)
 
-2026-12-16 · [原来的非零相位判据](MOBIUS-LOW-PHASES.md) · [允许任意系数时的误差](ZERO-MODE-CHEBYSHEV.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [原来的非零相位判据](MOBIUS-LOW-PHASES.md) · [小模数主项](../research-quantum/CROSS-PAIR-DIVISOR-MAIN.md) · [允许任意系数时的误差](ZERO-MODE-CHEBYSHEV.md)
 
 **直接用途。** 沿用原判据的相位与方向。固定 $a=1/10$，任取
 
@@ -53,9 +53,11 @@ $$
 
 - 奇数 $n$ 取 $q=n$，用 $p_j=1+C^{-1}\cos(2\pi j/q)$。在 $j=(n\pm1)/2$ 的两个相邻节点都为零。
 - 偶数 $n$ 取 $q=2n$，用
-  $$
-  p_j=1+\frac{2}{1+C}\cos(2\pi j/q)+\frac{1-C}{1+C}(-1)^j .
-  $$
+
+$$
+p_j=1+\frac{2}{1+C}\cos(2\pi j/q)+\frac{1-C}{1+C}(-1)^j .
+$$
+
   在 $j=n-1,n,n+1$ 的三个连续节点都为零。
 
 因此 $f$ 在整个 $I$ 上为零。写 $\operatorname{sinc}(x)=\sin(\pi x)/(\pi x)$，原点值为 1。插值基函数为底宽 $2/q$、高 1 的三角形，故
@@ -98,7 +100,7 @@ $$
 
 ## 5. 接回反射列与可检验的门槛
 
-取[倍长窗原表](DYADIC-PHASE-MATRIX.md)的 $T_s$，保留组号 1 及所有高次素数幂。由该篇的 $E\ll ML^2$，对固定 $h,A>0$，可取 $m=O_{n,h,A}(\log L)$ 使 $E\epsilon\ll M/L^A$。沿用小模数主项与[相位判据式 (2)](MOBIUS-LOW-PHASES.md)，有序真素数对的对数加权数满足
+取[倍长窗原表](DYADIC-PHASE-MATRIX.md)的 $T_s$，保留组号 1 及所有高次素数幂。由该篇的 $E\ll ML^2$，对固定 $h,A>0$，可取 $m=O_{n,h,A}(\log L)$ 使 $E\epsilon\ll M/L^A$。沿用[小模数主项](../research-quantum/CROSS-PAIR-DIVISOR-MAIN.md)与[相位判据式 (2)](MOBIUS-LOW-PHASES.md)，有序真素数对的对数加权数满足
 
 $$
 G_w(M)=\mathfrak S(M)M-\sum_{k\le m}w_k U_k+O_{n,h,A}(M/L^A).

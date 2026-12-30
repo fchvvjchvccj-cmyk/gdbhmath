@@ -1,8 +1,8 @@
 # 只查下一项的同余类，用多行权重排除假命中
 
-**Le Cao**　·　[16　带噪预测与覆盖数](../INDEX.md#t16)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [16　带噪预测与覆盖数](../INDEX.md#t16)
 
-2026-12-16 · [最优误差总览](PREDICTION-RISK.md) · [小素数恢复](PRIME-RESIDUE-RECOVERY.md) · [漏检代价](PREDICTION-SCREEN.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [最优误差总览](PREDICTION-RISK.md) · [小素数恢复](PRIME-RESIDUE-RECOVERY.md) · [漏检代价](PREDICTION-SCREEN.md)
 
 **用法。** 在下一项出现的素数 $p$，在此前若干行也会出现。减去已知的小素数后，找出接近单个权重 $w_p$ 的行。多行同时凑成这个权重的概率很小。同一素数至多干扰其中一行，这让我们能直接控制联合概率。本篇给出可单独复用的检验和误差界，均为纸面推导。
 

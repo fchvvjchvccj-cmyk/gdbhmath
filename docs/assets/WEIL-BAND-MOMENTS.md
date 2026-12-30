@@ -1,15 +1,15 @@
 # 一份谱怎样压成分段矩，供所有整数位置共用
 
-**Le Cao**　·　[55　筛后插值与短频带谱恢复](../INDEX.md#t55)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [55　筛后插值与短频带谱恢复](../INDEX.md#t55)
 
-2026-12-18 · [单段谱恢复](WEIL-SINGLE-BAND.md) · [坐标与权重误差](WEIL-BAND-ROBUSTNESS.md) · [带限观测下界](SIEVED-BAND-RESOLUTION.md)
+2026-12-18 · [数学资产库](../MATH-ASSETS.md) · [单段谱恢复](WEIL-SINGLE-BAND.md) · [坐标与权重误差](WEIL-BAND-ROBUSTNESS.md) · [带限观测下界](SIEVED-BAND-RESOLUTION.md)
 
 ## 1. 要存多少个数
 
 取[单频带篇](WEIL-SINGLE-BAND.md)的 $L,W,K$、输入和精度参数 $A>0$。用一个正频带 $[B,3B]$，$B=C_A MK/W$，中心 $\omega=2B$。先以更高的固定指数精度选择常数。对准确带权谱，可一次形成一份依赖 $M,W$、与待查整数 $n$ 无关的表格。表中只需
 
 $$
- \boxed{\displaystyle O_A(M/\log W)\ \text{个复数，每个用}\ O_A(K)\ \text{位二进制数表示。}}   \tag{1}
+\boxed{\displaystyle O_A(M/\log W)\ \text{个复数，每个用}\ O_A(K)\ \text{位二进制数表示。}}   \tag{1}
 $$
 
 连同至 $W^{1/12}$ 的小素数和插值规则，可从此表分别读出全部 $\Lambda(n)$，$2\le n\le M$，误差至多 $e^{-AK}$。这里位数指表中实部、虚部含整数部分的存储。规定分段及下标的参数由双方共同给定，可把带的端点取为整数并向外留足余量。
@@ -21,7 +21,7 @@ $$
 将整数范围切成 $Y\le n<2Y$，$Y=2^j\le M$，$j\ge1$，末段截至 $M$。在这一层共用
 
 $$
- h_Y=\min(1/10,W/Y),\qquad B_Y=C_A K/h_Y\le B .
+h_Y=\min(1/10,W/Y),\qquad B_Y=C_A K/h_Y\le B .
 $$
 
 有 $n h_Y\le2W$。由单频带篇式 (6) 只须保留中心 $\omega$ 两侧半宽 $B_Y$。在这个范围按实部切成长度至多 $K$ 的小段，每条记录只归属该层的一段。设这一小段的实中心为 $c$。对每个谱点 $|\Im\lambda|\le1/2$，所以 $|\lambda-c|\le K$。
@@ -29,7 +29,7 @@ $$
 该层预存的数是
 
 $$
- S_{Y,c,r}=\sum_{\lambda\ \text{在本段}} b_\lambda
+S_{Y,c,r}=\sum_{\lambda\ \text{在本段}} b_\lambda
                Y^{i\lambda}\left(\frac{\lambda-c}{K}\right)^r,
  \qquad 0\le r<R,\qquad R=\lceil C'_A K\rceil .                  \tag{2}
 $$
@@ -37,7 +37,7 @@ $$
 各层反复用同一批谱点，$Y^{i\lambda}$ 必须随层更换。每层所需的复数个数为 $O_A(B_Y+K)$，故总数至多
 
 $$
- O_A\left(\sum_Y (K+KY/W)\right)
+O_A\left(\sum_Y (K+KY/W)\right)
      =O_A(K L+KM/W)=O_A(M/\log W).
 $$
 
@@ -48,7 +48,7 @@ $$
 写 $h=h_Y$，$v\in[-1,1]$，$x=\log(n/Y)+hv$。则 $|x|\le\log2+1/10<1$。在单频带篇式 (4) 的积分内，有
 
 $$
- \begin{aligned}
+\begin{aligned}
  n^{i\lambda}e^{ihv(\lambda-\omega)}
  &=Y^{i\lambda}e^{icx-i\omega hv}e^{i(\lambda-c)x},\\
  e^{i(\lambda-c)x}
@@ -61,7 +61,7 @@ $$
 代入后，实际读数为
 
 $$
- -\sqrt n\,h\,\Re\sum_c\sum_{r<R} S_{Y,c,r}
+-\sqrt n\,h\,\Re\sum_c\sum_{r<R} S_{Y,c,r}
        \int_{-1}^1 f_n(v)e^{icx-i\omega hv}
                     \frac{(iKx)^r}{r!}\,dv .                    \tag{3}
 $$
@@ -69,7 +69,7 @@ $$
 没有使用解析主项，因为 $\omega\ge B_Y$。由 $|Y^{i\lambda}|\le\sqrt Y$、本层总质量 $O_A(B_Y L)$ 及 $\|f_n\|_1\le e^{CK}$，截掉泰勒尾部造成的误差至多
 
 $$
- O_A(M K L e^{(C+1)K}(eK/R)^R).
+O_A(M K L e^{(C+1)K}(eK/R)^R).
 $$
 
 取 $C'_A$ 足够大，使这部分至多 $e^{-AK}/4$。先移去 $\log Y$ 使余下的 $x$ 有固定上界，这一步决定每段的矩数。
@@ -79,7 +79,7 @@ $$
 每个矩的模由 (2) 和单位带质量界控制在 $O_A(\sqrt M(K+1)L)$。每个存储复数若有绝对误差 $\delta$，(3) 的总变化至多
 
 $$
- \ll_A \sqrt M\,h(1+B_Y/K)\,\|f_n\|_1\,e^K\,\delta
+\ll_A \sqrt M\,h(1+B_Y/K)\,\|f_n\|_1\,e^K\,\delta
  \ll_A \sqrt M\,e^{O(K)}\delta .
 $$
 

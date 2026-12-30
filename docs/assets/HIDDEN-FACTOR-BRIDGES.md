@@ -1,8 +1,8 @@
 # 预先选哪些素因子，才能对所有数据都恢复答案
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [追加观测模型](HIDDEN-FACTOR-TRAILS.md) · [有向割](HIDDEN-FACTOR-CUTS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [追加观测模型](HIDDEN-FACTOR-TRAILS.md) · [有向割](HIDDEN-FACTOR-CUTS.md)
 
 给定整张候选图，要求在读到任何度数之前选定补查集合，随后对每种可能取法都能由度数确定选边总数。这里给出一个通过桥、奇圈和二染色计算的精确最小费用公式。以下为纸面推导，未作 Lean 核验。
 

@@ -1,8 +1,8 @@
 # 一个目标集合的许可余数能有多集中
 
-**Le Cao**　·　[01　稠密素数集的分拆损失](../INDEX.md#t01)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [01　稠密素数集的分拆损失](../INDEX.md#t01)
 
-2026-12-16 · [二阶交叠界](GOLDBACH-OVERLAP-COST.md) · [整数上的应用](DENSE-PRIME-LOSSES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [二阶交叠界](GOLDBACH-OVERLAP-COST.md) · [整数上的应用](DENSE-PRIME-LOSSES.md)
 
 **问题。** 在一个偶数目标下，随机抽出的单位余数可能没有单位补数。先对每个目标按其可用比例归一化，再对目标求平均。这里让矩的阶数缓慢增长，以保留最后的首项常数。全文为有限群上的纸面推导，待独立复核。
 

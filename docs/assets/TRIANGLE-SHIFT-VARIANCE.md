@@ -1,8 +1,8 @@
 # 中心三角和的平移均方、近似周期与平均窗误差
 
-**Le Cao**　·　[04　中心三角和的局部分布与极值](../INDEX.md#t04)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [04　中心三角和的局部分布与极值](../INDEX.md#t04)
 
-2026-12-16 · [余数碰撞](RESIDUE-TAILS.md) · [局部近似](TRIANGLE-LOCAL-MODEL.md) · [窗口减均值后的分布](TRIANGLE-LOCAL-LAW.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [余数碰撞](RESIDUE-TAILS.md) · [局部近似](TRIANGLE-LOCAL-MODEL.md) · [窗口减均值后的分布](TRIANGLE-LOCAL-LAW.md)
 
 **问题。** 哪些位移 $h$ 能使 $(T(n+h)-T(n))/n$ 在均方意义下趋于零？在对数幂范围内，答案只看 $h$ 最终是否被每个固定素数整除。下面同时给出一个不同的结论，连续平均窗口能把周期偏差的均方压到 $O(1/h)$。以下为纸面推导，未作 Lean 核验，未判断文献优先权。
 

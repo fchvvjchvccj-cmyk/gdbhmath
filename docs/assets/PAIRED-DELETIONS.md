@@ -1,8 +1,8 @@
 # 给相邻分拆相反的选择，两份素数子集同时出现孤立缺口
 
-**Le Cao**　·　[14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)
 
-2026-12-16 · [原来的单侧删点](ISOLATED-EXCEPTIONS.md) · [同一目标的分拆间距](GOLDBACH-SPACING.md) · [反射奇偶公式](REFLECTION-PARITY.md) · [欧拉乘积](TWISTED-PRIME-WEIGHTS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [原来的单侧删点](ISOLATED-EXCEPTIONS.md) · [同一目标的分拆间距](GOLDBACH-SPACING.md) · [反射奇偶公式](REFLECTION-PARITY.md) · [欧拉乘积](TWISTED-PRIME-WEIGHTS.md)
 
 **改变的条件。** 原来的构造只删每个无序分拆的大端点。下面允许删小端点，并要求每个前缀内“删除数”和“加倍数”之差至多 1。这需要控制离当前目标非常远的小端点。以下为纸面证明，待独立复核。
 

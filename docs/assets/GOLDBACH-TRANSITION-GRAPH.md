@@ -1,8 +1,8 @@
 # 允许选择步长时，三个相邻能量层之间有多少条素数路径
 
-**Le Cao**　·　[15　分拆间距与转移路径](../INDEX.md#t15)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [15　分拆间距与转移路径](../INDEX.md#t15)
 
-2026-12-16 · [同一偶数的分拆间距](GOLDBACH-SPACING.md) · [异常传播](EXCEPTION-PROPAGATION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [固定步长断边](../cross-field/QUANTUM-TRANSITIONS.md) · [同一偶数的分拆间距](GOLDBACH-SPACING.md) · [异常传播](EXCEPTION-PROPAGATION.md)
 
 **问题。** 固定步长 2 时，两层都非空也会断边。若只固定中心偶数 $M$，允许从一个区间挑选步长，能否找到很多 $M-h\to M\to M+h$ 的两步路径，且两条中间路线不会恰好相消？下面对每个分拆充足的中心给出肯定答案。全篇只用真实素数，路径先按整数标签计数，矩阵元是否非零另列条件。纸面推导，待复核。
 

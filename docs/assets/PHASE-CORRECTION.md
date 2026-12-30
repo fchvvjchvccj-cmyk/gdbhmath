@@ -1,6 +1,8 @@
 # 倍频对角和一列生成步长为何能校正全体相位
 
-**Le Cao**　·　[52　衍射、双谱与反射算子](../INDEX.md#t52)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-10)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [52　衍射、双谱与反射算子](../INDEX.md#t52)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-10)　·　[数学资产库](../MATH-ASSETS.md)
 
 在 $\mathbb Z/N$ 上给单位复数 $z_k$，$s$ 生成全群。令 $d=\max_k|\arg(z_{2k}\bar z_k^2)|$，$b=\max_k|\arg(z_{k+s}\bar z_k\bar z_s)|$，取主辐角。若 $b+3d<\pi/2$，存在群特征标与每个 $z_k$ 的角距至多 $d$。
 
@@ -10,4 +12,4 @@
 
 证明只用向前迭代，合数阶与偶数阶也适用。若步长不生成全群，最后的覆盖步骤无效。此处推广按纸面论证理解。
 
-**推导线索**　PHASE-SYNCHRONIZATION §1、ResearchDiffraction.lean 的 `phase_synchronization`。
+**推导线索**　[PHASE-SYNCHRONIZATION](../research-diffraction/PHASE-SYNCHRONIZATION.md) §1、ResearchDiffraction.lean 的 `phase_synchronization`。

@@ -1,8 +1,8 @@
 # 旧侧完全固定时，分段补查还要多少次
 
-**Le Cao**　·　[24　自适应补查与代价分离](../INDEX.md#t24)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [24　自适应补查与代价分离](../INDEX.md#t24)
 
-2026-12-16 · [区间恢复](DIVISOR-TAIL-OBSERVATIONS.md) · [路径供给](TAIL-FLOW-CAPACITY.md) · [上轮查询模型](ADAPTIVE-PRIME-QUERIES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [区间恢复](DIVISOR-TAIL-OBSERVATIONS.md) · [路径供给](TAIL-FLOW-CAPACITY.md) · [上轮查询模型](ADAPTIVE-PRIME-QUERIES.md)
 
 **改进之处。** 上轮的删行构造要用旧侧独有素数。本篇只在新侧替换，旧侧可以完全交给观察者。还允许一次查询看见同一因子名下的所有行。以下结论针对候选子集上的信息恢复，属纸面推导，未作 Lean 核验。
 

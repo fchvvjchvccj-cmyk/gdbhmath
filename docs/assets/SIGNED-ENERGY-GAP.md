@@ -1,8 +1,8 @@
 # 三角和很小，逐窗方差合格，窗能量总和仍可多一个对数
 
-**Le Cao**　·　[20　抽样、频谱与有符号能量](../INDEX.md#t20)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [20　抽样、频谱与有符号能量](../INDEX.md#t20)
 
-2026-12-15 · [反射窗](REFLECTED-WINDOWS.md) · [交替余弦展开](TRIANGLE-SPECTRUM.md) · [奇合数对数权的取整](ODD-LOG-WEIGHTS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [反射窗](REFLECTED-WINDOWS.md) · [交替余弦展开](TRIANGLE-SPECTRUM.md) · [奇合数对数权的取整](ODD-LOG-WEIGHTS.md)
 
 **问题。** 项目用一份非负能量同时控制所有较小终点的有符号三角和。若已知三角和对每个终点都小，甚至再给出经典短区间方差型上界，能否反推所需的能量总和？
 

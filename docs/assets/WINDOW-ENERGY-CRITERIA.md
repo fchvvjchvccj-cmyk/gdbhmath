@@ -1,8 +1,8 @@
 # 每段选一个截断点，怎样同时控制三角和与素数计数误差
 
-**Le Cao**　·　[21　窗口等价、反推与反例](../INDEX.md#t21)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [21　窗口等价、反推与反例](../INDEX.md#t21)
 
-2026-12-15 · [反射窗恒等式](REFLECTED-WINDOWS.md) · [矩形放大](RECTANGLE-AMPLIFICATION.md) · [零点峰值](PAIR-CORRELATION-PEAKS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [反射窗恒等式](REFLECTED-WINDOWS.md) · [矩形放大](RECTANGLE-AMPLIFICATION.md) · [零点峰值](PAIR-CORRELATION-PEAKS.md)
 
 **问题。** 截到 $M$ 再补零，越过右端的窗口会反复用到 $\psi(M)-M$。若只为了处理所有 $N\le X$ 的三角和，截断点可以在 $[X,2X]$ 里选择。这样能把端点误差按 $M$ 平均掉，最后给出的结论仍对每个 $N$ 成立。
 

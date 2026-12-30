@@ -1,8 +1,8 @@
 # 负对数导数多出一个整函数时，怎样从竖线均方控制三角和
 
-**Le Cao**　·　[18　同零点改权与反推](../INDEX.md#t18)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [18　同零点改权与反推](../INDEX.md#t18)
 
-2026-12-16 · [同零点构造](SAME-ZEROS.md) · [素数权平滑](PRIME-SMOOTHING.md) · [达到门槛的短块例子](SHORT-PRIME-BLOCKS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [同零点构造](SAME-ZEROS.md) · [素数权平滑](PRIME-SMOOTHING.md) · [达到门槛的短块例子](SHORT-PRIME-BLOCKS.md)
 
 **问题。** 若两个函数拥有相同的零点与极点及重数，它们的负对数导数之差 $D$ 可以是非零整函数。上一轮说明了省略它的风险。这里给出能把它的贡献限制到目标量级的两种竖线估计。两条都不要求黎曼猜想（RH）。以下为纸面推导，待独立复核。
 

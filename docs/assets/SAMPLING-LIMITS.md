@@ -1,8 +1,8 @@
 # 为什么抽样间距和平均半径不能任意超过对数平方
 
-**Le Cao**　·　[20　抽样、频谱与有符号能量](../INDEX.md#t20)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [20　抽样、频谱与有符号能量](../INDEX.md#t20)
 
-2026-12-15 · [抽样判据](TRIANGLE-SAMPLING.md) · [成对零和块](PAIRED-SCALE-BLOCKS.md) · [余弦和与局部平均](TRIANGLE-MEANS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [抽样判据](TRIANGLE-SAMPLING.md) · [成对零和块](PAIRED-SCALE-BLOCKS.md) · [余弦和与局部平均](TRIANGLE-MEANS.md)
 
 **结论。** 在非负权、前缀均方和逐窗方差界允许的一般模型中，若要从抽样点上的三角和界推出所有终点的相同上界，间距 $O(\log^2 N)$ 既充分又必要。即使检查全部终点，把平均半径统一增大到 $\log^2 N$ 的一个趋于无穷的倍数，也可能漏掉超界值。
 

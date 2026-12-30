@@ -1,8 +1,8 @@
 # 如果大偶数没有分拆，哪些非零相位必须出现大值
 
-**Le Cao**　·　[08　固定频带与相位外推](../INDEX.md#t08)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [08　固定频带与相位外推](../INDEX.md#t08)
 
-2026-12-16 · [倍长窗相位矩阵](DYADIC-PHASE-MATRIX.md) · [靠近平方根的截点](DYADIC-REFLECTION-CUTOFF.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [莫比乌斯截断主项](../research-quantum/CROSS-PAIR-DIVISOR-MAIN.md) · [倍长窗相位矩阵](DYADIC-PHASE-MATRIX.md) · [靠近平方根的截点](DYADIC-REFLECTION-CUTOFF.md)
 
 **用途。** 第零个相位和已直接含有真实分拆的主误差。这里把它从输入中删掉，从 $O(\log\log M)$ 个非零相位作稳定外推。得到一个反例必须满足的、系数方向明确的大值条件。这些频率随尺度趋近零。证明没有从振荡中获得额外抵消，不能据此认为绕过了奇偶障碍。以下为纸面推导，所用项目内小模数主项和截点引理也沿用其原有证明状态。
 
@@ -57,7 +57,7 @@ Z_k=\sum_{2\le v\le R} s(v)^{\,2\pi i k/(P\log 2)}
 (\log v)\sum_{\substack{d^3>M\\vd<M}}\mu(d)\Lambda(M-vd).
 $$
 
-写 $G_w(M)=\sum_{p+p'=M}\log p\log p'$，只取有序真素数。由小模数主项式 (1)、(3)，
+写 $G_w(M)=\sum_{p+p'=M}\log p\log p'$，只取有序真素数。由[小模数主项式 (1)、(3)](../research-quantum/CROSS-PAIR-DIVISOR-MAIN.md)，
 $G_w(M)=\mathfrak S(M)M+V+O_A(M/L^A)$，这里去高次幂损失 $O(\sqrt M L^2)$ 已吸收。于是
 
 $$

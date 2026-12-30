@@ -1,8 +1,8 @@
 # 用成对的零和块指定三角和在不同尺度的贡献
 
-**Le Cao**　·　[20　抽样、频谱与有符号能量](../INDEX.md#t20)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [20　抽样、频谱与有符号能量](../INDEX.md#t20)
 
-2026-12-15 · [分块方差估计](SIGNED-ENERGY-GAP.md) · [奇合数对数权取整](ODD-LOG-WEIGHTS.md) · [分频段估计的限度](BAND-CANCELLATION-TEST.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [分块方差估计](SIGNED-ENERGY-GAP.md) · [奇合数对数权取整](ODD-LOG-WEIGHTS.md) · [分频段估计的限度](BAND-CANCELLATION-TEST.md)
 
 **可以取走什么。** 在每个充分大的二次幂 $Y$ 附近，分别指定约 $\log Y$ 个尺度的符号和振幅。每层最多提供 $\asymp Y\log^2Y$ 的贡献。所有选择共用同样的前缀界与逐窗方差界。哪些层相消，决定了三角和能否达到 $Y\log^3Y$ 的量级。
 

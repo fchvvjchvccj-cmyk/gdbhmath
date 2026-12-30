@@ -1,8 +1,8 @@
 # 每个模数只留一个整除总数，素数个数能还原到多准
 
-**Le Cao**　·　[22　因子取整与临界精度](../INDEX.md#t22)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [22　因子取整与临界精度](../INDEX.md#t22)
 
-2026-12-15 · [最大素因子递推](ORDERED-DIVISORS.md) · [置换构造](CYCLE-COLLISIONS.md) · [半素数链](SEMIPRIME-CHAINS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [最大素因子递推](ORDERED-DIVISORS.md) · [置换构造](CYCLE-COLLISIONS.md) · [半素数链](SEMIPRIME-CHAINS.md)
 
 **结论。** 对一般的筛后整数集合，下面给出同一数量级的上、下界。对哥德巴赫补数，能证明更小的误差上界，两个下界构造都没有保证另一端为真素数。这里把这两个输入范围分开。本文是纸面推导，未作 Lean 核验。
 

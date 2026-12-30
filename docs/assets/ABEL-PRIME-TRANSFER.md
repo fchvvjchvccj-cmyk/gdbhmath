@@ -1,8 +1,8 @@
 # 指数平滑后，用完整分拆的均方替换任意一侧的素数权
 
-**Le Cao**　·　[01　稠密素数集的分拆损失](../INDEX.md#t01)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [01　稠密素数集的分拆损失](../INDEX.md#t01)
 
-2026-12-16 · [三角和的 Abel 变换](TRIANGLE-ABEL.md) · [配对误差](FOURIER-PAIR-TRANSFER.md) · [稠密素数子集的分拆损失](DENSE-PRIME-LOSSES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [三角和的 Abel 变换](TRIANGLE-ABEL.md) · [配对误差](FOURIER-PAIR-TRANSFER.md) · [稠密素数子集的分拆损失](DENSE-PRIME-LOSSES.md)
 
 **用途。** 一侧可以是看过所有目标后挑出的任意素数子集，另一侧用有限个小素数的禁类近似。若直接把两列截在 $X$，对和值 $n>X$ 就要处理不完整的分拆。这里给两列各乘 $e^{-m/X}$，乘积只依赖和值 $n$。以下为纸面推导，待独立复核。
 

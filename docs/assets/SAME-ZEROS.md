@@ -1,8 +1,8 @@
 # 零点、重数和留数完全相同，中心三角和仍可分离
 
-**Le Cao**　·　[18　同零点改权与反推](../INDEX.md#t18)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [18　同零点改权与反推](../INDEX.md#t18)
 
-2026-12-16 · [素数上的成对分块](PRIME-BLOCK-PERTURBATIONS.md) · [零点对关联](PAIR-CORRELATION-PEAKS.md) · [抽样判据](TRIANGLE-SAMPLING.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [素数上的成对分块](PRIME-BLOCK-PERTURBATIONS.md) · [零点对关联](PAIR-CORRELATION-PEAKS.md) · [抽样判据](TRIANGLE-SAMPLING.md)
 
 **检验的问题。** 若把一条关于 ζ 的证明推广到其他狄利克雷级数，光保留零点、极点、正系数和某种欧拉乘积，能否控制负对数导数系数的中心三角和？本篇给出一对可逐项检验的替代函数，并指出它们在哪一步失去 ζ 的函数方程。
 

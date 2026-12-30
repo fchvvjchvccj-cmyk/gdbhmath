@@ -1,8 +1,8 @@
 # 对数步数铺满短区间，以及反例必须产生的合数偏差
 
-**Le Cao**　·　[27　平方位移与新分拆](../INDEX.md#t27)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [27　平方位移与新分拆](../INDEX.md#t27)
 
-2026-12-16 · [固定阶与增长阶能量](SQUARE-SHIFT-ENERGY.md) · [解析输入](GOLDBACH-ENERGY-INPUTS.md) · [带筛权的平方位移](SQUARE-SHIFT-SIEVE.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [固定阶与增长阶能量](SQUARE-SHIFT-ENERGY.md) · [解析输入](GOLDBACH-ENERGY-INPUTS.md) · [带筛权的平方位移](SQUARE-SHIFT-SIEVE.md)
 
 这里的位移可以很小，不再限于 $J_N$。**主要结论见第 7、8 节。** 每个充分大的偶数 $N$，若 $r(N)\le N/(100\log^2 N)$，则恰含两个或三个素因子的某一类补数必有大偏差，并在附近产生式 (16) 的整批下降。证明只用经典无条件结果，未作 Lean 核验。能否排除这种下降仍待证。记 $L=\log N$，$\log_b$ 才表示其他底数。$r$ 计有序分拆。隐常数可依赖事先固定的对数幂。
 

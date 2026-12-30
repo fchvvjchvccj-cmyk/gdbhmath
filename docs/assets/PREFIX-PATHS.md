@@ -1,10 +1,10 @@
 # 用投影和闭路切割构造前缀和互异的排列
 
-**Le Cao**　·　[31　有限群排列与表示分类](../INDEX.md#t31)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [31　有限群排列与表示分类](../INDEX.md#t31)
 
 [数学资产索引](../MATH-ASSETS.md) · 有限群、排列、降维、构造证书
 
-`ErdosP475Symmetric.lean` 中，`cycle_paired` 处理成对标号，`valid_of_unpaired_card_le_two` 处理奇素数模下至多两个未配对元素，`valid_from_zero_sum_cycles` 用零和闭路归约一般输入。以下提取两个独立操作，分别给出高维投影判据和合数阶群的归约边界。新增推广为纸面推导。
+本地 `ffc94d5c8:lean/ErdosP475Symmetric.lean` 中，`cycle_paired` 处理成对标号，`valid_of_unpaired_card_le_two` 处理奇素数模下至多两个未配对元素，`valid_from_zero_sum_cycles` 用零和闭路归约一般输入。以下提取两个独立操作，分别给出高维投影判据和合数阶群的归约边界。新增推广为纸面推导。
 
 ## 1. 分清两种路径
 

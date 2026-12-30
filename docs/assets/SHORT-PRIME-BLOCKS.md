@@ -1,8 +1,8 @@
 # 只用对数幂长度的素数块检验四次对数门槛
 
-**Le Cao**　·　[18　同零点改权与反推](../INDEX.md#t18)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [18　同零点改权与反推](../INDEX.md#t18)
 
-2026-12-16 · [素数权平滑](PRIME-SMOOTHING.md) · [竖线均方](MELLIN-STABILITY.md) · [同零点构造](SAME-ZEROS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [素数权平滑](PRIME-SMOOTHING.md) · [竖线均方](MELLIN-STABILITY.md) · [同零点构造](SAME-ZEROS.md)
 
 **改进的地方。** [原构造](SAME-ZEROS.md)为了指定每个大 $4^J$，使用了较长的素数区间。这里允许选择终点。借助对目标取平均及两边交错取格，块长可以缩到对数幂。这样既能保留三角配对，又能压低前缀平方和。以下是无条件纸面构造，待独立复核，未作 Lean 核验。
 

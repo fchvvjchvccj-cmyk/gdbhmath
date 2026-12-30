@@ -1,8 +1,8 @@
 # 把一整段真实增量与独立素数余数配在一起
 
-**Le Cao**　·　[17　增量过程与联合分布](../INDEX.md#t17)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [17　增量过程与联合分布](../INDEX.md#t17)
 
-2026-12-16 · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [从数据读回余数](PRIME-RESIDUE-RECOVERY.md) · [分布下端点](TRIANGLE-LOWER-EDGE.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [从数据读回余数](PRIME-RESIDUE-RECOVERY.md) · [分布下端点](TRIANGLE-LOWER-EDGE.md)
 
 **结论。** 给定任意固定的精度指数 $B>0$，可对长达 $c_B\log X/\log\log X$ 的整段增量安排一个共同概率空间，使所有位置同时达到误差 $(\log X)^{-B}$，失败概率也至多为这个量级。证明的有限部分只比较素数在哪些位置整除，避免把全部素数的乘积当成一个可遍历的短周期。本文是纸面推导，真实增量部分使用[增量过程篇式 (2)](GOLDBACH-INCREMENT-PROCESS.md)，起算点非有效，未作 Lean 核验。
 

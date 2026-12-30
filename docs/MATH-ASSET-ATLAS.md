@@ -1,10 +1,74 @@
-# 数学资产图谱 · 80 篇独立引理与方法
+# 数学资产图谱 · 从项目原题到独立引理
 
-**Le Cao**　·　[首页](../README.md)　·　[全部专题](INDEX.md)　·　[按问题查找](MATH-ASSETS.md)　·　[复核范围](#finite)
+整理　**Le Cao**　·　[首页](../README.md) · [总索引](README.md) · [专题综述与选题](contents/overview.md)
 
-这 80 篇分为 12 组，对应全库专题 43 至 54。每篇说明适用条件、论证和边界。下表最后一列提示复核时最值得先查的步骤。要读另 32 篇新增研究笔记，请从[专题 55 至 62](INDEX.md#t55)开始。
+2026-12-18　·　[数学资产库](MATH-ASSETS.md)　·　[原始材料与声明目录](asset-sources/README.md)　·　[有限复核范围](#finite)
 
-**证明范围**　这里有对已有结果的重述、替代证明、一般化和反例。复核要点来自纸面审阅。改变了假设、常数或对象的推论，不能直接沿用原声明的形式化核验结论。
+本轮收录 80 篇，分为 12 组。选取标准是能独立写出输入、结论、论证和适用边界。同一证明的分片、参数扫描与复现日志留在[来源目录](asset-sources/README.md)。专题间有依赖时，正文给出所用的结论。
+
+**核验口径**　本表第三列按正文逐项做纸面复核，列出左右证明成败的步骤。包括已有命题的重述、替代证明、一般化及反例，不作外部首创判断。引用 Lean 是为了定位原声明，凡改变假设、常数或对象的推广均按纸面论证处理。本轮未能连接项目计算环境，未运行有限复核或重编 Lean。来源中的大规模枚举和数值界没有作为本轮实测结果。
+
+## 2026 年 12 月 27 日补充
+
+以下补充另计，核验范围见各自的研究记录。
+
+| 适用输入 | 方法 | 复核 |
+| --- | --- | --- |
+| 多条正奇数一次式同时受数位条件限制 | [数位筛、逐素因子权与允许位数](assets/DIGITAL-SIEVE.md) · [输入式子选参数](../tools/digital_sieve/README.md) | [两套积分、八份样本证书与 Lean 有限引理](worklog/2026-12-27-digital-sieve.md) |
+| 全表大多数位置都是异常，幅度不受限 | [未知干净点的精确证书](assets/BALANCED-RECOVERY.md) | [独立随机符号的充分界和必要界](assets/RANDOM-RECOVERY.md) |
+| 逐行筛权、数位阈值、凸包见证或指定颜色配额 | [OpenAI 数学库与四类问题的对照及推论](assets/OPENAI-FOUR-LINES.md) | [有理区间、见证压缩、素数配对与掩码枚举](worklog/2026-12-27-openai-four-lines.md) |
+| 约数截点、混合斜率、整批边受损或任意数位事件 | [不交矩形的二次变差、交错列、路径批次与汉明邻域](assets/OPENAI-VARIATION.md) | [四类独立检查](worklog/2026-12-27-openai-variation.md) |
+| 合数对计数、二次根配对、数位约束或固定邻居重测 | [一次标记的双向筛界、奇周期表长、间隔权及重测窗口](assets/OPENAI-MARKED.md) | [常数、行列式及局部概率复算](worklog/2026-12-27-openai-marked.md) |
+| 四因子互补、决定树叶上打分、总测量次数或禁差负担 | [短窗例外界、混合数位筛、三邻居图与两种公共基](assets/OPENAI-DUAL.md) | [有理余量、图构造与计数复核](worklog/2026-12-27-openai-dual.md) |
+| 依互补对分段、整数格点指数权、三邻居次项或多重冲突 | [分段标记、整数格逼近和两种图估计](assets/OPENAI-CONDITIONAL.md) | [有理余量、交错点与小割复算](worklog/2026-12-27-openai-conditional.md) |
+| 需要判断恢复定理的假设和适用边界 | [随机符号误差与对抗性扰动下的统一恢复（独立分享版）](assets/UNIFORM-RECOVERY-SCOPE.md) | [距离判据与受限测量的证明](assets/SAMPLE-ORDER.md) |
+| 组内有未知常数，符号可相关、幅度任意 | [最优分位数和精确极限](assets/OPTIMAL-QUANTILES.md) | [联合计数、带改写预算的例子](worklog/2026-12-27-recovery-geometry.md) |
+| 线性目标、稀疏向量、多个凸模型或区间标签 | [精确最坏误差、全半径解码与凸损失](assets/OPTIMAL-LINEAR-RECOVERY.md) | [有理数见证与独立核验](worklog/2026-12-27-recovery-geometry.md) |
+| 直线、截距、外推或两参数线性拟合中有任意异常值 | [最优放大倍数与排序算法](assets/OPTIMAL-TREND.md) | [一万点实测](worklog/2026-12-27-recovery-geometry.md) |
+| 只观测顶点间的差，多处读数共用端点 | [全割判据、流证书和泊松临界窗口](assets/GRAPH-SIGN-RECOVERY.md) | [小图穷举和随机图验证](worklog/2026-12-27-recovery-geometry.md) |
+| 独立异质标签下的有限图、区间和、流及可缩放的线性模型 | [最优两侧代价、仙人掌图等号与路径压缩](assets/OPTIMAL-REGULAR-SIGNS.md) | [六点以内的连通图全集和万点路径](worklog/2026-12-27-recovery-geometry.md) |
+| 误差符号相关、目标任意、既有改写又有连续噪声 | [任意线性观测的最优成功率与误差曲线](assets/OPTIMAL-SIGN-FAMILY.md) | [小图与独立规划核对](worklog/2026-12-27-recovery-geometry.md) |
+| 多条线性读数替换一条，或网络和守恒表需要压缩费用 | [偶支撑覆盖与无损删行](assets/LINEAR-SPLIT.md) · [拆分反例和概率分界](assets/SIGN-LAYERS.md) | [正则替换、反例证明及整表计数](worklog/2026-12-27-recovery-geometry.md) |
+| 重复读数按组交换，允许相关计数、改写及连续扰动 | [按计数选最优族与排序解码](assets/COUNT-FAMILY.md) | [小例全展开和百万条实际输入](worklog/2026-12-27-recovery-geometry.md) |
+| 允许选择测量方向或采样次数，要求失效率达到指定阶数 | [分组首项与选点](assets/SIGN-LEADING.md) · [精确预算和多项式恢复](assets/SAMPLE-ORDER.md) | [Lean 预算公式、分配与插值核验](worklog/2026-12-27-recovery-geometry.md) |
+| 给定单向错误概率和改写数，比较任意实线性设计 | [固定维数的最优失败率量级和多方向有限界](assets/DIRECTION-BOUNDS.md) | [二维整表、高维计数和百万次测量的大整数核对](worklog/2026-12-27-recovery-geometry.md) |
+| 完全图承受最大改写数，仍需估计所有点对的差 | [最优匹配计数、短路径中位数和大图查界](assets/COMPLETE-BUDGET.md) | [101 点解码与百万点概率界](worklog/2026-12-27-recovery-geometry.md) |
+| 同一对可以反复测量，想知道任意算法的上限 | [经过第三点拆边和最紧树上界](assets/SPLIT-MEASUREMENTS.md) | [固定邻居的重测轮数](assets/REPEATED-MEASUREMENTS.md) |
+| 事先选择测量点对，优化总次数或每点次数 | [奇数度分配、辅助点和渐近最优设计](assets/MEASUREMENT-DESIGN.md) | [百万点、成功率 95% 的最小总次数](assets/MILLION-DESIGN.md) |
+| 给定点数、出错率和目标成功率，直接找最少次数 | [测量规划器和 17 个精确例子](assets/MEASUREMENT-PLAN.md) | [循环图步长、谱和超大规模存在性证书](assets/CYCLE-DESIGN.md) |
+| 重复测同一对的代价有多大，次数如何分配 | [二点割与不规则图的端点计费](assets/PAIR-PRICES.md) | [临界预算精确到二阶的公式](assets/BUDGET-SERIES.md) |
+| 只能重标号后测总分，或需要严格超过均值 | [交数、方差和最少读数](assets/ORBIT-MEASUREMENTS.md) | [公式、实例与复算](worklog/2026-12-27-cross-family.md) |
+| 各背景项只看少数坐标，异常可占每条线近一半 | [坐标替换和逐轴分位数](assets/INTERACTION-RECOVERY.md) | [八点设计、Lean 与大表整数复核](worklog/2026-12-27-cross-family.md) |
+| 有限表中的逐线稀疏异常，背景各项均漏掉至少一轴 | [交错差、恢复门槛与噪声证书](assets/CONTRAST-RECOVERY.md) | [跨题实验与 Lean 定理](worklog/2026-12-27-cross-family.md) |
+| 各阶集合族中的不共面打包 | [整数分层与共享面的奇偶性](assets/STEINER-PARITY.md) | [从纠错到打包见证](worklog/2026-12-27-cross-family.md) |
+| 多组局部统计要求同时配平 | [有界配平](assets/BOUNDED-CALIBRATION.md) | [三个门槛](worklog/2026-12-27-calibration.md) |
+| 多模数计数相等，估计跨度 | [单位根重数](assets/CYCLOTOMIC-MULTIPLICITY.md) | [整数证书](worklog/2026-12-27-multiplicity.md) |
+| 从完整余类直方图恢复原表 | [余类逐行恢复](assets/RESIDUE-RECOVERY.md) | [解码与复核](worklog/2026-12-27-recovery.md) |
+
+## 2026 年 12 月 29 日专题汇编
+
+[五项研究的定理、证明与适用范围](five-research/README.md)按适用条件整理五组成果。以下补入此前未单列的原稿。集合分拆与图论另见[分拆选用指南](assets/PARTITION-CUT-GUIDE.md)，筛法奇偶性另见 [C0019](conjectures/C0019.md)。复算范围按[工作日志](worklog/README.md)逐项区分。
+
+| 适用问题 | 专题推导 |
+| --- | --- |
+| 有序配对 | [定理汇编](assets/RAINBOW-THEOREMS.md) · [坐标与拼接](assets/RAINBOW-COORDINATES.md) · [混合环](assets/RAINBOW-CYCLES.md) · [五行分类](assets/RAINBOW-ORDERED-BLOCKS.md) · [路径压缩](assets/RAINBOW-PATHS.md) |
+| 代数计数与在线删表 | [连续幂斜率](assets/RAINBOW-POWER-FOUR.md) · [格点二阶矩](assets/RAINBOW-SECOND-MOMENTS.md) · [自由斜率](assets/RAINBOW-TRANSFER.md) · [在线保留量](assets/RAINBOW-ONLINE-PRICES.md) |
+| 共用表的延伸数 | [拼接条件](assets/RAINBOW-GLUING.md) · [矩形宽度](assets/RAINBOW-BOX-WIDTH.md) · [放大构造](assets/RAINBOW-BOX-CONSTRUCTIONS.md) · [末组余量](assets/RAINBOW-TERMINAL.md) |
+| 共享名额与临界容量 | [最坏删法](assets/RAINBOW-SHARED-CAPACITY.md) · [五百人算例](assets/RAINBOW-FIVE-HUNDRED.md) · [档位次序](assets/RAINBOW-CAPACITY-ORDER.md) · [链证书](assets/RAINBOW-CAPACITY-CHAINS.md) · [临界名额](assets/RAINBOW-CAPACITY-THRESHOLD.md) |
+| 分层限额 | [正反顺序](assets/RAINBOW-OPPOSITE-ORDERS.md) · [层状族判据](assets/RAINBOW-LAMINAR.md) · [四条顺序](assets/RAINBOW-FOUR-ORDERS.md) · [异型分区](assets/RAINBOW-DISTRICT-ORDERS.md) |
+| 一般实矩阵和多项式测量 | [联合残差范数](assets/JOINT-RESIDUAL.md) · [临界失效率](assets/RECOVERY-WINDOW.md) · [两遍解码](assets/POLYNOMIAL-STREAM.md) |
+| 有界连续扰动 | [可见数](assets/STABLE-VISIBILITY.md) · [分组重测](assets/STABLE-HARMONIC.md) · [最优分配](assets/BALANCE-ALLOCATION.md) |
+| 多约束的共同输出 | [相容性判据](assets/PROPER-RECOVERY.md) · [三组实例](assets/PROPER-EXAMPLES.md) · [临界比例与失败指数](assets/PROPER-THRESHOLD.md) |
+| 相容恢复临界窗口 | [高斯变分](assets/PROPER-WINDOW.md) · [最密子图](assets/DENSE-RECOVERY.md) · [三角形与长圈](assets/TRIANGLE-WINDOW.md) |
+| 数位检验 | [允许位数](assets/DIGITAL-FAMILY.md) · [固定分母](assets/DIGITAL-TRANSFER.md) · [频率估计](assets/DIGITAL-FREQUENCIES.md) · [相邻变化](assets/DIGITAL-GAPS.md) · [阈值事件](assets/DIGITAL-TESTS.md) |
+| 总高度筛权 | [等额扣分](assets/DIGITAL-CAP.md) · [最优整数限额](assets/DIGITAL-THRESHOLDS.md) · [高维渐近展开](assets/DIGITAL-AIRY.md) |
+| 逐素因子筛权 | [系数选择](assets/DIGITAL-FACTORS.md) · [幂和构造](assets/DIGITAL-POWERS.md) · [有限计数矩阵](assets/DIGITAL-SPECTRUM.md) · [平方根项](assets/DIGITAL-CONSTANT.md) |
+| 更换分布 | [自适应读位](assets/DIGITAL-MIXED.md) · [相关分布](assets/DIGITAL-TILT.md) · [独立偏置](assets/DIGITAL-PRODUCT.md) · [相互作用图](assets/DIGITAL-GIBBS.md) |
+| 连续区间上的指数权 | [相对逼近](assets/DIGITAL-RELATIVE.md) · [接触阶](assets/DIGITAL-CONTACT.md) · [多峰极限](assets/DIGITAL-LOCAL.md) · [大次数判定](assets/DIGITAL-CAYLEY.md) |
+| 整数格上的指数权 | [临界曲线](assets/DIGITAL-LATTICE.md) · [次数证书](assets/DIGITAL-LATTICE-CERT.md) · [有理夹逼](assets/DIGITAL-CURVE.md) · [共同尺度](assets/DIGITAL-SCALING.md) |
+| 投影损失 | [线性次数](assets/DIGITAL-EDGE.md) · [三对角矩阵](assets/DIGITAL-PROJECTION.md) · [实际点集](assets/DIGITAL-CENTERED.md) · [有限投影压缩](assets/DIGITAL-COMPRESSED.md) |
+| 评分次数随规模变化 | [固定次数](assets/DIGITAL-WINDOW.md) · [线性余量](assets/DIGITAL-SHARP.md) · [统一尾部](assets/DIGITAL-UNIFORM.md) · [全次数判据](assets/DIGITAL-ALL-DEGREES.md) · [最坏构造](assets/DIGITAL-COMPENSATION.md) |
+| 按汉明重量分层 | [全层判据](assets/DIGITAL-LAYERS.md) · [降次乘数](assets/DIGITAL-LAYER-PRICE.md) · [多段区间](assets/DIGITAL-LAYER-BANDS.md) |
 
 ## 按问题选入口
 
@@ -203,20 +267,22 @@
 
 <a id="finite"></a>
 
-## 有限复核范围
+## 有限复核方案与状态
 
-下面列出可独立复核的有限问题和参数。公开版只保留问题与方法，本次整理未运行这些检验，也未重新编译 Lean 证明。即使全部有限检验通过，也不能替代对任意参数的证明。
+各组的检验范围如下。脚本在发现首个不一致时报告参数。所有组均为**待执行**，脚本的存在不代表检验通过。
 
-| 复核对象 | 对照方法与范围 |
+| 入口 | 对照方法与范围 |
 |---|---|
-| 两端移动 | 两组大小 2 至 5 和不小于前者的 2 至 6，端点改动各 0 至 9，直接列举定长和值 |
-| 删点与定长和值 | 原长 2 至 11，全部删法，核对偶数定长和值、存活差与定和配对退款 |
-| 共用删除清单 | 从 34 项删三项的每份清单，按项数独立求下标和，检查 88 与 99 的分支 |
-| 二值读数与双占 | 单块一至三槽，列举每侧许可、标记、所有选择，按配额与读数直接取最小双占数 |
-| 平方平移与迹 | 3 至 31 的奇素数，检查平方平移、平方迹与平方轨道。另查模 15 反例 |
-| 窗口覆盖 | 圈长 1 至 9 的全部非空目标子集及短窗，另列 3 至 6 行覆盖五点的重数向量 |
-| 偏置进位与范数 | 进制 2 至 11、偏置 0 至 5，与有符号除法比较。另枚举模 2 至 15 的范数残差 |
-| 格点行列式 | 三列五行格点中的二至七点子集，取实际行列式公因子检验面积界 |
-| 交表与绕回 | 小素域实际窗口交表。另取三个整数键、权重 1 至 3、行长 1 至 4，检查临界模数与下一模数 |
-| 标记外推与滤波 | 六分点的两种标记率、两种核宽度，用有理数逐项核对，另查离散中心滤波前九阶 |
-| 两目标随机删点 | 1 至 8 的全部保留子集与 2 至 16 的所有不同目标对，精确概率对照路径递推 |
+| `test_endpoints` | 两组大小 2 至 5 和不小于前者的 2 至 6，端点改动各 0 至 9，直接列举定长和值 |
+| `test_deletions` | 原长 2 至 11，全部删法，核对偶数定长和值、存活差与定和配对退款 |
+| `test_shared` | 从 34 项删三项的每份清单，按项数独立求下标和，检查 88 与 99 的分支 |
+| `test_marks` | 单块一至三槽，列举每侧许可、标记、所有选择，按配额与读数直接取最小双占数 |
+| `test_squares` | 3 至 31 的奇素数，检查平方平移、平方迹与平方轨道。另查模 15 反例 |
+| `test_coverage` | 圈长 1 至 9 的全部非空目标子集及短窗，另列 3 至 6 行覆盖五点的重数向量 |
+| `test_digit_and_norm` | 进制 2 至 11、偏置 0 至 5，与有符号除法比较。另枚举模 2 至 15 的范数残差 |
+| `test_indexed_area` | 三列五行格点中的二至七点子集，取实际行列式公因子检验面积界 |
+| `test_window_and_moment` | 小素域实际窗口交表。另取三个整数键、权重 1 至 3、行长 1 至 4，检查临界模数与下一模数 |
+| `test_readout` | 六分点的两种标记率、两种核宽度，用有理数逐项核对，另查离散中心滤波前九阶 |
+| `test_random_pair_loss` | 1 至 8 的全部保留子集与 2 至 16 的所有不同目标对，精确概率对照路径递推 |
+
+这些检查用于抓边界错误，即使全部通过也不推出任意参数下的正确性。若要引用原论文的 443 点结果、研究日志的有限数值，仍需查阅各自的输入和验证记录。

@@ -1,8 +1,8 @@
 # 一个哥德巴赫反例要传到多少个不同的偶数
 
-**Le Cao**　·　[28　条件归约和覆盖障碍](../INDEX.md#t28)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [28　条件归约和覆盖障碍](../INDEX.md#t28)
 
-2026-12-15 · [合数折叠](FOLDED-MODULI.md) · [矩形放大](RECTANGLE-AMPLIFICATION.md) · [孤立例外构造](ISOLATED-EXCEPTIONS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [合数折叠](FOLDED-MODULI.md) · [矩形放大](RECTANGLE-AMPLIFICATION.md) · [孤立例外构造](ISOLATED-EXCEPTIONS.md)
 
 **第一轮结论。** 给定全局例外集的幂次上界，只要每个充分大的反例都能再推出**一个**距离足够近、严格更大的反例，反复使用便会矛盾。若只能将目标放大到约四倍，下面给出另一条每次产生三个不同反例的判据。两条计数推理已经完成，真实素数的传播律仍待证明。
 

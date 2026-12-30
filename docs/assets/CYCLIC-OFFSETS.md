@@ -1,6 +1,8 @@
 # 循环窗口只需保留哪些起点
 
-**Le Cao**　·　[47　循环覆盖与孤独跑者](../INDEX.md#t47)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-5)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [47　循环覆盖与孤独跑者](../INDEX.md#t47)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-5)　·　[数学资产库](../MATH-ASSETS.md)
 
 取整数 $1\le\ell\le p$，在 $\mathbb Z/p$ 上有非空待覆盖集 $U$。候选是全部长 $\ell$ 的正向窗口，$2(\ell-1)<p$。先只保留起点在 $U$ 中的窗，再按原有循环次序同时删除命中集被前驱命中集包含的窗。对于每个旧窗，总有一个保留窗命中它原来命中的所有点。
 

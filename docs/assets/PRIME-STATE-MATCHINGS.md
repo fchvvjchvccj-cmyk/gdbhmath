@@ -1,13 +1,13 @@
 # 单个偶数的分拆匹配，未知删法与多份副本
 
-**Le Cao**　·　[10　共享支撑下的量子判别](../INDEX.md#t10)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [10　共享支撑下的量子判别](../INDEX.md#t10)
 
-2026-12-16 · [统一测量定理](SUPPORT-STATE-TESTS.md) · [多目标应用](PRIME-STATE-COST.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [统一测量定理](SUPPORT-STATE-TESTS.md) · [多目标应用](PRIME-STATE-COST.md)
 
 取 $P$ 个等幅坐标，$r$ 条不相交的普通边、$l$ 个自环点，其余为孤立点。假设至少有一个无自环点。单个偶数 $N$ 的素数分拆图属于此类，顶点取包含所有端点的有限素数表，两端不同产生一条边，$N/2$ 为素数时产生一个自环。记
 
 $$
- f=2r/P,\qquad b=l/P,\qquad h=1-f-b,\qquad \tau=f/2+b .
+f=2r/P,\qquad b=l/P,\qquad h=1-f-b,\qquad \tau=f/2+b .
 $$
 
 必须破坏所有边。原态为全表的均匀纯态。下文距离均按迹范数的一半，允许替代者随机选择合法支撑，所对应的最优等先验成功率为 $(1+D)/2$。全篇为纸面推导。
@@ -17,7 +17,7 @@ $$
 若删法已知且恰删最少数目的点，最近距离为 $\sqrt{\tau}$。若删法未知而只许删点，由[支撑篇式 (3)](SUPPORT-STATE-TESTS.md)有
 
 $$
- \sqrt{f/4+b}\le D_{\rm del}\le
+\sqrt{f/4+b}\le D_{\rm del}\le
  \min\big\{\sqrt{\tau},\sqrt{f/4+b}+\tau\big\} .\tag{1}
 $$
 
@@ -26,7 +26,7 @@ $$
 若删法未知且还能重新分配振幅，$D_{\rm free}$ 恰为下式的非负解。零分子项整项省去。
 
 $$
- \frac{h}{1+t}+\frac{f}{1/2+t}+\frac{b}{t}=1 .\tag{2}
+\frac{h}{1+t}+\frac{f}{1/2+t}+\frac{b}{t}=1 .\tag{2}
 $$
 
 确实，对任一给定的 $t>0$，分式和随保留概率下降而增加。先保留全部孤立点。每条边两端保留概率之和至多 1，由凸性在各为 $1/2$ 时最小。这组概率可同时实现，故由[支撑篇式 (2)](SUPPORT-STATE-TESTS.md)得证。$f=b=0$ 时 $t=0$。
@@ -34,7 +34,7 @@ $$
 若 $b=0$，则
 
 $$
- \boxed{\displaystyle D_{\rm free}=\frac{\sqrt{1+8f}-1}{4}.}\tag{3}
+\boxed{\displaystyle D_{\rm free}=\frac{\sqrt{1+8f}-1}{4}.}\tag{3}
 $$
 
 因此 $f\to0$ 且 $b=o(f^2)$ 时，$D_{\rm free}\sim f$，$D_{\rm del}\sim\sqrt f/2$。自环的影响至多 $\sqrt b$，可先放宽自环为孤立点求下界，再把原态投到非自环坐标归一化，付出 $\sqrt b$，对剩余的匹配用 (3)。若只有自环，(2) 给 $t=\sqrt b$。不能把中点算成普通边的半个端点后直接套 (3)。
@@ -49,7 +49,7 @@ $$
 在元组之间连边，当且仅当它们所有分量的并含一条原图的边，元组自身违规就有自环。每个独立元组集的全部分量组成原图的独立集，故它包含于某个 $I^m$。最高可保留的质量是 $(1-\tau)^m$。令 $\tau_m=1-(1-\tau)^m$，得到
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  \tau_m\le D_{{\rm free},m}\le D_{{\rm del},m}\le\sqrt{\tau_m},
  \qquad D_{{\rm del},m}\ge\sqrt{\tau_m/2}.}\tag{4}
 $$
@@ -59,7 +59,7 @@ $$
 **放宽改权的精确式。** 回到匹配图。独立均匀抽取 $m$ 个原坐标组成 $Z$。若 $Z$ 触及自环或同时抽到一条边的两端，置 $Q(Z)=0$。否则令 $d(Z)$ 为触及的不同普通边数，置 $Q(Z)=2^{-d(Z)}$。有
 
 $$
- \mathbb E\frac1{t+Q(Z)}=1,\qquad t=D_{{\rm free},m}. \tag{5}
+\mathbb E\frac1{t+Q(Z)}=1,\qquad t=D_{{\rm free},m}. \tag{5}
 $$
 
 每个独立集都能扩充到含全体孤立点且每边选一端的集合。扩充只会增加保留概率。对各边独立交换两端构成的群作平均，原分布不变，凸分式和不增。所有扩充后的集合在同一轨道内，均匀取样给出 $Q$。再用支撑篇式 (2) 即可。注意重复抽中同一个端点只付一次 $1/2$。
@@ -69,13 +69,13 @@ $$
 另设只能收到某个**最大**独立集的等幅态的 $m$ 份相同副本。设 $s=P-r-l>0$，$J\sim{\rm Bin}(r,1/2)$，并写
 
 $$
- A_m=(s/P)^m,\qquad B_m=\mathbb E(1-J/s)^m .
+A_m=(s/P)^m,\qquad B_m=\mathbb E(1-J/s)^m .
 $$
 
 此较小替代族的统一距离为
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  D_{{\rm max},m}=\frac{1-B_m+\sqrt{(1+B_m)^2-4A_m}}2 .}\tag{6}
 $$
 

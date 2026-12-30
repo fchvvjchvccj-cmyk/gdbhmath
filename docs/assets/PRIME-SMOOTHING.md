@@ -1,8 +1,8 @@
 # 在对数长度上平均，把前缀平方和转成三角和上界
 
-**Le Cao**　·　[18　同零点改权与反推](../INDEX.md#t18)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [18　同零点改权与反推](../INDEX.md#t18)
 
-2026-12-16 · [有限筛](SIEVE-OVERLAP.md) · [三角和总变差](TRIANGLE-VARIATION.md) · [梅林判据](MELLIN-STABILITY.md) · [短块反例](SHORT-PRIME-BLOCKS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [有限筛](SIEVE-OVERLAP.md) · [三角和总变差](TRIANGLE-VARIATION.md) · [梅林判据](MELLIN-STABILITY.md) · [短块反例](SHORT-PRIME-BLOCKS.md)
 
 **问题。** 只知道一个扰动的前缀均方，能否同时控制它的自项和它与原权的交叉项？对被冯·曼戈尔特权加 1 控制的序列，先平均一个很短的窗口，可省去直接使用柯西不等式时的一项 $\sqrt{\log X}$ 损失。全文为无条件纸面推导，待独立复核。
 

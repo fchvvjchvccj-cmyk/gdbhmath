@@ -1,8 +1,8 @@
 # 把反射倍长窗的负部压到有限相位矩阵
 
-**Le Cao**　·　[08　固定频带与相位外推](../INDEX.md#t08)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [08　固定频带与相位外推](../INDEX.md#t08)
 
-2026-12-16 · [从窗口标签到量子态](QUANTUM-SIGN-LOSS.md) · [固定线性读数的下界](DYADIC-LINEAR-LIMIT.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · 冻结题面 · [原有负谱算法](../research-quantum/QUANTUM-MOBIUS.md) · [从窗口标签到量子态](QUANTUM-SIGN-LOSS.md) · [固定线性读数的下界](DYADIC-LINEAR-LIMIT.md)
 
 **可取走的结论。** 对项目收录的跨尺度抵消问题，固定正余量版本等价于一个维数 $O_\delta(\log^3 M)$ 的厄米矩阵负谱总量上界。矩阵由对数频率上的线性和生成。若想让替换损失为 $o(M)$，可取维数 $\lceil(\log M)^3\log\log M\rceil$。每个复数读数的允许绝对误差可以放到 $o(M/\sqrt{\log M})$。这里是纸面归约，矩阵上界仍未证明，没有预设低频和可免费取得。
 
@@ -98,7 +98,7 @@ $$
 
 ## 4. 对每个偶数可支付的损失
 
-由同一项目的整批上筛有 $E_S\le\sum_r |F_r|\ll ML^2$。为明确使用范围，反射为素数且 $(M,r)=1$ 时用 [Brun–Titchmarsh 界，Maynard 第 2 页](https://arxiv.org/pdf/1201.1777#page=2)，因 $r\le M^{2/3}$，该行反射素数对数权之和 $\ll M/\varphi(r)$。再用 $\sum_{r\le R}1/\varphi(r)\ll\log(2R)$，由 $r/\varphi(r)=\sum_{d\mid r}\mu^2(d)/\varphi(d)$ 展开即可。非互素的反射素数只能整除 $M$。所有高次幂合计 $O(\sqrt M L)$ 个可能位置，每个位置至多 $2\sqrt M$ 个约数的粗界还不够，可用 $\tau(n)\ll n^{1/4}$，总计 $O(M^{3/4} L^3)$。该约数界由充分大素数处 $a+1\le p^{a/4}$、其余有限个素数付常数得到。
+由[同一项目的整批上筛](../research-quantum/CROSS-PAIR-SIGNED-GROUPS.md)有 $E_S\le\sum_r |F_r|\ll ML^2$。为明确使用范围，反射为素数且 $(M,r)=1$ 时用 [Brun–Titchmarsh 界，Maynard 第 2 页](https://arxiv.org/pdf/1201.1777#page=2)，因 $r\le M^{2/3}$，该行反射素数对数权之和 $\ll M/\varphi(r)$。再用 $\sum_{r\le R}1/\varphi(r)\ll\log(2R)$，由 $r/\varphi(r)=\sum_{d\mid r}\mu^2(d)/\varphi(d)$ 展开即可。非互素的反射素数只能整除 $M$。所有高次幂合计 $O(\sqrt M L)$ 个可能位置，每个位置至多 $2\sqrt M$ 个约数的粗界还不够，可用 $\tau(n)\ll n^{1/4}$，总计 $O(M^{3/4} L^3)$。该约数界由充分大素数处 $a+1\le p^{a/4}$、其余有限个素数付常数得到。
 
 因此 (1) 的误差为 $O(ML^3/n)$。记题面奇异级数为 $\mathfrak S(M)\ge 2C_2>0$。下列两句等价，正余量可缩小。
 

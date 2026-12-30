@@ -1,8 +1,8 @@
 # 看过目标再选乘积区间，七类真实候选的小模数分布
 
-**Le Cao**　·　[11　小模数识别与查询下界](../INDEX.md#t11)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [11　小模数识别与查询下界](../INDEX.md#t11)
 
-2026-12-16 · [双因子余数篇](RESIDUE-PAIR-DISTRIBUTION.md) · [同时配权与整数选行](PRIME-REMAINDER-DESIGNS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [七类候选的来源](../cross-field/RESIDUE-STATES.md) · [双因子余数篇](RESIDUE-PAIR-DISTRIBUTION.md) · [同时配权与整数选行](PRIME-REMAINDER-DESIGNS.md)
 
 原余数态笔记对幂次范围内的许多模数使用预印本输入，直接去掉对数权时保留 $O(1/\log X)$ 相对误差。这里把模数限制在任意固定对数幂，直接对无权计数做圆法，得到任意固定对数精度，且同一批好目标上不用再剔除模数。固定盒的无权结论与同期 [因子盒篇](FACTOR-RESIDUE-BOXES.md) 有重合。这里允许在看过目标和模数之后，再选任意一个达到指定宽度的补数区间，也允许区间随目标移动。下文使用经典素数估计和项目已有小弧定理，不用原篇的幂次模数假设。纸面推导，未作 Lean 核验。
 
@@ -15,7 +15,7 @@ I_i=\big((.60)^{1/k}X^{v_i},(.65)^{1/k}X^{v_i}\big],
 \quad q=p_1\cdots p_k,\quad p_i\in I_i\cap\mathbb P,\quad N-q\in\mathbb P .
 $$
 
-记这些 $q$ 构成的集合为 $\mathcal A_{\mathbf v}(N)$。各段最终不交，每个 $q$ 只计一次。恒有 $.60X<q\le.65X$、$.25X<N-q<.40X$。当 $k=1$ 时也直接使用这个硬区间，全部行等权。以下七组来自原表，整个论证也适用于任意预先固定的有限组。
+记这些 $q$ 构成的集合为 $\mathcal A_{\mathbf v}(N)$。各段最终不交，每个 $q$ 只计一次。恒有 $.60X<q\le.65X$、$.25X<N-q<.40X$。当 $k=1$ 时也直接使用这个硬区间，全部行等权。以下七组来自[原表](../cross-field/RESIDUE-STATES.md)，整个论证也适用于任意预先固定的有限组。
 
 | 因子个数 | 指数向量 |
 | --- | --- |

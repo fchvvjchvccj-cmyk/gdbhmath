@@ -1,22 +1,22 @@
 # 实频段上的乘性权矩，怎样去掉高频附加幂
 
-**Le Cao**　·　[07　逐偶数反射和的真实窗口](../INDEX.md#t07)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [07　逐偶数反射和的真实窗口](../INDEX.md#t07)
 
-2026-12-17 · [乘性权筛](REFLECTED-FACTOR-SIEVE.md) · [相位的逐点估计](MOBIUS-PHASE-ENVELOPE.md) · [任意分段](REFLECTION-BLOCK-ENERGY.md)
+2026-12-17 · [数学资产库](../MATH-ASSETS.md) · [乘性权筛](REFLECTED-FACTOR-SIEVE.md) · [相位的逐点估计](MOBIUS-PHASE-ENVELOPE.md) · [任意分段](REFLECTION-BLOCK-ENERGY.md)
 
 ## 1. 对整段频率有效的界
 
 对 $M$ 充分大、$L=\log M$，定义
 
 $$
- h(x)=2|\sin(x/2)|,\quad \nu=4/\pi,\qquad
+h(x)=2|\sin(x/2)|,\quad \nu=4/\pi,\qquad
  E(\tau)=\exp\left(\sum_{p\le M}\frac{h(\tau\log p)}p\right).
 $$
 
 下标 $p$ 取素数。对每个固定实数 $b>0$ 和**任意** $V\ge1$，有
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  \frac1V\int_V^{2V} E(\tau)^b\,d\tau\ll_b L^{b\nu}.} \tag{1}
 $$
 
@@ -27,21 +27,21 @@ $$
 对 $h$ 直接积分得绝对收敛的展开
 
 $$
- h(x)=\nu-\sum_{j\ge1}\beta_j\cos(jx),\qquad
+h(x)=\nu-\sum_{j\ge1}\beta_j\cos(jx),\qquad
  \beta_j=\frac{8}{\pi(4j^2-1)},\qquad \sum_{j\ge1}\beta_j=\nu .
 $$
 
 取 $\lambda=1+1/L$。在 $\sum_{p\le M}\cos(y\log p)/p$ 中换用所有素数上的 $p^{-\lambda}$，误差对 $y$ 一致为 $O(1)$。确实，前段损失至多 $L^{-1}\sum_{p\le M}(\log p)/p\ll1$。尾部在 $M^j<p\le M^{j+1}$ 逐段用 $p^{-1/L}\le e^{-j}$ 和素数倒数和估计即可。补上欧拉乘积对数中的高次幂也只付常数。因此
 
 $$
- \log E(\tau)=\nu\log L+
+\log E(\tau)=\nu\log L+
        \sum_{j\ge1}\beta_j\log|\zeta(\lambda+ij\tau)^{-1}|+O(1).
 $$
 
 所有误差可绝对求和，所用素数倒数和见[乘性权筛第 4 节](REFLECTED-FACTOR-SIEVE.md)。由加权算术与几何平均不等式，
 
 $$
- E(\tau)^b\ll_b L^{b\nu}
+E(\tau)^b\ll_b L^{b\nu}
        \sum_{j\ge1}\frac{\beta_j}{\nu}
             |\zeta(\lambda+ij\tau)^{-1}|^{b\nu}. \tag{2}
 $$
@@ -53,7 +53,7 @@ $$
 对每个固定正整数 $r$，$1<\lambda\le2$ 和 $T\ge1$，有
 
 $$
- \frac1T\int_T^{2T}|\zeta(\lambda+iy)^{-1}|^{2r}\,dy\ll_r 1 . \tag{3}
+\frac1T\int_T^{2T}|\zeta(\lambda+iy)^{-1}|^{2r}\,dy\ll_r 1 . \tag{3}
 $$
 
 取 $Y=\exp(T^{1/(r^2+1)})$。用[相位篇第 3 节](MOBIUS-PHASE-ENVELOPE.md)的输入
@@ -61,7 +61,7 @@ $U_*(x)=\sum_{m\le x}\mu(m)/m\ll_A(1+\log x)^{-A}$
 和部分求和，得到
 
 $$
- \zeta(\lambda+iy)^{-1}
+\zeta(\lambda+iy)^{-1}
    =\sum_{m\le Y}\frac{\mu(m)}{m^{\lambda+iy}}
        +O_A((1+T)(\log Y)^{1-A}) .
 $$
@@ -73,7 +73,7 @@ $$
 对 $n<m$，积分核至多 $2/\log(m/n)$。$m>2n$ 时总费用 $\ll_r (1+\log X)^{2r}$。在 $n<m\le2n$ 时用 $\log(m/n)\ge(m-n)/m$ 及 $2uv\le u^2+v^2$，总费用为
 
 $$
- \ll \sum_{n<m\le\min(2n,X)}
+\ll \sum_{n<m\le\min(2n,X)}
         \frac{d_r(n)^2+d_r(m)^2}{n(m-n)}
  \ll (1+\log X)\sum_{n\le X}\frac{d_{r^2}(n)}n
  \ll_r(1+\log X)^{r^2+1}.
@@ -88,13 +88,13 @@ $$
 沿用[相位篇](MOBIUS-PHASE-ENVELOPE.md)的符号和假设。记
 
 $$
- P(t)=\sup_{|w|\le1}|\mathcal B_S(w,it;D)|+|Z_S(it)|.
+P(t)=\sup_{|w|\le1}|\mathcal B_S(w,it;D)|+|Z_S(it)|.
 $$
 
 对 $1\le N\le L^3$，有
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  \frac1N\sum_{N\le k<2N}P(2\pi k)^b
  \ll_{b,B,\eta,S} (1+\min(N,L))^{b\nu}.} \tag{4}
 $$

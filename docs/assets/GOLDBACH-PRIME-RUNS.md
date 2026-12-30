@@ -1,8 +1,8 @@
 # 沿真素数列观察补数，配对与非配对会切换多少次
 
-**Le Cao**　·　[56　真素数配对标签与相位信道](../INDEX.md#t56)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [56　真素数配对标签与相位信道](../INDEX.md#t56)
 
-2026-12-18 · [C0007 专题](../INDEX.md#t42) · [交替标签的矩匹配](ALTERNATING-MOMENT-MATCHING.md) · [配对判别](GOLDBACH-PHASE-TEST.md)
+2026-12-18 · [数学资产库](../MATH-ASSETS.md) · [C0007](../conjectures/C0007.md) · [短段例外界](../research-quantum/C0007-LITERATURE.md) · [交替标签的矩匹配](ALTERNATING-MOMENT-MATCHING.md) · [配对判别](GOLDBACH-PHASE-TEST.md)
 
 ## 1. 结论与量词
 
@@ -11,7 +11,7 @@
 在每格 $B$ 内再按模 $Q$ 细分。每个细类只列出**真素数** $p$，按递增次序写出标签
 
 $$
- s_M(p)=
+s_M(p)=
  \begin{cases}
  +1,& M-p\text{ 为素数},\\
  -1,& M-p\text{ 为合数}.
@@ -20,10 +20,10 @@ $$
 
 把同一细类中相邻两项的 $+1\to -1$ 计为一次下降，按格合计为 $R_B$。两处下降不会共用同一点。
 
-**纸面推论。** 沿用短区间篇式 (17)的算术输入。除去 $O_{A,\eta,b}(T/\mathcal L^A)$ 个目标偶数，每个其余目标除去 $O_{A,\eta,b}(X/(H\mathcal L^A))$ 个可用格后，均有
+**纸面推论。** 沿用[短区间篇式 (17)](../research-quantum/C0007-LITERATURE.md)的算术输入。除去 $O_{A,\eta,b}(T/\mathcal L^A)$ 个目标偶数，每个其余目标除去 $O_{A,\eta,b}(X/(H\mathcal L^A))$ 个可用格后，均有
 
 $$
- \boxed{\displaystyle R_B\gg_{A,\eta,b} H/\mathcal L^2.}             \tag{1}
+\boxed{\displaystyle R_B\gg_{A,\eta,b} H/\mathcal L^2.}             \tag{1}
 $$
 
 例外目标可对上述全部 $Q$ 同时选择。例外格也可对所有 $Q$ 同时选择。每次下降 $(p,p')$ 满足 $p\equiv p'\pmod Q$，两端 $p,p'$ 和补数 $M-p,M-p'$ 全都与 $Q$ 互素。最后一点来自 $p,M-p$ 都是远大于 $Q$ 的素数。因此可强制合数补数也通过一批小素数检查。
@@ -32,16 +32,16 @@ $$
 
 ## 2. 第一份输入只保证格内有足够多正标签
 
-原短段推导第 3 节以 [Matomäki、Radziwiłł、Shao、Tao、Teräväinen 定理 1.1(ii)](https://arxiv.org/pdf/2411.05770#page=4) 为输入。这里使用项目推得的封顶和式 (17)，不把格内配对归给外部定理。令 $G_B$ 为真素数对双对数权之和，$c_B=(23/12)|B|$。对任意固定 $D>0$，在 $O_{D,\eta}(T/\mathcal L^D)$ 个例外目标外，
+[原短段推导第 3 节](../research-quantum/C0007-LITERATURE.md)以 [Matomäki、Radziwiłł、Shao、Tao、Teräväinen 定理 1.1(ii)](https://arxiv.org/pdf/2411.05770#page=4) 为输入。这里使用项目推得的封顶和式 (17)，不把格内配对归给外部定理。令 $G_B$ 为真素数对双对数权之和，$c_B=(23/12)|B|$。对任意固定 $D>0$，在 $O_{D,\eta}(T/\mathcal L^D)$ 个例外目标外，
 
 $$
- \sum_{B\ {\rm 可用}}(c_B-G_B)_+\ll_{D,\eta}X/\mathcal L^D.        \tag{2}
+\sum_{B\ {\rm 可用}}(c_B-G_B)_+\ll_{D,\eta}X/\mathcal L^D.        \tag{2}
 $$
 
 因为若连末块一起计入，可用余类上限之和是 $(23/12)u(M)N/35+O(1)$，减去原式的封顶和即得。去掉末块只会减小亏损。每个完整格大小为 $H/35+O(1)$，且每对的权重至多 $\log^2(2X)$。故除去 $O_{D,\eta}(X/(H\mathcal L^D))$ 个格，正标签数 $P_B$ 满足
 
 $$
- P_B\ge c_0 H/\mathcal L^2                                      \tag{3}
+P_B\ge c_0 H/\mathcal L^2                                      \tag{3}
 $$
 
 其中 $c_0$ 可取充分小的绝对正常数。到此没有关于正标签是否聚集的信息。
@@ -53,7 +53,7 @@ $$
 固定一组，暂且放宽 $M$ 的偶性和所属格，只要求所有 $|M-p_i|$ 同时为素数。由[有限筛式 (3)](SIEVE-OVERLAP.md)，区间 $\mathcal J$ 中这样的目标数至多
 
 $$
- \ll_{k,\eta}\frac{T}{\mathcal L^k}
+\ll_{k,\eta}\frac{T}{\mathcal L^k}
         \prod_{\ell\mid\Delta}(1-1/\ell)^{-k}
  \ll_{k,\eta}\frac{T}{\mathcal L^k}(1+\log\mathcal L)^k,
  \qquad \Delta=\prod_{i<j}|p_i-p_j|.                           \tag{4}
@@ -64,14 +64,14 @@ $$
 设 $U_B$ 是格内各细类连续 $k$ 个正标签的起点数之和，允许这些长串重叠。对固定 $Q$ 得到
 
 $$
- \sum_{\substack{M\in\mathcal J\\2\mid M}}\sum_{B\ {\rm 可用}}U_B
+\sum_{\substack{M\in\mathcal J\\2\mid M}}\sum_{B\ {\rm 可用}}U_B
  \ll_{k,\eta}\frac{XT(1+\log\mathcal L)^k}{\mathcal L^{k+1}} .
 $$
 
 再对所有允许的 $Q$ 求和，至多多付 $\mathcal L^b$。选 $k>2A+b+4$，由马尔可夫不等式，除 $O_{A,\eta,b}(T/\mathcal L^A)$ 个偶数，余下每个目标有
 
 $$
- \sum_Q\sum_B U_B\le X/\mathcal L^{A+2}.
+\sum_Q\sum_B U_B\le X/\mathcal L^{A+2}.
 $$
 
 因此至多 $O_{A,\eta,b}(X/(H\mathcal L^A))$ 个格会对某个 $Q$ 有 $U_B>c_0H/(2\mathcal L^2)$。合并 (2) 的例外，取 $D>A+2$ 即可。
@@ -81,7 +81,7 @@ $$
 长度为 $r$ 的一段连续正标签贡献 $(r-k+1)_+$ 个起点，且 $r\le(k-1)+(r-k+1)_+$。每一细类只有最后一段正标签可能没有跟随的负标签。一格的细类数为 $Q/35$，所以
 
 $$
- P_B\le(k-1)(R_B+Q/35)+U_B .
+P_B\le(k-1)(R_B+Q/35)+U_B .
 $$
 
 代入 (3) 与 $U_B$ 的上界。因 $Q\le\mathcal L^b=o(H/\mathcal L^2)$，得到 (1)。再删去每个下降数不足 $cH/(Q\mathcal L^2)$ 的细类，合计损失至多 $cH/(35\mathcal L^2)$，取 $c$ 足够小即证最后一项。

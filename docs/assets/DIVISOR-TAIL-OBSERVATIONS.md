@@ -1,8 +1,8 @@
 # 不逐个查大素因子，改查小因子的区间计数
 
-**Le Cao**　·　[22　因子取整与临界精度](../INDEX.md#t22)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [22　因子取整与临界精度](../INDEX.md#t22)
 
-2026-12-16 · [旧目标零表示](ZERO-OLD-TARGET.md) · [按约数选区间](ORDERED-DIVISORS.md) · [补查次数](TAIL-QUERY-LOWER.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [旧目标零表示](ZERO-OLD-TARGET.md) · [按约数选区间](ORDERED-DIVISORS.md) · [补查次数](TAIL-QUERY-LOWER.md)
 
 **问题。** 已知每个可见素因子在整批补数中出现多少次。能否只给其中很少一部分因子再问一个区间，就精确读出素数行数？下面用一条斜线 $q=Dv$ 将未知项集中在很短的一段因子上。全篇为纸面推导，未作 Lean 核验。
 

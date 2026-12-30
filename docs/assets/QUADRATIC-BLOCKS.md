@@ -1,8 +1,8 @@
 # 二次相位分块使三角和小而窗口能量大
 
-**Le Cao**　·　[21　窗口等价、反推与反例](../INDEX.md#t21)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [21　窗口等价、反推与反例](../INDEX.md#t21)
 
-2026-12-15 · [反推上界](REVERSE-WINDOW-ENERGY.md) · [取整到符号或对数权](LOG-WEIGHT-ROUNDING.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [反推上界](REVERSE-WINDOW-ENERGY.md) · [取整到符号或对数权](LOG-WEIGHT-ROUNDING.md)
 
 **结论。** 记 $L_X=\log(2X)$。对任意固定 $\beta\ge0$，存在一条取值于 $\{-1,1\}$ 的无限序列 $z$，对每个 $N\ge1$ 都有
 

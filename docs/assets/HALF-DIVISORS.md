@@ -1,8 +1,8 @@
 # 把整除条件截到平方根，损失集中在哪些补数
 
-**Le Cao**　·　[26　一般整除模型的碰撞](../INDEX.md#t26)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [26　一般整除模型的碰撞](../INDEX.md#t26)
 
-2026-12-15 · [奇偶与重数](ROUGH-PARITY.md) · [单因子容量](FACTOR-COVER-COST.md) · [旧见证匹配](FACTOR-MATCHING.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [奇偶与重数](ROUGH-PARITY.md) · [单因子容量](FACTOR-COVER-COST.md) · [旧见证匹配](FACTOR-MATCHING.md)
 
 **问题。** [重数篇式 (2)](ROUGH-PARITY.md) 可以精确计数，但两项同时整除时，模数可能大到整个补数。能否只保留平方根以下的项，并且知道估计偏向哪个方向？下面用项目中[筛重合篇](SIEVE-OVERLAP.md)的平方自由约数和逐行容斥，得到一个单侧判据。它是纸面推导，未作 Lean 核验。
 
@@ -110,6 +110,6 @@ $$
 
 ## 5. 补充一个联合总数后
 
-2026-12-16 · 在 $\alpha=0.24$ 时，另给同一行中 $[z,M^{1/3}]$ 与 $(M^{1/3},\sqrt M]$ 两组不同素因子个数的乘积总和 $T_\times$。所有跨组对都是真约数，显式模数在 $(\sqrt M,M/z]$ 内。用跨组筛权式 (2)、(8)可从整批 $F(d),d\le\sqrt M$ 和 $T_\times$ 给出单侧下界，剩余多扣为 $O(U_M/\log M)$。不能直接把 $T_\times$ 加到式 (1) 的 $H$ 上，必须处理两个平方根之间的差别。
+2026-12-16 · 在 $\alpha=0.24$ 时，另给同一行中 $[z,M^{1/3}]$ 与 $(M^{1/3},\sqrt M]$ 两组不同素因子个数的乘积总和 $T_\times$。所有跨组对都是真约数，显式模数在 $(\sqrt M,M/z]$ 内。用[跨组筛权式 (2)、(8)](../research-quantum/CROSS-PAIRS.md)可从整批 $F(d),d\le\sqrt M$ 和 $T_\times$ 给出单侧下界，剩余多扣为 $O(U_M/\log M)$。不能直接把 $T_\times$ 加到式 (1) 的 $H$ 上，必须处理两个平方根之间的差别。
 
-详见联合项的双线性表达与目标平均和同数据子集的计数差。前者还没有给指定偶数的正下界，后者没有构造完整补数集合的反例。均为纸面推导。
+详见[联合项的双线性表达与目标平均](../research-quantum/CROSS-PAIR-ANALYSIS.md)和[同数据子集的计数差](../research-quantum/CROSS-PAIR-DATA.md)。前者还没有给指定偶数的正下界，后者没有构造完整补数集合的反例。均为纸面推导。

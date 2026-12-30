@@ -1,8 +1,8 @@
 # 从单个例外到低加法能量的平方位移集合
 
-**Le Cao**　·　[27　平方位移与新分拆](../INDEX.md#t27)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [27　平方位移与新分拆](../INDEX.md#t27)
 
-2026-12-15 · [文献核查与少表示增量](GOLDBACH-ENERGY-INPUTS.md) · [真素数上的平方位移筛](SQUARE-SHIFT-SIEVE.md) · [前一轮传播判据](EXCEPTION-PROPAGATION.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [文献核查与少表示增量](GOLDBACH-ENERGY-INPUTS.md) · [真素数上的平方位移筛](SQUARE-SHIFT-SIEVE.md) · [前一轮传播判据](EXCEPTION-PROPAGATION.md)
 
 **本轮结果。** 任意平方子集有二阶上界。下标限于短段或合适的同余类时，可用三阶。还可以只要求每个节点在一个指定的赋值区间内找到一个新点，允许该点随路径改变。第 5 节的逐位估计能分别控制路径合并与高阶和碰撞。**全体真实素数是否有这种后继未知。** 以下为纸面证明，未作 Lean 核验。
 

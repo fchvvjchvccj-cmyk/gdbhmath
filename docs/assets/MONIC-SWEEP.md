@@ -1,6 +1,8 @@
 # 交换环上用一棵首一多项式树同时验证所有取值可逆
 
-**Le Cao**　·　[49　有限查询、逐位运算与批量检验](../INDEX.md#t49)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-7)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [49　有限查询、逐位运算与批量检验](../INDEX.md#t49)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-7)　·　[数学资产库](../MATH-ASSETS.md)
 
 在有单位元的交换环 $R$ 上，给定多项式 $P$ 和一张点表 $x_1,\ldots,x_m$。把点表分成树，每个节点 $J$ 缓存 $M_J=\prod_{i\in J}(X-x_i)$。下传时将父亲的余式再对孩子的 $M_J$ 取余。叶子只读常数，最后把叶值相乘。
 

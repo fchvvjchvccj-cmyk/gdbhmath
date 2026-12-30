@@ -1,8 +1,8 @@
 # 同时估计峰值两侧，把全窗长常数降到 7.92 以下
 
-**Le Cao**　·　[34　多尺度抽样常数](../INDEX.md#t34)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [34　多尺度抽样常数](../INDEX.md#t34)
 
-[平移分区鞅](WINDOW-MARTINGALE.md) · [端点抽样](ONE-ENDPOINT.md) · [三尺度下界](THREE-SCALES.md)
+[数学资产库](../MATH-ASSETS.md) · [平移分区鞅](WINDOW-MARTINGALE.md) · [端点抽样](ONE-ENDPOINT.md) · [三尺度下界](THREE-SCALES.md)
 
 前篇从一个峰值向左右分别估计。两次估计用到了同一份损失上界。这里保留两个方向之和，再利用倍长尺度的周期性，将小窗的实际损失扣回来。改动只在确定性的尺度选择，原来的随机分区和鞅估计保持不变。
 
@@ -29,12 +29,15 @@ $$
 ## 2. 对两个方向只付一次损失
 
 $M=0$ 时显然。任取 $\epsilon>0$ 及 $t$ 使 $F(t)\ge (1-\epsilon)tM$。令
+
 $$
 d(x)=1-\sup_{j\in\mathbb Z}\frac{F(2^jtx)}{2^jtx M},\qquad x>0 .
 $$
+
 于是 $0\le d\le1$，且 $d(2x)=d(x)$。记 $J=\int_a^{2a}d(x)\,dx/x$，由周期性与 $a,t$ 的选取无关。式 (2) 左侧恰为 $M(1-J/\log 2)$。
 
 把 (1) 用在 $t$ 和 $ht$ 上，左右两项各用相应的倍长尺度上确界估计，得到
+
 $$
 (1-h)d(1-h)+(1+h)d(1+h)
 \le 2h(1-d(h))+2\epsilon,\qquad 0<h<1. \tag{3}
@@ -53,6 +56,7 @@ w(h)=
 $$
 
 其中
+
 $$
 I=\int_0^b\frac{2h\,dh}{(1-h)^2}+\int_b^c\frac{2h\,dh}{(1+h)^2}
 =\frac{29}{45}-2\log(63/50).
@@ -61,6 +65,7 @@ $$
 ## 3. 把小窗的损失折回同一周期
 
 将 $(0,c]$ 切成 $(c/2,c]$ 及其逐次减半的像。由 $d(2x)=d(x)$，
+
 $$
 \int_0^c w(h)d(h)\,\frac{dh}h
 =\int_{c/2}^c d(x)\left(\sum_{j\ge0}w(x/2^j)\right)\frac{dx}x .
@@ -81,6 +86,7 @@ $J\le I/(1+\inf_{c/2<x\le c}\sum_{j\ge0}w(x/2^j))$，其中 $w,I$ 仍按对应�
 ## 4. 回到全窗长均方
 
 有限支撑的非负权分成不交的二元组，每对给误差 $w_i\varepsilon,-w_j\varepsilon$，各对符号独立等概率。允许一个固定清零的单点，其误差为负原权。记
+
 $$
 W=\sum_iw_i^2,\qquad P=\sum_{\{i,j\}\ {\rm 配对}}w_iw_j,\qquad
 Q_H=\frac1H\sum_{x\in\mathbb Z}\left|\sum_{x<i\le x+H} e_i\right|^2 .
@@ -102,7 +108,9 @@ $$
 $$
 
 结合[三尺度反例](THREE-SCALES.md)，一般非负权的最小统一常数现有纸面区间为
+
 $$
 1681/745\le C_*\le2b_0-1<7.92 .
 $$
+
 对原来的反射素数对数权，$2P/W=O(\log\log N/\log N)$，故常数至多 $b_0+o(1)$，最终小于 4.46。此处没有给出显式起点，也没有解决等权时的最优常数。

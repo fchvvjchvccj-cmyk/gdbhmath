@@ -1,10 +1,10 @@
 # 二元哥德巴赫例外集，哪些输入能用于哪种传播
 
-**Le Cao**　·　[27　平方位移与新分拆](../INDEX.md#t27)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [27　平方位移与新分拆](../INDEX.md#t27)
 
-2026-12-16 · [平方位移能量](SQUARE-SHIFT-ENERGY.md) · [单步增量与合数偏差](SQUARE-SHIFT-STABILITY.md) · [平方位移筛](SQUARE-SHIFT-SIEVE.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [平方位移能量](SQUARE-SHIFT-ENERGY.md) · [单步增量与合数偏差](SQUARE-SHIFT-STABILITY.md) · [平方位移筛](SQUARE-SHIFT-SIEVE.md)
 
-**核对范围。** 阅读下列原文的相关陈述和证明段落，并比对公开形式化源码和验收说明。这里只把经典定理和已发表的短区间平均定理作为标准外部输入。近期预印本的强指数分别列作条件，未重建其完整证明环境，未独立核验全部证书。以下 $r$ 计有序对，$E(X)$ 记闭区间 $[X,2X]$ 中的零表示偶数集合，$L=\log X$。
+**核对范围。** 阅读下列原文的相关陈述和证明段落，并比对公开形式化源码和验收说明。这里只把经典定理和已发表的短区间平均定理作为标准外部输入。近期预印本的强指数分别列作条件，未重建其完整证明环境，未独立核验全部证书。没有认领、报备或提交研究台任务。以下 $r$ 计有序对，$E(X)$ 记闭区间 $[X,2X]$ 中的零表示偶数集合，$L=\log X$。
 
 ## 1. 第一批来源与量词
 
@@ -23,7 +23,7 @@
 | 原定理 | 原陈述的关键量词 | 不能多取的结论 |
 | --- | --- | --- |
 | 1.1（D1） | 每个实数 $\theta>29/225$，存在常数 $C_\theta>0$，累计数对整数 $X\ge1$、二倍区间个数对整数 $X\ge3$ 分别 $\le C_\theta X^\theta$ | 没给端点常数或可计算的最终阈值 |
-| 1.2（D2） | 每个整数 $k\ge1$、每个 $\varepsilon>0$，存在 $X_0$，所有整数 $X\ge X_0$、所有 $A\subseteq E(X)$ 有 $E_k(A)\ge |A|^{2k}X^{-29/225-\varepsilon}$，同阈值可与任意 $\kappa\ge0$ 的上界 $\kappa |A|^k$ 联用 | 有序、有重复项、普通整数和。$k=1$ 退回基数。没有对 $k=k(X)$ 的一致性，不给 D3 的少表示集同一结论 |
+| 1.2（D2） | 每个整数 $k\ge1$、每个 $\varepsilon>0$，存在 $X_0$，所有整数 $X\ge X_0$、所有 $A\subseteq E(X)$ 有 $E_k(A)\ge \vert A\vert ^{2k}X^{-29/225-\varepsilon}$，同阈值可与任意 $\kappa\ge0$ 的上界 $\kappa \vert A\vert ^k$ 联用 | 有序、有重复项、普通整数和。$k=1$ 退回基数。没有对 $k=k(X)$ 的一致性，不给 D3 的少表示集同一结论 |
 | 1.3（D3） | 对每个 $\theta>83/641$、每个整数 $X\ge3$，$[X,2X]$ 内 $r(m)<m/(768000\log^2 m)$ 的偶数只有 $O_\theta(X^\theta)$ 个 | 严格小于，允许 $p=q$。不是所有目标的点态正下界 |
 
 **纸面推导路径。** [§5](https://hexagonmath.org/pdf/2611.01394v1#page=19)用 $|\widehat{\mathbf1_A}|^{2k}$ 加权，正交性把有效规模变成 $|A|^{2k}/E_k(A)$，再做谱集中和 Schur 行估计。[§8.4 与 §9](https://hexagonmath.org/pdf/2611.01394v1#page=36)用DS6 双筛的有限证书和分界处的修正，在下四分区间对真实缺口得到有符号负差 (8.12)。固定 $a\in(29/225,\min(29/225+\varepsilon,1/6))$ 后用命题 8.6 的共同参数和命题 5.1，再覆盖二倍区间及左端单点，得到定理 9.2。定理 8.7 和引理 9.1 给 D1。定理 9.3 另用 DS4 筛权、$c_4=1/12000$、高次素数幂误差和 $c_4/64$ 的阈值。把失败者的零贡献改成少量贡献会改变有符号差的预算。不能仅凭 D2 的结论作此替换。
@@ -37,14 +37,14 @@
 
 **证据分层。**
 
-1. [作者核验记录](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/b9a1090c996159da138958e0939535a836e49d63/VERIFY.md)报告 Lean 4.33.1、Mathlib `0df444a3`，11 月 29 日默认 6675 个模块重建成功，117 个声明和另组 58 个展开声明的公理检查只列出 `propext`、`Classical.choice`、`Quot.sound`。不含旧里程碑的 178 个重模块。开发树有分段回放及证书闭包重放记录，清理后发布树的独立空环境重放仅完成一部分，不能把默认编译成功说成整棵发布树已再次回放。
+1. [作者核验记录](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/b9a1090c996159da138958e0939535a836e49d63/VERIFY.md)报告 Lean 4.33.1、Mathlib 原版本，11 月 29 日默认 6675 个模块重建成功，117 个声明和另组 58 个展开声明的公理检查只列出 `propext`、`Classical.choice`、`Quot.sound`。不含旧里程碑的 178 个重模块。开发树有分段回放及证书闭包重放记录，清理后发布树的独立空环境重放仅完成一部分，不能把默认编译成功说成整棵发布树已再次回放。
 2. 零点依赖采用 [grh-lean 紧凑版](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207)的兼容移植，仓库说明有补丁。[Rubinstein 对原始 Alpöge 版本的独立检查](https://mrubinst.github.io/grh-lean-verification/)报告原版五条声明的 Lean 重放及另一内核检查。这并不核实移植后接入双筛的完整依赖链。
 3. 本轮独立确认了公开源码中的类型、导入和调用路径。没有在本项目重放这些大型闭包。本文凡用 D1–D3 仍显式列为条件。原文定理 1.4 的 $19/150$ 另用调制 Kloosterman 和假设，末尾的 $0.128418$、$0.12366$ 仅列为证书方向，均未代入。
 
 ## 3. 后续和邻近工作
 
 - [Yafu Wang，Hexagon 2612.00686v1，定理 1.1–1.2](https://hexagonmath.org/pdf/2612.00686v1#page=4)。令 $L_X=1+\log(2X)$。定理 1.2 声称存在固定 $b,c,C>0$，充分大 $X$ 时，对 $1\le k\le c\log X\log\log L_X/(\log L_X)^2$ 内所有整数和 $r(n)\le b n/\log^2 n$ 的偶数所成二倍区间集合的任意非空子集 $A$，有 $E_k(A)\ge |A|^{2k}X^{-29/225}L_X^{-C-11k}$，下四分区间为 $C+10k$。这是本文增长阶和少表示能量的**单独条件输入**。定理 1.1 进一步声称指数 $3087/25000=0.12348$，有额外谱估计与七阶段证书，本轮不用它加强主结论。
-- 核对 [Wang 的端点源码](https://github.com/wangyafu/goldbach-endpoint-29-225/blob/main/b1/GoldbachB1/B1_Endpoint29_225.lean)、[定义与上游版本](https://github.com/wangyafu/goldbach-endpoint-29-225)及[验收记录](https://github.com/wangyafu/goldbach-endpoint-29-225/blob/main/docs/FORMALIZATION_STATUS.md)。`endpoint_29_225` 使用 `upstream_dirichletGRHInput.zerosOnLine`，上游固定在 `4824ce79`，不同于本轮查阅的 Droll 主分支版本。仓库报告 12 月 5 日定向与默认构建通过、公理为上述三项。更强指数对应的 T12 入口仍接受物理和谱条件。两者都没有由本轮独立重建。
+- 核对 [Wang 的端点源码](https://github.com/wangyafu/goldbach-endpoint-29-225/blob/main/b1/GoldbachB1/B1_Endpoint29_225.lean)、[定义与上游版本](https://github.com/wangyafu/goldbach-endpoint-29-225)及[验收记录](https://github.com/wangyafu/goldbach-endpoint-29-225/blob/main/docs/FORMALIZATION_STATUS.md)。`endpoint_29_225` 使用 `upstream_dirichletGRHInput.zerosOnLine`，上游固定在 原版本，不同于本轮查阅的 Droll 主分支版本。仓库报告 12 月 5 日定向与默认构建通过、公理为上述三项。更强指数对应的 T12 入口仍接受物理和谱条件。两者都没有由本轮独立重建。
 - [Althöfer–Chen–Perelli–Pintz 定理 1](https://arxiv.org/pdf/2611.09386#page=2)对固定正首项整系数二次多项式 $2\phi(j)$ 给出按下标长度 $Y$ 计的 $O_{\phi,\varepsilon}(Y^{1/2+\varepsilon})$。其 §2 用了零点和四次矩输入。这里 $\phi(j)=j^2+N/2$ 随尺度变动，不能忽略常数依赖。[Perelli–Pintz 的纯平方研究](https://arxiv.org/pdf/2610.29470)也不能逐个套到平移族。
 - [Zhou 等，2026-12-13](https://hexagonmath.org/pdf/2612.01454v1#page=1)在 Dirichlet GRH 下提出 $19/8+\varepsilon$ 的加权误差均方界，推出 $3/8+\varepsilon$ 的零表示指数，估计的对象与遗传能量不同。[Chirre–Hagen](https://arxiv.org/pdf/2512.23534#page=1)在 RH 下证明长度 $123\log^2 x$ 的区间内有一个 Goldbach 数，方向是找到好点，不能用来从坏点找另一个坏点。这里不作最优纪录判断。
 
@@ -59,8 +59,6 @@
 **突然升高的必要性。** 在每个上述适用的预算中，若从一个真反例出发，必能在所用窗口内找到某个已达的少表示 $n$，其所有许可后继均超过 $r(n)+n^\gamma$。否则可完成这条链。$n$ 未必是起始反例。[四分支法](SQUARE-SHIFT-STABILITY.md)增加对尺度的要求后把步数减为 $O(\log N)$，允许 $n/\log^5 n$ 的损失。
 
 ## 5. 八项工具的原始机制与迁移边界
-
-已比对原仓库的公开源码，以下按原声明区分输入与输出。
 
 | 工具 | 用到的机制 | 在本题的边界或改造 |
 | --- | --- | --- |
@@ -87,6 +85,10 @@
 
 先研究[合数偏差第 7、8 节](SQUARE-SHIFT-STABILITY.md)中式 (16) 的半素数类型。该式区分了真实素数项、乘积结构、局部因子和允许的净损失。若能在少数大偏差点上控制一次指定尺度的下降，再尝试其他尺度及恰含三个素因子的类型。单靠均值、孤立缺口的删除代价或多个局部候选，均未给出该结论。
 
-## 8. 有限交叉检查
+## 8. 有限交叉检查与复现
+
+项目计算按计算环境指南执行。前两版试跑在同一父目录的 `square-shift-20261215-01a27a3e` 和 `square-shift-20261215-01a27a3e-v2`，未覆盖。
+
+每项在计算环境分别写标准输出到 `results/PART.txt`、标准错误到 `logs/PART.err`，输出与源清单哈希写入 `checkpoints/PART.ok`，完成后原子改名。首项单独跑完，在新会话中核对首项记录后续跑余下四项。全部结束后，在该目录执行 `sha256sum -c SHA256SUMS` 及 `sha256sum -c checkpoints/*.ok` 可核验保留文件。Git 检出若转换了换行符，字节哈希会不同，以计算环境运行副本为准。
 
 五项均完成。检查涵盖有限轮筛局部比值、上下筛的符号、平方自由行的对数扣除、三元组恒等式、六阶能量的有限树、四分支余数和[稳定性篇第 6、7 节](SQUARE-SHIFT-STABILITY.md)固定因子数证明中的有理余量。它们不测试真实反例，不认证无穷范围或外部 Lean 证明。

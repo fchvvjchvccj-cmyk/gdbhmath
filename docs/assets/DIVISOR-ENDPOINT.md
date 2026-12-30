@@ -1,8 +1,8 @@
 # 从全部真约数退回一点，误差为什么按宽度的平方增长
 
-**Le Cao**　·　[26　一般整除模型的碰撞](../INDEX.md#t26)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [26　一般整除模型的碰撞](../INDEX.md#t26)
 
-2026-12-15 · [最大差值的定义](DIVISOR-TOTALS.md) · [半素数链](SEMIPRIME-CHAINS.md) · [真约数与素数幂](PROPER-DIVISOR-POWERS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [最大差值的定义](DIVISOR-TOTALS.md) · [半素数链](SEMIPRIME-CHAINS.md) · [真约数与素数幂](PROPER-DIVISOR-POWERS.md)
 
 **用途。** 固定 $0<\alpha<1/2$，记 $z=M^\alpha$，$H=M/z$，$L=\log M$。取 $[M/2,M)$ 中最小素因子至少为 $z$ 的整数集 $\mathcal Q$。当模数上限 $D$ 达到 $H$ 时，所有真约数都可见。把 $D$ 从 $H$ 向下调一个相对宽度 $\eta$，有多大影响？以下是纸面推导，未作 Lean 核验。
 

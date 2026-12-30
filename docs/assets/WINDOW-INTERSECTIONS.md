@@ -1,8 +1,11 @@
 # 两条循环等差窗口的交数表及两个校验恒等式
 
-**Le Cao**　·　[47　循环覆盖与孤独跑者](../INDEX.md#t47)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-5)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [47　循环覆盖与孤独跑者](../INDEX.md#t47)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-5)　·　[数学资产库](../MATH-ASSETS.md)
 
 在素数域取 $I=\{0,\ldots,\ell-1\}$，$1\le\ell<p$。行 $A(a,t)$ 由 $ax-t\in I$ 定义，$a\ne0$。用 $y=ax-t$ 归一化第一行，另一行 $A(b,u)$ 变成 $dy-z\in I$，其中 $d=b/a,\ z=u-dt$。记两行相交的点数为交数。交数为
+
 $$
 H_d(z)=\#\{(i,j)\in I^2:di-j=z\}.
 $$

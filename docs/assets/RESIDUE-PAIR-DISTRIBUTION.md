@@ -1,8 +1,8 @@
 # 在真实半素数行上，两个因子的剩余类怎样分布
 
-**Le Cao**　·　[25　整除数据与相邻目标](../INDEX.md#t25)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [25　整除数据与相邻目标](../INDEX.md#t25)
 
-2026-12-16 · [平均度数篇](REFLECTED-PRIME-DEGREES.md) · [有限类对下界](RESIDUE-TRANSFER-SPECTRUM.md) · [扣掉共同边后的应用](RESIDUE-PAIR-OBSTRUCTION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [平均度数篇](REFLECTED-PRIME-DEGREES.md) · [有限类对下界](RESIDUE-TRANSFER-SPECTRUM.md) · [扣掉共同边后的应用](RESIDUE-PAIR-OBSTRUCTION.md)
 
 **目的。** 将有限剩余类上的论证用于一段真实的 $Y=ab+p$。需要同时控制 $a,b$ 两个素数的类，以及所有允许的分组。以下是利用项目收录的小弧定理和经典大弧估计的纸面推导，未作 Lean 核验。使用了目标平均，不能对指定的例外点使用。
 

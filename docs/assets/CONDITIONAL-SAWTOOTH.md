@@ -1,8 +1,8 @@
 # 给定有限段的全部整除信息后，共同平移方向仍有光滑密度
 
-**Le Cao**　·　[17　增量过程与联合分布](../INDEX.md#t17)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [17　增量过程与联合分布](../INDEX.md#t17)
 
-2026-12-16 · [单点密度](SAWTOOTH-DENSITY.md) · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [零维增量](INCREMENT-DIMENSION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [单点密度](SAWTOOTH-DENSITY.md) · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [零维增量](INCREMENT-DIMENSION.md)
 
 **核心结果。** 对锯齿极限过程 $(B_j)$，固定有限个互异位置。系数和非零的线性组合具有 Schwartz 类密度。系数和为零的线性组合集中在 Hausdorff 维数零的集合上。位置数至少为二时，原联合分布是奇异的，其满概率集合的最小 Hausdorff 维数恰好为 1。以下只用随机余数模型，未作 Lean 核验，未判断文献优先权。
 

@@ -1,8 +1,8 @@
 # 隐藏的是同一行时，相干余数查询能看见哪些分布
 
-**Le Cao**　·　[11　小模数识别与查询下界](../INDEX.md#t11)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [11　小模数识别与查询下界](../INDEX.md#t11)
 
-2026-12-16 · [多因子联合余数](FACTOR-RESIDUE-BOXES.md) · [一次查询的极值例子](RESIDUE-INTERFERENCE.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [对角余数样本](../cross-field/RESIDUE-STATES.md) · [多因子联合余数](FACTOR-RESIDUE-BOXES.md) · [一次查询的极值例子](RESIDUE-INTERFERENCE.md)
 
 **问题。** 一次从隐藏类别抽出整数 $q$。以后可以反复查询这一个数的余数，地址能处于叠加态，允许任意辅助寄存器和中间操作。只给查询，不给制备隐藏分布的酉算子及逆算子。本篇用有限乘积空间分析这种模型，随后应用于真实素数与合数行。结论为纸面推导。
 
@@ -11,20 +11,20 @@
 给定有限模数菜单 $\mathcal D$，补入 $1$ 作为空操作，$W=\operatorname{lcm}(\mathcal D)$。一次查询由地址 $d$ 控制，只依赖 $q\bmod d$，如 $|d,z\rangle\mapsto |d,z+q\bmod d\rangle$，其中第 $d$ 块答案在 $\mathbb Z/d$ 中。允许逆查询，每次分别收费。令
 
 $$
- \mathcal L_s=\{\operatorname{lcm}(d_1,\ldots,d_s):d_i\in\mathcal D\}.
+\mathcal L_s=\{\operatorname{lcm}(d_1,\ldots,d_s):d_i\in\mathcal D\}.
 $$
 
 对模 $W$ 的参照分布 $U$，要求其不同素数幂坐标独立。允许单个素数幂上的分布不均匀或缺类。真实分布 $P$ 支撑在 $U$ 的正质量处。下标 $l$ 表示模 $l$ 的边际，置
 
 $$
- \delta_l^2=\chi^2(P_l\Vert U_l)
+\delta_l^2=\chi^2(P_l\Vert U_l)
  =\sum_{a:U_l(a)>0}\frac{(P_l(a)-U_l(a))^2}{U_l(a)}.
 $$
 
 设算法至多查询 $t$ 次，$f(q)\in[0,1]$ 是指定事件的条件概率。则
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  |\mathbb E_P f-\mathbb E_U f|
  \le \sqrt{\operatorname{Var}_U f}\,
        \Big(\sum_{l\in\mathcal L_{2t}}\delta_l^2\Big)^{1/2}
@@ -38,7 +38,7 @@ $$
 **为何只付平方和。** 对 $p^a\parallel W$，将 $L^2(U_{p^a})$ 按依赖模 $1,p,\ldots,p^a$ 的嵌套子空间，拆成常数和逐层正交差。各素数取张量积，得按 $b\mid W$ 编号的正交空间 $H_b$。模 $l$ 的函数空间恰为 $\bigoplus_{b\mid l}H_b$，零维层无影响。令 $g=P/U-1$，则 $g$ 到模 $l$ 子空间的投影是 $P_l/U_l-1$。故
 
 $$
- \sum_{b\mid l}\|\Pi_b g\|_2^2=\delta_l^2 .
+\sum_{b\mid l}\|\Pi_b g\|_2^2=\delta_l^2 .
 $$
 
 $f-\mathbb E_U f$ 只用到至少一个 $l\in\mathcal L_{2t}$ 的约数层。在这些层上用柯西不等式就得 (1)，多个最小公倍数共有的层实际只需计一次。把 $g$ 换成 $(P_0-P_1)/U$ 即得两分布版。该证明不要求菜单内模数互素。
@@ -51,10 +51,10 @@ $f-\mathbb E_U f$ 只用到至少一个 $l\in\mathcal L_{2t}$ 的约数层。在
 
 ## 3. 项目七类候选的结果
 
-固定 $B,C,H,R>0$ 和正整数 $t$。取[因子盒篇](FACTOR-RESIDUE-BOXES.md)的 $.9X<N\le X$ 偶数，令 $L=\log X$。从原表任取两类，各自按本类总量归一化，可全无权。只返回乘积 $q$ 的余数，菜单可含全部 $d\le L^B$。对 $n\le L^C$ 个独立隐藏行，若每行满足第 2 节的访问限制，则除 $O(XL^{-R})$ 个目标外，**所有这类检验**等先验成功率至多
+固定 $B,C,H,R>0$ 和正整数 $t$。取[因子盒篇](FACTOR-RESIDUE-BOXES.md)的 $.9X<N\le X$ 偶数，令 $L=\log X$。从[原表](../cross-field/RESIDUE-STATES.md)任取两类，各自按本类总量归一化，可全无权。只返回乘积 $q$ 的余数，菜单可含全部 $d\le L^B$。对 $n\le L^C$ 个独立隐藏行，若每行满足第 2 节的访问限制，则除 $O(XL^{-R})$ 个目标外，**所有这类检验**等先验成功率至多
 
 $$
- \boxed{\displaystyle \frac12+O(L^{-H}).}\tag{2}
+\boxed{\displaystyle \frac12+O(L^{-H}).}\tag{2}
 $$
 
 取 $U$ 为模 $W$ 的所有许可类 $(a(N-a),W)=1$ 上的均匀分布。其不同素数幂坐标独立，投到模 $l\mid W$ 后均匀于 $\mathcal U_N(l)$。虽然 $W$ 可很大，其所有素因子都小于每一个真实端点素因子，支撑条件满足。每个 $l\in\mathcal L_{2t}$ 不超过 $L^{2Bt}$，不同的 $l$ 至多 $L^{2Bt}$ 个。对[因子盒篇式 (3)](FACTOR-RESIDUE-BOXES.md)取模数指数 $2Bt$、误差指数大于 $H+C+Bt+2$，用 (1) 和逐行替换即可。例外集在算法选择前确定，毋须对所有电路取并集。

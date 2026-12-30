@@ -1,8 +1,8 @@
 # 删除与加倍的平方代价，为什么整数补偿多付一倍
 
-**Le Cao**　·　[14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)
 
-2026-12-16 · [指定缺口](PRESCRIBED-GAPS.md) · [同时删点下界](GOLDBACH-OVERLAP-COST.md) · [临界线均方](CRITICAL-DEFECT-MEAN.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [指定缺口](PRESCRIBED-GAPS.md) · [同时删点下界](GOLDBACH-OVERLAP-COST.md) · [临界线均方](CRITICAL-DEFECT-MEAN.md)
 
 **测量选择。** 在素数上写 $u(p)=(1+\delta(p))\log p$，$-1\le\delta\le1$。本篇测量 $\sum |u(p)-\log p|^2/p$。这个权重也出现在[约数偏差的方差](DIVISOR-DEFECT.md)中。[半次跳跃篇](HALF-JUMP.md)另行极小化三角和的最大变化。以下为纸面推导，待独立复核。
 

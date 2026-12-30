@@ -1,8 +1,8 @@
 # 相隔固定距离的几个偶数，素数分拆数能同时多到什么程度
 
-**Le Cao**　·　[17　增量过程与联合分布](../INDEX.md#t17)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [17　增量过程与联合分布](../INDEX.md#t17)
 
-2026-12-16 · [增量和真实分拆](GOLDBACH-INCREMENT-PROCESS.md) · [单点极差](TRIANGLE-TYPICAL-EXTREMES.md) · [命中表耦合](PRIME-HIT-COUPLING.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [增量和真实分拆](GOLDBACH-INCREMENT-PROCESS.md) · [单点极差](TRIANGLE-TYPICAL-EXTREMES.md) · [命中表耦合](PRIME-HIT-COUPLING.md)
 
 **问题。** 允许在一个短窗口中移动一组固定的目标。能不能让每个目标的素数分拆数都很大？一个足够大的素数至多整除其中一个目标，因而各位置要分配同一批大素数。小素数能同时命中几个位置决定最后的主常数。本文给出纸面推导，真实素数结论起算点非有效，未作 Lean 核验，未判断文献优先权。
 

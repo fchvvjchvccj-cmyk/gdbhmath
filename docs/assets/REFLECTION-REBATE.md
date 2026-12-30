@@ -1,8 +1,11 @@
 # 删点破坏定和数对时怎样扣回重复损失
 
-**Le Cao**　·　[43　定长和值与多组分配](../INDEX.md#t43)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [43　定长和值与多组分配](../INDEX.md#t43)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-1)　·　[数学资产库](../MATH-ASSETS.md)
 
 有限整数集 $A$ 上数和为 $q$ 的无序异数对。令 $D=\{x\in A:q-x\in A,\ 2x\ne q\}$，删点集 $E\subset A$。删后对数恰为
+
 $$
 |D|/2-|E|+|E\setminus D|+\tfrac12|D\cap E\cap(q-E)|.
 $$
@@ -13,4 +16,4 @@ $$
 
 **检验。** $A=[1,9],q=10$，删 $4,5,6$。初始四对，只有一对受损，中心与双删各退回一次。允许重复用同一个数的表示须另计中心。
 
-**推导线索**　RESEARCH-THRESHOLD §2.3。
+**推导线索**　[RESEARCH-THRESHOLD](../RESEARCH-THRESHOLD.md) §2.3。

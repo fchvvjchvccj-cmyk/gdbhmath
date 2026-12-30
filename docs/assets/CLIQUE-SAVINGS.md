@@ -1,8 +1,11 @@
 # 完全子超图分拆的精确节省量
 
-**Le Cao**　·　[44　横截、有限域染色与超图分拆](../INDEX.md#t44)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-2)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [44　横截、有限域染色与超图分拆](../INDEX.md#t44)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-2)　·　[数学资产库](../MATH-ASSETS.md)
 
 $r$ 一致超图有 $m$ 条边，允许部件为单边或 $r+1$ 点上的完整 $r$ 图，要求每边恰用一次。记 $\nu$ 为边不交大团的最大个数，$\tau$ 为击中所有大团所需的最少边数。最少部件数为
+
 $$
 P=m-r\nu,\qquad \nu\le\tau\le(r+1)\nu .
 $$

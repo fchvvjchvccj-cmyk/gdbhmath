@@ -1,8 +1,8 @@
 # 同时配平余数格和查询二次矩的整数子集
 
-**Le Cao**　·　[11　小模数识别与查询下界](../INDEX.md#t11)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [11　小模数识别与查询下界](../INDEX.md#t11)
 
-2026-12-16 · [分数配权](PRIME-REMAINDER-DESIGNS.md) · [无权算术输入](PRIME-REMAINDER-BOXES.md) · [多行判别](REMAINDER-COIN-BOUND.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [分数配权](PRIME-REMAINDER-DESIGNS.md) · [无权算术输入](PRIME-REMAINDER-BOXES.md) · [多行判别](REMAINDER-COIN-BOUND.md)
 
 **结论。** 七类真实候选可各选出 $K$ 个不同整数。所有 $d\le W$ 的余数格偏差同时为 $O(\sqrt{W\log(2W)})$ 行，并可控制查询振幅的整个二次矩。在这些子集内均匀独立抽行，若 $H^{2t}\le W$，每行允许 $t$ 次模数不超过 $H$ 的相干查询，则等先验区分任两类达到 $2/3$ 至少需要 $\Omega(K^2/W^3)$ 行。纸面推导，算术部分沿用前篇的好目标条件。
 

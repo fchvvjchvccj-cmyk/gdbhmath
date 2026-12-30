@@ -1,8 +1,8 @@
 # 整数乘积比、全部窗长和二次幂窗长
 
-**Le Cao**　·　[21　窗口等价、反推与反例](../INDEX.md#t21)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [21　窗口等价、反推与反例](../INDEX.md#t21)
 
-2026-12-15 · [反射窗](REFLECTED-WINDOWS.md) · [截断点与方差](WINDOW-ENERGY-CRITERIA.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [反射窗](REFLECTED-WINDOWS.md) · [截断点与方差](WINDOW-ENERGY-CRITERIA.md)
 
 **来源和范围。** 整数乘积与素数分块的构造见 [Hongyi-Du 在讨论 #7112 的说明](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/7112#discussioncomment-20379946)。这里用有限和比较两种窗长，补出反向估计，并用反射窗把分块后的估计传给三角和。均为纸面推导，未作 Lean 核验。真实素数输入下的乘积比上界仍待证。
 

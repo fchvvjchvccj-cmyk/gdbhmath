@@ -1,15 +1,15 @@
 # 相位信道的分辨率，每次重抽位置与保留同一位置差多少
 
-**Le Cao**　·　[56　真素数配对标签与相位信道](../INDEX.md#t56)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [56　真素数配对标签与相位信道](../INDEX.md#t56)
 
-2026-12-18 · [筛后分辨率](SIEVED-BAND-RESOLUTION.md) · [真配对判别](GOLDBACH-PHASE-TEST.md) · [独立符号副本](SIGN-COPIES.md)
+2026-12-18 · [数学资产库](../MATH-ASSETS.md) · [筛后分辨率](SIEVED-BAND-RESOLUTION.md) · [真配对判别](GOLDBACH-PHASE-TEST.md) · [独立符号副本](SIGN-COPIES.md)
 
 ## 1. 先约定能访问什么
 
 给定未知概率分布 $P$，位置 $m$ 在 $[M/4,3M/4]$ 内。一次查询允许选任意有限维已知厄米算子 $H$，其最大、最小特征值之差至多 $T$，作用为
 
 $$
- \mathcal N_{P,H}(\rho)=\sum_m P_m e^{iH\log m}\rho e^{-iH\log m}.
+\mathcal N_{P,H}(\rho)=\sum_m P_m e^{iH\log m}\rho e^{-iH\log m}.
 $$
 
 可保留辅助系统、进行联合测量和根据此前结果选算子。若用相干控制，谱直径限制作用于整个受控算子，包含恒等分支。环境里的 $m$ 不输出。前三节默认每次独立重抽。第 4 节另给同一位置连用多次的结果。这个模型与直接输入带权零点谱、输出位置寄存器、提供纯态制备器及其逆都不同。
@@ -21,7 +21,7 @@ $$
 设 $P,Q$ 的 $\log m$ 位于同一长度 $w$ 的区间，且前 $r-1$ 阶矩相同，含常数矩，$r\ge1$。在等先验下，任何使用 $q$ 次独立重抽的策略，成功率满足
 
 $$
- \boxed{\displaystyle
+\boxed{\displaystyle
  p_{\rm succ}\le\frac12+\frac q2\frac{(Tw)^r}{r!}
  \le\frac12+\frac q2\left(\frac{eTw}{r}\right)^r.}             \tag{1}
 $$
@@ -39,7 +39,7 @@ $$
 **上界。** $T=C M/\log W$、$C$ 足够大时，$e^{O(K)}$ 次独立重抽足够。取 $h=W/M$。单次在 $[-T,T]$ 上均匀选 $t$，在二能级 $(0,t)$ 上用等幅叠加态。测量泡利 $X$ 或 $Y$ 得到 $\pm1$，条件均值分别为 $\Re\Phi_P(t)$、$\Im\Phi_P(t)$。两种测量各取一半概率，第一种结果乘 2，第二种乘 $2i$，记为 $Z$。于是 $\mathbb E(Z\mid t)=\Phi_P(t)$，$|Z|=2$。对每个候选 $n$ 同时计算
 
 $$
- U_n=\frac{hT}{\pi}\Re\!\left[\widehat f_n(ht)n^{it}\overline Z\right].
+U_n=\frac{hT}{\pi}\Re\!\left[\widehat f_n(ht)n^{it}\overline Z\right].
 $$
 
 它的均值就是截断到 $T$ 的傅里叶反演值，截尾误差由[插值核式 (3)](SIEVED-LOG-KERNEL.md)压至 $1/(100M)$。又 $|U_n|\le e^{O(K)}$。由独立样本均值的方差界、切比雪夫不等式和对至多 $M$ 个位置的并集界，用 $O(M^3 e^{O(K)})=e^{O(K)}$ 次即可使全部坐标同时再误差至多 $1/(100M)$，失败概率至多 $1/3$。截负和归一化的误差见分辨率篇第 2 节。抽样频率若需有限网格，导数打到各指数至多付 $O(L)$，打到 $\widehat f_n$ 后用其积分表示，故均值被积函数的导数为 $e^{O(K)}$。以足够小的 $e^{-C'K}$ 为网格步长，端点短格按长度抽取，即可留足余量。
@@ -47,7 +47,7 @@ $$
 **下界。** 对 $T=o(M/\log W)$，分辨率篇式 (2) 的两张不交表有 $r\asymp M/\log W$，$w=\log(3/2)$。成功率 $2/3$ 由 (1) 迫使
 
 $$
- q\ge\frac13\left(\frac r{eTw}\right)^r .
+q\ge\frac13\left(\frac r{eTw}\right)^r .
 $$
 
 总变差恢复也能区分两表，所以同一限制适用。特别取 $W=L\log L$，在这个预筛模型中，多项式次查询足够的带宽量级为 $M/\log\log M$。常数足够小的同阶带宽也可由 (1) 排除。这里的多项式只计查询，不计生成随机频率、实现旋转及后处理的门数。只用真素数作候选时，按分辨率篇第 4 节的变体相应取 $r\asymp M/L$。
@@ -59,7 +59,7 @@ $$
 **同一位置的直接读法。** 取 $N=\lceil C M\rceil$，能级 $0,\ldots,N-1$。只要 $T>0$ 且 $kT\ge N-1$，将这些能级除以 $k$ 后连续作用 $k$ 次。用均匀叠加输入，扣掉已知相位 $\log(M/4)$，得到
 
 $$
- \frac1{\sqrt N}\sum_{j=0}^{N-1} e^{ijx_m}|j\rangle,\qquad
+\frac1{\sqrt N}\sum_{j=0}^{N-1} e^{ijx_m}|j\rangle,\qquad
  x_m=\log(4m/M)\in[0,\log 3].
 $$
 

@@ -1,8 +1,8 @@
 # 预先指定哪些邻近偶数没有分拆，同时保留各固定特征的零点
 
-**Le Cao**　·　[14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [14　指定缺口与约数恒等式的稳定性](../INDEX.md#t14)
 
-2026-12-16 · [单个孤立缺口](ISOLATED-JUMP-MODEL.md) · [分组证明](REFLECTED-PRIME-BLOCKS.md) · [平衡代价](PRIME-BALANCE-PRICE.md) · [约数恒等式的偏差](DIVISOR-DEFECT.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [单个孤立缺口](ISOLATED-JUMP-MODEL.md) · [分组证明](REFLECTED-PRIME-BLOCKS.md) · [平衡代价](PRIME-BALANCE-PRICE.md) · [约数恒等式的偏差](DIVISOR-DEFECT.md)
 
 **改进与取舍。** 一列目标可以预先给出任意有限的相对位置，多个目标可以共用素数。这次仍保留全部固定特征在开右半平面内的零点及重数。三角和变化的证明给出 $o(m\log^2 m)$，未得到单个孤立缺口篇的 $O(m)$。下述构造只改变素数权，缺口出现在删点后的素数子集里。全文为纸面推导，待独立复核。
 
@@ -12,17 +12,21 @@
 
 1. $A$ 在素数中有相对密度 1。每个 $m\in\mathcal B$ 原有 $R(m)\asymp mF(m)/L_m^2$，现有 $R_A(m)=G_u(m)=0$。
 2. 对所有 $m\to\infty$、$m\notin\mathcal B$，一致地有
-   $$
-   R(m)-R_A(m)=o(m/L_m^2),\qquad G_u(m)-G(m)=o(m F(m)).
+
+$$
+R(m)-R_A(m)=o(m/L_m^2),\qquad G_u(m)-G(m)=o(m F(m)).
    \tag{1}
-   $$
+$$
+
 3. 对每个固定 $B>0$，从充分晚的一代起，整个 $|h|\le L_{N_j}^{B}$ 的偶位移区间内，恰在 $h\in\mathcal H_j$ 处无分拆，其余各点都有 $\asymp N_j F(N_j+h)/L_{N_j}^2$ 个有序分拆。这个区间包含所指定的整套位置。
 4. 两套权分别来自有非负乘性系数的狄利克雷级数的负对数导数。每个固定特征的扭转与相应 $L$ 函数在 $\Re s>0$ 内零点、极点和重数相同。模 1 时留数也相同。两者都满足 $0\le u\le2\Lambda$。
 5. 对每个固定模数 $q$ 及模 $q$ 周期函数 $|f|\le1$，有
-   $$
-   \left|\sum_{n\le x}(u(n)-\Lambda(n))f(n)\right|\ll_q L_x\ell_x^2.
+
+$$
+\left|\sum_{n\le x}(u(n)-\Lambda(n))f(n)\right|\ll_q L_x\ell_x^2.
    \tag{2}
-   $$
+$$
+
    因此对 $T_v(m)=\sum_{a,b\ge1,\ a+b\le m}v(a)v(b)$，有 $T_{u-1}(m)-T_{\Lambda-1}(m)=O(mL_m\ell_m^2)$。
 
 例如各代依次指定 $\{0,4\}$、$\{0,2,8\}$ 或 $\{0,2,\ldots,2j\}$。还可枚举所有非空有限偶位移集并令每个集合反复出现。这里的 $N_j$ 由构造选择，增长可能极快。式 (1) 没有排除指定窗口外原本分拆很少的其他偶数也失去分拆。

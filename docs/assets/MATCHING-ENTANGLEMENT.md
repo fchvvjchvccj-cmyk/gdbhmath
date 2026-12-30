@@ -1,8 +1,8 @@
 # 同一张匹配上的多份输入，允许纠缠能让替代态靠近多少
 
-**Le Cao**　·　[10　共享支撑下的量子判别](../INDEX.md#t10)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [10　共享支撑下的量子判别](../INDEX.md#t10)
 
-2026-12-16 · [共同支撑](PRIME-STATE-MATCHINGS.md) · [可分态的极限](MATCHING-PRODUCT-LIMIT.md) · 纸面推导，待独立复核
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [共同支撑](PRIME-STATE-MATCHINGS.md) · [可分态的极限](MATCHING-PRODUCT-LIMIT.md) · 纸面推导，待独立复核
 
 ## 1. 四种输入承诺
 
@@ -18,7 +18,7 @@
 由集合包含和[统一测量公式](SUPPORT-STATE-TESTS.md)，
 
 $$
- D_{\rm joint}\le D_{\rm sep}\le D_{\rm iid}\le D_{\rm del},
+D_{\rm joint}\le D_{\rm sep}\le D_{\rm iid}\le D_{\rm del},
  \qquad p_{\rm succ}=(1+D)/2.
 $$
 
@@ -29,7 +29,7 @@ $$
 沿用[匹配篇式 (5)](PRIME-STATE-MATCHINGS.md)。对全表独立均匀抽出的元组 $Z$，若触及自环或某条边两端，令 $Q(Z)=0$，其余令 $Q(Z)=2^{-d(Z)}$，其中 $d$ 为触及的不同普通边数。假设 $r+l>0$。令
 
 $$
- \mathbb E\frac1{t+Q(Z)}=1,\qquad v_Z=\frac{P^{-m/2}}{t+Q(Z)} .
+\mathbb E\frac1{t+Q(Z)}=1,\qquad v_Z=\frac{P^{-m/2}}{t+Q(Z)} .
  \tag{1}
 $$
 
@@ -43,7 +43,7 @@ $$
 各子式均非零。于是任何乘积态都达不到上述接受概率，取混合亦然。由紧性，同一检验给出
 
 $$
- \boxed{D_{\rm joint}< D_{\rm sep}\qquad(m\ge2,\ r\ge1,\ s\ge2).} \tag{2}
+\boxed{D_{\rm joint}< D_{\rm sep}\qquad(m\ge2,\ r\ge1,\ s\ge2).} \tag{2}
 $$
 
 若 $r=0$，只有一个极大允许集，原态投影仍是等幅乘积。若 $s=1$，每个允许集只有一个点。这两种情形四个距离相等。
@@ -53,7 +53,7 @@ $$
 设 $rh>0$。每条边等概率独立选一端。给每个孤立点振幅 1，每个所选端点振幅 $c>0$，除以 $\sqrt{h+rc^2}$ 得 $u_{I,c}$。只取这些 $u_{I,c}^{\otimes m}$ 及混合。由[共同内积公式](EQUAL-MASS-DELETIONS.md)，均匀选方向使每个内积行和相同，对应的精确距离为
 
 $$
- \begin{aligned}
+\begin{aligned}
  A_m(c)&=\left(\frac{(h+rc)^2}{P(h+rc^2)}\right)^m,\quad
  B_m(c)=\mathbb E\left(1-\frac{c^2J}{h+rc^2}\right)^m,
        \qquad J\sim{\rm Bin}(r,1/2),\\
@@ -65,7 +65,7 @@ $$
 这里 $J$ 统计两个方向不同的边数。可用作 $D_{\rm iid}$ 的上界。对 $(1-t_m)(t_m+B_m)=A_m$ 求导，
 
 $$
- (2t_m+B_m-1)t_m'=(1-t_m)B_m'-A_m'.
+(2t_m+B_m-1)t_m'=(1-t_m)B_m'-A_m'.
 $$
 
 在 $c=1$，$A_m'=0$，$B_m'<0$，左侧的导数系数严格为正。因此 $c$ 略大于 1 时距离更小。由[多删定理](MATCHING-EXTRA-DELETIONS.md)，$m\ge2$ 时 $D_{\rm del}=t_m(1)$，故 $D_{\rm iid}<D_{\rm del}$。一份时 $D_{\rm del}=t_1(1)$ 需要另查条件。
@@ -75,14 +75,14 @@ $$
 考虑一列匹配，令
 
 $$
- r\to\infty,\quad f=2r/P\to0,\quad mf\to\lambda\in(0,\infty),
+r\to\infty,\quad f=2r/P\to0,\quad mf\to\lambda\in(0,\infty),
  \qquad ml/P\to0 . \tag{4}
 $$
 
 全表抽样碰到自环的概率为 $o(1)$，两次碰到同一条普通边的概率至多 $\binom m2 r(2/P)^2=O(1/r)$。普通端点出现总数为 $\operatorname{Bin}(m,f)$，趋于 $\operatorname{Pois}(\lambda)$。故
 
 $$
- \boxed{D_{\rm joint}\to T_J(\lambda),\qquad
+\boxed{D_{\rm joint}\to T_J(\lambda),\qquad
  \mathbb E_{N\sim{\rm Pois}(\lambda)}\frac1{T_J+2^{-N}}=1.} \tag{5}
 $$
 
@@ -93,13 +93,13 @@ $$
 压缩矩阵在 $i,j\in\{0,1\}$ 的元素为
 
 $$
- (s/P)^{m/2}\sqrt{\pi_i^L\pi_j^R}\,(F_{i+j}+o(1)).
+(s/P)^{m/2}\sqrt{\pi_i^L\pi_j^R}\,(F_{i+j}+o(1)).
 $$
 
 只有 $i=j=1$ 时需考虑两半选到同一条边，条件概率 $1/r$。首因子趋于 $e^{-\lambda/4}$。去掉非零行列因子，极限行列式为
 
 $$
- \frac1{(T_J+1)(T_J+1/4)}-\frac1{(T_J+1/2)^2}\ne0
+\frac1{(T_J+1)(T_J+1/4)}-\frac1{(T_J+1/2)^2}\ne0
 $$
 
 因为 $T_J>0$。于是原矩阵的第二奇异值有正下界。乘积态对 $v_I$ 的平方重叠至多是第一奇异值的平方，离 $\|v_I\|^2$ 至少差第二奇异值的平方。再用 $\|v\|\le1/t=O_\lambda(1)$，第 2 节的同一投影就给出距离的正差。下界可依赖固定的 $\lambda$，没有在 $\lambda\downarrow0$ 时要求一致。

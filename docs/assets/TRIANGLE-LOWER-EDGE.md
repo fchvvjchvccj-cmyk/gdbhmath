@@ -1,8 +1,8 @@
 # 连续若干步的最小累计变化及其附近的概率
 
-**Le Cao**　·　[17　增量过程与联合分布](../INDEX.md#t17)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [17　增量过程与联合分布](../INDEX.md#t17)
 
-2026-12-16 · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [零维与支撑](INCREMENT-DIMENSION.md) · [命中表耦合](PRIME-HIT-COUPLING.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [增量过程](GOLDBACH-INCREMENT-PROCESS.md) · [零维与支撑](INCREMENT-DIMENSION.md) · [命中表耦合](PRIME-HIT-COUPLING.md)
 
 **目标。** 对固定正整数 $h$，考虑 $V_h=B_h-B_0=\sum_{j=1}^h G_j-h$，它描述 $(T(n+h)-T(n))/n$ 的极限分布。本篇以一个有限同余最小化问题给出该分布的下端点，再计算靠近它的概率。所得下端点属于极限分布，不能据此对每个指定整数作下界。以下为纸面推导，未作 Lean 核验。
 
@@ -45,9 +45,11 @@ $$
 当 $d\ge1$ 时，$S_d$ 的支撑为整个 $[a_d,\infty)$。大素数处的乘子均至少为 1，故 $S_d\ge a_d$。反过来，先固定一个使 $A_d$ 最小的余数类。对每个 $p>\max(2,d)$，恰有 $d$ 个类分别命中一个坐标，也总有不命中的选择。固定一个坐标，只增大它就能使总和逼近任意给定的 $x\ge a_d$，因为可选的对数增量 $\log(1+1/(p-2))$ 趋于零而总和发散。可从足够大的素数开始累加到首次达到所需的对数增量，其余已指定的素数均避开所有坐标。
 
 上述有限个余数条件有正概率。继续指定各素数直至 $y$ 都不命中，未指定部分在每个坐标的对数增量期望为
+
 $$
 \sum_{p>y}\frac1p\log\left(1+\frac1{p-2}\right)\longrightarrow0 .
 $$
+
 由独立性和 Markov 不等式，取 $y$ 充分大后，所有坐标的剩余增量同时足够小仍有正条件概率，故 $x$ 的每个邻域都有正概率。参见[零维增量篇第 4 节](INCREMENT-DIMENSION.md)。
 
 对所有 $d\ge0$，在同一组余数上有 $S_{d+1}\ge S_d+2C_2$，所以 $a_{d+1}\ge a_d+2C_2$。

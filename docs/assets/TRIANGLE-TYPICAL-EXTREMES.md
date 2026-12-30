@@ -1,8 +1,8 @@
 # 从几乎每个起点看中心三角和的正负涨落、极差与高点数
 
-**Le Cao**　·　[04　中心三角和的局部分布与极值](../INDEX.md#t04)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [04　中心三角和的局部分布与极值](../INDEX.md#t04)
 
-2026-12-16 · [统一局部近似](TRIANGLE-LOCAL-MODEL.md) · [偏差尾部](RESIDUE-TAILS.md) · [Dickman 形状](DICKMAN-SAWTOOTH.md) · [绝对正负长段](TRIANGLE-LONG-RUNS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [统一局部近似](TRIANGLE-LOCAL-MODEL.md) · [偏差尾部](RESIDUE-TAILS.md) · [Dickman 形状](DICKMAN-SAWTOOTH.md) · [绝对正负长段](TRIANGLE-LONG-RUNS.md)
 
 **核心区别。** 此处以各自的 $T(n)$ 为共同参照，观察后面一段内的最高、最低和超过阈值的点数。因此可以在几乎每个起点上同时看见两个方向。要说 $T$ 本身一正一负，仍需[长段篇](TRIANGLE-LONG-RUNS.md)中的整体平均。本文为纸面推导，起算点非有效，未作 Lean 核验，未判断文献优先权。
 

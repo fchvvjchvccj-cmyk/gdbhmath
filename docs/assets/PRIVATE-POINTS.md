@@ -1,8 +1,11 @@
 # 用两两交数反推某一行必有多少私有点
 
-**Le Cao**　·　[47　循环覆盖与孤独跑者](../INDEX.md#t47)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-5)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [47　循环覆盖与孤独跑者](../INDEX.md#t47)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-5)　·　[数学资产库](../MATH-ASSETS.md)
 
 $r\ge3$ 行集合覆盖 $v$ 个点，总关联数为 $v+s$，私有点只出现一次。设 $P$ 为所有无序行对的交集大小之和。若每行私有点不超过 $b$，置 $M=rb-v+s$。若 $M<0$ 已不可能。否则写 $M=q(r-2)+t$，$0\le t<r-2$，则
+
 $$
 2P\le 2s+q(r-2)(r-1)+t(t+1).
 $$

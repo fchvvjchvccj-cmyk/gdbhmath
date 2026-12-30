@@ -1,8 +1,8 @@
 # 截断接近全部真约数时，未计全的合数行有多少
 
-**Le Cao**　·　[23　真实端点的最大歧义](../INDEX.md#t23)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [23　真实端点的最大歧义](../INDEX.md#t23)
 
-2026-12-16 · [区间计数](DIVISOR-TAIL-OBSERVATIONS.md) · [平均度数](REFLECTED-PRIME-DEGREES.md) · [交替迹常数](TAIL-PAIRING-LIMIT.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [区间计数](DIVISOR-TAIL-OBSERVATIONS.md) · [平均度数](REFLECTED-PRIME-DEGREES.md) · [交替迹常数](TAIL-PAIRING-LIMIT.md)
 
 **目标。** [端点过渡篇](DIVISOR-ENDPOINT.md)得到未计全行数的上界量级。本篇对几乎所有目标求其主项，并保留每个较小因子上的计数误差绝对值之和。后者用于同时拼接许多条不共用合数行的路径。以下为纸面推导，未作 Lean 核验。
 

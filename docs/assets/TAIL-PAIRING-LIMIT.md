@@ -1,8 +1,8 @@
 # 接近全部真约数时，几乎每两个未计全的合数就能掩盖一个素数
 
-**Le Cao**　·　[23　真实端点的最大歧义](../INDEX.md#t23)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [23　真实端点的最大歧义](../INDEX.md#t23)
 
-2026-12-16 · [边界度数](TAIL-DEGREE-PROFILE.md) · [顶点限流](TAIL-FLOW-CAPACITY.md) · [旧侧固定的查询下界](TAIL-QUERY-LOWER.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [边界度数](TAIL-DEGREE-PROFILE.md) · [顶点限流](TAIL-FLOW-CAPACITY.md) · [旧侧固定的查询下界](TAIL-QUERY-LOWER.md)
 
 **结论。** 在下面的范围中，[原来的数量级估计](PRIME-ENDPOINT-CHAINS.md)可以给出首项常数。一个合数只有较小因子可见时，把它叫作一个标记。标记总量的首项系数为 $9/4$，最多可改变的素数个数的系数为 $9/8$。这里还要求所用的行与另一个偶数的真实行不重合。本文是纸面推导，未作 Lean 核验。
 

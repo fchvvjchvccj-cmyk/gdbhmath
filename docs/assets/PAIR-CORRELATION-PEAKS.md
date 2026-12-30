@@ -1,8 +1,8 @@
 # 多少个同量级的峰足以控制零点对关联的单点值
 
-**Le Cao**　·　[28　条件归约和覆盖障碍](../INDEX.md#t28)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [28　条件归约和覆盖障碍](../INDEX.md#t28)
 
-2026-12-15 · [有符号反射窗](REFLECTED-WINDOWS.md) · [截断点与方差判据](WINDOW-ENERGY-CRITERIA.md) · [有限域矩形放大](RECTANGLE-AMPLIFICATION.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [有符号反射窗](REFLECTED-WINDOWS.md) · [截断点与方差判据](WINDOW-ENERGY-CRITERIA.md) · [有限域矩形放大](RECTANGLE-AMPLIFICATION.md)
 
 **用途。** 已知每个单位区间上的积分有统一上界，想控制指定频率的函数值。对 Montgomery 的核，一个高值至少占据宽度约 $1/\log T$ 的一段区间。若这个值还能在同一个单位区间内的许多分离频率上重现，就可以用同一份积分上界同时限制它们。目标频率为 $\alpha$ 时，足够的重现次数为 $\gg(\log T)/\alpha$。
 
@@ -29,8 +29,6 @@ F(x,T)\ll T\log x\quad(T\le x\le T^{\log T})
 $$
 
 常数必须对整个区间一致。只在 $1\le\alpha\le 2$ 上取得界，或者对每个固定 $A$ 在 $[1,A]$ 上取得依赖 $A$ 的界，都没有覆盖式 (1)。
-
-## 2. 两个已知输入怎样配合
 
 ### 核保证高值附近仍然够大
 

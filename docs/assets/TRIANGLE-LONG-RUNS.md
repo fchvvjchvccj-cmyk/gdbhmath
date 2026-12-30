@@ -1,8 +1,8 @@
 # 中心三角和的正负大值都能连续保持任意固定对数幂步
 
-**Le Cao**　·　[03　中心三角和的短区间振荡](../INDEX.md#t03)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [03　中心三角和的短区间振荡](../INDEX.md#t03)
 
-2026-12-16 · [局部近似](TRIANGLE-LOCAL-MODEL.md) · [Dickman 形状公式](DICKMAN-SAWTOOTH.md) · [同段正负振荡](TRIANGLE-OSCILLATION.md) · [总变差](TRIANGLE-VARIATION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [局部近似](TRIANGLE-LOCAL-MODEL.md) · [Dickman 形状公式](DICKMAN-SAWTOOTH.md) · [同段正负振荡](TRIANGLE-OSCILLATION.md) · [总变差](TRIANGLE-VARIATION.md)
 
 **推进了哪一步。** [邻点篇](TRIANGLE-NEIGHBORS.md)得到约 $\sqrt{\log X}$ 步的单侧同号段。这里可指定任意固定的对数幂长度。沿一列精选的长区间，正段与负段都存在于同一区间中。证明既要知道局部变化，也要控制各段整体取值的位置。以下为纸面推导，未作 Lean 核验，起算点非有效，未判断文献优先权。
 
@@ -26,10 +26,12 @@ $$
 
 1. **每个足够长的区间，至少一种符号。** 任何 $J\subseteq(X/2,X]$，长 $H\ge X/R$，其中都有 $\gg H/W$ 段，至少一半同号。可以要求每段紧靠某个 $W$ 的倍数。符号可能依赖区间。
 2. **无穷多个区间，两种符号同时出现。** 取足够小的固定 $\kappa>0$，$H=\lfloor Xe^{-\kappa\sqrt{\log X}}\rfloor$。有无穷多整数 $X\to\infty$，在同一 $I=(X-H,X]$ 中，正段和负段各至少有
-   $$
-   \gg_{c,\theta,A,a}\frac{\sqrt{H L_2}}{K+1}
+
+$$
+\gg_{c,\theta,A,a}\frac{\sqrt{H L_2}}{K+1}
    \tag{1}
-   $$
+$$
+
    个。这里不要求这些段都紧靠指定模数的倍数。
 3. **假设 RH 时，两种符号覆盖每个充分大的终点。** 令 $H=\lfloor Xe^{-bL_2^{1/3}}\rfloor$，$b>0$ 为足够小的固定常数。在每个这样的 $I$ 内，正段和负段各有 $\gg H L_2/(W L^3)$ 个。
 

@@ -1,8 +1,8 @@
 # 给三因子补数更换因子，同时保持另一端为素数
 
-**Le Cao**　·　[23　真实端点的最大歧义](../INDEX.md#t23)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [23　真实端点的最大歧义](../INDEX.md#t23)
 
-2026-12-16 · [上轮的置换构造](CYCLE-COLLISIONS.md) · [真实半素数链](PRIME-ENDPOINT-CHAINS.md) · [四因子扩展](PRIME-ENDPOINT-QUADS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [上轮的置换构造](CYCLE-COLLISIONS.md) · [真实半素数链](PRIME-ENDPOINT-CHAINS.md) · [四因子扩展](PRIME-ENDPOINT-QUADS.md)
 
 **目标。** 把上一轮 $\{abc,v_1,v_2\}$ 和 $\{a u_{23},b u_{13},c u_{12}\}$ 的计数碰撞搬到同一个真实偶数上。每个列出的补数都要使另一端为素数。原理来自项目的横截分配和素性证书仓库的平方自由子乘积计数。这里将原有因子按尺度分开，按实际容量更换余因子。本文未作 Lean 核验。
 

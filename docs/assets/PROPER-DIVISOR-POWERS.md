@@ -1,8 +1,8 @@
 # 全部真约数都看得见时，素数幂还能造成多大歧义
 
-**Le Cao**　·　[22　因子取整与临界精度](../INDEX.md#t22)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [22　因子取整与临界精度](../INDEX.md#t22)
 
-2026-12-15 · [整除总数](DIVISOR-TOTALS.md) · [半素数链](SEMIPRIME-CHAINS.md) · [高次素数幂与窗口](PRIME-POWER-WINDOWS.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [整除总数](DIVISOR-TOTALS.md) · [半素数链](SEMIPRIME-CHAINS.md) · [高次素数幂与窗口](PRIME-POWER-WINDOWS.md)
 
 **结论。** 只知道每个真约数的整批计数，可以精确算出素数个数加上所有高次素数幂的 $1/j$ 权重。用循环上的间距构造可见，这个修正项给出的最坏误差只差一个有界整数。最多四个素因子时，连取整后的最大差值也能精确写出。本文是纸面推导，未作 Lean 核验。
 

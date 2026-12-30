@@ -1,8 +1,11 @@
 # 两两行列式有公因子时的半平面格点数量界
 
-**Le Cao**　·　[46　六阶能量、碰撞计数与格点](../INDEX.md#t46)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)　·　[复核要点](../MATH-ASSET-ATLAS.md#group-4)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [46　六阶能量、碰撞计数与格点](../INDEX.md#t46)
+
+[同专题](../MATH-ASSET-ATLAS.md#group-4)　·　[数学资产库](../MATH-ASSETS.md)
 
 有限整数点集 $W$ 的第一坐标均正。所有两点行列式都是正整数 $L$ 的倍数，最大绝对值为 $D$。若 $D=0$，点全在同一条过原点直线上。否则
+
 $$
 2|W|+1\le 9D/L .
 $$

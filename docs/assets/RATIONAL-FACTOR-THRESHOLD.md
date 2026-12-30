@@ -1,8 +1,8 @@
 # 有理权的临界截断，幂次之外还能少查多少
 
-**Le Cao**　·　[22　因子取整与临界精度](../INDEX.md#t22)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [22　因子取整与临界精度](../INDEX.md#t22)
 
-2026-12-16 · [有理权恒等式](RATIONAL-FACTOR-WEIGHT.md) · [真实端点度数](REFLECTED-PRIME-DEGREES.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [有理权恒等式](RATIONAL-FACTOR-WEIGHT.md) · [真实端点度数](REFLECTED-PRIME-DEGREES.md)
 
 **用途。** 对每个偶数给出有理权的误差上界，对几乎所有偶数再给出主项常数，以检验这种上界能否继续降阶。考察的是直接对指定有理权取整的截断，并非一般算法的最小模数。本文为纸面推导，未作 Lean 核验。
 

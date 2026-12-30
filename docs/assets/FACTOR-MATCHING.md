@@ -1,8 +1,8 @@
 # 改变素数端点后，哪些合数见证可以同时配给不同的行
 
-**Le Cao**　·　[28　条件归约和覆盖障碍](../INDEX.md#t28)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [28　条件归约和覆盖障碍](../INDEX.md#t28)
 
-2026-12-15 · [每个因子的容量](FACTOR-COVER-COST.md) · [有理式表的限制](RATIONAL-TRANSFER.md) · [异常传播](EXCEPTION-PROPAGATION.md)
+2026-12-15 · [数学资产库](../MATH-ASSETS.md) · [每个因子的容量](FACTOR-COVER-COST.md) · [有理式表的限制](RATIONAL-TRANSFER.md) · [异常传播](EXCEPTION-PROPAGATION.md)
 
 **问题。** 固定旧偶数 $N$，考察更大的偶数 $M$。若 $M-p$ 有小素因子 $\ell$，能否给它找一个不同的真素数 $p'$，使 $\ell$ 也整除 $N-p'$？能否在许多行、甚至多个 $M$ 之间都不重复使用 $p'$？
 

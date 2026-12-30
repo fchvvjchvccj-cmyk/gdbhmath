@@ -1,8 +1,8 @@
 # 素数连乘模数的锯齿偏差为什么出现 Dickman 函数
 
-**Le Cao**　·　[04　中心三角和的局部分布与极值](../INDEX.md#t04)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [04　中心三角和的局部分布与极值](../INDEX.md#t04)
 
-2026-12-16 · [周期偏差](RESIDUE-SAWTOOTH.md) · [邻点变化](TRIANGLE-NEIGHBORS.md) · [正负长段](TRIANGLE-LONG-RUNS.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [周期偏差](RESIDUE-SAWTOOTH.md) · [邻点变化](TRIANGLE-NEIGHBORS.md) · [正负长段](TRIANGLE-LONG-RUNS.md)
 
 **问题。** 锯齿偏差 $b_Q$ 在 $0$ 达到最大值。从这个余数向右走 $k$ 步，当 $k$ 超过构成模数的最大素数时，直接套用完整奇异级数会漏掉一批素因子。这里算出漏掉的贡献。本文只处理确定性的周期函数，不涉及例外实零点。以下为纸面推导，未作 Lean 核验，未判断文献优先权。
 

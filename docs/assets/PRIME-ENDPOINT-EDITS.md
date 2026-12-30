@@ -1,8 +1,8 @@
 # 保持小模数总数不变，掩盖一个分拆至少要改多少行
 
-**Le Cao**　·　[23　真实端点的最大歧义](../INDEX.md#t23)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [23　真实端点的最大歧义](../INDEX.md#t23)
 
-2026-12-16 · [奇长迹公式](PRIME-ENDPOINT-TRAILS.md) · [真实半素数链](PRIME-ENDPOINT-CHAINS.md) · [本轮总表](PRIME-ENDPOINT-RESOLUTION.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [奇长迹公式](PRIME-ENDPOINT-TRAILS.md) · [真实半素数链](PRIME-ENDPOINT-CHAINS.md) · [本轮总表](PRIME-ENDPOINT-RESOLUTION.md)
 
 **用途。** 两批数据如果已经大面积相同，整除计数相等还会允许多大误差？这里同时限制模数上限和允许变化的整数个数，得到对每个偶数成立的上界，以及对几乎所有偶数达到同阶的构造。本文为纸面推导，未作 Lean 核验。
 

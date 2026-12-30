@@ -1,8 +1,8 @@
 # 从相邻非零频率恢复零频，最佳误差的首项
 
-**Le Cao**　·　[08　固定频带与相位外推](../INDEX.md#t08)　·　[问题索引](../MATH-ASSETS.md)　·　[首页](../../README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [数学笔记](README.md) · [08　固定频带与相位外推](../INDEX.md#t08)
 
-2026-12-16 · [原有的上下界](MOBIUS-LOW-PHASES.md) · [非负权的稳定版本](POSITIVE-PHASE-WEIGHTS.md) · [整段低频缺失](MISSING-LOW-BAND.md)
+2026-12-16 · [数学资产库](../MATH-ASSETS.md) · [原有的上下界](MOBIUS-LOW-PHASES.md) · [非负权的稳定版本](POSITIVE-PHASE-WEIGHTS.md) · [整段低频缺失](MISSING-LOW-BAND.md)
 
 **结论。** 在总绝对质量不超过 $E$ 的一般实列上，只给前 $m$ 个非零复相位，原有的两个指数界可配成同一个渐近式。连续弧上先求解，再转到与 2310 互素的组号。下面仅讨论纸面推导与精确读数，未作优先权判断。
 
