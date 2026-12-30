@@ -2,13 +2,13 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D57　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [猜想档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 余数及有理频率复核 · Lean · [运行记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · 余数及有理频率复核 · Lean
 
 [交叉标记](C0019-CORNERS.md)从单个越线点得到许多张正常的分拆表。在同一底表上，各取两排标记，同一编号的交集强烈偏正，不同编号的交集偏负。那里可以同时取任意固定的对数幂个编号。本篇在[项目零点条件](C0019-LEAN.md)下，把真整数、真素数、**原始无权四层人数**的同时对照规模提高到任意小于平方根的固定幂。零点条件按假设使用。下面是纸面推导。
 
 ## 1　新范围
 
-沿用 [C0019](../conjectures/C0019.md) 的 $J_N,S_N$，$L=\log N$，$U_N=\mathfrak S(N)N/(3L^2)$。设 $1/2<\beta<1$，$H=\lfloor N^\beta\rfloor$，$0<\kappa<\beta-1/2$。若充分大的偶数 $N$ 有 $3125J_N>1249S_N$，则存在 $\gg H$ 个 $s$，每个都有至少 $N^\kappa$ 个编号，满足[交叉标记 §2](C0019-CORNERS.md)的 1、2、3 三项，包括
+沿用 C0019 的 $J_N,S_N$，$L=\log N$，$U_N=\mathfrak S(N)N/(3L^2)$。设 $1/2<\beta<1$，$H=\lfloor N^\beta\rfloor$，$0<\kappa<\beta-1/2$。若充分大的偶数 $N$ 有 $3125J_N>1249S_N$，则存在 $\gg H$ 个 $s$，每个都有至少 $N^\kappa$ 个编号，满足[交叉标记 §2](C0019-CORNERS.md)的 1、2、3 三项，包括
 
 $$
 \begin{array}{c|cc}
@@ -59,7 +59,7 @@ $$
 
 ## 3　只替换移动的素数
 
-取 $e(t)=\exp(2\pi i t)$，$c_d(x)=\sum_{a\bmod d,(a,d)=1}e(ax/d)$。参照[本地素数模型](../assets/PRIME-FOURIER-MODEL.md)，这里用
+取 $e(t)=\exp(2\pi i t)$，$c_d(x)=\sum_{a\bmod d,(a,d)=1}e(ax/d)$。参照本地素数模型，这里用
 
 $$
 K(x)=\sum_{d\le D}\frac{\mu(d)}{\varphi(d)}c_d(x).
@@ -73,7 +73,7 @@ $$
 
 具体地，按狄利克雷近似写 $\alpha=a/b+\theta$，$b\le\lfloor\sqrt N\rfloor$，$b|\theta|\le1/\lfloor\sqrt N\rfloor$。把 $I_*$ 分成有界多个二倍区间，(6) 的同一证明对尺度在 $N/2$ 至 $2N$ 间也成立，外权 $\log x$ 先除以 $L$。素数全与 $b$ 互素，(6) 可取 $Z=N^{1/4}$，得到主项 $\mu(b)/\varphi(b)\int_{I_*}e(\theta x)dx$，误差至多 (4) 的量级。$b>D$ 时主项已足够小。否则匹配 $K$ 的同一频率，和与积分的差 $O(1+N|\theta|)$。其余简分数到 $\alpha$ 的圆周距离至少 $1/(2bD)$，且互距至少 $D^{-2}$。用几何级数并按距离排序，总费用 $\ll bD+D^2L$。
 
-将 $T$ 的 $m$ 个素数列逐一换成 $K$。每次固定其余 $m-1$ 个位移，把 $A$ 和其他因子作为一列，平方和 $\le N^{1+o(1)}$。依[配对误差](../assets/FOURIER-PAIR-TRANSFER.md)或直接用 Parseval，对正在替换的位移求平方和至多 $N^{5/2+o(1)}$。固定次望远镜求和正好付出 (3) 右边的量。所有 $\psi_j(q)+v_j$ 在 $q\in I$ 时自动落在 $I_*$。
+将 $T$ 的 $m$ 个素数列逐一换成 $K$。每次固定其余 $m-1$ 个位移，把 $A$ 和其他因子作为一列，平方和 $\le N^{1+o(1)}$。依配对误差或直接用 Parseval，对正在替换的位移求平方和至多 $N^{5/2+o(1)}$。固定次望远镜求和正好付出 (3) 右边的量。所有 $\psi_j(q)+v_j$ 在 $q\in I$ 时自动落在 $I_*$。
 
 ## 4　按合成频率而非按分母乘积算误差
 

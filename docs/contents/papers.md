@@ -1,6 +1,6 @@
 # 论文说明与文献核查 · 逐篇索引
 
-**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [分册目录](../five-research/README.md)
+**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [专题导读](../five-research/README.md)
 
 本栏收录 **5** 份文稿。点击篇名打开正文。
 

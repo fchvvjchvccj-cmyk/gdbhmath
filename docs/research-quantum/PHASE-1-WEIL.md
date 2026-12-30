@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-17 · 第八轮 · [共用规则](SPECTRAL-SIGN-ROUND.md) · [C0005](../conjectures/C0005.md) · [截断定理](PHASE-1-LOWPASS.md) · [有限谱外包](PHASE-1-ENCLOSURE.md) · [核验结果](PHASE-1-VERIFY.md) · [量子读出](QUANTUM-1-SIGN.md)
+2026-12-17 · 第八轮 · [共用规则](SPECTRAL-SIGN-ROUND.md) · [截断定理](PHASE-1-LOWPASS.md) · [有限谱外包](PHASE-1-ENCLOSURE.md) · [核验结果](PHASE-1-VERIFY.md) · [量子读出](QUANTUM-1-SIGN.md)
 
 **结论。** 给定局部正定性，完整带权谱逐点恢复全部素数幂。共用的次线性幂截止却使截断行和的绝对总量只剩 $O_A(M/\log^A M)$，故在这条规则下数值恢复目标与 C0001 等价。精确符号还有额外信息。统一有限证书给出 $M=1024$ 的一次严格优势，也给出 $M=200$ 的失效。两处局部谱结论仅需各自的局部正定性。本文没有证明该前提或 RH。
 

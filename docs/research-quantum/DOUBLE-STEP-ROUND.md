@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-17 · [C0006 原题](../conjectures/C0006.md) · [猜想索引](../conjectures/README.md) · [本方向目录](README.md)
+2026-12-17 · [本方向目录](README.md)
 
 四个对话用同一组步长和门槛，分别交付算术估计、频带判据复核、信息量比较和整数证书。协调对话负责汇总，不占四个名额。
 
@@ -15,7 +15,7 @@
 
 ## 共同定义与交付约定
 
-按 [C0006](../conjectures/C0006.md) 取偶数 $M\ge 8$、$D=\lfloor M^{1/3}\rfloor$、$R=\lfloor(M-1)/(D+1)\rfloor$、$x_r=\log r/\log R-1/2$、$S_M=(M-1)\mathfrak S(M)$。用 $w$ 表示输入表。
+按 C0006 取偶数 $M\ge 8$、$D=\lfloor M^{1/3}\rfloor$、$R=\lfloor(M-1)/(D+1)\rfloor$、$x_r=\log r/\log R-1/2$、$S_M=(M-1)\mathfrak S(M)$。用 $w$ 表示输入表。
 
 $$
 F_r(w)=\log r\sum_{d>D,\,rd<M}\mu(d)w(M-rd),\qquad
@@ -44,7 +44,7 @@ $$
 参考[带权尾部](CROSS-PAIR-2-SIGNS.md)、[真实 II 型和](CROSS-PAIR-2-TYPE-II.md)和[长窗例外集](CROSS-PAIR-TAIL-WINDOWS.md)。
 
 ~~~text
-继续第九轮 A 组，攻关 C0006 的真实算术估计。先读 docs/conjectures/C0006.md 和 docs/research-quantum/DOUBLE-STEP-ROUND.md 的共同约定及 A 组参考资料。请实际推进证明。
+继续第九轮 A 组，攻关 C0006 的真实算术估计。先读 C0006 的问题陈述 和 docs/research-quantum/DOUBLE-STEP-ROUND.md 的共同约定及 A 组参考资料。请实际推进证明。
 
 先看 K=1 的两步长共同失败条件，再看 K=2 首次出现的反向不等式。把选中步长越界拆成 Δ≤0 且 h₀,ₖ>47/50，或 Δ>0 且 h₁,ₖ>47/50。可试用 λ≥0，分别以 h₀,ₖ−λΔ 和 h₁,ₖ+λΔ 控制对应分支。检查合并后的余弦权是否改善算术估计。先做固定 k，再说明怎样合并有限多个 k。
 
@@ -55,10 +55,10 @@ $$
 
 ## B　量子相位、晶体衍射与复双谱
 
-参考[固定频带判据第 1 至 3 节](../assets/FIXED-PHASE-BAND.md)、[非负权](../assets/POSITIVE-PHASE-WEIGHTS.md)、[参数核算](../assets/REFLECTION-PHASE-MEASURE.md)和[相位增长界](../assets/TWISTED-SMALL-DIVISORS.md)。
+参考固定频带判据第 1 至 3 节、非负权、参数核算和相位增长界。
 
 ~~~text
-继续第九轮 B 组，合并原量子相位与晶体衍射方向。先读 docs/conjectures/C0006.md 和 docs/research-quantum/DOUBLE-STEP-ROUND.md 的共同约定及 B 组参考资料。请独立复核 C0006 推出加权真素数分拆下界的每一步。
+继续第九轮 B 组，合并原量子相位与晶体衍射方向。先读 C0006 的问题陈述 和 docs/research-quantum/DOUBLE-STEP-ROUND.md 的共同约定及 B 组参考资料。请独立复核 C0006 推出加权真素数分拆下界的每一步。
 
 从零频主项、去掉高次素数幂的代价、非负傅里叶权、零区间和截尾逐项核对，重点检查 (-1)^k、主项长度 M−1 及误差能否同时覆盖两个步长。说明为什么允许最后才代入依赖真表的 b(M)。检查归一化对数频率的单位。
 
@@ -69,24 +69,24 @@ $$
 
 ## C　素数信息下限与最优恢复
 
-参考[含真表的 49 张表及原始证书](../assets/C0005-03-FINITE.md)、[极小极大方法](../research-geometry/D4-GAME.md)和[不含真表的 10,443 张表](../research-geometry/D4-FINITE.md)。
+参考含真表的 49 张表及原始证书、[极小极大方法](../research-geometry/D4-GAME.md)和[不含真表的 10,443 张表](../research-geometry/D4-FINITE.md)。
 
 ~~~text
-继续第九轮 C 组，合并原信息下限与信息几何方向。先读 docs/conjectures/C0006.md 和 docs/research-quantum/DOUBLE-STEP-ROUND.md 的共同约定及 C 组参考资料。目标是判断在同一份报告 Y_q 下，首频比较这一位能否改善选择步长的最坏结果。
+继续第九轮 C 组，合并原信息下限与信息几何方向。先读 C0006 的问题陈述 和 docs/research-quantum/DOUBLE-STEP-ROUND.md 的共同约定及 C 组参考资料。目标是判断在同一份报告 Y_q 下，首频比较这一位能否改善选择步长的最坏结果。
 
 对同一有限候选族 W，比较四个值。固定步长的最优值为 min_j max_w H_j(w)，原规则为 max_w H_{b(w)}(w)，允许对比较位重新分配两个动作时求 min_f max_w H_{f(b(w))}(w)，看完全部倍频再选的理想值为 max_w min_j H_j(w)。给出它们之间必然成立的关系，明确何时无需新增回答就能选定一个共同步长、何时需区分两张表、何时两个动作都无效。f 遍历从一位回答到两个步长的全部确定性映射。
 
 先重算 M=16384、同 Y₁₃ 且含真表的 49 张表。按原始增删位置重建，不能沿用上轮行符号正确率。对照旧的 Re Z₃₃≥−2⁻¹⁴ 那一位。若全都通过 94%，仍报告最坏余量、最差表和错选损失。再按需要检验 M=256 的指定 Y₈ 报告。分开核算回答位、读数形成成本、所需精度及预处理，勿对固定真表套用随机熵结论。
 
-交付 docs/assets/C0006-C.md，附可复算的最坏表编号、比较表及证明。说明保证覆盖所列样本、整个报告类还是真实素数表。遵守共同交付约定。
+交付 C0006-C，附可复算的最坏表编号、比较表及证明。说明保证覆盖所列样本、整个报告类还是真实素数表。遵守共同交付约定。
 ~~~
 
 ## D　整数可实现性与离散约束
 
-参考[C0006 的有限检查](../conjectures/C0006.md)、[同报告整数表](../research-integrality/D6-SIGN.md)和[逐项核验方法](../research-integrality/D6-VERIFY.md)。
+参考C0006 的有限检查、[同报告整数表](../research-integrality/D6-SIGN.md)和[逐项核验方法](../research-integrality/D6-VERIFY.md)。
 
 ~~~text
-继续第九轮 D 组，负责独立核验和反例搜索。先读 docs/conjectures/C0006.md 和 docs/research-quantum/DOUBLE-STEP-ROUND.md 的共同约定及 D 组参考资料。真表和整数替代表分开出结果。
+继续第九轮 D 组，负责独立核验和反例搜索。先读 C0006 的问题陈述 和 docs/research-quantum/DOUBLE-STEP-ROUND.md 的共同约定及 D 组参考资料。真表和整数替代表分开出结果。
 
 真表用独立筛法和直接余弦计算复核 M=122、32768、65536。预先列出扩展样本，覆盖原连续区间以外的普通偶数、二的幂附近、含多个小奇素因子的偶数。分别找 Δ 最接近零、所选余量最小、选错损失 H_b−min(H₀,H₁) 最大的实例。接近门槛者用区间算术复核，写清奇异级数尾界。
 

@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D76　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 整数和有理核对 · 有限引理 · [工作记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · 整数和有理核对 · 有限引理
 
 **有条件的纸面推导。** 沿用[定向标记篇](C0019-DIRECTED.md)的项目零点假设 $H$、[Droll 详细证明 v0.2.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/goldbach-exceptional-set-detailed-proofs.tex)（[CC BY 4.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/README.md)）的谱分解和能量转移、Yafu Wang [命题 5.2](https://hexagonmath.org/pdf/2612.00686v1#page=22) 和 [§3–4 的解析估计](https://hexagonmath.org/pdf/2612.00686v1#page=15)。本文改动 Wang 两光滑变量估计的目标支撑，另用 §2 列出的新旧形式理论。所有谱输入都按其解析陈述使用。没有预设哥德巴赫无表示者的结论适用于本题。
 
@@ -264,7 +264,7 @@ $$
 
 对任意概率 $\pi$，先按有限偏差方向取最重一部，删去单点质量低于 $X^{-2}$ 的部分，再作二进分层，可得某个均匀概率 $\nu$ 逐点满足 $\pi\ge c_1\nu/\log X$。故 $f=\pi^{*k}\ge(c_1/\log X)^kF$。把每个 $f_i(n)$ 乘 $F(n)/f(n)$，零分母处取零，就得到 $F$ 的非负分解。由 $t-a>0$，进一步缩小 $c$ 可把上述损失及一个 $O(k)$ 因子一并吸收，得 (3)。若 $\pi$ 本身就在一条数列上，则和在同一公差的至多 $O(k)$ 段数列内，Cauchy 的损失也由这一余量吸收。
 
-最后用本地[按方向的分数覆盖](../assets/WEIGHTED-DIRECTION-COVER.md)的分摊思路。这里只需给定的权重，不限制同一方向使用次数。令 $m(n)=\sum_{i:n\in\mathcal P_i}w_i\ge1$，取 $f_i(n)=w_i\mathbf1_{n\in\mathcal P_i}f(n)/m(n)$。只在支撑内取值。略去零权项，
+最后用本地按方向的分数覆盖的分摊思路。这里只需给定的权重，不限制同一方向使用次数。令 $m(n)=\sum_{i:n\in\mathcal P_i}w_i\ge1$，取 $f_i(n)=w_i\mathbf1_{n\in\mathcal P_i}f(n)/m(n)$。只在支撑内取值。略去零权项，
 
 $$
 \left(\sum_i\|f_i\|_2\right)^2

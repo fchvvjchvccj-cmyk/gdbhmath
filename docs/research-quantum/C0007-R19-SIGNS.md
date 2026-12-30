@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-20 · [分工](C0007-ROUND19.md) · [档案](../conjectures/C0007.md) · [第十八轮复核 §2](C0007-R18-REVIEW.md) · 复算
+2026-12-20 · [分工](C0007-ROUND19.md) · [第十八轮复核 §2](C0007-R18-REVIEW.md) · 复算
 
 ## 1　从哪一步往前走
 

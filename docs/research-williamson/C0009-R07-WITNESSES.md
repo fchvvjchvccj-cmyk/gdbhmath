@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [共同整除与素数间隔](../contents/research-williamson.md)
 
-2026-12-25 · [任务](C0009-ROUND07.md) · [第六轮复核](C0009-R06-REVIEW.md) · [C0009](../conjectures/C0009.md) · [C0010](../conjectures/C0010.md) · 正向生成 · 逆向复算 · 有理数核验
+2026-12-25 · [任务](C0009-ROUND07.md) · [第六轮复核](C0009-R06-REVIEW.md) · 正向生成 · 逆向复算 · 有理数核验
 
 ## 1　可引用的结论
 

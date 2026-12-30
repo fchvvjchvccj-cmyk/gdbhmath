@@ -1,6 +1,6 @@
 # 几何恢复、观测与容量 · 逐篇索引
 
-**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [分册目录](../five-research/README.md)
+**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [专题导读](../five-research/README.md)
 
 本栏收录 **61** 份文稿。点击篇名打开正文。
 
@@ -66,4 +66,3 @@
 | [6834 的最优单频强度与完整复双谱的平移碰撞](../research-geometry/SPECTRUM.md) | `SPECTRUM` | — |
 | [六项联合量已知时，双前缀的临界模数与最坏误差](../research-geometry/THREE-QUARTERS.md) | `THREE-QUARTERS` | — |
 | [奇特征、导子和零点关联分别读到了什么](../research-geometry/TWO-ENDS.md) | `TWO-ENDS` | — |
-| [第一轮有限复核记录](../research-geometry/VERIFY.md) | `VERIFY` | — |

@@ -50,7 +50,7 @@
 |[Koukoulopoulos，Primes in short arithmetic progressions，定理 1.2](https://arxiv.org/pdf/1405.6592#page=3)|在相应短区间长度及模数限制下，对起点积分、模数平均地控制等差数列误差|几乎处处的结论不能直接代替指定反射目标的读数|
 |[Cully-Hugill、Johnston，显式公式 II，定理 1.1 与 1.2](https://arxiv.org/pdf/2402.04272#page=1)|固定高度版取 $\max(51,\log x)<T<(\sqrt x-2)/2$、充分大 $x$，余项 $O(x\log x/T)$。改进版允许改用某个 $T^*\in[T,2T]$，有额外范围要求|[分块篇的核对](SIMPLEX.md)只用固定高度版本，不能把可选高度误读为每个固定截点|
 
-本目录真端点交换的供应具体依赖项目[平均度数证明](../assets/REFLECTED-PRIME-DEGREES.md)和[平方乘数证明](../assets/CROSS-CUBE-COLLISIONS.md)。以上外部文献没有替本项目证明这些专用结论。
+本目录真端点交换的供应具体依赖项目平均度数证明和平方乘数证明。以上外部文献没有替本项目证明这些专用结论。
 
 ## 5. 跟踪量子信号处理的不同输入模型
 

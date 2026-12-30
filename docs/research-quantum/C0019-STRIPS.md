@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D75　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 有理计算 · 有限证明 · [记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · 有理计算 · 有限证明
 
 **这一条需要解析输入。** 用项目的[狄利克雷零点条件 $H$](C0019-LEAN.md)和 Andrew D. Droll [详细证明 v0.2.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/goldbach-exceptional-set-detailed-proofs.tex)（[CC BY 4.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/README.md)）的一般谱转移与素数和估计。§5 将[本地八因子盒](C0019-MARKS.md)的推导用于最低份额略小于 $1/10$ 的固定盒。这里不使用 Wang 定理或超出平方根的分布。允许有例外，和[三次权的逐点判据](C0019-CUBIC.md)适用范围不同。
 

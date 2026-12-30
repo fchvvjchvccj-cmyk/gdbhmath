@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D59　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 有理复算 · Lean · [工作记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · 有理复算 · Lean
 
 **多格读数可能重复。** 例 $N=352$。取[交叉标记 §3](C0019-CORNERS.md)的底表 466，两个编号的符号矩阵是
 $\left(\begin{smallmatrix}1&-1\\-2&2\end{smallmatrix}\right)$。对角正、错号负，但秩只有 1。底表 526 的三个编号则给出两个整数矩阵

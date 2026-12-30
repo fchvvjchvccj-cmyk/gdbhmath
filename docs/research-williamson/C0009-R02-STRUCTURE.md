@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [共同整除与素数间隔](../contents/research-williamson.md)
 
-2026-12-24 · [C0009](../conjectures/C0009.md) · [任务书](C0009-ROUND02.md) · [第一轮复核 22e45faf](C0009-R01-REVIEW.md) · 整数复核程序
+2026-12-24 · [任务书](C0009-ROUND02.md) · [第一轮复核 22e45faf](C0009-R01-REVIEW.md) · 整数复核程序
 
 **新增的无条件纸面结论。** 设 $P\ge74$ 为素数，$p$ 为前一素数，$I=I(P)$ 为 $[3,P]$ 内的奇素数，$L=\log P,\ u=\log L$。命中 $q$ 指 $q\mid N-i$ 对某个 $i\in I$ 成立。以下三条分别给出生成因子前的排除、第一轮高度缺口内的一族逐目标缺席，以及对逆推的限制。
 

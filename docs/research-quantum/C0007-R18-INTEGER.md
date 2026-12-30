@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-20 · [本轮分工](C0007-ROUND18.md) · [上轮复核](C0007-R17-REVIEW.md) · [原档案](../conjectures/C0007.md) · [索引](../conjectures/README.md)
+2026-12-20 · [本轮分工](C0007-ROUND18.md) · [上轮复核](C0007-R17-REVIEW.md)
 
 ## 1　原障碍与结论
 

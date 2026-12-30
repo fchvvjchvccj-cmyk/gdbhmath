@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D11　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-27 · [原题 C0019](../conjectures/C0019.md) · [整除统计的定义](C0019-PARITY.md) · [单侧阈值](C0019-SHARP.md) · [两类统计的联合反例](C0019-RAW.md) · [本地核验](../worklog/2026-12-26-rough-parity.md)
+2026-12-27 · [整除统计的定义](C0019-PARITY.md) · [单侧阈值](C0019-SHARP.md) · [两类统计的联合反例](C0019-RAW.md)
 
 ## 1　结果
 

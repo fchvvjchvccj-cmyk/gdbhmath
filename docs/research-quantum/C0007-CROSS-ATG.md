@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-18 · 第三方向（C 组） · [档案](../conjectures/C0007.md) · [索引](../conjectures/README.md) · [原四点界](C0007-BLOCKS.md) · [原张量笔记](C0007-ATG.md) · 有限核验
+2026-12-18 · 第三方向（C 组） · [原四点界](C0007-BLOCKS.md) · [原张量笔记](C0007-ATG.md) · 有限核验
 
 以下每次都固定同一个充分大偶数。**新增算术信息**是两处左端真素数按实际差、补数同余条件和共同因子的分布，以及它们生成的整数列格。第 3–7 节给出相应的纸面推导。第 1–2 节只用有限数组。第 8 节是有限核验。没有得到全部四个位置同时为素数的逐偶数估计，未证 C0007。
 
@@ -20,7 +20,7 @@ G_B=\sum_{n\in B}\vartheta(n)\vartheta(M-n),\qquad
  z_{j,a}=[1-G_B/(\tau|B|)]_+,\quad \mu=\bar z=\frac{\sum z_{j,a}}{uJ}.
 $$
 
-置 $C_h=(uJ)^{-1}\sum_a\sum_{0\le j<J-h}z_{j,a}z_{j+h,a}$，$Q_d=(3C_d+2C_{2d}+C_{3d})/6$，$\mathcal Q=K^{-1}\sum_{K\le d<2K}Q_d$。$C_0$ 为二阶矩。全篇不回绕，不把分母换成 $u(J-h)$。[式 (25)](C0007-BLOCKS.md) 已把目标化为 $\mu\le b_u+o(1)$。等权化及舍弃末块在封顶量上只花 $O(1/H+H/N)$，算术转回零点仍沿用[原档案](../conjectures/C0007.md)的前提。
+置 $C_h=(uJ)^{-1}\sum_a\sum_{0\le j<J-h}z_{j,a}z_{j+h,a}$，$Q_d=(3C_d+2C_{2d}+C_{3d})/6$，$\mathcal Q=K^{-1}\sum_{K\le d<2K}Q_d$。$C_0$ 为二阶矩。全篇不回绕，不把分母换成 $u(J-h)$。[式 (25)](C0007-BLOCKS.md) 已把目标化为 $\mu\le b_u+o(1)$。等权化及舍弃末块在封顶量上只花 $O(1/H+H/N)$，算术转回零点仍沿用原档案的前提。
 
 | $u$ | $b_u$ | 原单步 $q_u$ | 原带 $\mathcal Q$ 新门槛，约 | 六点 $P_{6,d}$ | 三角权 $\mathcal F_R$ |
 |---:|---:|---:|---:|---:|---:|

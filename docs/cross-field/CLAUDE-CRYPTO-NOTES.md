@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [跨学科方法](../contents/cross-field.md)
 
-2026-12-24 · [跨学科调研](../RESEARCH-CROSS-FIELD.md) · [猜想索引](../conjectures/README.md) · 有限核验程序
+2026-12-24 · [跨学科调研](../RESEARCH-CROSS-FIELD.md) · 有限核验程序
 
 **读第 213 和 201 篇就能抓住主要用途。** 第 213 篇的加法基定理可用于 [C0006 的候选表](../research-integrality/C0006-D11.md)。把分块信息压成三张全局余类表，再把人数对 9 取余，至少有 $2^{289}$ 种不同的分块记录与真表给出相同读数。第 201 篇给出检验统计约束是否足够的思路，适合对照 [C0007 的零配对替代表](../research-quantum/C0007-R22-REVIEW.md)。本次没有找到能直接保证每个充分大偶数有素数分拆的估计。
 
@@ -104,9 +104,9 @@ $$
 | [187　3SUM](https://github.com/anthropics/crypto-notes/tree/main/notes/000187-3sum-worst-to-average) | 从随机输入算法推到最坏输入算法。算法可以正确回答无解，故不能把几乎所有偶数有分拆升级为每个偶数有分拆。 |
 | [197　双源提取](https://github.com/anthropics/crypto-notes/tree/main/notes/000197-two-source-extractors-negligible-error) | 两个源须独立。指定 $M$ 后，知道 $n$ 就确定了 $M-n$。 |
 | [207　模 3 相关](https://github.com/anthropics/crypto-notes/tree/main/notes/000207-mod-three-correlation-bound)与[208　傅里叶增长](https://github.com/anthropics/crypto-notes/tree/main/notes/000208-polynomial-fourier-growth) | 针对布尔输入上的低次多项式。不能自动把整数进位、素性与 $\mu(M-p)$ 放进其次数和分布范围。 |
-| [218　超立方体覆盖](https://github.com/anthropics/crypto-notes/tree/main/notes/000218-cube-essential-cover-size) | 研究实超平面对所有布尔顶点的不可删覆盖。[C0009](../conjectures/C0009.md) 与 [C0010](../conjectures/C0010.md) 需对同一个 $N$ 同时控制整列 $N-i$ 的光滑性、素数缺席和素数幂共用。这里不能自由指定每一行。 |
+| [218　超立方体覆盖](https://github.com/anthropics/crypto-notes/tree/main/notes/000218-cube-essential-cover-size) | 研究实超平面对所有布尔顶点的不可删覆盖。C0009 与 C0010 需对同一个 $N$ 同时控制整列 $N-i$ 的光滑性、素数缺席和素数幂共用。这里不能自由指定每一行。 |
 
-解析方向的检验题是 [C0011](../conjectures/C0011.md) 的逐偶数 $o_w(N/\log N)$ 反射和，以及 [C0012](../conjectures/C0012.md) 中对 $\Lambda(n)\mu(N-n)$ 超过平方根水平、含平方模数和前缀最大值的误差估计。后者可接上 [Huang–Li 推论 1](https://arxiv.org/pdf/2005.03811#page=4) 的充分大偶数结论。仅有前者仍有其他项要估计。本次初筛未找到符合任一要求的定理。
+解析方向的检验题是 C0011 的逐偶数 $o_w(N/\log N)$ 反射和，以及 C0012 中对 $\Lambda(n)\mu(N-n)$ 超过平方根水平、含平方模数和前缀最大值的误差估计。后者可接上 [Huang–Li 推论 1](https://arxiv.org/pdf/2005.03811#page=4) 的充分大偶数结论。仅有前者仍有其他项要估计。本次初筛未找到符合任一要求的定理。
 
 ## 5　有限核验的复现范围
 

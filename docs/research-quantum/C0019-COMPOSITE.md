@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D23　五次方根筛与奇偶性](../five-research/D.md)
 
-[原题 C0019](../conjectures/C0019.md) · [新猜想 C0021](../conjectures/C0021.md) · [前篇](C0019-BALANCE.md) · Lean · 复算 · [运行记录](../worklog/2026-12-26-rough-parity.md) · 2026-12-27
+[前篇](C0019-BALANCE.md) · Lean · 复算 · 2026-12-27
 
 **原题仍未解决。** 本文一方面将前篇式 (28) 的带号和改写为一个非负合数对计数相对基准的偏差，另一方面检验两端同时读取整除列能否强制所需下界。下列结果不使用项目的狄利克雷零点输入，也不使用带标记筛预印本。渐近估计为纸面推导。
 
@@ -105,7 +105,7 @@ $$
  \end{aligned} \tag{5}
 $$
 
-第二行用 $[P,O]\ge0$。另一方面，几乎处处的主系数为 $(B_9-1)(B_9-o)=14.78196182670\ldots$。若对所有充分大的偶数都有 [C0021](../conjectures/C0021.md) 的 $T_9\ge14.73U$，则
+第二行用 $[P,O]\ge0$。另一方面，几乎处处的主系数为 $(B_9-1)(B_9-o)=14.78196182670\ldots$。若对所有充分大的偶数都有 C0021 的 $T_9\ge14.73U$，则
 
 $$
 S-J\ge2(14.73-13.528)U=2.404U
@@ -149,7 +149,7 @@ $$
 W=R+M,
 $$
 
-其中 $M$ 非负，计以最小素因子结尾的首次失败前缀，包含第一位的停止。没有通过 $H$ 时置 $M=0$。详见[第 021 组的本地分解](../assets/OPENAI-FOUR-LINES.md)及其[方法来源](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/build/sections/introduction.tex#L183-L255)。于是
+其中 $M$ 非负，计以最小素因子结尾的首次失败前缀，包含第一位的停止。没有通过 $H$ 时置 $M=0$。详见第 021 组的本地分解及其[方法来源](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/build/sections/introduction.tex#L183-L255)。于是
 
 $$
 T_W=T(W,W;D)=[M+R-P,\ M+\tfrac{10}7 K]. \tag{7}
@@ -246,7 +246,7 @@ $$
 
 ## 4　两端的模数可以同时很大
 
-本节给一个独立的转移引理。它用于检验非负表下界能从哪些整除信息推出。动机来自[区间平方和的本地研究](../assets/OPENAI-VARIATION.md)和[带号合数相关预印本的改权问题](https://hexagonmath.org/pdf/2612.07344v1#page=3)。下面证明的是两端整除检验的绝对误差和。没有用三角 Hilbert 变换的连续估计，也没有使用零点输入。
+本节给一个独立的转移引理。它用于检验非负表下界能从哪些整除信息推出。动机来自区间平方和的本地研究和[带号合数相关预印本的改权问题](https://hexagonmath.org/pdf/2612.07344v1#page=3)。下面证明的是两端整除检验的绝对误差和。没有用三角 Hilbert 变换的连续估计，也没有使用零点输入。
 
 ### 4.1　带两个标记的完全乘法符号
 

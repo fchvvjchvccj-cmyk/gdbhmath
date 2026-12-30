@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-17 · [总表](CROSS-PAIRS.md) · [C0003 原题](../conjectures/C0003.md) · [符号与跳变](CROSS-PAIR-2-SIGNS.md)
+2026-12-17 · [总表](CROSS-PAIRS.md) · [符号与跳变](CROSS-PAIR-2-SIGNS.md)
 
 以下为无条件纸面推导，沿每个大偶数，允许行集合、系数依赖同一真表。用[谱篇](CROSS-PAIR-2-SPECTRAL.md)的 $D,R,I_r,L,C_r$。设 $w_{rd}=\mu(d)\Lambda(M-rd)$。用 $r$ 指标的集合 $U\subset[2,R]$ 和 $1\le K\le M^{1/12}$，定义
 

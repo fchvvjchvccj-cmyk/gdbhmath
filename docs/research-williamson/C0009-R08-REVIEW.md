@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [共同整除与素数间隔](../contents/research-williamson.md)
 
-2026-12-25 · [任务](C0009-ROUND08.md) · [前次复核](C0009-R07-REVIEW.md) · [C0009](../conjectures/C0009.md) · [C0010](../conjectures/C0010.md) · 本次核验程序
+2026-12-25 · [任务](C0009-ROUND08.md) · [前次复核](C0009-R07-REVIEW.md) · 本次核验程序
 
 ## 1　审查结论
 

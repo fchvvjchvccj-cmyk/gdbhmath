@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-[本轮任务](C0007-ROUND16.md) · [上轮合并复核](C0007-R15-REVIEW.md) · [原核和行价](C0007-R14-COVER.md) · [上轮构造](C0007-R15-SIGNS.md) · 本机复核 · [猜想档案](../conjectures/C0007.md)
+[本轮任务](C0007-ROUND16.md) · [上轮合并复核](C0007-R15-REVIEW.md) · [原核和行价](C0007-R14-COVER.md) · [上轮构造](C0007-R15-SIGNS.md) · 本机复核
 
 ## 1　原障碍与本轮结果
 
@@ -275,7 +275,7 @@ $$
 
 对两下权定义价格 $c_q=|A_y(q)|+|A_t(q)|$，$t=M^{1/4}$，符号见 §5。由[上轮 (S13)](C0007-R15-SIGNS.md)，所有左门合格位置的总价格 $O(U)$。故最长前缀的预期总价格 $O(U L^{-1/15})$。用 Markov 同时选定满足此界和 §4.3 所有人数界的一套排列。最后一步未标号补删按 $c_q$ 递增、再按位置固定排序。每格只需该类的 $O(L^{-1/15})$ 比例，所以总价格仍为 $O(U L^{-1/15})$。
 
-对核无需按单项 $d$ 估。令 $\rho=\log v/L=L^{-1/3}$。按[反射乘性上筛](../assets/REFLECTED-FACTOR-SIEVE.md)及 (S13) 的同一 Fourier 配对证明，
+对核无需按单项 $d$ 估。令 $\rho=\log v/L=L^{-1/3}$。按反射乘性上筛及 (S13) 的同一 Fourier 配对证明，
 
 $$
 \sum_{\substack{P^-(n)>M^\alpha\\P^-(q)\le v}} |K(q)|

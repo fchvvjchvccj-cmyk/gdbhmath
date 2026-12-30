@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [几何恢复、观测与容量](../contents/research-geometry.md)
 
-2026-12-17 · [第八轮入口](README.md) · [共同模型](../research-quantum/SPECTRAL-SIGN-ROUND.md) · [C0005](../conjectures/C0005.md) · [有限证书](D4-FINITE.md) · [再生核与谱预算](D4-KERNEL.md)
+2026-12-17 · [第八轮入口](README.md) · [共同模型](../research-quantum/SPECTRAL-SIGN-ROUND.md) · [有限证书](D4-FINITE.md) · [再生核与谱预算](D4-KERNEL.md)
 
 **判据。** 先做每张表自己的归一化，再取凸包。随机预测能保证严格正的期望优势，当且仅当这个闭凸包不含原点。确定性预测要求更强，必须有一个所有分量绝对值相等的法向量严格分开原点和该凸包。下文的符号策略可以使用整份公开报告，所有相容表共用同一个策略。随机数在对手选表后私下抽取。
 

@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-17 · [反演和记号](PHASE-1-WEIL.md) · [C0005](../conjectures/C0005.md) · [有限实验](PHASE-1-VERIFY.md)
+2026-12-17 · [反演和记号](PHASE-1-WEIL.md) · [有限实验](PHASE-1-VERIFY.md)
 
 取 $a=L=\log M$，$1\le T\le M$，$J=1+T$。逐个 $M$ 假设局部正定，$\nu_\theta$ 为局部正谱测度。以下常数与 $\theta$ 无关。写 $E(w)=\sum_r|F_r(w)|$，$E=E(\Lambda)$。得到
 

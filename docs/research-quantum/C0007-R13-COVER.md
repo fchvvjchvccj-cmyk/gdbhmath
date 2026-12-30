@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-18 · [猜想档案](../conjectures/C0007.md) · [索引](../conjectures/README.md) · [分工](C0007-ROUND13.md) · 有限核验
+2026-12-18 · [分工](C0007-ROUND13.md) · 有限核验
 
 ## 结论与适用范围
 
@@ -101,7 +101,7 @@ $$
 
 下界反向定义。故允许任意看完数据后给各格 $0\le w_B\le1$，包括由其他格决定的权。精度是对全段而言，不能降到任意单个稀少格子的相对误差。末块在有限计算保留，解析式另付 $O(HL^2)$ 已够。切成固定个平移的 $H$ 网格也可，反射端允许起点错位。任意分割成更短的子段不自动适用。
 
-**分布输入。** 在所有整块上对 $p$ 筛补数的单端素数分布，可用到模 $bd\le M^\theta$，任取固定 $\theta<1/6$，所有模数、所有块的绝对误差和为 $O_D(M L^{-D})$。这是 [Koukoulopoulos 定理 1.2](https://arxiv.org/pdf/1405.6592#page=3) 的应用。长度指数 $1/2+o(1)$，该定理的 $\alpha\le1/6$，故可固定足够小的 $\epsilon$ 令 $Q^2\le H/x^{\alpha+\epsilon}$。按[档案 (6)](../conjectures/C0007.md)平移起点 $H/L^C$，对所有 $d$ 的端点总费 $\ll (M/H)L(HL^{1-C}+M^\theta)$。先取 $C$ 再提高积分精度。对未加权可用 $\int dt/\log t$ 为主项。全段用 [Vaughan 讲义的 Bombieri–Vinogradov 定理](https://personal.science.psu.edu/rcv4/Bombieri.pdf#page=3)，端点、可逆类均可取最大，水平 $H/L^{C(D)}$，未加权同样先用积分。去素数幂在分格范围总费用 $O(M^{1/2+\theta}L^2)$，全段取足够大的 $C(D)$ 或直接用素数计数版本。
+**分布输入。** 在所有整块上对 $p$ 筛补数的单端素数分布，可用到模 $bd\le M^\theta$，任取固定 $\theta<1/6$，所有模数、所有块的绝对误差和为 $O_D(M L^{-D})$。这是 [Koukoulopoulos 定理 1.2](https://arxiv.org/pdf/1405.6592#page=3) 的应用。长度指数 $1/2+o(1)$，该定理的 $\alpha\le1/6$，故可固定足够小的 $\epsilon$ 令 $Q^2\le H/x^{\alpha+\epsilon}$。按档案 (6)平移起点 $H/L^C$，对所有 $d$ 的端点总费 $\ll (M/H)L(HL^{1-C}+M^\theta)$。先取 $C$ 再提高积分精度。对未加权可用 $\int dt/\log t$ 为主项。全段用 [Vaughan 讲义的 Bombieri–Vinogradov 定理](https://personal.science.psu.edu/rcv4/Bombieri.pdf#page=3)，端点、可逆类均可取最大，水平 $H/L^{C(D)}$，未加权同样先用积分。去素数幂在分格范围总费用 $O(M^{1/2+\theta}L^2)$，全段取足够大的 $C(D)$ 或直接用素数计数版本。
 
 ## 3. 小标签的成本与精确扣重
 
@@ -425,7 +425,7 @@ $$
            \lambda(M-p)\mathbf1_{P^-(M-p)>P}.
 $$
 
-没有三因子校正，平方属正号。此时直接要求右侧严格正与目标等价。上轮 (W30) 的两种偏差也不能在这里分别给收益。即使 (C16) 成立仍只给中段总量，原 [C0007](../conjectures/C0007.md) 的逐格封顶亏损要求另一个分布估计。
+没有三因子校正，平方属正号。此时直接要求右侧严格正与目标等价。上轮 (W30) 的两种偏差也不能在这里分别给收益。即使 (C16) 成立仍只给中段总量，原 C0007 的逐格封顶亏损要求另一个分布估计。
 
 ### 7.1 只查补数小标签及低筛限奇偶量仍会失败
 
@@ -566,7 +566,7 @@ d_B=\max\left\{0,\ R_B(P)-K_B(P,W),\
  R_B(M^{.49})-.427U_B,\ R_B(P_0)-7.456U_B\right\}.
 $$
 
-允许删去未购买的条目。由 (C11)(C14) 及正部、截顶对误差的 Lipschitz 性，原[档案式 (5)](../conjectures/C0007.md) 中
+允许删去未购买的条目。由 (C11)(C14) 及正部、截顶对误差的 Lipschitz 性，原档案式 (5) 中
 
 $$
 C(M)\ge

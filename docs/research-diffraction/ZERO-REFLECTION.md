@@ -68,7 +68,7 @@ $$
 $|W_M(\sigma+it)|\ll_j \lambda^{-j-1}(1+|t|)^{-j}$。因此有限高度篇 (3) 改权误差至多常数乘
 $\lambda^{-3}e^{-T/4}+\lambda^{-j-1}T^{1-j}$，可取 $j$ 足够大。其余极小项仅增加固定对数幂。故 (4) 仍成立。
 
-固定 $a$，端点部分的 $b$ 在两个长度 $\ll\lambda M/a$ 的区间内，$\log(\lambda M/a)\gg L$。对 $b,M-ab$ 用[两线性式上界筛](../assets/SIEVE-OVERLAP.md)，筛至 $(\lambda M/a)^{1/10}$，每个区间素数对数目 $\ll S\lambda M/(aL^2)$。落在筛限以下的素数逐一计数可吸收，$a\mid M$ 时只有 $M-ab=a$ 可能。乘 $L\log a$ 后用 $\sum_{a\le M^{.49}}\log a/a\ll L$（$a$ 取素数）。于是对每个充分大的偶数，
+固定 $a$，端点部分的 $b$ 在两个长度 $\ll\lambda M/a$ 的区间内，$\log(\lambda M/a)\gg L$。对 $b,M-ab$ 用两线性式上界筛，筛至 $(\lambda M/a)^{1/10}$，每个区间素数对数目 $\ll S\lambda M/(aL^2)$。落在筛限以下的素数逐一计数可吸收，$a\mid M$ 时只有 $M-ab=a$ 可能。乘 $L\log a$ 后用 $\sum_{a\le M^{.49}}\log a/a\ll L$（$a$ 取素数）。于是对每个充分大的偶数，
 
 $$
 \boxed{\ \mathcal A=S^{-1}\Re\mathbb E^- Z^\#_{\chi,T}(w_M)\overline{H_\chi}

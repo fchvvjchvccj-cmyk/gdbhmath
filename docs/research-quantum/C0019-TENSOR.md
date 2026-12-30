@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D08　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-27 · [原题与档案](../conjectures/C0019.md) · [核验记录](../worklog/2026-12-26-rough-parity.md) · [单侧分界](C0019-SHARP.md) · [四因子校正](C0019-SPLIT.md)
+2026-12-27 · [单侧分界](C0019-SHARP.md) · [四因子校正](C0019-SPLIT.md)
 
 ## 1　结论
 
@@ -24,7 +24,7 @@ $k=1$ 即得例外数界，再按二倍区间求和即可覆盖前缀。若 $k=2
 
 (1) 保留全部真素数、原开区间和严格五次方根筛限。这里**没有证明逐个充分大偶数**。§2 的有限恒等式、两侧比较、§3 的数值条件推出 (1)、一个单侧条件推出原题，均有 Lean 证明。§4–5 中由解析引理得到的卷积界、例外指数和能量结论仍在纸面。已有[三分之一指数的 Lean 证明](C0019-LEAN.md)独立保留。
 
-**依据。** §4–5 使用 Andrew D. Droll 的 Goldbach Frontier v0.2.0 [详细证明](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/goldbach-exceptional-set-detailed-proofs.tex)中带标记粗数分解、完整素数乘积盒与一般加法能量传递，按[论文许可 CC BY 4.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/README.md)列明来源。参照同仓 [C0016 的推广](../conjectures/C0016-marked.md)。本文另选六种行、两端同时最优的整数核、两组尺度及剩余条件。以下按原文 TeX 标签定位解析引理，未将原文关于无素数表示的例外数定理直接用于本题。
+**依据。** §4–5 使用 Andrew D. Droll 的 Goldbach Frontier v0.2.0 [详细证明](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/goldbach-exceptional-set-detailed-proofs.tex)中带标记粗数分解、完整素数乘积盒与一般加法能量传递，按[论文许可 CC BY 4.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/README.md)列明来源。参照同仓 C0016 的推广。本文另选六种行、两端同时最优的整数核、两组尺度及剩余条件。以下按原文 TeX 标签定位解析引理，未将原文关于无素数表示的例外数定理直接用于本题。
 
 ## 2　六类行与反射恒等式
 
@@ -227,7 +227,7 @@ $$
  \end{aligned}\tag{5}
 $$
 
-这里 $|K'|$ 计整数，任取小的固定 $\delta>0$。第二式对 $b,d,K'$ 一致。具体地，按有序大素因子元组计，平方行损失 $O(X^{4/5}L_X)$。固定其余素因子的乘积 $u\le X^{4/5}$，最后一个素数的各项条件切出有界多个区间。因 $d<Z$，所留素数落在指定单位类中，非单位类没有行。用零点输入下的素数特征和界（原文 `prop:grh-twisted-smooth` 第一项在高度零处，去高次幂再分部求和），误差 $\ll\sqrt{X/u}L_X^{O(1)}$。对 $u$ 求和得 (5) 第二式。第一式把各因子逐次换成 $dy/\log y$，同一误差估计适用于混合的和与积分，用二进盒分组后只多对数幂。再以总乘积和份额作变量代换即可。额外的窄带列取 $\mu_i=0$。具体替换也见 [C0016 标记估计第四节](../conjectures/C0016-marked.md)。
+这里 $|K'|$ 计整数，任取小的固定 $\delta>0$。第二式对 $b,d,K'$ 一致。具体地，按有序大素因子元组计，平方行损失 $O(X^{4/5}L_X)$。固定其余素因子的乘积 $u\le X^{4/5}$，最后一个素数的各项条件切出有界多个区间。因 $d<Z$，所留素数落在指定单位类中，非单位类没有行。用零点输入下的素数特征和界（原文 `prop:grh-twisted-smooth` 第一项在高度零处，去高次幂再分部求和），误差 $\ll\sqrt{X/u}L_X^{O(1)}$。对 $u$ 求和得 (5) 第二式。第一式把各因子逐次换成 $dy/\log y$，同一误差估计适用于混合的和与积分，用二进盒分组后只多对数幂。再以总乘积和份额作变量代换即可。额外的窄带列取 $\mu_i=0$。具体替换也见 C0016 标记估计第四节。
 
 由 `prop:prime-box-whole` 第一项，$\rho_X$ 的变差及上确界有界，且在这里用到的窗口内 $\rho_X(m')=\nu+O(1/\ell)$。将 $g_Q$ 写成 $\sum_{d\le Q,\ d\mid m'} a_d$，其中
 

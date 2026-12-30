@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [跨学科方法](../contents/cross-field.md)
 
-2026-12-17 · [五个物理方向](PHYSICS-PARITY.md) · [C0006](../conjectures/C0006.md) · [第十一轮符号](../research-quantum/JOINT-ROUND.md)
+2026-12-17 · [五个物理方向](PHYSICS-PARITY.md) · [第十一轮符号](../research-quantum/JOINT-ROUND.md)
 
 第 1 节为有限恒等式。第 2 节的参照积分直接可算，转成真表上界使用项目已有的四倍密度界。第 3 至 5 节是以项目所引筛法及倒数和引理为输入的纸面归约，未独立验证全部前置证明。最后的带符号和仍未估出所需的上界。
 

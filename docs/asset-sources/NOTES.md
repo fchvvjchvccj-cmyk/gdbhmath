@@ -63,7 +63,6 @@
 - [第五轮 · 平方根短窗的直接零点公式和高度下限](../research-diffraction/SQUARE-HEIGHT.md)　`SQUARE-HEIGHT`
 - [第五轮 · 精确小端与低零点混合，如何消除端点混叠](../research-diffraction/SQUARE-MIXED.md)　`SQUARE-MIXED`
 - [只读决定一个和值的相位](../research-diffraction/SQUARED-PHASE.md)　`SQUARED-PHASE`
-- [第二轮有限选频的计算环境复核记录](../research-diffraction/VERIFY-6834.md)　`VERIFY-6834`
 - [第五轮 · 同衍射与临界距离的有限核验](../research-diffraction/VERIFY-CRITICAL.md)　`VERIFY-CRITICAL`
 - [七行报告的计算环境计算与续算记录](../research-diffraction/VERIFY-SEVEN.md)　`VERIFY-SEVEN`
 - [第四轮 · 零点的 Patterson 函数、标签和三阶相位](../research-diffraction/ZERO-DIFFRACTION.md)　`ZERO-DIFFRACTION`
@@ -138,7 +137,6 @@
 - [6834 的最优单频强度与完整复双谱的平移碰撞](../research-geometry/SPECTRUM.md)　`SPECTRUM`
 - [六项联合量已知时，双前缀的临界模数与最坏误差](../research-geometry/THREE-QUARTERS.md)　`THREE-QUARTERS`
 - [奇特征、导子和零点关联分别读到了什么](../research-geometry/TWO-ENDS.md)　`TWO-ENDS`
-- [第一轮有限复核记录](../research-geometry/VERIFY.md)　`VERIFY`
 
 <a id="topic-26"></a>
 
@@ -175,7 +173,6 @@
 - [三、四命中与一个共用三条互补边的整数](../research-integrality/SHARED-ROWS.md)　`SHARED-ROWS`
 - [首轮文献核对与迁移边界](../research-integrality/SOURCES.md)　`SOURCES`
 - [三对边际、带噪矩与共享行相位](../research-integrality/THREE-MARGINS.md)　`THREE-MARGINS`
-- [有限证书、比较表与计算环境复核记录](../research-integrality/VERIFY.md)　`VERIFY`
 
 <a id="topic-27"></a>
 
@@ -329,19 +326,6 @@
 - [缺两项联合整除计数时，怎样给素数行数作下界](../cross-field/SIEVE-CERTIFICATE.md)　`SIEVE-CERTIFICATE`
 - [从高能散射的正矩到哥德巴赫分拆数的单侧界](../cross-field/SPECTRAL-MOMENTS.md)　`SPECTRAL-MOMENTS`
 - [随机删点附录，覆盖概率从低到高的过渡区间](../cross-field/THINNING-WINDOW.md)　`THINNING-WINDOW`
-
-<a id="topic-29"></a>
-
-## 猜想及其进展
-
-- [C0001　莫比乌斯反射强猜想](../conjectures/C0001.md)　`C0001`
-- [C0002　算术反射的跨尺度抵消猜想](../conjectures/C0002.md)　`C0002`
-- [C0003　莫比乌斯反射二阶矩的远距离非对角猜想](../conjectures/C0003.md)　`C0003`
-- [C0004　四的幂的平方根分块临界筛限猜想](../conjectures/C0004.md)　`C0004`
-- [C0005　算术反射的谱恢复猜想](../conjectures/C0005.md)　`C0005`
-- [C0006　莫比乌斯反射的双步长相位猜想](../conjectures/C0006.md)　`C0006`
-- [C0007　黎曼零点纵坐标的分块反射相关猜想](../conjectures/C0007.md)　`C0007`
-- [猜想索引](../conjectures/README.md)　`README`
 
 <a id="topic-30"></a>
 

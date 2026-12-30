@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [整数可实现性与离散障碍](../contents/research-integrality.md)
 
-2026-12-17 · [主报告](C0006-D10.md) · [共用定义](../research-quantum/PARITY-ROUND.md) · [原命题](../conjectures/C0006.md)
+2026-12-17 · [主报告](C0006-D10.md) · [共用定义](../research-quantum/PARITY-ROUND.md)
 
 ## 1. 复核入口
 

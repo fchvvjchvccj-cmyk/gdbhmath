@@ -23,7 +23,7 @@ $$
 
 即使相邻列的误差大于对角误差，最终误差上界只付对角这一项。这个结论用到至多 $2P$ 项。它处理一致误差，不能用均方小直接替代前提。
 
-**形式化范围（C）。** 并行研究在 ResearchDiffraction.lean 的 `GoldbachResearch.Diffraction.phase_synchronization` 中证明了此处的角误差结论，见[计算环境记录](../worklog/2026-12-16-research-lean.md)。取 $\delta_k=\operatorname{Arg}(\overline{H_z(k,k)})$ 和 $\beta_k=\operatorname{Arg}(\overline{H_z(k,s)})$ 即与其输入约定相符。Lean 用有限维线性方程代替下文的收敛级数，以 $\xi^P=1$ 表述特征。原始测量到角误差的换算、其他乘数和均方推广仍属纸面推导。
+**形式化范围（C）。** 并行研究在 ResearchDiffraction.lean 的 `GoldbachResearch.Diffraction.phase_synchronization` 中证明了此处的角误差结论，见计算环境记录。取 $\delta_k=\operatorname{Arg}(\overline{H_z(k,k)})$ 和 $\beta_k=\operatorname{Arg}(\overline{H_z(k,s)})$ 即与其输入约定相符。Lean 用有限维线性方程代替下文的收敛级数，以 $\xi^P=1$ 表述特征。原始测量到角误差的换算、其他乘数和均方推广仍属纸面推导。
 
 **第一步，校正整条倍频轨道。** 取 $\delta_k=\operatorname{Arg}(z_{2k}\bar z_k^2)$，定义
 

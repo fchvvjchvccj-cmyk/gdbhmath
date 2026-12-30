@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [共同整除与素数间隔](../contents/research-williamson.md)
 
-[命题与修订记录](../conjectures/C0009.md) · [猜想索引](../conjectures/README.md) · [研究文档总览](../README.md)
+[研究文档总览](../README.md)
 
 查结论先读档案和对应轮次的复核稿，尤其留意更正、量词和适用范围。第一列是当轮任务安排，后四列按原组号排列。第十轮目前只列分组稿，各组进展见档案的修订记录。
 

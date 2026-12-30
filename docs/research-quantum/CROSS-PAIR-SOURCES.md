@@ -50,10 +50,10 @@ $$
 ## 5. 解析筛法为什么还需要额外输入
 
 * [Friedlander、Iwaniec，Annals 148 (1998)](https://arxiv.org/abs/math/9811186) 引入超出通常筛公理的双线性输入，并有[特定多项式序列的应用](https://arxiv.org/abs/math/9811184)。[Ford、Maynard 的作者稿](https://arxiv.org/pdf/2407.14368#page=2) 区分 Type I、Type II 和辅助假设，同时构造相应约束下的极端序列。[信息量篇](CROSS-PAIR-DATA.md)只保持特定整除总数和线性压缩，不能自动满足后者的全部双线性估计。
-* [Matomäki、Zuniga Alterman，Math. Proc. Camb. Phil. Soc. 179 (2025)](https://arxiv.org/abs/2405.19063) 的切换法要分别控制原序列和切换序列。项目[因子覆盖篇](../assets/FACTOR-COVER-COST.md)用线性下筛 $s>2$，可在固定 $0.24<1/4$ 处证明 $S\gg U_M$。单这一项还要面对 $V$ 的负号。
+* [Matomäki、Zuniga Alterman，Math. Proc. Camb. Phil. Soc. 179 (2025)](https://arxiv.org/abs/2405.19063) 的切换法要分别控制原序列和切换序列。项目因子覆盖篇用线性下筛 $s>2$，可在固定 $0.24<1/4$ 处证明 $S\gg U_M$。单这一项还要面对 $V$ 的负号。
 * [Maynard 的可分解权估计](https://arxiv.org/abs/2006.07088) 与 [Lichtman 的三重可分解权和 Goldbach 上界](https://arxiv.org/abs/2309.08522) 给出特定权下的超平方根进展。只确认 $d$ 是两个素数之积，不能推出在每一种要求的尺度划分下都有适用的卷积分解。还要核对剩余类 $M$ 的一致性和预筛。
 * [Hughes，2026 年 12 月预印本，定理 3](https://arxiv.org/pdf/2612.15815#page=2) 讨论固定正斜率和固定位移的移位素数。$M-p$ 斜率为负，截距随 $M$ 增长，不能直接代入。该稿没有用作本篇的外部定理。
-* 本轮的容量界直接取自[有限筛](../assets/SIEVE-OVERLAP.md)并重算筛限。素数定理、Siegel–Walfisz 和平均分布的标准背景见 [Kumchev 讲义](https://tigerweb.towson.edu/akumchev/distributionofprimesnotes.pdf)。[平均度数篇](../assets/REFLECTED-PRIME-DEGREES.md)是项目纸面引理，不能给指定例外目标的逐点误差。解析篇只把这个平均引理用于筛后三因子，未用真实分拆下界。信息量篇的真端点反例另外使用好目标已有很多真分拆。
+* 本轮的容量界直接取自有限筛并重算筛限。素数定理、Siegel–Walfisz 和平均分布的标准背景见 [Kumchev 讲义](https://tigerweb.towson.edu/akumchev/distributionofprimesnotes.pdf)。平均度数篇是项目纸面引理，不能给指定例外目标的逐点误差。解析篇只把这个平均引理用于筛后三因子，未用真实分拆下界。信息量篇的真端点反例另外使用好目标已有很多真分拆。
 
 **本轮独立推导的范围。** 两组可见底数给出的单侧权、六列替换和整数核、区间压缩、跨组积分以及单复联合量的恢复条件均见本系列各篇。它们不属于所引量子论文的原有结论。没有把量子查询加速、实验宇称寿命或态制备成功率当作 $\mathbf1_{\mathbb P}(M-cn)$ 的解析估计。
 

@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [几何恢复、观测与容量](../contents/research-geometry.md)
 
-[索引](README.md) · [记号及行矩阵](KERNEL.md) · [旧跨组权第 7 节](../research-quantum/CROSS-PAIRS.md) · [原半约数和](../assets/HALF-DIVISORS.md)
+[索引](README.md) · [记号及行矩阵](KERNEL.md) · [旧跨组权第 7 节](../research-quantum/CROSS-PAIRS.md)
 
 ## 1. 最小计数与分离
 
@@ -35,7 +35,7 @@ $$
  \mathcal L=S-\sum_{z\le p\le D}F(p)+\sum_{z\le a<b,\ ab<Y}F(ab)+T_\times,
 $$
 
-其中因子字母为素数，$T_\times=T_{13}+T_{23}$。按[原三项修正](../assets/CROSS-CUBE-SIEVE.md)重列单行定义
+其中因子字母为素数，$T_\times=T_{13}+T_{23}$。按原三项修正重列单行定义
 
 $$
 \begin{aligned}
@@ -141,7 +141,7 @@ $$
 \#\{M/(2d)\le e\le D:P^-(e)\ge z,\ M-de\in\mathbb P\}.
 $$
 
-$e$ 允许为合数。这个计数不涉及两个素数相加。取 $J_0=\lfloor M^{1/40}\rfloor$，在 $e$ 上对每个素数 $p\le J_0$ 禁 $0,Md^{-1}\pmod p$ 两类，重合时只禁一类。$d$ 可逆，$M-de\ge(1-\epsilon)M/2>J_0$。按[有限筛](../assets/SIEVE-OVERLAP.md)式 (1) 取区间整数数除以其筛分母再加 $J_0^6$，即可取作有限上界。写 $\mathfrak B=(M/\varphi(M))M/L^2$，有绝对常数使
+$e$ 允许为合数。这个计数不涉及两个素数相加。取 $J_0=\lfloor M^{1/40}\rfloor$，在 $e$ 上对每个素数 $p\le J_0$ 禁 $0,Md^{-1}\pmod p$ 两类，重合时只禁一类。$d$ 可逆，$M-de\ge(1-\epsilon)M/2>J_0$。按有限筛式 (1) 取区间整数数除以其筛分母再加 $J_0^6$，即可取作有限上界。写 $\mathfrak B=(M/\varphi(M))M/L^2$，有绝对常数使
 
 $$
 K_d\ll\epsilon\,\mathfrak B/d+1+M^{6/40}. \tag{4}
@@ -155,7 +155,7 @@ $$
 
 取 $a$ 在 $M^{.243}$ 与 $M^{.246}$ 之间，用公比 $g=1+\epsilon/20$ 的整格 $[A_i,gA_i)$。每格给 $b$ 配区间 $[(1+\epsilon/4)Y/A_i,(1+\epsilon/2)Y/A_i)$。则 $d=ab\in\mathcal I,\ a<b$，不同标签无重计。第三个素数 $r$ 在 $[1.30D,1.35D]$。全部 $dr$ 在 $(.60M,.80M)$。
 
-对每个标签盒用[平均度数式 (2)](../assets/REFLECTED-PRIME-DEGREES.md)，平均侧为 $a,b$，另一侧为 $r$。除相对对数权质量 $O_\epsilon(L^{-4})$ 的标签外，$\sum_{r}\log r\,w(M-dr)\ge\mathfrak S(M)Z_r/2$，其中 $w(p)=(\log p)\mathbf1_{\mathbb P}(p)$。故 $F_R(d)\ge c\mathfrak B/d$。这里 $c>0$ 可取与固定 $\epsilon$ 无关，因为 $r$ 的相对宽度固定，$d/D$ 在绝对常数间，$Z_r\gg D$。充分大的起点可依赖 $\epsilon$。这些行的余素数都 $>D$。
+对每个标签盒用平均度数式 (2)，平均侧为 $a,b$，另一侧为 $r$。除相对对数权质量 $O_\epsilon(L^{-4})$ 的标签外，$\sum_{r}\log r\,w(M-dr)\ge\mathfrak S(M)Z_r/2$，其中 $w(p)=(\log p)\mathbf1_{\mathbb P}(p)$。故 $F_R(d)\ge c\mathfrak B/d$。这里 $c>0$ 可取与固定 $\epsilon$ 无关，因为 $r$ 的相对宽度固定，$d/D$ 在绝对常数间，$Z_r\gg D$。充分大的起点可依赖 $\epsilon$。这些行的余素数都 $>D$。
 
 每个标签盒内概率与 $1/d$ 归一化后可比，由素数定理其倒数和 $\asymp_\epsilon L^{-2}$。共有 $\asymp_\epsilon L$ 个格，好标签倒数和 $\gg_\epsilon L^{-1}$。先让 (4) 中第一项系数小于 $c/4$，再取大 $M$ 吸收余项，代入 (3)。反向上界由[矩篇](MOMENTS.md)第 2 节的总损失或直接对 $F_R(d)$ 求和得到。此推论只用合数端的平均度数，不用其中关于 $G$ 的下界。指定例外目标仍然没有得到所需的供给保证。
 

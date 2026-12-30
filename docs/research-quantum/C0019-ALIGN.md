@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D49　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 复算 · 有限证明 · [运行记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · 复算 · 有限证明
 
 **先说结论。** 采用[二因子层 §1–4](C0019-SEMIPRIME.md)列出的分布输入。如果一个充分大的偶数 $N$ 满足 $3125J_N>1249S_N$，区间 $(2N/3,4N/3)$ 内就有 $\gg N$ 个不同的偶数 $M$，各有一个较小偶数 $h$ 和一个素数 $a$，使得
 
@@ -121,7 +121,7 @@ $$
 
 调大 $C$ 可处理任意固定次幂，用 Hölder 合并固定多个因子。$\ell=a$ 处的单项费用为 $O_k(1/a)$。以下用 $\langle V\rangle=B^{1-k}\sum_{\mathbf h} V(\mathbf h)$ 记均值尺度，未要求 $\langle1\rangle=1$。
 
-用[本地有限 Selberg 筛 §1–2](../assets/SIEVE-OVERLAP.md)，有
+用本地有限 Selberg 筛 §1–2，有
 
 $$
 (\log B)^k F\ll_k B s_F,\quad L^k H\ll_k B s_H,\quad
@@ -165,7 +165,7 @@ $$
 
 说明所用范围。取 $Q=(\log B)^D$，围绕 $q\le Q$ 的各既约点取半径 $Q/B$。小弧上由素数的 Vinogradov–Vaughan 估计和分部求和，$D$ 足够大时 $\widehat P\ll B/\log^3 B$，再用 Parseval。固定 $w$，按 $P_w$ 的周期展开，所有分母整除 $W$，小弧上 $\widehat P_w\ll_w B/Q$。大弧上按 Siegel–Walfisz，$P$ 的主项为 $\mu(q)/\varphi(q)$ 乘 $\int_B^{2B}e(\theta t)\log B/\log t\,dt$，其中 $\theta$ 是到弧心的带号距离，误差可任取对数节省。$P_w$ 的主项相同，但多出 $\mathbf1_{q\mid W}$，积分权改为 1，误差 $O_w(1+Q)$。两种积分均为 $O(\min(B,|\theta|^{-1}))$，其差另省 $1/\log B$。遗漏的平方自由分母必大于 $w$，四次积分按分母求和即得 (8)。同理两种指数和的四次积分均为 $O(B^3)$，在先固定 $w$ 的极限中常数统一。
 
-由 Parseval 和柯西不等式，四种 $C_{fg}(t)/B$ 在按 $B^{-1}\sum_t$ 计算的二范数中彼此相差 $o(1)$，这里按先 $B$ 后 $w$ 取极限。它们的固定高阶矩也一致有界。$C_{PP}$ 对 $t\ne0$ 用[两项偏移筛](../assets/SIEVE-OVERLAP.md)及 §3.1 的尾估计，$t=0$ 用 $O(B\log B)$。含 $P_w$ 的项由固定模数素数定理或直接计数，等于 $(B-|t|)_+$ 乘两点截断局部乘积再加 $o_w(B)$，在 $|t|\le B$ 一致。其高阶矩同样有界，零位移对固定 $w$ 是单点。于是在 (7) 右边逐个换因子，用 Hölder 得
+由 Parseval 和柯西不等式，四种 $C_{fg}(t)/B$ 在按 $B^{-1}\sum_t$ 计算的二范数中彼此相差 $o(1)$，这里按先 $B$ 后 $w$ 取极限。它们的固定高阶矩也一致有界。$C_{PP}$ 对 $t\ne0$ 用两项偏移筛及 §3.1 的尾估计，$t=0$ 用 $O(B\log B)$。含 $P_w$ 的项由固定模数素数定理或直接计数，等于 $(B-|t|)_+$ 乘两点截断局部乘积再加 $o_w(B)$，在 $|t|\le B$ 一致。其高阶矩同样有界，零位移对固定 $w$ 是单点。于是在 (7) 右边逐个换因子，用 Hölder 得
 
 $$
 \lim_{w\to\infty}\limsup_{B\to\infty}

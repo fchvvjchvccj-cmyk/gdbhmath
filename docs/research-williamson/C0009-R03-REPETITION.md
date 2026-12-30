@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [共同整除与素数间隔](../contents/research-williamson.md)
 
-2026-12-24 · [本轮任务](C0009-ROUND03.md) · [第二轮复核](C0009-R02-REVIEW.md)（d06b6ba26） · 精确核验 · [C0009](../conjectures/C0009.md) · [C0010](../conjectures/C0010.md)
+2026-12-24 · [本轮任务](C0009-ROUND03.md) · [第二轮复核](C0009-R02-REVIEW.md)（d06b6ba26） · 精确核验
 
 **定理（纸面证明）。** 设 $P\ge74$ 为素数，$N>P$ 为偶数，$I(x)$ 为 $[3,x]$ 中的奇素数集，$L=\log P,\ u=\log L,\ K=\log N/L$，对数均取自然底。若 $L\ge19500000$，且所有 $i\in I(P)$ 都满足 $N-i$ 的全部素因子严格小于 $P$，则
 

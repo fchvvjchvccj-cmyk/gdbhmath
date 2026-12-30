@@ -2,9 +2,9 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D40　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · [原短窗](C0019-ISOLATE.md) · [六张邻表](C0019-PATTERNS.md) · 复算 · Lean · [工作记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · [原短窗](C0019-ISOLATE.md) · [六张邻表](C0019-PATTERNS.md) · 复算 · Lean
 
-**问题。** 长度 $H$ 的窗口里即使只有 $O_A(H/\log^A N)$ 个异常，这个上界仍装得下窗内**全部**平方位置。需要一条能直接用在稀疏名单上的界。下面把[平方位移筛 §2](../assets/SQUARE-SHIFT-SIEVE.md)、[能量 §1–2](../assets/SQUARE-SHIFT-ENERGY.md)、[短窗文献输入](../assets/GOLDBACH-ENERGY-INPUTS.md)和[前一轮的条件筛权](C0019-PATTERNS.md)合在一起。解析部分是纸面推导，未作独立同行审查。
+**问题。** 长度 $H$ 的窗口里即使只有 $O_A(H/\log^A N)$ 个异常，这个上界仍装得下窗内**全部**平方位置。需要一条能直接用在稀疏名单上的界。下面把平方位移筛 §2、能量 §1–2、短窗文献输入和[前一轮的条件筛权](C0019-PATTERNS.md)合在一起。解析部分是纸面推导，未作独立同行审查。
 
 ## 1　结论及量词
 
@@ -50,7 +50,7 @@ $$
  \ll_A N L^{-A}.} \tag{2}
 $$
 
-$\|\cdot\|$ 为到最近整数的距离，圆周上用概率测度。关键是从[本地文献表](../assets/GOLDBACH-ENERGY-INPUTS.md)回到 Matomäki、Radziwiłł、Tao 的[命题 3.4 和 4.1，v3 第 35–37 页](https://arxiv.org/pdf/1707.01315v3#page=35)。只套该文两份素数权的哥德巴赫结论，不能把其中一侧任意改成带号行。
+$\|\cdot\|$ 为到最近整数的距离，圆周上用概率测度。关键是从本地文献表回到 Matomäki、Radziwiłł、Tao 的[命题 3.4 和 4.1，v3 第 35–37 页](https://arxiv.org/pdf/1707.01315v3#page=35)。只套该文两份素数权的哥德巴赫结论，不能把其中一侧任意改成带号行。
 
 ### 2.1　对素数权用原文两条小弧估计
 
@@ -99,7 +99,7 @@ $$
    \ll_{A,k,C} NL^{-A}\big(H E_k(\mathcal M)\big)^{1/(2k)} .} \tag{3}
 $$
 
-这一步把[平方位移筛的全圆论证](../assets/SQUARE-SHIFT-SIEVE.md)改为 (2) 的局部平方积分。
+这一步把平方位移筛的全圆论证改为 (2) 的局部平方积分。
 
 对每个输出选模至多 1 的复数 $u_i$ 吸收相位，置 $T(\xi)=\sum_i u_i e^{-2\pi i(M_i-N)\xi}$。由柯西和以 $|\widehat g|^2 d\xi$ 为测度的 Hölder，左端至多
 
@@ -142,7 +142,7 @@ $k=1$ 时即得 §1 第一项。这里没有调用针对零表示偶数的能量
 
 只需 $E_k(\mathcal M)\ll_d Y^{2k-d}(1+\log Y)^{O_d(1)}$ 对某个固定 $k$ 成立。把整列代进 (3)，利用 $H\asymp Y^d$，每个异常下标至少花费常数倍 $N/L$，就得到 §1 第二项。对只取偶数的子列，能量只会减小。
 
-**平方的短证明。** 对 $P(j)=2j^2$，由[平方位移能量 §2](../assets/SQUARE-SHIFT-ENERGY.md)的差分法，非零差 $(i-j)(i+j)$ 的重数不超过 $\tau(|i^2-j^2|)$。零差重数为 $Y$。故
+**平方的短证明。** 对 $P(j)=2j^2$，由平方位移能量 §2的差分法，非零差 $(i-j)(i+j)$ 的重数不超过 $\tau(|i^2-j^2|)$。零差重数为 $Y$。故
 
 $$
 E_2\ll Y^2+\sum_{n\le Y^2}\tau(n)^2\ll Y^2(1+\log Y)^3 .

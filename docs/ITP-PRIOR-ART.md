@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../README.md) · [总索引](README.md) · [专题综述与选题](contents/overview.md)
 
-2026-12-15 · 用于 ITP 选题和作者核对 · [项目拆题记录](worklog/2026-12-12-faster-uniform-bit-race.md) · [研究台原题](https://www.goldbach.tech/problems/prime-certificates/api/task?lemma=L-prime-certificates-faster-uniform-bit-race)
+2026-12-15 · 用于 ITP 选题和作者核对 · [研究台原题](https://www.goldbach.tech/problems/prime-certificates/api/task?lemma=L-prime-certificates-faster-uniform-bit-race)
 
 ## 一、哪些主张经得起查重
 
@@ -50,7 +50,7 @@
 | 可复核公开版本 | 和本地版本的关系 |
 | --- | --- |
 | [统一多项式程序对，12 月 12 日](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/2b9d6cbc9a997d041c08d15319cf00d916f06488) | 与主库 原版本 的入口 原版本 和 23 个辅助文件的子树 原版本 相同。汇编版同名入口未变，辅助目录换成了本地 原版本 的 26 文件版 原版本。原公开版本的核验记录不能自动覆盖优化版 |
-| [Lucas 共享幂，12 月 12 日](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/6350cdb66ab5564ea282f7a1b9737e0ddf17cac0) | 主库 原版本、研究台公开文件、汇编版 `UpperLucasSharedPowers.lean` 均为 原版本。详见[原始工作记录](worklog/2026-12-12-lucas-shared-powers.md) |
+| [Lucas 共享幂，12 月 12 日](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/6350cdb66ab5564ea282f7a1b9737e0ddf17cac0) | 主库 原版本、研究台公开文件、汇编版 `UpperLucasSharedPowers.lean` 均为 原版本。详见原始工作记录 |
 
 两笔公开记录均署名 ，可用于说明已有工作和复用范围。研究台公开文件、同源镜像、改写导入路径和后续论文的贡献应分别交代。Git 作者日期、平台收录日期和首次可公开获取的时间也应分列。
 
@@ -122,17 +122,17 @@ $U,V$ 是题设两类最低费用。$G$ 计入全部失败重试，$v$ 计到首
 
 ### 光滑余因子与连续模平方
 
-[第 5.2–5.3 节原始笔记](worklog/2026-12-14-lucas-blend.md)明确借用了 [Caruso 等的 $p$ 进分段和二分求和](https://arxiv.org/abs/2106.09315)。还有 [FLINT 算法手册](https://flintlib.org/doc/algorithms/p-adic/exp-log.html)可对照。值得分别评估的内容是二次代数中的转移、精度选择和双栈排程。
+第 5.2–5.3 节原始笔记明确借用了 [Caruso 等的 $p$ 进分段和二分求和](https://arxiv.org/abs/2106.09315)。还有 [FLINT 算法手册](https://flintlib.org/doc/algorithms/p-adic/exp-log.html)可对照。值得分别评估的内容是二次代数中的转移、精度选择和双栈排程。
 
 原文是纸面排程加算术回归。令 $R$ 为模数除尽所有不超过 $b$ 的素因子后的余数，$r=\lceil\log_2 R\rceil$。对 $d=O(b)$，原文给出 $O(b^2\log(b+1)+dr^2)$。当 $d=\Theta(b)$ 且 $r=o(b)$ 时可推出次三次上界。大素数输入上 $r=b$，同一估计仍是三次。不要将这条估计列成全输入的次三次 Lean 定理。
 
 ### 光滑移位素数与快速位运算
 
-[12 月 15 日的解析附录](worklog/2026-12-15-screen-shift.md)针对固定 $\beta>(3/8)e^{-5/16}$ 给出 $P^+(p-1)\le Y^\beta$ 的区间正比例下界，并附加多个小因子的条件。它使用 [Pascadi 的分布结果](https://arxiv.org/abs/2505.00653)，另列 [Lichtman 的门槛](https://arxiv.org/abs/2211.09641)作比较。
+12 月 15 日的解析附录针对固定 $\beta>(3/8)e^{-5/16}$ 给出 $P^+(p-1)\le Y^\beta$ 的区间正比例下界，并附加多个小因子的条件。它使用 [Pascadi 的分布结果](https://arxiv.org/abs/2505.00653)，另列 [Lichtman 的门槛](https://arxiv.org/abs/2211.09641)作比较。
 
 另有直接影响优先权的公开手稿。OpenAI 标注日期为 2026-09-24 的[第 011 族引言及具体公式](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Poisson-Dirichlet-Law-for-Prime-Predecessors-September-24-2026/build/sections/01-introduction.tex#L78-L112)声称对每个固定 $u\ge1$ 都有 $\#\{p\le x:P^+(p-1)\le x^{1/u}\}\sim\pi(x)\rho(u)$。若采用该结果，取 $u=1/\beta$（$0<\beta\le1$），在 $Y$ 和 $Y/2$ 两端按同一阈值 $Y^\beta$ 作差，主项为 $\rho(1/\beta)Y/(2\log Y)$。下端的尺度常数可用略微增减的固定指数和 Dickman 函数的连续性处理。**单独的正比例结论已经有更强的公开主张。** 本轮未独立核验该手稿的证明。附加小因子条件也应与它的联合分布结论逐项比较，尚不能据此主张独创。
 
-可以另行考察项目避开完整极限定律的推导和对算法的作用。[统一制证报告](worklog/2026-12-15-screen-order.md)中的约 $3.13718$ 是另一种快速位运算模型下的纸面指数，仍需独立复核。它不提供本题两台固定双栈机的严格时钟。
+可以另行考察项目避开完整极限定律的推导和对算法的作用。统一制证报告中的约 $3.13718$ 是另一种快速位运算模型下的纸面指数，仍需独立复核。它不提供本题两台固定双栈机的严格时钟。
 
 ## 六、复查范围和限制
 

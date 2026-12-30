@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-17 · [猜想档案](../conjectures/C0007.md) · [猜想索引](../conjectures/README.md) · [原有分段归约](C0007-ATG.md)
+2026-12-17 · [原有分段归约](C0007-ATG.md)
 
 **最先读两处。** Grenié、Molteni、Perelli 第 2 节式 (2) 适合在固定偶数内对块求平均。Matomäki 等人的定理 1.1(ii) 可用于估计足够长的短段内有多少个目标偶数可能例外。下文式 (13) 引自论文，式 (14) 至 (18) 是本项目的纸面推导，其中 (16) 是尚未证明的目标。这些推导尚未独立复核或形式化。文献原定理没有直接讨论 C0007。
 
@@ -13,7 +13,7 @@
 
 ## 1. 比较的是同一项配对量
 
-以下沿用 [C0007 式 (2)、(4)、(5)](../conjectures/C0007.md)。$M$ 为偶数，$L=\log M$，$I_M=[M/4,3M/4]\cap\mathbb Z$，$N=|I_M|$。从最左整数起按 $H=\lfloor\sqrt M\rfloor$ 连续分块，末块保留，再按模 35 分成格子 $B$。若其余类 $a$ 满足 $(a(M-a),35)=1$，称为可用格子，组成 $\mathcal B$。令
+以下沿用 C0007 式 (2)、(4)、(5)。$M$ 为偶数，$L=\log M$，$I_M=[M/4,3M/4]\cap\mathbb Z$，$N=|I_M|$。从最左整数起按 $H=\lfloor\sqrt M\rfloor$ 连续分块，末块保留，再按模 35 分成格子 $B$。若其余类 $a$ 满足 $(a(M-a),35)=1$，称为可用格子，组成 $\mathcal B$。令
 
 $$
 \begin{aligned}
@@ -140,7 +140,7 @@ $$
 \ll_{D,\eta} h\mathcal L^{-D}.
 $$
 
-再加 $n\equiv a\bmod 35$ 的限制同样成立，可由模 35 的有限傅里叶展开直接推出。这里用的是真正的 $\Lambda$ 项，区别于[此前短区间笔记](../assets/SHORT-REFLECTION-BOXES.md)中的莫比乌斯用途。
+再加 $n\equiv a\bmod 35$ 的限制同样成立，可由模 35 的有限傅里叶展开直接推出。这里用的是真正的 $\Lambda$ 项，区别于此前短区间笔记中的莫比乌斯用途。
 
 ### 3.2 把短段的傅里叶估计转为格子误差
 
@@ -221,7 +221,7 @@ $$
 
 ### 4.2 怎样处理零点和孤立例外
 
-- Li、Liu，[《A conditional proof of the Goldbach conjecture》§1.3](https://hexagonmath.org/pdf/2612.01076v1#page=5)。作者在 GRH 下把固定光滑权重的渐近式与特定的零点对条件 PC 联系起来。对模 $M$ 的奇特征，内层配对的是同一个诱导本原 $L$ 函数的零点，外层再平均特征。权重支撑在 $[1/3,2/3]$。它解释了应如何把目标 $M$ 写进相位。单独的 $\zeta$ 零点间距统计不提供这一信息。PC 仍需证明，文中另一充分条件 S 也属额外输入。固定光滑权重的误差不能直接用于随 $M$ 变化的格子并。参见[项目此前的零点对笔记](../assets/ZERO-PAIR-INFORMATION.md)。
+- Li、Liu，[《A conditional proof of the Goldbach conjecture》§1.3](https://hexagonmath.org/pdf/2612.01076v1#page=5)。作者在 GRH 下把固定光滑权重的渐近式与特定的零点对条件 PC 联系起来。对模 $M$ 的奇特征，内层配对的是同一个诱导本原 $L$ 函数的零点，外层再平均特征。权重支撑在 $[1/3,2/3]$。它解释了应如何把目标 $M$ 写进相位。单独的 $\zeta$ 零点间距统计不提供这一信息。PC 仍需证明，文中另一充分条件 S 也属额外输入。固定光滑权重的误差不能直接用于随 $M$ 变化的格子并。参见项目此前的零点对笔记。
 - Akeno，[《On the level of distribution of Goldbach primes and its applications》定理 1.1](https://arxiv.org/pdf/2606.29559v2#page=3)。在几乎所有目标上允许余类随目标改变，模数平均到 $X^\theta$，$\theta<1/6$。取模 35 时，局部可用余类数恰为 $u$。这提供了对照，仍须处理随 $M$ 缩窄的块和例外。
 - Aquila，[《Additive energy and the exceptional set in Goldbach’s problem》](https://hexagonmath.org/pdf/2611.01316v2#page=1)。在 GRH 下研究没有任何素数分拆的例外集合，给子集的加法能量作下界。移植前先核查其步骤是否只用总亏损，还是用了每个分拆均不存在。C0007 的坏目标可以有很多分拆，且最坏格子集随目标变化。这是移植时必须补的论证。
 

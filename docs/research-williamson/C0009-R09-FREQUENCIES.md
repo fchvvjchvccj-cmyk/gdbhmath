@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [共同整除与素数间隔](../contents/research-williamson.md)
 
-2026-12-25 · [分工](C0009-ROUND09.md) · [比较基线 88d99e6bd](C0009-R08-REVIEW.md) · 本组核验源码 · [C0009](../conjectures/C0009.md) · [C0010](../conjectures/C0010.md)
+2026-12-25 · [分工](C0009-ROUND09.md) · [比较基线 88d99e6bd](C0009-R08-REVIEW.md) · 本组核验源码
 
 **定理一（纸面证明，逐目标）。** 设 $P\ge74$ 为素数，$N>P$ 为指定偶数，$I$ 为 $[3,P]$ 中所有奇素数，$x_i=N-i$。令 $L=\log P,\ u=\log L,\ K=(\log N)/L,\ M=P/L$，取自然对数。下表任一行均保证超过 $M/40000$ 个素数 $0.996P<q<P$ 各自满足
 

@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D05　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-27 · [C0019 冻结题](../conjectures/C0019.md) · [单侧判据](C0019-PARITY.md) · [移动表和更强的纸面结论](C0019-RARE.md) · [本地核验](../worklog/2026-12-26-rough-parity.md)
+2026-12-27 · [单侧判据](C0019-PARITY.md) · [移动表和更强的纸面结论](C0019-RARE.md)
 
 [另一种两侧比较](C0019-TENSOR.md)将纸面例外指数降到任意 $\theta>1/5$。其中的核与有限推论已单独重放，解析输入仍在纸面，本篇不使用它们。
 
@@ -42,7 +42,7 @@ $$
 
 在这个方向，高次素数幂不必单独扣除。**先证 (2) 再交换模型**，下文的 $G_X$ 可以变号。
 
-采用与 [C0016](../conjectures/C0016.md) 相同的模型，
+采用与 C0016 相同的模型，
 
 $$
 A_d=d\sum_{\substack{r\le Q\\ d\mid r}}\frac{\mu(r)\mu(r/d)}{\varphi(r)},\qquad

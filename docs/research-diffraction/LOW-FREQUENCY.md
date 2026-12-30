@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [衍射、频谱与临界距离](../contents/research-diffraction.md)
 
-[索引](README.md) · [首轮存在性界](DIAGONAL-BISPECTRUM.md) · [几何标准案例](../research-geometry/BENCHMARKS.md) · [区间查询成本](../assets/POSITION-FINITE-CERTIFICATES.md) · 有限核验脚本
+[索引](README.md) · [首轮存在性界](DIAGONAL-BISPECTRUM.md) · [几何标准案例](../research-geometry/BENCHMARKS.md) · 有限核验脚本
 
 2026-12-16。第 1、2、4 节是 B 类纸面证明。第 3 节是可复核的有限枚举及定点误差证明，未做 Lean 验证。以下的频率都作用在**补数位置** $q$。$I(\alpha)=|F(\alpha)|^2$，$D(\alpha)=F(\alpha)^2\overline{F(2\alpha)}$。阳性指所选八行中至少有一个素数。没有拿一个反射端点子集的标签替代哥德巴赫命题。
 

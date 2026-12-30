@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D51　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 长段证书 · 短段证书 · 有理复核 · [记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · 长段证书 · 短段证书 · 有理复核
 
 **所用前提。** 沿用[短区间与等和关系 §3–4](C0019-BRIDGE.md)的项目狄利克雷零点条件、Andrew D. Droll 的[详细证明 v0.2.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/goldbach-exceptional-set-detailed-proofs.tex)（[CC BY 4.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/README.md)）中的整侧、模式与能量估计，以及 Yafu Wang [定理 1.3(b)](https://hexagonmath.org/pdf/2612.00686v1#page=6)。本篇增加 Wang [命题 5.2，式 (5.3)–(5.4)](https://hexagonmath.org/pdf/2612.00686v1#page=22)。下文把这些解析结论作为输入。两份整数证书只涉及其中的有限比较。没有直接套用关于哥德巴赫无表示者的结论。
 

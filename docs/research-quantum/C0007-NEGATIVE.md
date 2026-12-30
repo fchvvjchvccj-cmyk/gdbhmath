@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-18 · 第一方向 · [档案](../conjectures/C0007.md) · [合数反射](C0007-COMPOSITE.md) · [跨块读数](C0007-BLOCKS.md) · 本机复核
+2026-12-18 · 第一方向 · [合数反射](C0007-COMPOSITE.md) · [跨块读数](C0007-BLOCKS.md) · 本机复核
 
 以下是逐偶数的纸面推导。没有假设两个合数的因子独立。第 1 节复核已有归约，第 2 至 7 节给出新推导，第 8 节记录文献和有限核验。算术部分不使用 RH 或 GRH。只在把 $D_\Lambda$ 换回 $D_\gamma$ 时沿用档案的 RH 前提。没有证明 C0007。
 
@@ -92,7 +92,7 @@ S_0=\frac{c^2}{2}\frac34\frac{181}{189}=\frac{31675}{10368}>3.05,\qquad
  S\asymp M/\varphi(M)\ll 1+\log L .
 $$
 
-后两界由 Euler 因子和 Mertens 定理（在 $L$ 处分开）得到。$u$ 为可用余类数。由[档案式 (5)](../conjectures/C0007.md)、取正部的稳定性，
+后两界由 Euler 因子和 Mertens 定理（在 $L$ 处分开）得到。$u$ 为可用余类数。由档案式 (5)、取正部的稳定性，
 
 $$
 D_\Lambda=\frac{11(48-2u)}{840}

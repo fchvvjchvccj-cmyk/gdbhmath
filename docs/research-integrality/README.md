@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [整数可实现性与离散障碍](../contents/research-integrality.md)
 
-第六方向 · 第十一轮 · 2026-12-17 · [第十一轮核验](C0006-D11.md) · [第十轮核验](C0006-D10-VERIFY.md) · [第九轮核验](C0006-D-VERIFY.md) · [第八轮核验](D6-VERIFY.md) · [第五轮核验](ROUND5-VERIFY.md) · [第四轮核验](ROUND4-VERIFY.md) · [第三轮核验](ROUND3-VERIFY.md) · [第二轮核验](ROUND2-VERIFY.md) · [首轮核验](VERIFY.md)
+第六方向 · 第十一轮 · 2026-12-17 · [第十一轮核验](C0006-D11.md) · [第十轮核验](C0006-D10-VERIFY.md) · [第九轮核验](C0006-D-VERIFY.md) · [第八轮核验](D6-VERIFY.md) · [第五轮核验](ROUND5-VERIFY.md) · [第四轮核验](ROUND4-VERIFY.md) · [第三轮核验](ROUND3-VERIFY.md) · [第二轮核验](ROUND2-VERIFY.md)
 
 ## 2026-12-18 · C0007 第四方向
 
@@ -25,7 +25,7 @@
 
 ## 第九轮 D 组 · C0006 的真表与整数替代表
 
-[双步长结果与证明](C0006-D.md)覆盖 131651 个真表目标，逐目标对所有实频率通过。整数模型中，4096 的真 $Y_8$ 允许同一比较位下的相反唯一安全步长，也允许双失败。未解决[真表渐近猜想](../conjectures/C0006.md)。
+[双步长结果与证明](C0006-D.md)覆盖 131651 个真表目标，逐目标对所有实频率通过。整数模型中，4096 的真 $Y_8$ 允许同一比较位下的相反唯一安全步长，也允许双失败。未解决真表渐近猜想。
 
 * [复现与误差界](C0006-D-VERIFY.md)、本机总核验
 * 真表扫描、极值提取、全频上界，对应统计、关键真表、全频证书
@@ -33,7 +33,7 @@
 
 ## 第八轮 · C0005 的整数候选模型
 
-在 $M=262144$ 的逐块模 3 需求下，两表量化至 16 位仍相同，共同预测器的最坏加权准确率小于 51.9374%。在 $M=16384$，真表与单次交换的反号碰撞最迟到 21 位。这里采用[共用有限规则](../research-quantum/SPECTRAL-SIGN-ROUND.md)的对数傅里叶和，未推翻[真实谱恢复草案](../conjectures/C0005.md)。
+在 $M=262144$ 的逐块模 3 需求下，两表量化至 16 位仍相同，共同预测器的最坏加权准确率小于 51.9374%。在 $M=16384$，真表与单次交换的反号碰撞最迟到 21 位。这里采用[共用有限规则](../research-quantum/SPECTRAL-SIGN-ROUND.md)的对数傅里叶和，未推翻真实谱恢复草案。
 
 * [反例、评分上界、精度门槛与离散规划](D6-SIGN.md) 和 [复现说明](D6-VERIFY.md)
 * [整数数值恢复的无限族下界及连续权精确观测](D6-INFINITE.md)，反号比值趋零仍缺中心估计
@@ -111,7 +111,7 @@ RoundThree.lean 以明确给出的输入为前提核验 18 个推断。复现程
 | B | [分区、有限域与稀疏分桶](PARITY-PARTITIONS.md) | 已知前缀时能优化。对数位保证需稀疏承诺 |
 | C | 六个 Lean 引理 | 仅型表、度数和奇偶推断，未覆盖算术支撑构造 |
 | D | [反射残差的条件性下界](ANALYTIC-BRIDGE.md) | 缺少不预知素数位置的独立算术供给 |
-| E | 搜索及精确审计 | 两个支撑、分段小例、两份万亿级交换，见[运行记录](VERIFY.md) |
+| E | 搜索及精确审计 | 两个支撑、分段小例、两份万亿级交换，见运行记录 |
 | F | [分别验小模数、只用原读数加一元二阶矩](COUNTEREXAMPLES.md) | 各自有严格反例，不能外推到全部联合矩 |
 
 ## 交叉核对与长期同步
@@ -120,7 +120,7 @@ RoundThree.lean 以明确给出的输入为前提核验 18 个推断。复现程
 
 * 量子相位的[阈值矩阵](../research-quantum/PHASE-MATRIX.md)将指定高端组合化为 $P-D_4$。七行交换没有四因子，故无法保持这一读数。
 * 联合筛法的[真实交换](../research-quantum/CROSS-PAIR-MODULUS.md)和[互补边](../research-quantum/CROSS-PAIR-SUPPLY.md)要求区分模数上限、前缀数和许可边。首轮对两份 46 行交换补测二阶矩和强度。
-* 素数信息下限的[判存与计数分离](../assets/ZERO-DECISION.md)及[局部矩交换](../assets/ZERO-MOMENT-ARMS.md)使用不同的矩。七行反例只针对本文明列的一元矩。
+* 素数信息下限的判存与计数分离及局部矩交换使用不同的矩。七行反例只针对本文明列的一元矩。
 * 信息几何已有[788250](../research-geometry/ODD.md)、[分量取整](../research-geometry/EDGE-LIFT.md)和[单前缀误差界](../research-geometry/ONE-PREFIX.md)。本轮扩展到经中心连通的奇块，未解决单左前缀精确恢复。
 * 晶体衍射的[低频证书](../research-diffraction/LOW-FREQUENCY.md)覆盖特定报告的全零侧。本文 $1/5$ 频率仅比较指定输入对。参考波主项与实残差按[原文](../research-diffraction/ARITHMETIC-BISPECTRUM.md)区分。
 * 跨学科整理已有[空行恒等式](../cross-field/ISOTOPE-SIEVE.md)。本轮从其分类出发复核模 2 推论，将两个空段和重底数修正换成二阶混合量。

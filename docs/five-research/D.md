@@ -1,8 +1,8 @@
 # D　五次方根筛与奇偶性
 
-整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [第四版目录](README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [专题导读](README.md)
 
-[分册目录](README.md) · [新增和修订](changes.md) · [基础模型和历版推导](D-models.md)
+[分册目录](README.md) · [编号说明](changes.md) · [基础模型和历版推导](D-models.md)
 
 ## 从全表切到筛后子表时缺什么
 
@@ -10,11 +10,11 @@
 
 设全表为 $T$，原筛留下的行为 $S\subseteq T$。即使已知 $\left|\sum_{t\in T}\lambda(q_t)\right|=o(|T|)$，也不能仅由此推出 $\left|\sum_{t\in S}\lambda(q_t)\right|=o(|S|)$。尤其当组内没有隐藏因子时，全部符号可直接判定。引用这两篇时应保留筛选范围和误差归一化的分母。
 
-[D113](../research-quantum/C0019-SPLICE.md) 的无限替代表允许合数。它能检验某组区间与相位估计是否足够，不能作为真实素数分拆的反例。C0019 的逐偶数缺口见 [D01](../conjectures/C0019.md)。
+[D113](../research-quantum/C0019-SPLICE.md) 的无限替代表允许合数。它能检验某组区间与相位估计是否足够，不能作为真实素数分拆的反例。逐偶数的真实素数分拆仍有缺口，见[模型说明](D-models.md)。
 
 ## 分篇索引
 
-本卷共 115 篇。点击篇名查看完整证明、假设或算例。
+本卷收录 111 篇，沿用 D05 至 D115 的编号。点击篇名查看完整证明、假设或算例。
 
 ### 本版新增
 
@@ -28,10 +28,6 @@
 
 | 编号 | 研究文稿 | 版本 |
 | --- | --- | --- |
-| D01 | [C0019　五次方根筛后补数的刘维尔和](../conjectures/C0019.md) | 修订 |
-| D02 | [C0020　平方根以下的筛前莫比乌斯和单侧界](../conjectures/C0020.md) | 沿用 |
-| D03 | [C0021　九次方根以上的中央合数对计数](../conjectures/C0021.md) | 沿用 |
-| D04 | [筛后补数的重数、奇偶与两因子计数](../assets/ROUGH-PARITY.md) | 沿用 |
 | D05 | [真素数全集的 $0.36$ 界及其 Lean 证明](../research-quantum/C0019-LEAN.md) | 沿用 |
 | D06 | [五次方根筛的区间转移与例外偶数](../research-quantum/C0019-TRANSFER.md) | 沿用 |
 | D07 | [真实五次方根筛的移动权重与三分之一例外指数](../research-quantum/C0019-RARE.md) | 沿用 |

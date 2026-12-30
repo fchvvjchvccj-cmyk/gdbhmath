@@ -1,6 +1,6 @@
 # 怎样判断一条结论可以用在哪里
 
-整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [第四版目录](README.md)
+整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [专题导读](README.md)
 
 [分册目录](README.md) · [验收命题](verified.md)
 

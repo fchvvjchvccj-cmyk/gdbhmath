@@ -20,8 +20,8 @@
 | [B3a3](RESEARCH-TOPICS.md) | SSR 64 | R · 48 | 175 | 73 | 1 | 5 | 按冲突坐标的出现次数构造击中集 |
 | [B3b5](RESEARCH-TOPICS.md) | SSR 64 | R · 49 | 177 | 74 | 1 | 5 | 按冲突坐标的出现次数构造击中集 |
 
-- **L3a、L3c** 共用[统一解码 L3](https://www.goldbach.tech/api/v1/tasks/L-sample-compression-linear-decoder-rounding)和无冲突消息分配两道下游。可先用[关联权重与代表分配](assets/INCIDENCE-PRICES.md)检查给定解码表。L3a 的主要缺口是同时控制全部漏样本子族，L3c 则要消除长度信息。[Zhou、Rong、Lin 的样本压缩论文](https://arxiv.org/abs/2612.25653)讨论相关的 Hall 匹配和跨长度解码，不能据此判定题面已解。
-- **B3a1、B3a2、B3b4** 可以把[条件编码](assets/BAND-ENTROPY.md)里的概率求和改为对标签随机补全。**B3a3、B3b5** 可共用[按出现次数分层的击中集计数](assets/LAYERED-HITTING.md)。这五题均由[唯一对手排除 B3](https://www.goldbach.tech/api/v1/tasks/L-sample-compression-unique-opponent-exclusion)直接列为前提，后续依次为极小亏缺族排除、局部相容、定长见证、折扣覆盖、联合预算。每一步还要检查其他前提。
+- **L3a、L3c** 共用[统一解码 L3](https://www.goldbach.tech/api/v1/tasks/L-sample-compression-linear-decoder-rounding)和无冲突消息分配两道下游。可先用关联权重与代表分配检查给定解码表。L3a 的主要缺口是同时控制全部漏样本子族，L3c 则要消除长度信息。[Zhou、Rong、Lin 的样本压缩论文](https://arxiv.org/abs/2612.25653)讨论相关的 Hall 匹配和跨长度解码，不能据此判定题面已解。
+- **B3a1、B3a2、B3b4** 可以把条件编码里的概率求和改为对标签随机补全。**B3a3、B3b5** 可共用按出现次数分层的击中集计数。这五题均由[唯一对手排除 B3](https://www.goldbach.tech/api/v1/tasks/L-sample-compression-unique-opponent-exclusion)直接列为前提，后续依次为极小亏缺族排除、局部相容、定长见证、折扣覆盖、联合预算。每一步还要检查其他前提。
 
 全站额外分页遇到限流，未完成全站依赖普查。逐题核对原册 172 道题，L3 因依赖未齐移除。新增 7 道后全册 178 道，技巧题 63 道，预估 SR 30 道、SSR 25 道、UR 8 道。积分取自 00:31 新题详情。
 
@@ -65,7 +65,7 @@ Node.js 24.19.0 驱动 Chrome 离线测试，覆盖 7 种宽度、简称查找�
 | [A005809](RESEARCH-TOPICS.md) | SR 54 | 1472 | D4 · 74 | 用进位次数筛除合数 |
 | [A238224](RESEARCH-TOPICS.md) | SR 54 | 6509 | D4 · 75 | 把整除写成连续区间计数的余数条件 |
 
-先试 A002893 的二幂次数和 A084923 的有限增长段。想复用本地材料，可以对照[考拉兹逆像笔记](worklog/2026-12-26-collatz-bias.md)理解首次到达题的奇偶路径。该笔记没有给出原题所需的统一上界。
+先试 A002893 的二幂次数和 A084923 的有限增长段。想复用本地材料，可以对照考拉兹逆像笔记理解首次到达题的奇偶路径。该笔记没有给出原题所需的统一上界。
 
 原册 153 道逐题复核时仍可接，候选中的 A085044、A393710 已证明，未加入网页。全册现有 163 道，含未解候选 94 道、站外已解且站内可接 1 道、待复核 68 道。[技巧题](RESEARCH-TOPICS.md)共 48 道，其中预估 SR 27 道、SSR 14 道、UR 7 道。点击题号或在首页搜索完整任务 ID 可直达详情。
 

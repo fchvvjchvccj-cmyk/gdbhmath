@@ -67,7 +67,7 @@ $$
 
 其中 $A_d$ 数 $d$ 整除相应多项式的格点，误差中已允许 $d^2$ 个类。
 
-选 $D=\lfloor H^\theta\rfloor$，$0<\theta<\min(1/20,\epsilon/10)$。用[Selberg 平方权的有限对角化](../assets/SIEVE-OVERLAP.md)，筛去所有 $\ell\le D$，主量除以
+选 $D=\lfloor H^\theta\rfloor$，$0<\theta<\min(1/20,\epsilon/10)$。用Selberg 平方权的有限对角化，筛去所有 $\ell\le D$，主量除以
 
 $$
 \mathcal G(D)=\sum_{d\le D}\mu^2(d)\prod_{\ell\mid d}

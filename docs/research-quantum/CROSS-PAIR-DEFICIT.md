@@ -2,9 +2,9 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-16 · [总表](CROSS-PAIRS.md) · [四段偏差](CROSS-PAIR-STRIPS.md) · [原临界缺额](../assets/ZERO-REFLECTED-MARGINS.md) · [三种边际](CROSS-PAIR-THREE-MARGINS.md)
+2026-12-16 · [总表](CROSS-PAIRS.md) · [四段偏差](CROSS-PAIR-STRIPS.md) · [三种边际](CROSS-PAIR-THREE-MARGINS.md)
 
-本篇为无条件纸面推导。把[信息下限方向第 3 节](../assets/ZERO-REFLECTED-MARGINS.md)的临界库存差改写为只需合数的两项误差。逐个偶数的充分条件和几乎所有偶数的证明分开。全篇的 $n=M-q$ 在 $(.30M,.40M]$。不预置其中任何素数的位置或与 $q$ 的配对数量。
+本篇为无条件纸面推导。把信息下限方向第 3 节的临界库存差改写为只需合数的两项误差。逐个偶数的充分条件和几乎所有偶数的证明分开。全篇的 $n=M-q$ 在 $(.30M,.40M]$。不预置其中任何素数的位置或与 $q$ 的配对数量。
 
 ## 1. 把总库存降到可独立估计的筛限
 
@@ -127,7 +127,7 @@ $$
 
 **转移。** 用[局部平均度数第 1 节](CROSS-PAIR-LOCALIZATION.md)的圆法，$q$ 侧照旧分有界个素数坐标。反射端 $f_y$ 是 0–1 权，小弧的 Bessel 上界逐字适用。大弧用 (6)，连续密度有界变差，因 $R(u)$ 单调且 $R(u)=O(u)$。把 $y$ 与两个窗口边界冻结到相对间距 $\log^{-P}X$ 的网格。改变 $y$ 的一格所涉及的整数至多 $O(X\log^{-P}X+X/y)$，由过线因子的倍数界。连续密度用 $R'(u)=\omega_{\rm B}(u-1)$ 有界得到相同所需精度。先选 $P$ 再提高固定格的对数精度。由此得 (5)。全程没有使用真反射素数的供应渐近式。
 
-代回 (1)–(2)，$N_\square-C_Z\sim\kappa\mu_I T_E/L$。要求平方自由只改 $O(M/Z)$ 行。在[原双边际定理](../assets/ZERO-REFLECTED-MARGINS.md)的整数流条件下，$H_{\gamma_*}$ 与这个较小库存至多差 $O_A(M/L^A)$ 行，故独立复得
+代回 (1)–(2)，$N_\square-C_Z\sim\kappa\mu_I T_E/L$。要求平方自由只改 $O(M/Z)$ 行。在原双边际定理的整数流条件下，$H_{\gamma_*}$ 与这个较小库存至多差 $O_A(M/L^A)$ 行，故独立复得
 
 $$
 N_\square-H_{\gamma_*}\sim\kappa\mu_I T_E/L .

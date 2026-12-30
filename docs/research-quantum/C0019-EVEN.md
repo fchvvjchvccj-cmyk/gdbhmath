@@ -2,13 +2,13 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D72　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 整数复核 · 有限引理 · [工作记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · 整数复核 · 有限引理
 
 **结论。** 取充分大的偶数，若原表 $3125J>1249S$，只保留两头都是偶数枚素因子的合数，用下面的固定规则计分，则相对通常参照要少 **10.417% 以上**。只取右端为二因子数也要少 **7.91% 以上**。这两个下偏缺一不可。左端权有正有负，分数不足不代表配对数不足。这里仍没证明这些下偏不可能。
 
 还给出更一般的逐数转移。原表的四个读数可以在误差趋于零的意义下全部用合数配对写出。还原第三层时要允许一端有三枚素因子。右侧留下一枚自由素数时，各个乘数可各选许多互不相交的区间，结论见 §2。
 
-**来源及范围。** 权取自 Muhamad Wakid 的 [Signed Composite Correlations and the Parity Problem in Binary Goldbach，式 (4)–(6)](https://hexagonmath.org/pdf/2612.07344v1#page=2)，除以各自的对数。原文已有光滑窗、互素限制下的双素数转移及[分离一枚素数的估计](https://hexagonmath.org/pdf/2612.07344v1#page=3)。本篇沿用其[小因子分离和 Plancherel 方法](https://hexagonmath.org/pdf/2612.07344v1#page=6)。本地起点是[半约数](../assets/HALF-DIVISORS.md)、[双列合数](C0019-COMPOSITE.md)、[任意选乘数](C0019-FIBERS.md)和[区间变化](../assets/OPENAI-VARIATION.md)。
+**来源及范围。** 权取自 Muhamad Wakid 的 [Signed Composite Correlations and the Parity Problem in Binary Goldbach，式 (4)–(6)](https://hexagonmath.org/pdf/2612.07344v1#page=2)，除以各自的对数。原文已有光滑窗、互素限制下的双素数转移及[分离一枚素数的估计](https://hexagonmath.org/pdf/2612.07344v1#page=3)。本篇沿用其[小因子分离和 Plancherel 方法](https://hexagonmath.org/pdf/2612.07344v1#page=6)。本地起点是半约数、[双列合数](C0019-COMPOSITE.md)、[任意选乘数](C0019-FIBERS.md)和区间变化。
 
 为适配原题，下面直接在中央开区间、原来的无对数素数权和全部整数对上证明所需版本。给中央窄带单列加一次素因子个数权，把有约数落入窄带的条件保留到最后。双列同时落入窄带时两侧的附加权互相抵消。分段估计允许每个乘数独立选择区间族。本篇推导为纸面证明，不假设项目的零点条件或 KC 双线性命题，不作优先权主张。
 

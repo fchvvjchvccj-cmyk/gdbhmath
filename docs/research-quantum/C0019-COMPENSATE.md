@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D38　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · [上轮](C0019-UNIT.md) · 计算 · Lean · [复算记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · [上轮](C0019-UNIT.md) · 计算 · Lean
 
 **结论。** 假如某个充分大的偶数 $N$ 有 $J>.39968S$，可以只看两端都是合数的配对，找到四个互不重叠的集合 $X_0,X_1,Y_0,Y_1$。记 $n_{ij}$ 为 $m\in X_i,\ N-m\in Y_j$ 的实际行数，每行计一次。下面两套有限选组规则分别给出
 

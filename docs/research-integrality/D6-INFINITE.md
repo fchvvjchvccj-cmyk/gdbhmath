@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [整数可实现性与离散障碍](../contents/research-integrality.md)
 
-2026-12-17 · [共用模型](../research-quantum/SPECTRAL-SIGN-ROUND.md) · [有限反例与准确率](D6-SIGN.md) · [C0005](../conjectures/C0005.md)
+2026-12-17 · [共用模型](../research-quantum/SPECTRAL-SIGN-ROUND.md) · [有限反例与准确率](D6-SIGN.md)
 
 **整数候选模型，纸面证明。** 对每个充分大的 $M=4^k$，固定 $b=8$，有两张合法表给出完全相同的 $Y_b$，而
 

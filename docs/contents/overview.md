@@ -1,6 +1,6 @@
 # 专题综述与选题 · 逐篇索引
 
-**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [分册目录](../five-research/README.md)
+**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [专题导读](../five-research/README.md)
 
 本栏收录 **27** 份文稿。点击篇名打开正文。
 
@@ -14,7 +14,6 @@
 | [数学资产投稿五档初筛](../MATH-ASSET-TIERS.md) | `MATH-ASSET-TIERS` | — |
 | [数学资产库](../MATH-ASSETS.md) | `MATH-ASSETS` | — |
 | [用现有数学资产挑选有奖金的公开题](../MATH-BOUNTIES.md) | `MATH-BOUNTIES` | — |
-| [公开悬赏选题用到的 426 篇数学笔记](../MATH-BOUNTY-NOTES.md) | `MATH-BOUNTY-NOTES` | — |
 | [类似哥德巴赫研究台的七个开放数学项目](../MATH-PROJECTS.md) | `MATH-PROJECTS` | — |
 | [算术张量几何与项目选题](../RESEARCH-ATG.md) | `RESEARCH-ATG` | — |
 | [两端同时移动时，分组可行性的精确门槛](../RESEARCH-BOTH-ENDS.md) | `RESEARCH-BOTH-ENDS` | — |

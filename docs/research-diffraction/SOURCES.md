@@ -54,7 +54,7 @@
 
 ## 6. 第二轮补充
 
-- [Tao，讲义 2 推论 39](https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/) 的经典素数定理余项足够得到[临界带第 2 节](CRITICAL-BAND.md)的余弦和估计。所用 Mertens 和式和乘积上界也由该余项分部求和并展开对数得到。局部筛界使用[仓库内的有限证明](../assets/SIEVE-OVERLAP.md)。
+- [Tao，讲义 2 推论 39](https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/) 的经典素数定理余项足够得到[临界带第 2 节](CRITICAL-BAND.md)的余弦和估计。所用 Mertens 和式和乘积上界也由该余项分部求和并展开对数得到。局部筛界使用仓库内的有限证明。
 - [Granville、Koukoulopoulos、Maynard，Sieve weights and their smoothings](https://dms.umontreal.ca/~andrew/PDF/sieveweights.pdf) 与 [Indlekofer、Timofeev，Divisors of shifted primes](https://publi.math.unideb.hu/paper/775/download/10_5486_PMD_2002_2553.pdf) 提供截断约数和、平滑、移位素数分布的背景。上确界、固定截断以及取绝对值后再平均三种问题有区别。
 - [Aquila 预印本，定理 1，第 2 页](https://hexagonmath.org/pdf/2611.01098v1#page=2) 已写出每个偶数反射素数行的截断 Möbius 分数矩上界，$s=1$ 的节省指数约 $0.086071$。[临界带篇](CRITICAL-BAND.md) 给出不依赖该稿的较弱 $3/2-\sqrt2$ 指数，另证有界变差的 Ramanujan 分母窗转移。该预印本的匹配下界不用于本项目。
 - [Bettin、Chandee，定理 1](https://arxiv.org/pdf/1502.00769#page=2) 及[期刊版](https://www.sciencedirect.com/science/article/pii/S0001870815304965)。[两端参考波篇](REFLECTED-GRAM.md) 只用第三变量长度 1 的情形，保留大整数乘数损失。另参 [Lichtman，定理 1.7](https://arxiv.org/pdf/2309.08522#page=4)，其超平方根的素数分布结论对较大的剩余类仍要求三重良可分解权。本轮没有调用这种分布假设。
@@ -62,13 +62,13 @@
 
 ## 7. 第三轮补充
 
-- [Tao，讲义 2](https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/) 与[讲义 3](https://terrytao.wordpress.com/2015/01/10/254a-notes-3-the-large-sieve-and-the-bombieri-vinogradov-theorem/) 提供经典素数定理余项、Siegel–Walfisz、加法和乘法大筛、Bombieri–Vinogradov 的输入。[多尺度篇](MULTISCALE.md)在第二轮证明中保留粗糙变量的下限。[半素数篇](FACTOR-BUDGET.md)给出固定几何盒的两列大筛证明，筛常数使用[项目的 Selberg 权](../assets/SIEVE-OVERLAP.md)及文中局部密度计算。
+- [Tao，讲义 2](https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/) 与[讲义 3](https://terrytao.wordpress.com/2015/01/10/254a-notes-3-the-large-sieve-and-the-bombieri-vinogradov-theorem/) 提供经典素数定理余项、Siegel–Walfisz、加法和乘法大筛、Bombieri–Vinogradov 的输入。[多尺度篇](MULTISCALE.md)在第二轮证明中保留粗糙变量的下限。[半素数篇](FACTOR-BUDGET.md)给出固定几何盒的两列大筛证明，筛常数使用项目的 Selberg 权及文中局部密度计算。
 - [Granville–Shao，定理 1.1(b)](https://doi.org/10.1017/fms.2018.14) 是[联合筛法式 (2)](../research-quantum/CROSS-PAIR-PARITY.md)所用的乘法函数平均分布输入。[本轮整表模型](PARITY-TEST.md)沿用原证明的期望，改为每个反射对联合抽样，另估算半素数和高阶形状的常数。没有将替代模型的极限当成真素数的主项。
-- [相位带](../research-quantum/PHASE-BAND.md)给出四因子标签的精确读数。[整数方向原交换](../research-integrality/COUNTEREXAMPLES.md)提供七行报告，[整数凸包](../research-integrality/INTEGER-HULL.md)区分单位容量与可重复的非负整数。[信息下限](../assets/ZERO-ONE-BIT.md)给出同一报告的单次区间整除判据和唯一性。[第三轮选频证书](SEVEN-SPECTRUM.md)重新构造行池，核验全体异号对。上述文献定位与项目间的证明复用均不代表首创性或外部审定。
+- [相位带](../research-quantum/PHASE-BAND.md)给出四因子标签的精确读数。[整数方向原交换](../research-integrality/COUNTEREXAMPLES.md)提供七行报告，[整数凸包](../research-integrality/INTEGER-HULL.md)区分单位容量与可重复的非负整数。信息下限给出同一报告的单次区间整除判据和唯一性。[第三轮选频证书](SEVEN-SPECTRUM.md)重新构造行池，核验全体异号对。上述文献定位与项目间的证明复用均不代表首创性或外部审定。
 
 ## 8. 第四轮的零点与短区间输入
 
-- Jiamin Li、Jianya Liu，[A conditional proof of the Goldbach conjecture，Hexagon 2612.01076v1，第 5–6 页](https://hexagonmath.org/pdf/2612.01076v1#page=5) 和[第 8 节](https://hexagonmath.org/pdf/2612.01076v1#page=54)。式 (1.9)–(1.12) 是固定模数的全奇特征统计，式 (8.1)–(8.8) 给符号、平凡零点、非本原修正、等价式和单点预算。系预印本，GRH 及 PC 均未在此证明。[高度篇](ZERO-HEIGHT.md)独立展开截断和精度估计。另见[信息下限的非本原修正](../assets/ZERO-ODD-MOMENT.md)和[整数方向的单侧处理](../research-integrality/ODD-ZEROS.md)。
+- Jiamin Li、Jianya Liu，[A conditional proof of the Goldbach conjecture，Hexagon 2612.01076v1，第 5–6 页](https://hexagonmath.org/pdf/2612.01076v1#page=5) 和[第 8 节](https://hexagonmath.org/pdf/2612.01076v1#page=54)。式 (1.9)–(1.12) 是固定模数的全奇特征统计，式 (8.1)–(8.8) 给符号、平凡零点、非本原修正、等价式和单点预算。系预印本，GRH 及 PC 均未在此证明。[高度篇](ZERO-HEIGHT.md)独立展开截断和精度估计。另见信息下限的非本原修正和[整数方向的单侧处理](../research-integrality/ODD-ZEROS.md)。
 - [Bennett、Martin、O'Bryant、Rechnitzer，Counting zeros of Dirichlet L-functions](https://arxiv.org/abs/2005.02989) 提供对导子一致的双边高度计数。[DLMF §25.15](https://dlmf.nist.gov/25.15) 给函数方程及零点结构，[Tao，讲义 2](https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/)给显式公式、对数导数和素数定理背景。[有限高度篇](ZERO-FILTER.md)另行选取解析滤波器、处理非紧支撑改权和对角修正。
 - [Montgomery，The pair correlation of zeros of the zeta function](https://public.websites.umich.edu/~hlm/paircor1.pdf) 和 [Chandee、Lee、Liu、Radziwiłł，Simple zeros of primitive Dirichlet L-functions and the asymptotic large sieve](https://arxiv.org/abs/1211.6725)用于区分二点统计。[同衍射篇](ZERO-DIFFRACTION.md)的离散谱和 Mellin 二阶间距单独给出计算，不假设这些清单能由真实的 Euler 乘积产生。
 - [Matomäki、Radziwiłł、Shao、Tao、Teräväinen，Higher uniformity of arithmetic functions in short intervals II，定理 1.1(ii)](https://arxiv.org/pdf/2411.05770#page=4) 及[期刊版本](https://link.springer.com/article/10.1007/s00222-026-01408-6)。[窗口篇](ZERO-WINDOW.md)只用线性相位的情形，另证与 $G_R$ 的区间比较、共同表卷积算子和移动标签最大值估计。窗口均方推导不使用 Li–Liu 的 PC。
@@ -76,7 +76,7 @@
 
 ## 9. 第五轮的短窗与分块输入
 
-将它们用于两条取整边界，再用[项目平方权的有限对角化](../assets/SIEVE-OVERLAP.md)，得到[公式 (1)](CRITICAL-STRIP.md)的任意窄因子带结果。整块 $O_c(H/L^3)$ 与[联合筛法](../research-quantum/CROSS-PAIR-POWER-BLOCKS.md)同期独立得到。双方核对了极限所需的误差量级。
+将它们用于两条取整边界，再用项目平方权的有限对角化，得到[公式 (1)](CRITICAL-STRIP.md)的任意窄因子带结果。整块 $O_c(H/L^3)$ 与[联合筛法](../research-quantum/CROSS-PAIR-POWER-BLOCKS.md)同期独立得到。双方核对了极限所需的误差量级。
 - [上节双边计数来源](https://arxiv.org/abs/2005.02989)及[本原特征函数方程](https://dlmf.nist.gov/25.15)用于短窗。短窗篇从缩放后的积分重证导数和空间宽度。混合篇借鉴[相位方向平台权](../research-quantum/PHASE-LOW-HEIGHT.md)，另处理靠近 $M$ 时 $M+p$ 的同余混叠。未引用短区间几乎处处的素数定理来保证 $4^k$ 的末段供给。
 - [首轮的偶素数锚点](HOMOMETRIC.md)、[第三轮的带标签频谱](SEVEN-SPECTRUM.md)和[第四轮的 Patterson 模型](ZERO-DIFFRACTION.md)是本项目的前置工作。第五轮另证同一套真实块配额下的全强度、全双谱碰撞与带筛限的位置刚性。有限数据的来源、重算命令及存储位置见[计算环境记录](VERIFY-CRITICAL.md)。
 
@@ -86,7 +86,7 @@
 - [Tao 讲义 3，定理 17](https://terrytao.wordpress.com/2015/01/10/254a-notes-3-the-large-sieve-and-the-bombieri-vinogradov-theorem/)用于[对角篇](REFLECTION-GROUPS.md)的单列等差数列均值。局部乘积相消不假定素数对概率公式。
 - [Granville–Shao，定理 1.1(b)](https://doi.org/10.1017/fms.2018.14)与[联合筛法奇偶篇](../research-quantum/CROSS-PAIR-PARITY.md)的全类 Liouville 平均引理用于[预筛篇](REFLECTION-SIEVE.md)。[相位方向两段扰动](../research-quantum/PHASE-MOBIUS-PROXY.md)和[本篇两批命中指标](REFLECTION-MASK.md)都保持两种反射乘积且有最大量级负部，各自的预筛范围、单位类水平与低余因子范围见文末比较。真实低模数主项直接接[相位边界篇](../research-quantum/PHASE-MOBIUS-EDGE.md)。
 - [Tao 讲义 2，局部对数导数](https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/)、[DLMF 函数方程](https://dlmf.nist.gov/25.4)和[零点分布](https://dlmf.nist.gov/25.10)用于[交叉谱篇](REFLECTION-ZEROS.md)的好高度与移线。[Montgomery 原文](https://public.websites.umich.edu/~hlm/paircor1.pdf)用于区分观测，不作为混合留数抵消的假设。第六轮未用简单零点或零点间隔下界。
-- [信息下限方向的隐藏表碰撞](../assets/TAIL-SIGN-BLIND.md)涉及整数限制和尾项共同核。[本轮的自适应网格下界](REFLECTION-COST.md)使用实列球内的零路径及频率能量均方，不能用于直接推断那些整数候选的维数成本。
+- 信息下限方向的隐藏表碰撞涉及整数限制和尾项共同核。[本轮的自适应网格下界](REFLECTION-COST.md)使用实列球内的零路径及频率能量均方，不能用于直接推断那些整数候选的维数成本。
 
 ## 11. 第八轮的局部 Weil 谱与相位
 

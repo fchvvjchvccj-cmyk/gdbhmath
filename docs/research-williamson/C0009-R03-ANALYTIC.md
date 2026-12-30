@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [共同整除与素数间隔](../contents/research-williamson.md)
 
-2026-12-24 · [任务](C0009-ROUND03.md) · [C0009](../conjectures/C0009.md) · [C0010](../conjectures/C0010.md) · 精确核验
+2026-12-24 · [任务](C0009-ROUND03.md) · 精确核验
 
 **全高度定理（纸面）。** 设 $P\ge74$ 是素数，$p$ 为前一素数，$I(x)$ 为 $[3,x]$ 中的奇素数集，$N>P$ 偶，$L=\log P,\ u=\log L,\ K=(\log N)/L$，均取自然对数。若 $L\ge6400000,\ N\ge3p+3$，且每个 $N-i$（$i\in I(P)$）的全部素因子严格小于 $P$，则存在同一个奇素数 $q<P$，对每个 $i\in I(P)$ 都有 $q\nmid N-i$。这包含 C0009 的 H、S 情形，未用 H 的命中条件、S 的非素条件、全命中或首次失败。
 

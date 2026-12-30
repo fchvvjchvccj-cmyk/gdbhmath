@@ -168,7 +168,7 @@ $$
 
 这里允许两个因子含负数，甚至不要求直和。所以不能只把本篇三点因子换成对数幂大小的因子，就取得正相对密度的例子。
 
-**证明。** 任取 $k\ge2$ 个不同元素 $u_i\in U$。所有 $v\in V$ 都使 $v+u_i$ 同时为素数。$V$ 位于长度至多 $N$ 的区间。取 $D=\lfloor N^{1/12}\rfloor$，排除某个 $v+u_i\le D$ 的至多 $kD$ 个点。对 $p\le D$，禁止 $-u_i\bmod p$，记不同禁类数为 $\nu_p$。若某处 $\nu_p=p$，其余点全空。否则用[项目上界筛式 (1)、(2)](../assets/SIEVE-OVERLAP.md)，各 $m_j=\lfloor D^{1/k}\rfloor$。只有整除 $\Delta=\prod_{i<j}|u_i-u_j|$ 的素数能使 $\nu_p<k$。因此
+**证明。** 任取 $k\ge2$ 个不同元素 $u_i\in U$。所有 $v\in V$ 都使 $v+u_i$ 同时为素数。$V$ 位于长度至多 $N$ 的区间。取 $D=\lfloor N^{1/12}\rfloor$，排除某个 $v+u_i\le D$ 的至多 $kD$ 个点。对 $p\le D$，禁止 $-u_i\bmod p$，记不同禁类数为 $\nu_p$。若某处 $\nu_p=p$，其余点全空。否则用项目上界筛式 (1)、(2)，各 $m_j=\lfloor D^{1/k}\rfloor$。只有整除 $\Delta=\prod_{i<j}|u_i-u_j|$ 的素数能使 $\nu_p<k$。因此
 
 $$
 |V|\ll_k D+D^6+\frac{N}{(\log N)^k}

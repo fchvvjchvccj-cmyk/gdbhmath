@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D16　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-27 · [C0019](../conjectures/C0019.md) · [整段判据](C0019-FLAT.md) · [平方根判据](C0019-HALF.md) · [核验记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-27 · [整段判据](C0019-FLAT.md) · [平方根判据](C0019-HALF.md)
 
 ## 1　可以降低哪一项要求
 

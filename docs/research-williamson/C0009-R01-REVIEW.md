@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [共同整除与素数间隔](../contents/research-williamson.md)
 
-2026-12-24 · [原题](../conjectures/C0009.md) · [C0010](../conjectures/C0010.md) · [本轮任务](C0009-ROUND01.md) · 独立核验 · 直接遍历
+2026-12-24 · [本轮任务](C0009-ROUND01.md) · 独立核验 · 直接遍历
 
 **裁决。** 四组均有可保留的实质结果。第三组 §5.2 写反了两个锯齿函数不等式，原证明在这里中断。§3 给出反例和修复，并重算高段。其余三组的主结论未发现致命错误。合并后，$74\le P<300$ 的全部高度已用有限归约核清，大秩的跨二次起点和高位排除起点均可提前。全范围 C0009 仍未解决。以下是纸面复核和精确程序核验，未做 Lean 验证，也未核定外部手稿所称的整条渐近证明。
 
@@ -241,7 +241,7 @@ $$
 2. **解析路线要改变每次差分损失。** 现有差分每层把节省指数减半，要求 $2^k\ll\sqrt L$。可到达的 $\log N/L$ 增长主项约为 $(0.4/\log2)\log L$，而 §1 的高位起点主项为 $(4.16/0.99)\log L$。把 1600 再压小不改变这两个系数。优先尝试对筛权涉及的模数和剩余类合并估计，或改用高阶导数与均值估计并逐项给出常数。只对 $N$ 平均仍会留下可能的单个反例。
 3. **有限部分按必要条件归约。** 从 $P=307$ 起可继续用 §2.2 的独立证据，并在分配素底前筛掉已经命中 $q\ge P$ 的行。因子数随秩增长很快。应以减少必须保留的整类候选为目标，单独扩大枚举范围不能解决统一起点。
 
-**与哥德巴赫的关系。** [固定版本的 `wallIAt_of_absent`](https://github.com/paulbado/Goldbachproof/blob/6ecb2d8f64d9ebcf1093284b18b9f3e898374d4a/Goldbach/WilliamsonWallI.lean#L61-L78) 把逐目标缺席作为充分条件。S 下缺席一个素数使独有幂的可用素底至多 $|I|-2$ 个，迫使至少两条亏行。排除这后一情形是 [C0010](../conjectures/C0010.md)。[`goldbach_of_walls_74`](https://github.com/paulbado/Goldbachproof/blob/6ecb2d8f64d9ebcf1093284b18b9f3e898374d4a/Goldbach/WilliamsonSmallRanksData.lean#L1222-L1225) 需要两道墙。缺席结果没有反向推出支撑失败。外部签名按源码核对，未复编外部项目。
+**与哥德巴赫的关系。** [固定版本的 `wallIAt_of_absent`](https://github.com/paulbado/Goldbachproof/blob/6ecb2d8f64d9ebcf1093284b18b9f3e898374d4a/Goldbach/WilliamsonWallI.lean#L61-L78) 把逐目标缺席作为充分条件。S 下缺席一个素数使独有幂的可用素底至多 $|I|-2$ 个，迫使至少两条亏行。排除这后一情形是 C0010。[`goldbach_of_walls_74`](https://github.com/paulbado/Goldbachproof/blob/6ecb2d8f64d9ebcf1093284b18b9f3e898374d4a/Goldbach/WilliamsonSmallRanksData.lean#L1222-L1225) 需要两道墙。缺席结果没有反向推出支撑失败。外部签名按源码核对，未复编外部项目。
 
 ## 6　本机复现
 

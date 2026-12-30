@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-16 · [总表](CROSS-PAIRS.md) · [原双边际定理](../assets/ZERO-REFLECTED-MARGINS.md) · [临界库存](CROSS-PAIR-DEFICIT.md)
+2026-12-16 · [总表](CROSS-PAIRS.md) · [临界库存](CROSS-PAIR-DEFICIT.md)
 
 取原[窄盒](CROSS-PAIR-ROUGH.md)的素数 $a<b<c$，$q=abc,\ n=M-q$。本篇只改反射标签。正行要求 $n$ 真素，负行要求 $n$ 是平方自由、最小素因子 $\ge M^\gamma$ 的合数，固定 $1/4<\gamma<1/3$。数的实际因子不改变。两侧分别取子集，每个整数至多一次。本篇给有限取整引理和混合差判据。下文选 $a$ 轴的混合差仍为条件。后续[改选 $c$ 轴](CROSS-PAIR-MARGIN-MIXING.md)后对几乎所有偶数可证明所需估计。另见整数方向[八个真整数的立方体](../research-integrality/THREE-MARGINS.md)，只涉及特定报告的局部交换。
 
@@ -10,7 +10,7 @@
 
 $L=\log M,\ D=\sqrt M$。给 $ab,ac,bc$ 三种角色的每个二元标签整批及至多 $L^J$ 个任意预定 $q$ 区间。另给单标签的同类切点也可并入相应二元标签。无角色的整除读数可以把同一模数的切点分别交给每个可能角色。由于所有非平凡真约数只有单底和双底，且 $ab<c<ac,bc$ 在各自量级上分开，角色求和恢复这些读数。总数和每组区间的端点开闭均予保留。
 
-按[信息下限方向第 2 节](../assets/ZERO-REFLECTED-MARGINS.md)以 $\min(1,r_\gamma(n)),\min(1,1/r_\gamma(n))$ 分别稀释正负行，其中 $r_\gamma(n)=R_c(\gamma L/\log n)$。记得到的 0–1 张量为 $P_{abc},C_{abc}$。三种二元边际分别按 $q$ 切成原子，包含单点。令 $\delta_0$ 为所有原子上两色数量差绝对值的总和。可在 $bc$ 处附加 $a$ 所在二倍段的切点。对每个固定 $T,B>0$，在 $[X,2X]$ 除 $O_{T,B,J,\gamma}(X/\log^B X)$ 个偶数外，可以同时做到
+按信息下限方向第 2 节以 $\min(1,r_\gamma(n)),\min(1,1/r_\gamma(n))$ 分别稀释正负行，其中 $r_\gamma(n)=R_c(\gamma L/\log n)$。记得到的 0–1 张量为 $P_{abc},C_{abc}$。三种二元边际分别按 $q$ 切成原子，包含单点。令 $\delta_0$ 为所有原子上两色数量差绝对值的总和。可在 $bc$ 处附加 $a$ 所在二倍段的切点。对每个固定 $T,B>0$，在 $[X,2X]$ 除 $O_{T,B,J,\gamma}(X/\log^B X)$ 个偶数外，可以同时做到
 
 $$
 \delta_0\ll_T M/L^T,\qquad
@@ -90,7 +90,7 @@ $$
 \sum\delta\ll\Xi_F+\eta M+M^{7/8}L^{O(1)} . \tag{5}
 $$
 
-**第四步，稀疏性节省一个组大小。** 单条边出现的概率至多 $p=2L^F/H$。对于任一顶点排列，按[信息方向的长短边证明](../assets/ZERO-REFLECTED-MARGINS.md)，在每个左点前后各切一次。长度不超过整数 $s$ 的可能边至多 $2vs$ 条。以概率趋于 1，所有排列、所有长度同时满足
+**第四步，稀疏性节省一个组大小。** 单条边出现的概率至多 $p=2L^F/H$。对于任一顶点排列，按信息方向的长短边证明，在每个左点前后各切一次。长度不超过整数 $s$ 的可能边至多 $2vs$ 条。以概率趋于 1，所有排列、所有长度同时满足
 
 $$
 \#\{\text{出现且长度}\le s\}\ll pvs+(u+v)L .

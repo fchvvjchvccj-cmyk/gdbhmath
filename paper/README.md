@@ -7,7 +7,7 @@
 ## 小奇模数下素数幂分布的显式误差界
 
 - 阅读 中文 PDF 或 英文 PDF。
-- 中文排版用 Typst 源稿 和 生成脚本。两版的核验范围见[论文日志](../docs/worklog/2026-12-07-explicit-prime-power-paper.md)。
+- 中文排版用 Typst 源稿 和 生成脚本。两版的核验范围见论文日志。
 
 ## 模 443 的十二行覆盖
 
@@ -18,8 +18,8 @@
 | 英文修订版 | PDF · 离线网页 | Typst · AMS LaTeX |
 | 中文旧版 | PDF · 离线网页 | Typst · LaTeX |
 
-- **版本沿革**　[论文与复算资料](../docs/worklog/2026-12-14-runner-prime-grid.md#论文与复算资料) · [英文版大修与全量复算](../docs/worklog/2026-12-14-runner-prime-grid.md#英文版大修与全量复算) · [引文修订](../docs/worklog/2026-12-14-runner-prime-grid.md#英文稿引文修订) · [第三轮小修](../docs/worklog/2026-12-14-runner-prime-grid.md#英文稿第三轮小修)
-- **复核材料**　[查重报告](../docs/papers/grid443-prior-art.md) · [英文稿审稿报告](../docs/papers/grid443-en-referee.md) · [形式化记录](../docs/worklog/2026-12-14-runner-prime-grid.md)
+- **版本沿革**　论文与复算资料
+- **复核材料**　[查重报告](../docs/papers/grid443-prior-art.md) · [英文稿审稿报告](../docs/papers/grid443-en-referee.md)
 
 ## 逐层有理平移与取整分布
 

@@ -38,7 +38,7 @@ P=\underbrace{\mathcal L+F(\mathcal B)+
        + C+J_>+(BS+L_b-CS-L_c)/2 .                        \tag{2}
 $$
 
-度数差消掉了混合边本身，原目标却仍需要它的系数 $-1$。这说明两类边际中缺哪一个数。$C\ll\mathfrak B/L^2$ 见[跨组权](../assets/CROSS-CUBE-SIEVE.md)。末尾其余项只来自重底数行，总绝对值 $O(M/z)$，例如 $4\sum_{n\ge z}\lfloor M/n^2\rfloor$ 足够。因此有逐点单侧证书
+度数差消掉了混合边本身，原目标却仍需要它的系数 $-1$。这说明两类边际中缺哪一个数。$C\ll\mathfrak B/L^2$ 见跨组权。末尾其余项只来自重底数行，总绝对值 $O(M/z)$，例如 $4\sum_{n\ge z}\lfloor M/n^2\rfloor$ 足够。因此有逐点单侧证书
 
 $$
 P\ge P_*-(CS+L_c)/2,\qquad

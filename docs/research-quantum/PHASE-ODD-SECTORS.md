@@ -89,7 +89,7 @@ $$
 
 ## 4. 哪个子族能直接沿用单侧扣款
 
-全族 $O(L^2/M)$ 的小模数正交与[信息下限方向第 2 节](../assets/ZERO-ODD-MOMENT.md)同期重合。[整数方向](../research-integrality/ODD-ZEROS.md)还观察到，取同一非负实权时，在全族单侧判存可以只付交叉项的负类。下面给出一个压缩后仍能这样用的版本。
+全族 $O(L^2/M)$ 的小模数正交与信息下限方向第 2 节同期重合。[整数方向](../research-integrality/ODD-ZEROS.md)还观察到，取同一非负实权时，在全族单侧判存可以只付交叉项的负类。下面给出一个压缩后仍能这样用的版本。
 
 取 $\eta=1$，使用上述允许的 $d$，为简明设 $d$ 偶且 $\operatorname{rad}d=\operatorname{rad}M$。记 $0\le a\le1$ 为两翼或中央的对称光滑权，$P=P_\chi(M,a)$，$D_a=M^{-1}\sum^\times\Lambda(m)^2a(m/M)^2$，$\tau$ 是基本篇 (2) 的平凡零点项。令 $d_p=p^{v_p(d)}$，$s_p=d/d_p$，$t=p^j$，则
 

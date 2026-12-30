@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D93　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 有限核验 · 有限引理 · [复算记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · 有限核验 · 有限引理
 
 原来要求 $N-q$ 是素数。现在只改这一项，改为 $N-q=\ell p$，其中 $\ell$ 是指定区间里的小素数，$p$ 仍须为素数。对照表里的 $q$ 和计票规则都不变。
 

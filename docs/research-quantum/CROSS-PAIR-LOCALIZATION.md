@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-16 · 第四轮 · [入口](CROSS-PAIRS.md) · [供给及切换](CROSS-PAIR-ROUGH.md) · [四阶合并](CROSS-PAIR-FORBIDDEN.md) · [原平均度数](../assets/REFLECTED-PRIME-DEGREES.md)
+2026-12-16 · 第四轮 · [入口](CROSS-PAIRS.md) · [供给及切换](CROSS-PAIR-ROUGH.md) · [四阶合并](CROSS-PAIR-FORBIDDEN.md)
 
 记号见供给及切换篇。第 1、2、4 节用目标平均。任给固定 $B>0$，在 $[X,2X]$ 删除 $O_B(X/\log^B X)$ 个偶数，其他目标同时满足所述结论。若指定另一些固定精度参数，例外常数也允许依赖它们。第 3 节对每个充分大偶数成立。以下均为纸面证明。
 
@@ -26,7 +26,7 @@ $$
 
 $u,v$ 数有标号元组，内外均无对数权，允许交换两组。段端点可以随 $M$ 变动。对每个 $u$ 可把内和进一步截在各自选取的 $q$ 区间，甚至将绝对值内的和取区间上确界。下文只用固定个或对数幂个区间。
 
-**小弧。** 给出从[原引理第 2–4 节](../assets/REFLECTED-PRIME-DEGREES.md)推广所需的细节。先冻结 $M^\gamma$ 等门槛和区间边界，取 $S_j(\theta)=\sum_{n\le 3X} f_j(n)e(n\theta)$，$T_u(\theta)=\sum_v e(uv\theta)$，$e(t)=\exp(2\pi i t)$。令 $\mathcal Q=(\log X)^K$，大弧为分母至 $\mathcal Q$ 的既约点半径 $\mathcal Q/X$ 的邻域。小弧上几何级数估计给
+**小弧。** 给出从原引理第 2–4 节推广所需的细节。先冻结 $M^\gamma$ 等门槛和区间边界，取 $S_j(\theta)=\sum_{n\le 3X} f_j(n)e(n\theta)$，$T_u(\theta)=\sum_v e(uv\theta)$，$e(t)=\exp(2\pi i t)$。令 $\mathcal Q=(\log X)^K$，大弧为分母至 $\mathcal Q$ 的既约点半径 $\mathcal Q/X$ 的邻域。小弧上几何级数估计给
 
 $$
 \sum_u|T_u(\theta)|^2

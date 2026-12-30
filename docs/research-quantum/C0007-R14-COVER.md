@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-19 · [任务](C0007-ROUND14.md) · [上轮覆盖](C0007-R13-COVER.md) · [合并复核](C0007-R13-REVIEW.md) · 复算 · [档案](../conjectures/C0007.md) · [索引](../conjectures/README.md)
+2026-12-19 · [任务](C0007-ROUND14.md) · [上轮覆盖](C0007-R13-COVER.md) · [合并复核](C0007-R13-REVIEW.md) · 复算
 
 ## 结论
 
@@ -285,14 +285,14 @@ $$
 
 第一式中 $i=1$ 用 BV，最大模数 $M^{.5-h}<\sqrt M/\mathcal L^C$。主项仅需在 $[M^{.5-2h},M^{.5-h}]$ 对截断的 $\mu(d)/\varphi(d)$ 和分部求和。非互素项只有 $M-q$ 为 $M$ 的素因子幂，总费 $M^{o(1)}$。$i=0$ 同理用 $\sum_{d\le X}\mu(d)/d\ll_B\mathcal L^{-B}$，各约数端点误差总共 $\ll\mathfrak S\sqrt M$。
 
-第二式给出逐目标的**绝对**节省。用[反射素数的乘性筛 (1)](../assets/REFLECTED-FACTOR-SIEVE.md)，对不同底数的权 $0\le w_l\le2$，
+第二式给出逐目标的**绝对**节省。用反射素数的乘性筛 (1)，对不同底数的权 $0\le w_l\le2$，
 
 $$
 \sum_{q\in I}\vartheta_i(M-q)\prod_{l\mid q}w_l
  \ll \frac{Z}{\mathcal L}\exp\left(\sum_{l\le M}\frac{w_l}{l}\right).
 $$
 
-常数参照版也成立。具体地，写 $w_l=b_l(1+c_l)$，$b_l=\min(1,w_l), c_l=(w_l-1)_+$。按该篇的随机约数配对，$\prod(1+c_l)$ 至多是 $d\mid q,d\le\sqrt M$ 的平方自由 $c(d)$ 和的两倍。对 $q=dm$，$c(d)>0$ 保证 $l\mid d$ 时 $b_l=1$。对 $l\le M^{1/20},l\nmid d$ 以概率 $1-b_l$ 独立禁掉 $m\equiv0\bmod l$，用[有限 Selberg 筛](../assets/SIEVE-OVERLAP.md)。取期望得 $\ll (N/d)\mathcal L^{-1}(d/\varphi(d))\exp(\sum b_l/l)+O(M^{3/10})$。按 $c(d)$ 求和并乘 $\mathfrak S$ 即得。素数端版本另禁一类，左端 $\log$ 权补回一份 $\mathcal L$，相撞处只付 $\mathfrak S$。
+常数参照版也成立。具体地，写 $w_l=b_l(1+c_l)$，$b_l=\min(1,w_l), c_l=(w_l-1)_+$。按该篇的随机约数配对，$\prod(1+c_l)$ 至多是 $d\mid q,d\le\sqrt M$ 的平方自由 $c(d)$ 和的两倍。对 $q=dm$，$c(d)>0$ 保证 $l\mid d$ 时 $b_l=1$。对 $l\le M^{1/20},l\nmid d$ 以概率 $1-b_l$ 独立禁掉 $m\equiv0\bmod l$，用有限 Selberg 筛。取期望得 $\ll (N/d)\mathcal L^{-1}(d/\varphi(d))\exp(\sum b_l/l)+O(M^{3/10})$。按 $c(d)$ 求和并乘 $\mathfrak S$ 即得。素数端版本另禁一类，左端 $\log$ 权补回一份 $\mathcal L$，相撞处只付 $\mathfrak S$。
 
 Fourier 反演后约数和变为 $\prod_{l\mid q}(1-e^{is\log l/\mathcal L})$。取绝对值时 $w_l\le\min(2,|s|\log l/\mathcal L)$。将素数倒数和切在 $M^{1/(1+|s|)}$，用 $\sum_{l\le u}(\log l)/l\ll\log u$ 与 Mertens 得指数因子 $\ll(1+|s|)^2$。若 $|s|\rho\le1$，对 $l\le z_*$ 把局部权放大为 $\log l/(\rho\mathcal L)\le1$，指数中只再付常数。原来至少有一个这种因子，所以整行再乘 $|s|\rho$。$|s|\rho>1$ 时也可直接付该因子。由
 $|\widehat f(s)|\ll_j\min(1,|s|^{-1}(1+h|s|)^{-j})$
@@ -481,7 +481,7 @@ $$
 
 ### 7.1 全区间和中段之间的损失
 
-[原 C0001](../conjectures/C0001.md) 取 $D_0=\lfloor M^{1/3}\rfloor$，$F_r$ 用全部 $d>D_0,\ rd<M$。在原式中限制 $rd\in I$ 得
+原 C0001 取 $D_0=\lfloor M^{1/3}\rfloor$，$F_r$ 用全部 $d>D_0,\ rd<M$。在原式中限制 $rd\in I$ 得
 
 $$
 F_r^I=(\log r)\sum_{\substack{d>D_0\\rd\in I}}\mu(d)\Lambda(M-rd),
@@ -498,7 +498,7 @@ $$
 
 最后一步用 $G\ll U$、高次幂共 $O(\sqrt M\mathcal L^2)$ 权和。把 $I$ 换成全区间，主项为 $\mathfrak S M$。因此 $\sum|F_r^I|=o(M)$ 足以给 $G/U\to1$。这是对中段的额外假设。原 C0001 只给全区间的相应结论。若另有 $\limsup\sum_r F_r^o/Z<1$，就够用于中段。不能通过删去 $F_r^o$ 直接获得这一侧的信息。
 
-[原 C0002](../conjectures/C0002.md) 中将 $r$ 剥去 $3,5,7,11$ 全部幂得到 $s(r)$。写 $U_j^I=\sum_{s(r)\le j<2s(r)}F_r^I$，$U_j^o$ 同理，$\alpha_j=\log_2(1+1/j)$，$j\ge1$。设 $\mathcal D_2^I=\sum_j\alpha_j[-U_j^I]_+$，原量用 $U_j^I+U_j^o$。由每一行的总系数为 1，及实数负部不等式，
+原 C0002 中将 $r$ 剥去 $3,5,7,11$ 全部幂得到 $s(r)$。写 $U_j^I=\sum_{s(r)\le j<2s(r)}F_r^I$，$U_j^o$ 同理，$\alpha_j=\log_2(1+1/j)$，$j\ge1$。设 $\mathcal D_2^I=\sum_j\alpha_j[-U_j^I]_+$，原量用 $U_j^I+U_j^o$。由每一行的总系数为 1，及实数负部不等式，
 
 $$
 \begin{aligned}
@@ -507,14 +507,14 @@ $$
  \end{aligned}\tag{23}
 $$
 
-损失只在中段负、外段正的同一倍长窗发生。故若原猜想有 $\delta>1/2$ 且 $\limsup\mathcal P/(\mathfrak S M)<\delta-1/2$，或能直接证明 $\limsup\mathcal D_2^I/Z<1$，就足够。两条都未证。[真实倍长窗 (1)](../assets/DYADIC-TRUE-ENERGY.md)的现有全区间估计只给 $\mathcal D_2\ll\mathfrak S M\mathcal L^{1/2+4/\pi}$，它既没有给出目标常数，也没有给出 (23) 的同窗符号。
+损失只在中段负、外段正的同一倍长窗发生。故若原猜想有 $\delta>1/2$ 且 $\limsup\mathcal P/(\mathfrak S M)<\delta-1/2$，或能直接证明 $\limsup\mathcal D_2^I/Z<1$，就足够。两条都未证。真实倍长窗 (1)的现有全区间估计只给 $\mathcal D_2\ll\mathfrak S M\mathcal L^{1/2+4/\pi}$，它既没有给出目标常数，也没有给出 (23) 的同窗符号。
 
 ### 7.2 只在小行使用 C0003 型条件
 
 令 $Y_1=\sqrt M\mathcal L^{B_1}$，$B_1$ 取充分大的固定数。由[有符号尾部 (1)](CROSS-PAIR-2-SIGNS.md)的换序法，
 $\sum_{r\ge Y_1}F_r^I=o(M)$。确切地，$D_0<d\le (M-A)/Y_1$ 是 BV 范围。$q$ 的共同下端换为 $\max(A,dY_1)$，对各 $d$ 用最大型误差，乘对数至多损失一幂。主项中先固定 $q$，在 $D_0<d\le q/Y_1$ 取上节两项小分母主项之差。上下端都大于固定正幂，所以主项抵消。这一步只动带符号总和。
 
-用[原 C0003](../conjectures/C0003.md) 的 $W$，改为只取 $2\le r<Y_1$ 和 $rd,re\in I$，称 $W^I_{<}$。保留 $(d,e)<\mathcal L^8$、$r\,|d-e|>M/\mathcal L^8$ 及有序对。由[远项篇 (1)](CROSS-PAIR-2-FAR.md)的绝对删项证明，缩小行内求和域不增加删项的绝对费用。因此
+用原 C0003 的 $W$，改为只取 $2\le r<Y_1$ 和 $rd,re\in I$，称 $W^I_{<}$。保留 $(d,e)<\mathcal L^8$、$r\,|d-e|>M/\mathcal L^8$ 及有序对。由[远项篇 (1)](CROSS-PAIR-2-FAR.md)的绝对删项证明，缩小行内求和域不增加删项的绝对费用。因此
 
 $$
 \left|\sum_r F_r^I\right|
@@ -694,4 +694,4 @@ $$
 
 * 全段未加权的改进见 (4)(6)(8) 和 (25)–(26)。任意格族可用 (27) 的总绝对误差，不能把 (3) 的全段水平带入每个平方根短格。只保留 B 模型的左右格人数及双端避 3 人数，不能免费得到小因子联立读数。
 * 若只靠过半法，需另证 $S$ 非空及足够的相对保留率。直接做首次覆盖时，首个缺口为 (10)。换到小因子时，需在 (16) 给 $\mathcal Z$ 一个真正的上界，或在 (19) 控制带符号的远项。旧零表对这一门槛没有严格余量。
-* 即使有 $G\gg U$，原 [C0007 式 (5)](../conjectures/C0007.md) 还要求按原块和模 35 将真配对对数权每格截在 $23|B|/12$ 后求和，除以 $N$ 至少为 $(22+u)/35-1/2-o(1)$，$u=(3+\mathbf1_{5\mid M})(5+\mathbf1_{7\mid M})$。本文没有证明该分格分布，也没有把几乎所有偶数的结论用于指定目标。
+* 即使有 $G\gg U$，原 C0007 式 (5) 还要求按原块和模 35 将真配对对数权每格截在 $23|B|/12$ 后求和，除以 $N$ 至少为 $(22+u)/35-1/2-o(1)$，$u=(3+\mathbf1_{5\mid M})(5+\mathbf1_{7\mid M})$。本文没有证明该分格分布，也没有把几乎所有偶数的结论用于指定目标。

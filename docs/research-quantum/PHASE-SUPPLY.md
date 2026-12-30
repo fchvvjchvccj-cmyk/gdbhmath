@@ -26,7 +26,7 @@ $$
 
 令 $B_O,B_E$ 为不加反射条件的行数，$N_O,N_E$ 为加上 $M-q$ 素数后的行数。本篇 $B_O,B_E$ 不表示筛权余量。两盒均有 $a<b<c$，其中 $O$ 的 $c>.60M^{.509}$，$E$ 的 $c$ 在 $[20D/17,1.40D)$ 内。另两底数 $<C$，且 $ab<\sqrt q$。故 $c$ 是唯一超过 $D$ 的底数，两个盒都无重计。因 $M^{.491}<.50D$ 对充分大 $M$ 成立，两盒不交。
 
-用[信息几何的截断定义](../research-geometry/CLIPPING.md)，$x,y$ 数 $[z,C],(C,D]$ 内不同底数，$n$ 数 $a<b,\ ab<Y,\ ab\mid q$，$s=x+y-xy-n,\ \ell=1-s$，全段截断行权为 $r_1=\mathbf1_{s\ge2}$，$R_1=\sum r_1$。设 $b_*$ 为[全段平方根余量](../assets/CROSS-CUBE-SIEVE.md)的行值，$B=\sum b_*$。局部版本用 [LOCAL-MOMENTS.md](../research-geometry/LOCAL-MOMENTS.md) 的 $D_I=\sqrt{.70M},\ Y_I=.60M/D_I,\ C_I=(.70M)^{1/3}$。$z_{23}=\binom s2-\binom s3$。
+用[信息几何的截断定义](../research-geometry/CLIPPING.md)，$x,y$ 数 $[z,C],(C,D]$ 内不同底数，$n$ 数 $a<b,\ ab<Y,\ ab\mid q$，$s=x+y-xy-n,\ \ell=1-s$，全段截断行权为 $r_1=\mathbf1_{s\ge2}$，$R_1=\sum r_1$。设 $b_*$ 为全段平方根余量的行值，$B=\sum b_*$。局部版本用 [LOCAL-MOMENTS.md](../research-geometry/LOCAL-MOMENTS.md) 的 $D_I=\sqrt{.70M},\ Y_I=.60M/D_I,\ C_I=(.70M)^{1/3}$。$z_{23}=\binom s2-\binom s3$。
 
 | 逐行系数 | 原盒 $O$ | 边界盒 $E$ |
 | --- | ---: | ---: |

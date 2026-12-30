@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-20 · [任务](C0007-ROUND17.md) · [档案](../conjectures/C0007.md) · [索引](../conjectures/README.md) · [上轮合并复核](C0007-R16-REVIEW.md)
+2026-12-20 · [任务](C0007-ROUND17.md) · [上轮合并复核](C0007-R16-REVIEW.md)
 
 ## 1　结论及量词
 

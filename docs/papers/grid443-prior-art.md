@@ -4,7 +4,7 @@
 
 **论文作者**　Le Cao　　**核对日期**　2026 年 12 月 15 日（北京时间）
 
-**核对版本**　原版本 的论文、源稿、八份随文程序及附录点名的四个 Lean 模块。另以[研究手记](../worklog/2026-12-14-runner-prime-grid.md)成稿前的版本核对来源。
+**核对版本**　原版本 的论文、源稿、八份随文程序及附录点名的四个 Lean 模块。另以研究手记成稿前的版本核对来源。
 
 ## 结论与引用建议
 
@@ -75,13 +75,13 @@ $$
 
 ### 已有方法与本题的具体改进
 
-1. **稳定性与私有点。** [第五轮手记](../worklog/2026-12-14-runner-prime-grid.md)明确记录借用了 [Allikvere 的私有时间计数](https://arxiv.org/pdf/2609.02604v2#page=10)。若 443 点全被覆盖，恰好覆盖一次的点数 $N$ 满足 $516\ge N+2(443-N)$，故某行至少有 $\lceil370/12\rceil=31$ 个私有点。该计数本身给不出 33。稿件第 3 节使用稳定四行的交数预算推出 $P\ge139$，而每行至多 32 个私有点会推出 $P\le138$，这一步应重点说明。
+1. **稳定性与私有点。** 第五轮手记明确记录借用了 [Allikvere 的私有时间计数](https://arxiv.org/pdf/2609.02604v2#page=10)。若 443 点全被覆盖，恰好覆盖一次的点数 $N$ 满足 $516\ge N+2(443-N)$，故某行至少有 $\lceil370/12\rceil=31$ 个私有点。该计数本身给不出 33。稿件第 3 节使用稳定四行的交数预算推出 $P\ge139$，而每行至多 32 个私有点会推出 $P\le138$，这一步应重点说明。
 2. **计权与滑窗。** 贡献者 的[两组固定方向证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/9dd45a5b124e23f06e0981e2440cece81389d7ab/lean/Conjectures/LonelyRunner/TwelveStripsModuloFourHundredFortyThree.lean#L14-L22)和 贡献者 的[一般加权判据](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/26c66a752d0815473250c879022ad53a2dac85b4/lean/Conjectures/LonelyRunner/WeightedPhaseCellsForMultipleSurvivors.lean#L3-L20)、[多组方向证书](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/bc3c00f93ccd24ed4ec711a9be9a815e84e19197/lean/Conjectures/LonelyRunner/SimultaneousWeightedStripFamilies.lean#L544-L564)表明，按点给非负权、用窗口权重上界排除全盖已有直接先例。前两组固定方向都含 1、2。多组证书中的每个方向表要么有重复，要么含 1、2，因而都不满足本题全部条件。一般判据需要给出满足不等式的权重。稿件检验 B 还要从 33 个私有点导出窗口限制，处理 833,975,341 个代表，并证明固定方向下可归约到有不交行对的覆盖。
 3. **反射与归一化。** 贡献者 的[反射定理](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4eb08e819d0be5df302e9d020cbc58b4abb3a4e1/lean/Conjectures/LonelyRunner/Grid443WindowCountAndPhaseReflection.lean#L6-L19)对三条固定方向所成的并集使用 $x\mapsto42-x$，任意附加方向相位变为 $42(d-1)-t$，与式（5）的反射相同。文稿另取两行交换后的标准形。旧文献中对时间和速度同时折回的做法通常还利用共同起点，不能直接省略本题的相位变换。
 4. **不交对之后的补全。** 前缀估计与按互斥标签合并余量已有上述先例。检验 C 的具体问题是 357 个外点由十行补全。若每行至多命中 36 个外点，把每点分给一条覆盖它的行，则至少七行各分到 36 点，外点集必须两两不交。稿件用七团排除把首项门槛提高到 37，再用检验 D 的同向起点公共部分和后缀上界排除 8,691,026 个首项。未在核对到的公开材料中找到这条完整归约及相应计算。
 5. **相位推论。** 贡献者 的[转移定理](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/51373b2a8c7e13a0b953b1ec0b60f2797d63fc36/lean/Conjectures/LonelyRunner/StrictTimeFromModularStripSurplus.lean#L638-L658)对一般十二方向要求先有余点下界，或取已知的两套固定方向。其连续时间估计含 $\max(0,886r-43)$。本文推论 2 把模 443 上的漏点与 $j/443$ 上的距离界 $43/886$ 等价地联系起来，网格相位下取整到 $22/443$。不能把临界尺度另计为一项独立的首创结果。
 
-[第四轮手记](../worklog/2026-12-14-runner-prime-grid.md)还提到 [OpenAI 数学项目](https://github.com/openai/math/blob/main/CONTENTS.md)的循环相关数和首次命中分配思路。第六轮查阅了格点计数及列表译码界。建议区分研究过程中的参考与成稿实际依赖的定理。尤其应保留私有点计数的明确来源。
+第四轮手记还提到 [OpenAI 数学项目](https://github.com/openai/math/blob/main/CONTENTS.md)的循环相关数和首次命中分配思路。第六轮查阅了格点计数及列表译码界。建议区分研究过程中的参考与成稿实际依赖的定理。尤其应保留私有点计数的明确来源。
 
 ### 容易误判的其他命中
 

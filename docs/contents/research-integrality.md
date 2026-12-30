@@ -1,6 +1,6 @@
 # 整数可实现性与离散障碍 · 逐篇索引
 
-**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [分册目录](../five-research/README.md)
+**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [专题导读](../five-research/README.md)
 
 本栏收录 **32** 份文稿。点击篇名打开正文。
 
@@ -37,4 +37,3 @@
 | [三、四命中与一个共用三条互补边的整数](../research-integrality/SHARED-ROWS.md) | `SHARED-ROWS` | — |
 | [首轮文献核对与迁移边界](../research-integrality/SOURCES.md) | `SOURCES` | — |
 | [三对边际、带噪矩与共享行相位](../research-integrality/THREE-MARGINS.md) | `THREE-MARGINS` | — |
-| [有限证书、比较表与计算复核记录](../research-integrality/VERIFY.md) | `VERIFY` | — |

@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [跨学科方法](../contents/cross-field.md)
 
-2026-12-16 · [物理调研](HIGH-ENERGY-PHYSICS.md) · [洛伦兹核与正矩](SPECTRAL-MOMENTS.md) · [先前的同衍射构造](DIFFRACTION.md) · [稠密子集的分拆损失](../assets/DENSE-PRIME-LOSSES.md)
+2026-12-16 · [物理调研](HIGH-ENERGY-PHYSICS.md) · [洛伦兹核与正矩](SPECTRAL-MOMENTS.md) · [先前的同衍射构造](DIFFRACTION.md)
 
 **结论。** 对有足够多分拆的偶数，可以从同一张真素数表中取出两份等大的子集。一份对指定目标完全没有分拆，另一份保留相当一部分分拆。两份表在整个正欧氏时间轴上的信号之差都极小，甚至能让许多有理频率附近的复数振幅也极接近。
 
@@ -107,9 +107,9 @@ $$
 
 ## 5. 这种差别在什么尺度上出现
 
-由 [Matomäki、Radziwiłł、Tao 定理 1.3(iv)](https://arxiv.org/pdf/1707.01315v3#page=8)，以及[项目里从 von Mangoldt 权转为素数对的说明](../assets/GOLDBACH-ENERGY-INPUTS.md)，对几乎所有偶数 $M$ 有 $g\gg M/\log^2 M$。具体可用长度为起点平方根的区间铺满 $[X,2X]$，末段可重叠。奇异级数在偶数上有正下界，高次素数幂贡献 $O(\sqrt M\log^3 M)$，每一真素数有序对的权至多 $\log^2 M$。这也解释了为何去掉一次中心项不改变此处的量级。
+由 [Matomäki、Radziwiłł、Tao 定理 1.3(iv)](https://arxiv.org/pdf/1707.01315v3#page=8)，以及项目里从 von Mangoldt 权转为素数对的说明，对几乎所有偶数 $M$ 有 $g\gg M/\log^2 M$。具体可用长度为起点平方根的区间铺满 $[X,2X]$，末段可重叠。奇异级数在偶数上有正下界，高次素数幂贡献 $O(\sqrt M\log^3 M)$，每一真素数有序对的权至多 $\log^2 M$。这也解释了为何去掉一次中心项不改变此处的量级。
 
-另一方面，[同文第 7 页的筛法上界](https://arxiv.org/pdf/1707.01315v3#page=7)给加权和 $\ll M\mathfrak S(M)$。先单列任一端小于 $\sqrt M$ 的 $O(\sqrt M)$ 对，再对其余端点去权，配合[局部因子的乘积上界](../assets/SIEVE-OVERLAP.md)，得 $G\ll M\log\log M/\log^2 M$。所以两份子集保留的奇素数比例都趋于 1。
+另一方面，[同文第 7 页的筛法上界](https://arxiv.org/pdf/1707.01315v3#page=7)给加权和 $\ll M\mathfrak S(M)$。先单列任一端小于 $\sqrt M$ 的 $O(\sqrt M)$ 对，再对其余端点去权，配合局部因子的乘积上界，得 $G\ll M\log\log M/\log^2 M$。所以两份子集保留的奇素数比例都趋于 1。
 
 固定 $B>0$，取 $Q=\lfloor(\log M)^B\rfloor$ 和
 

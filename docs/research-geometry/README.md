@@ -2,11 +2,11 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [几何恢复、观测与容量](../contents/research-geometry.md)
 
-2026-12-17 第八轮 · [标准案例 6834](BENCHMARKS.md) · [第一轮复核](VERIFY.md) · [第二轮复核](ROUND2-VERIFY.md) · [第三轮复核](ROUND3-VERIFY.md) · [第四轮复核](ROUND4-VERIFY.md) · [第五轮复核](ROUND5-VERIFY.md) · [第六轮复核](ROUND6-VERIFY.md) · [第八轮复核](D4-VERIFY.md) · [早期问题](OPEN.md)
+2026-12-17 第八轮 · [标准案例 6834](BENCHMARKS.md) · [第二轮复核](ROUND2-VERIFY.md) · [第三轮复核](ROUND3-VERIFY.md) · [第四轮复核](ROUND4-VERIFY.md) · [第五轮复核](ROUND5-VERIFY.md) · [第六轮复核](ROUND6-VERIFY.md) · [第八轮复核](D4-VERIFY.md) · [早期问题](OPEN.md)
 
 ## 第八轮 · C0005 的信息几何与最优恢复
 
-[共同规则](../research-quantum/SPECTRAL-SIGN-ROUND.md) · [猜想档案](../conjectures/C0005.md) · [猜想索引](../conjectures/README.md)
+[共同规则](../research-quantum/SPECTRAL-SIGN-ROUND.md)
 
 在 $M=256$ 一份含 10443 张表的完整量化报告中，最坏 $S/E$ 的确定性最优值约为 0.856454，私有随机化的期望最优值约为 0.913376。补读位置 151 的成员位恰达任意单比特的确定性上界 0.969550。该报告不含真表。真实谱另作条件分析，未证 C0005 或 C0001。
 
@@ -87,14 +87,14 @@
 
 |问题|最短阅读路径|结论|
 |---|---|---|
-|每个模数各自切分|[四层短圈](PREFIX-LOWER.md)及[信息下限交叉证明](../assets/ZERO-PREFIX-BUDGET.md)|负侧固定，允许确定性自适应与对数幂预算，素数、异底乘积、平方分类无助于变阶|
+|每个模数各自切分|[四层短圈](PREFIX-LOWER.md)及信息下限交叉证明|负侧固定，允许确定性自适应与对数幂预算，素数、异底乘积、平方分类无助于变阶|
 |放宽模数能省多少|[临界曲线与精确公式](THREE-QUARTERS.md)、[单前缀设计](ONE-PREFIX.md)|$B=M^{3/4}e^{-s}$，$s_0\le s\le L/4$ 时最优阶 $Us^2/L^3$，一条左前缀已足够。$s=0$ 用两条可精确。另按大模数个数计费，精确阶 $M^{3/4}/L^3$|
 |只多传一个联合量|[共用行变量和混合边](EDGE-LIFT.md)|已知 $dD$ 前缀后，给一个 $BC$ 总数保证 $O(U/L^2)$，逐项生成需更大模数|
 |零侧及匹配|[788250 双三角形](ODD.md)|整数全为 $P=1$，同报告有全合数实权解。到整数零像距离 1，到凸包距离 0。按分量取整把下界从 $-3$ 提到 1|
 |独立信息和共同误差|[通道与误差矩阵](CHANNELS.md)、[16 种矩菜单](MOMENT-RANK.md)|列出固定有理压缩的目标阶判据及相关误差对偶。沿可变素数的共同原始偏差方向，目标与偏差列重合|
 |非线性读数|[最优单频与平移障碍](SPECTRUM.md)|指定八行正例对全部实权零侧，周期 13669 上 $k=550$ 最优，未归一化间距 $>33.05220$。另一份报告连全部强度和复双谱都相同|
 
-同轮[联合筛法](../research-quantum/CROSS-PAIR-MODULUS.md)得到相同的临界阶和两类配平。这里另给仅一个左前缀的上界、自适应下界、购买不同模数的曲线。两条配平证明共用[有界组方法](../research-quantum/FOUR-FACTOR-QUERIES.md)。局部菜单引用[信息下限的链式交换](../assets/ZERO-MOMENT-ARMS.md)。各篇是纸面推导，有限核验不替代 Lean 或对项目平均引理的独立审查。
+同轮[联合筛法](../research-quantum/CROSS-PAIR-MODULUS.md)得到相同的临界阶和两类配平。这里另给仅一个左前缀的上界、自适应下界、购买不同模数的曲线。两条配平证明共用[有界组方法](../research-quantum/FOUR-FACTOR-QUERIES.md)。局部菜单引用信息下限的链式交换。各篇是纸面推导，有限核验不替代 Lean 或对项目平均引理的独立审查。
 
 ## 1. 先分清三个对象
 
@@ -123,7 +123,7 @@ $M=6834$ 的真实支撑有 300 行，$A$ 秩 23，核维数 277。$H\ker A$ 正
 |指定正例对全部 16 个零侧|1|$F(1;[3417,4557))$ 为 8 对 0，双侧容错 $<4$|
 |该报告下任意阳性对零侧|1|同一读数满足 $P\le u\le2P$，双侧容错 $<1/2$|
 |该报告下精确计数|2|一次最优无噪声直径仍为 2。只增一次且闭误差为 $\eta$ 时，最优整数直径 $\min(4,2+\lfloor\eta\rfloor)$，实权直径 $\min(4,2+\eta)$|
-|所有原报告统一判零或计数|2|读相同区间中的 79、61 两项加回 $\mathcal L$，统一判零下界见[信息下限第二轮](../assets/POSITION-FINITE-CERTIFICATES.md)|
+|所有原报告统一判零或计数|2|读相同区间中的 79、61 两项加回 $\mathcal L$，统一判零下界见信息下限第二轮|
 
 若只允许整批新模数，指定例子的最小可用模数是 83。上述次数不计构建区间读数的解析成本。固定报告的带噪证明、其他有限目标及计数重数见[完整案例](BENCHMARKS.md)。还有一个无需枚举的[小目标结论](CLIPPING.md)，在 $66\le M<19^3$ 上，负权行数恰为全部损失。
 
@@ -136,17 +136,17 @@ $M=6834$ 的真实支撑有 300 行，$A$ 秩 23，核维数 277。$H\ker A$ 正
 5. **统一相位。** [消干扰定理](PHASES.md)验证两个连续模型在同半径圆盘误差下均给 $\cos\theta=-1/3$。与已有最优单角相比无额外收益。共同原始复偏差且余量已知的模型中公共部分可减少 $1-1/\sqrt3$，真实行权误差未证明有该结构。[高维反例](HIGHER.md)给三类仍取 $-1/3$，全域整数单角改为 $120^\circ$，上述指定报告改为 $90^\circ$。这三个优化问题的先验和损失不同。
 6. **几何与算术代价。** [单纯形](SIMPLEX.md)给精确面距、方向宽度与 RH 分块检验。[紧框架](FRAMES.md)比较全部类别与一个方向、SIC 理想态与可制备态。[成本篇](COST.md)给仅用局部整除事件的联合式，精确传输由三项改成一项，模数菜单的并集未缩小。只算传输次数会高估收益。
 
-**量词。** 上述一般大域的构造用素数定理。真端点最坏歧义的渐近上界逐点成立，匹配下界依赖[平均度数篇](../assets/REFLECTED-PRIME-DEGREES.md)及注明的平方乘数、分配、短区间步骤。对任给固定 $A>0$，在 $[X,2X]$ 排除 $O_A(X/\log^A X)$ 个偶数。补真实素数时已使用好目标上的分拆供应。有限脚本、纸面证明、平均转移的适用范围分别列明，尚未 Lean 核验，未认领或提交研究台任务。
+**量词。** 上述一般大域的构造用素数定理。真端点最坏歧义的渐近上界逐点成立，匹配下界依赖平均度数篇及注明的平方乘数、分配、短区间步骤。对任给固定 $A>0$，在 $[X,2X]$ 排除 $O_A(X/\log^A X)$ 个偶数。补真实素数时已使用好目标上的分拆供应。有限脚本、纸面证明、平均转移的适用范围分别列明，尚未 Lean 核验，未认领或提交研究台任务。
 
 ## 4. 查阅与交叉复核
 
 |方向|建议先读本目录|所用项目文档|
 |---|---|---|
-|信息下限|[带噪标准案例](BENCHMARKS.md)、[截断最优性](CLIPPING.md)、[整数核](KERNEL.md)|[跨立方根分解](../assets/CROSS-CUBE-SIEVE.md)、[整数交换](../assets/CROSS-CUBE-COLLISIONS.md)、[观测通道](../assets/PRIME-OBSERVATION-CHANNELS.md)、[第一轮记录](../worklog/2026-12-16-cross-cube.md)、[位置分区](../assets/POSITION-OBSERVATIONS.md)|
+|信息下限|[带噪标准案例](BENCHMARKS.md)、[截断最优性](CLIPPING.md)、[整数核](KERNEL.md)|跨立方根分解、整数交换、观测通道、第一轮记录、位置分区|
 |联合筛法|[匹配证书](SEPARATION.md)、[局部矩](LOCAL-MOMENTS.md)、[双切点](CUTS.md)|[跨组权](../research-quantum/CROSS-PAIRS.md)、[相位与矩方法](../research-quantum/CROSS-PAIR-METHODS.md)、[压缩](../research-quantum/CROSS-PAIR-DATA.md)、[解析成本](../research-quantum/CROSS-PAIR-ANALYSIS.md)、[局部权](../research-quantum/CROSS-PAIR-LOCAL.md)、[回路](../research-quantum/CROSS-PAIR-CYCLES.md)|
 |量子相位|[连续恢复](PHASES.md)、[整数间距](HIGHER.md)、[框架](FRAMES.md)|[量子索引](../research-quantum/README.md)、[两档相位](../research-quantum/PHASES.md)、[筛权](../research-quantum/FILTERS.md)、[观测](../research-quantum/OBSERVATIONS.md)、[查询](../research-quantum/QUERIES.md)、[同源偏差](../research-quantum/PHASE-INTERFERENCE.md)、[移动相位](../research-quantum/PHASE-MOVING.md)、[恢复](../research-quantum/PHASE-RECOVERY.md)|
-|RH 与传统输入|[单纯形和方向宽度](SIMPLEX.md)、[国际论文与适用条件](SOURCES.md)|[RH 分块](../assets/RH-BLOCK-FIBERS.md)、[同零点](../assets/SAME-ZEROS.md)、[线性测试](../assets/PRIME-LINEAR-TESTS.md)、[傅里叶配对](../assets/FOURIER-PAIR-TRANSFER.md)|
-|除数与真端点|[核的供应](KERNEL.md)、[算术成本](COST.md)|[粗糙奇偶性](../assets/ROUGH-PARITY.md)、[半约数](../assets/HALF-DIVISORS.md)、[除数总量](../assets/DIVISOR-TOTALS.md)、[固定除数](../assets/FIXED-DIVISOR-DATA.md)、[端点分辨率](../assets/PRIME-ENDPOINT-RESOLUTION.md)|
+|RH 与传统输入|[单纯形和方向宽度](SIMPLEX.md)、[国际论文与适用条件](SOURCES.md)|RH 分块、同零点、线性测试、傅里叶配对|
+|除数与真端点|[核的供应](KERNEL.md)、[算术成本](COST.md)|粗糙奇偶性、半约数、除数总量、固定除数、端点分辨率|
 
 脚本分别用于有限支撑、7、9、34 行构造、定向逐行检验、19 与 46 行、最优探针。[第二轮记录](ROUND2-VERIFY.md)另含三个脚本、前缀权的修正与核验范围。
 

@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D108　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 复算 · 有限引理 · [记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · 复算 · 有限引理
 
 [反射主弧 (3)](C0019-ARCS.md)处理了过筛 Möbius 轴。现在合并其余项，依照 [Hughes 预印本 §3 的分解](https://arxiv.org/pdf/2612.15815#page=19)逐项确认目标 $N$ 变大时所需的一致性。用 $(ah,N)=1$ 使全部余类约化。各余商 $h$ 可以有不同区间。
 

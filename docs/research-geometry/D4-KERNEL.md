@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [几何恢复、观测与容量](../contents/research-geometry.md)
 
-2026-12-17 · [共用规则](../research-quantum/SPECTRAL-SIGN-ROUND.md) · [符号游戏](D4-GAME.md) · [有限例](D4-FINITE.md) · [C0005](../conjectures/C0005.md)
+2026-12-17 · [共用规则](../research-quantum/SPECTRAL-SIGN-ROUND.md) · [符号游戏](D4-GAME.md) · [有限例](D4-FINITE.md)
 
 **范围。** 真算子的有限数据是带权谱。若已知某个固定 Hilbert 空间，未知量为其中的向量，则有条件半径和最优选向公式。若只给共用模型的量化对数傅里叶和，则应使用整数候选集合。三者间不能无条件转移极值。
 

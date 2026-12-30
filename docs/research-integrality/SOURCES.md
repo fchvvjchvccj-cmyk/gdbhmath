@@ -25,4 +25,4 @@
 * 中国陈景润的[原刊索引页](https://www.sciengine.com/doi/pdf/8663c8f4bb65481c80325a4101d215ac#page=2)与 Bordignon、Johnston、Starichkova 的[显式版本](https://arxiv.org/abs/2207.09452)用于核对“素数加至多两个素因子的数”的结论。原刊 PDF 全文未能直接抓取。它不保证第二端为素数，也不自动给本文特定筛限和半区间内的供应。
 * Friedlander、Iwaniec，[Asymptotic Sieve for Primes](https://arxiv.org/abs/math/9811186)与 Ford、Maynard，[On the Theory of Prime-Producing Sieves](https://arxiv.org/pdf/2407.14368)，涉及检测素数所需的分布及双线性信息。组合筛、加权筛不能仅凭逐行权重正确就断言真实反射主项为正。Tao，[两点 Chowla 与 Elliott 的对数平均版本](https://arxiv.org/abs/1509.05422)针对特定平均与线性式，未提供当前固定偶数的无权反射相关。
 
-项目内对照以[信息几何](../research-geometry/README.md)、[整数交换](../assets/POSITION-INTEGER-TRADES.md)、[联合筛](../research-quantum/CROSS-PAIRS.md)、[相位](../research-quantum/README.md)、[衍射](../research-diffraction/README.md)和[跨学科索引](../RESEARCH-CROSS-FIELD.md)为入口。文献中的一般定理与本轮对真实算术支撑的专门化分开记录。
+项目内对照以[信息几何](../research-geometry/README.md)、整数交换、[联合筛](../research-quantum/CROSS-PAIRS.md)、[相位](../research-quantum/README.md)、[衍射](../research-diffraction/README.md)和[跨学科索引](../RESEARCH-CROSS-FIELD.md)为入口。文献中的一般定理与本轮对真实算术支撑的专门化分开记录。

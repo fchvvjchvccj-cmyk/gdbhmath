@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D21　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-27 · [C0019](../conjectures/C0019.md) · [C0020](../conjectures/C0020.md) · [C0021](../conjectures/C0021.md) · 有限证明 · 复算程序 · [运行记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-27 · 有限证明 · 复算程序
 
 **逐偶数的奇偶障碍仍在。** 本文把合数表需要的相关性和已经控制的部分分开。下面的相对比例以各自两列的质量乘积为分母，换表会改变分母和分子。不能把新比例用于原来的表。
 
@@ -51,7 +51,7 @@ $m_W$ 指单列质量。所有指数都先于 $N$ 选定，可以随精度改变
 
 实际使用的上筛展开如下。
 
-* 一次展开取 $\rho=25/128$，从 $H_{z_0}$ 扣去最小素因子在 $(N^{z_0},N^\rho]$ 的项。初始水平取 $.49$，一枚标记的水平取 $L=(1+x_1)/2$。由[一次标记式 (2) 的积分换元](../assets/OPENAI-MARKED.md)和 $(s\mathcal F(s))'=\mathcal f(s-1)$，当 $z_0\downarrow0$，上界系数趋向
+* 一次展开取 $\rho=25/128$，从 $H_{z_0}$ 扣去最小素因子在 $(N^{z_0},N^\rho]$ 的项。初始水平取 $.49$，一枚标记的水平取 $L=(1+x_1)/2$。由一次标记式 (2) 的积分换元和 $(s\mathcal F(s))'=\mathcal f(s-1)$，当 $z_0\downarrow0$，上界系数趋向
 
 $$
 4\{1+b_3(153/50)\}-e^{-\gamma_E}<3.442003 .
@@ -164,7 +164,7 @@ $$
 
 ## 3　继承较小筛限的全部增益
 
-本节的 $T$ 是 [C0020](../conjectures/C0020.md) 原来的筛前带号和，保持系数 $3,7$ 和水平 $\sqrt N e^{-\sqrt{\log N}}$。沿用[辅助筛限式 (1)、(5)](C0019-BALANCE.md)，$S_t$ 计 $P^-(N-p)>N^t$ 的中央素数行，$O_t$ 只计其中奇数层合数。按最小筛素因子扣回的项在 $x_1\le1/9$ 的部分与九次方根筛完全相同。对 $x_1>1/9$ 保留原一次标记的上筛。故 [四次标记式 (4)](C0019-MARKS.md) 下支的三项整数增益原封不动加到每个固定 $1/6\le t\le1/5$ 的 $s_*(t)$ 上。等价地，从改进的 $S_{1/9}$ 出发，只扣最小因子落在 $(N^{1/9},N^t]$ 的互斥事件。增益为
+本节的 $T$ 是 C0020 原来的筛前带号和，保持系数 $3,7$ 和水平 $\sqrt N e^{-\sqrt{\log N}}$。沿用[辅助筛限式 (1)、(5)](C0019-BALANCE.md)，$S_t$ 计 $P^-(N-p)>N^t$ 的中央素数行，$O_t$ 只计其中奇数层合数。按最小筛素因子扣回的项在 $x_1\le1/9$ 的部分与九次方根筛完全相同。对 $x_1>1/9$ 保留原一次标记的上筛。故 [四次标记式 (4)](C0019-MARKS.md) 下支的三项整数增益原封不动加到每个固定 $1/6\le t\le1/5$ 的 $s_*(t)$ 上。等价地，从改进的 $S_{1/9}$ 出发，只扣最小因子落在 $(N^{1/9},N^t]$ 的互斥事件。增益为
 
 $$
 \Delta=\frac{539209502131059+80225198775362+11619426682004}{10^{17}}
@@ -221,7 +221,7 @@ $$
  \end{pmatrix}. \tag{10}
 $$
 
-块内平均分摊，空块且改变量为零就不动。每行之和为零，(9) 保证绝对改变量不超过 $\delta$ 倍原块。对角块同样按有序行平均分，中央单点无例外。$[P,E]$ 确实达到上界。每个在 $R$ 上为常数的列，与任一在 $P,C,E$ 三类上分别常数的列的相关量精确保留，两端可互换，对 $R$ 外的取值不作要求。该类包括 (6) 的 $Z_W$、[C0021](../conjectures/C0021.md) 的 $Z_9=[R_9,R_9-O]-[P,R_9]$、$S$。不包含任意大标记或全部区间检验。
+块内平均分摊，空块且改变量为零就不动。每行之和为零，(9) 保证绝对改变量不超过 $\delta$ 倍原块。对角块同样按有序行平均分，中央单点无例外。$[P,E]$ 确实达到上界。每个在 $R$ 上为常数的列，与任一在 $P,C,E$ 三类上分别常数的列的相关量精确保留，两端可互换，对 $R$ 外的取值不作要求。该类包括 (6) 的 $Z_W$、C0021 的 $Z_9=[R_9,R_9-O]-[P,R_9]$、$S$。不包含任意大标记或全部区间检验。
 
 由 $J=2p-S,\ T_9=Z_9+S-p$，在起点位于所需一侧且以下幅度属于 $[0,1]$ 时，达到两个边界的最小幅度为
 
@@ -270,7 +270,7 @@ $$
 
 ## 5　把一部分互补对的费用转给单个标记
 
-本节独立于 §1–4。按[互补对 §1](../assets/OPENAI-DUAL.md) 的解析前提，采用项目的狄利克雷零点假设 $H$、Andrew D. Droll 的 [Goldbach Frontier v0.2.0 详细证明](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/goldbach-exceptional-set-detailed-proofs.tex) 的一般能量转移、整侧与标记引理（原文 [CC BY 4.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/README.md)），以及[本地八因子盒扩展](C0019-MARKS.md) §4.4。第二行另用 [Yafu Wang 定理 1.3(b)](https://hexagonmath.org/pdf/2612.00686v1#page=6) 和互补对 §1.4 的短窗混合。新改动是对实际整数表作如下分段。
+本节独立于 §1–4。按互补对 §1 的解析前提，采用项目的狄利克雷零点假设 $H$、Andrew D. Droll 的 [Goldbach Frontier v0.2.0 详细证明](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/goldbach-exceptional-set-detailed-proofs.tex) 的一般能量转移、整侧与标记引理（原文 [CC BY 4.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/README.md)），以及[本地八因子盒扩展](C0019-MARKS.md) §4.4。第二行另用 [Yafu Wang 定理 1.3(b)](https://hexagonmath.org/pdf/2612.00686v1#page=6) 和互补对 §1.4 的短窗混合。新改动是对实际整数表作如下分段。
 
 对表中每一行和任意固定 $\theta>t$，不超过 $X$ 的偶数中，除至多 $O_\theta(X^\theta)$ 个外，三条界同时成立。$T_9$ 始终为原有的无权合数表。两个 $t$ 只控制允许例外的范围。
 

@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-20 · [分工](C0007-ROUND16.md) · [原题](../conjectures/C0007.md) · [第十五轮整数证书](C0007-R15-INTEGER.md) · [上轮合并复核](C0007-R15-REVIEW.md) · [索引](../conjectures/README.md)
+2026-12-20 · [分工](C0007-ROUND16.md) · [第十五轮整数证书](C0007-R15-INTEGER.md) · [上轮合并复核](C0007-R15-REVIEW.md)
 
 ## 1　原障碍与本轮结论
 

@@ -97,7 +97,7 @@ $$
 
 须单独估短端 Euler 因子乘长端 $P$。固定 $p^e\Vert M,\ M'=M/p^e$。诱导导子不含 $p$ 正好表示特征从 $M'$ 提升，奇性不变，归一化平均多因子 $1/\varphi(p^e)$。在 $M'$ 上 $\chi^*(p^k)=\chi_{M'}(p^k)$。对每个 $d,p^k$，长端整数 $n$ 必须满足 $n\equiv\pm dp^k\bmod M'$，且 $(n,M)=1$，至多 $O(p^e)$ 个。若 $M'\le2$ 则无奇特征。因 $p^e/\varphi(p^e)\le2$，乘 $1/\sqrt{dX_dM}=1/M$ 后每个 $d$ 至多 $O(L^2/M)$。这一步避免了先逐特征取绝对值的损失。
 
-这与信息方向[小模数正交](../assets/ZERO-ODD-MOMENT.md)和整数方向[有限 Euler 因子](../research-integrality/ODD-ZEROS.md)的处理有重合。本篇保留短尺度 $X_d$，并且把 $d$ 乘进剩余类。量子相位方向的[余因子谱投影](PHASE-MIXED-ZEROS.md)用粗糙合数列，本文固定窄盒内的 $ab'$ 后用两列 Mangoldt 权。
+这与信息方向小模数正交和整数方向[有限 Euler 因子](../research-integrality/ODD-ZEROS.md)的处理有重合。本篇保留短尺度 $X_d$，并且把 $d$ 乘进剩余类。量子相位方向的[余因子谱投影](PHASE-MIXED-ZEROS.md)用粗糙合数列，本文固定窄盒内的 $ab'$ 后用两列 Mangoldt 权。
 
 ## 4. 同一份零点在混合矩中消失到幂次精度
 

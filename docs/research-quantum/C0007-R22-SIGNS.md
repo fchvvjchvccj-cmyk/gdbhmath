@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-[猜想档案](../conjectures/C0007.md) · [输入与订正](C0007-R21-REVIEW.md) · 本机独立核验
+[输入与订正](C0007-R21-REVIEW.md) · 本机独立核验
 
 ## 1　原障碍与结论
 

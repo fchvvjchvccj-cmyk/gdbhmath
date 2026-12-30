@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D26　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-27 · [C0019](../conjectures/C0019.md) · [索引](../conjectures/README.md) · [运行和复核](../worklog/2026-12-26-rough-parity.md)
+2026-12-27
 
 **逐偶数的奇偶界仍未解决。** 本文分开讨论两组解析前提。第一组能分辨奇偶，允许有例外。第二组给每个充分大偶数的真实无权计数界，暂时不能指定其中的奇偶分布。
 
@@ -27,7 +27,7 @@ $$
 
 ## 1　同时细分普通标记和两组剩余因子
 
-沿用[辅助筛 §1、4–6](C0019-CHAMBERS.md)的解析前提，即项目的狄利克雷零点假设，Andrew D. Droll [Goldbach Frontier v0.2.0 详细证明](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/goldbach-exceptional-set-detailed-proofs.tex) 中的一般能量转移、整侧和标记引理（原文 [CC BY 4.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/README.md)），以及上述 Yafu Wang 的两光滑侧大谱估计。下面只改变行型、列及比较系数。之前的 $t=.165$ 给 $J<.392S$，这里用较宽的比值换取较小的例外集。另一个[按互补对分段的结果](../assets/OPENAI-CONDITIONAL.md)控制的是 [C0021](../conjectures/C0021.md) 的 $14.73U$ 门槛，本节不对它作推论。
+沿用[辅助筛 §1、4–6](C0019-CHAMBERS.md)的解析前提，即项目的狄利克雷零点假设，Andrew D. Droll [Goldbach Frontier v0.2.0 详细证明](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/goldbach-exceptional-set-detailed-proofs.tex) 中的一般能量转移、整侧和标记引理（原文 [CC BY 4.0](https://github.com/2batsloverandomartifactromps-dotcom/goldbach-frontier/blob/v0.2.0/papers/README.md)），以及上述 Yafu Wang 的两光滑侧大谱估计。下面只改变行型、列及比较系数。之前的 $t=.165$ 给 $J<.392S$，这里用较宽的比值换取较小的例外集。另一个按互补对分段的结果控制的是 C0021 的 $14.73U$ 门槛，本节不对它作推论。
 
 ### 1.1　可见的列
 

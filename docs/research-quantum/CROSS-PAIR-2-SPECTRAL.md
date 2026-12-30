@@ -31,7 +31,7 @@ $$
  \sup_{|\sigma_r|\le1}|S(\sigma,\Lambda)-S(\sigma,\Lambda-\Lambda_T)|\le E_T.} \tag{2}
 $$
 
-若沿全部偶数有上述输入，则 [C0005](../conjectures/C0005.md) 的这个实例与 [C0001](../conjectures/C0001.md) 等价。原草案还允许讨论别的恢复规则。即使只要求在 $E\ge\varepsilon M$ 的子列上改善全零输出一个固定比例，要求 $\mathcal E_T\le(1-\eta_\varepsilon)E$，也会撞上 (1)(2)，因为此时 $\eta_\varepsilon E\le E_T$。该子列若无限，$\mathcal E_T/E$ 必趋于 1。
+若沿全部偶数有上述输入，则 C0005 的这个实例与 C0001 等价。原草案还允许讨论别的恢复规则。即使只要求在 $E\ge\varepsilon M$ 的子列上改善全零输出一个固定比例，要求 $\mathcal E_T\le(1-\eta_\varepsilon)E$，也会撞上 (1)(2)，因为此时 $\eta_\varepsilon E\le E_T$。该子列若无限，$\mathcal E_T/E$ 必趋于 1。
 
 $\sigma_r=\operatorname{sign}_+ F_r(\Lambda_T)$ 时 $S(\sigma,\Lambda_T)=E_T$。小幅度预测仍可有任意符号。式 (1) 没有证明 $S(\sigma,\Lambda)=o(M)$。数值恢复和符号预测应据此分开。
 

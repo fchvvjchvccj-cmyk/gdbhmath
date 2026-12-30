@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [跨学科方法](../contents/cross-field.md)
 
-2026-12-16 · [调研总览](../RESEARCH-CROSS-FIELD.md) · [筛权下界](SIEVE-CERTIFICATE.md) · [已有观测模型](../assets/PRIME-OBSERVATION-CHANNELS.md)
+2026-12-16 · [调研总览](../RESEARCH-CROSS-FIELD.md) · [筛权下界](SIEVE-CERTIFICATE.md)
 
 **回答取决于能读什么。** 如果每次从同一种候选中独立抽一行，只返回该行的小模数余数，下面几类真实整数在许多模数下都很难分辨。若能保留同一行反复查询，或直接拿到精确的全余数表，信息量会改变。这个区别也适用于量子设备。
 

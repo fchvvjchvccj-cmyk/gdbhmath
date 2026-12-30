@@ -20,7 +20,7 @@
 
 [OpenAI 的发布记录](https://github.com/openai/math/blob/main/history.md#december-14-2026)将 12 月 14 日的第 385 组手稿列为算术张量几何的后续发展。第 1 至 3 节用的是这一研究路线给出的数论不等式，包括[等差数列的谱高度估计](https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/build/main.tex#L12957-L13036)及较早的[有效 abc 界](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/build/main.tex#L117-L137)。第 4 节用曲线周期的子空间定理。第 5 节直接用共享指标张量的相关性不等式。
 
-[算术张量几何原稿](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L234-L267)的双误差估计要求逐项控制二进制分母、二的幂整除性和 Frobenius 范数。[本项目的共享代价笔记](worklog/2026-12-12-faster-uniform-bit-race.md#共享代价和算术张量几何)已经指出，一般奇模运算与双栈程序尚缺满足这些条件的张量表示。这里不据此断言程序的时间下界。
+[算术张量几何原稿](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L234-L267)的双误差估计要求逐项控制二进制分母、二的幂整除性和 Frobenius 范数。本项目的共享代价笔记已经指出，一般奇模运算与双栈程序尚缺满足这些条件的张量表示。这里不据此断言程序的时间下界。
 
 ## 1. Erdős #137 的三项情形
 
@@ -101,7 +101,7 @@ $$
 
 例如 $j$ 为奇素数时，$P(a)$ 和 $D/\gcd(D,c)$ 至少一个等于 1，另一个只能取 1 或 $j$。当 $j$ 为 2 的幂时，第二个筛选条件退回检查 $N_j$ 本身。特别是 $j=1$ 要求 $D\mid c$ 且 $a$ 为强数，不能用一般的周期长度估计排除。可对照 [Sayım 的 Pell 研究及勘误](https://github.com/berkay-yueksel-sayim/erdos-364-365-powerful-numbers-pell)核查已有范围。
 
-**项目中可复用的部分。** [Lucas 递推和共享计算](worklog/2026-12-12-faster-uniform-bit-race.md#共享代价和算术张量几何)可用于同时生成多项，[分段证书](worklog/2026-12-07-task-99-certificate.md)可借用区间覆盖与逐段见证的组织方法。低指数时可借鉴[筛条件的重合计数](assets/SIEVE-OVERLAP.md)。对任意奇素数 $p$，三项条件在模 $p^2$ 下恰好禁止 $3(p-1)$ 个类，每个 $0,\pm1\bmod p$ 的根只保留对应的模 $p^2$ 根。转成 $N_j(a)$ 后须重新数原像和重合。原笔记中模素数的估计不能原样代入模素数平方。
+**项目中可复用的部分。** Lucas 递推和共享计算可用于同时生成多项，分段证书可借用区间覆盖与逐段见证的组织方法。低指数时可借鉴筛条件的重合计数。对任意奇素数 $p$，三项条件在模 $p^2$ 下恰好禁止 $3(p-1)$ 个类，每个 $0,\pm1\bmod p$ 的根只保留对应的模 $p^2$ 根。转成 $N_j(a)$ 后须重新数原像和重合。原笔记中模素数的估计不能原样代入模素数平方。
 
 ## 2. Erdős #365(ii) 的相邻强数对计数
 
@@ -152,7 +152,7 @@ $$
 
 将 $1+n=n+1$ 代入 abc，对于任意 $\varepsilon>0$ 得 $D\ll_\varepsilon (X+1)^{2\varepsilon/(1+\varepsilon)}$。结合上式可推得对每个固定 $\eta>0$ 有 $A(X)\ll_\eta X^\eta$。不能让 $\eta$ 随 $X$ 任意趋零而忽略常数。
 
-**建议攻关小指数。** 若 $h_D\ge\ln Z_X/\ln\ln Z_X$，就有 $\epsilon_D\le\ln Z_X$，故 $D<(\ln Z_X)^2$，这一部分已足够小。可以从 $h_D=1,2$ 开始，研究基本单位第二个系数被 $D$ 的大部分素因子整除时，满足高度界的 $D$ 有多稀少。[幂轨道笔记](assets/POWER-ORBITS.md)能组织固定参数下的幂关系，跨不同 $D$ 的稀疏性还需新估计。
+**建议攻关小指数。** 若 $h_D\ge\ln Z_X/\ln\ln Z_X$，就有 $\epsilon_D\le\ln Z_X$，故 $D<(\ln Z_X)^2$，这一部分已足够小。可以从 $h_D=1,2$ 开始，研究基本单位第二个系数被 $D$ 的大部分素因子整除时，满足高度界的 $D$ 有多稀少。幂轨道笔记能组织固定参数下的幂关系，跨不同 $D$ 的稀疏性还需新估计。
 
 ## 3. Erdős #366 的非平方分支
 
@@ -171,7 +171,7 @@ $$
 
 其中 $D>1$ 和 $b$ 都平方自由，$\gcd(b,D)=1$。还要对 $p\mid t,\ p\nmid D$ 要求 $v_p(t)\ge2$，否则 $m$ 只满足强数条件。对每个奇素数 $p\mid D$，$-b$ 必须是模 $p$ 的二次剩余。对每个奇素数 $p\mid b$，$D$ 必须是模 $p$ 的二次剩余。
 
-可从 $b=1$ 开始，此时 $n$ 是平方。固定 $D$ 后要解 $u^2-D(Dt)^2=-1$，可先排除含 $3\bmod4$ 素因子的 $D$。余下可用[幂轨道](assets/POWER-ORBITS.md)整理负 Pell 方程解在各个模数下的周期，再检查 $t$ 的额外重数条件。固定 $D$ 的排除不能代替对全部 $D$ 的证明。
+可从 $b=1$ 开始，此时 $n$ 是平方。固定 $D$ 后要解 $u^2-D(Dt)^2=-1$，可先排除含 $3\bmod4$ 素因子的 $D$。余下可用幂轨道整理负 Pell 方程解在各个模数下的周期，再检查 $t$ 的额外重数条件。固定 $D$ 的排除不能代替对全部 $D$ 的证明。
 
 ## 4. $\pi$ 的连分数部分商是否无界
 
@@ -185,7 +185,7 @@ $$
 
 ### 项目中已经有一个等价判据
 
-取[斜率代价](assets/SLOPE-COST.md) $H_B(t)=\min_{d\ge1}(d+B\|dt\|)$，$B,d$ 取正整数。对 $t=\pi$，原问题等价于
+取斜率代价 $H_B(t)=\min_{d\ge1}(d+B\|dt\|)$，$B,d$ 取正整数。对 $t=\pi$，原问题等价于
 
 $$
 \liminf_{B\to\infty}\frac{H_B(\pi)}{\sqrt B}=0.
@@ -195,7 +195,7 @@ $$
 
 有一个完全离散的等价问题。令 $X$ 在 $\{0,\ldots,B-1\}$ 上均匀，给定 $X\bmod q=a$，观察 $\lfloor\pi X\rfloor\bmod q$ 的条件分布，记它与均匀分布的总变差为 $d_a$。**能否找到 $B\to\infty$ 和 $q=o(\sqrt B)$，使 $\min_a d_a\to1$？**
 
-若 $H_B=o(\sqrt B)$，可选整数 $q$ 使 $H_B=o(q)$ 且 $q=o(\sqrt B)$。每行至多占 $2H_B$ 个格，故 $d_a\ge1-2H_B/q$。反之，若部分商有界，[直线斜率判据第 1 至 2 节](assets/FLAT-SLOPES.md)给出所有这类序列上 $\max_a d_a\to0$。
+若 $H_B=o(\sqrt B)$，可选整数 $q$ 使 $H_B=o(q)$ 且 $q=o(\sqrt B)$。每行至多占 $2H_B$ 个格，故 $d_a\ge1-2H_B/q$。反之，若部分商有界，直线斜率判据第 1 至 2 节给出所有这类序列上 $\max_a d_a\to0$。
 
 ### 新子空间定理留下的缺口
 
@@ -262,8 +262,8 @@ $$
 
 可先研究在保持其余误差估计有效时，能否提高允许的 $h/m$，或对多组修正张量同时估计以减少逐项求和的损失。
 
-- [加权切割计数](assets/WEIGHTED-CUTS.md)提示检查每列的贡献。当没有零列时，每列在全部 $k$ 上恰好一半为 1，因而 $\sum_{k\ne0}\mathrm{wt}(kG)=L2^{h-1}$。均值已经固定，需要控制低重量码字的数量。原文[第 8 节](https://hexagonmath.org/pdf/2612.01599v1#page=16)也明确讨论了逐项估计的限制。
-- [子集提取](assets/SUBSET-EXTRACTION.md)适用于不交并上的次可加量。要借它控制修正项，需对任意剩余子集找到占固定比例、联合代价较小的一组，并验证所选量的次可加性。只证明全体的平均重量无法提供这一条件。
+- 加权切割计数提示检查每列的贡献。当没有零列时，每列在全部 $k$ 上恰好一半为 1，因而 $\sum_{k\ne0}\mathrm{wt}(kG)=L2^{h-1}$。均值已经固定，需要控制低重量码字的数量。原文[第 8 节](https://hexagonmath.org/pdf/2612.01599v1#page=16)也明确讨论了逐项估计的限制。
+- 子集提取适用于不交并上的次可加量。要借它控制修正项，需对任意剩余子集找到占固定比例、联合代价较小的一组，并验证所选量的次可加性。只证明全体的平均重量无法提供这一条件。
 
 ## 选题建议与核验边界
 

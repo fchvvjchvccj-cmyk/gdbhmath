@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [衍射、频谱与临界距离](../contents/research-diffraction.md)
 
-2026-12-17 · 第八轮 · [索引](README.md) · [共同对照](../research-quantum/SPECTRAL-SIGN-ROUND.md) · [草案](../conjectures/C0005.md) · [闭路](S5-LOOPS.md)
+2026-12-17 · 第八轮 · [索引](README.md) · [共同对照](../research-quantum/SPECTRAL-SIGN-ROUND.md) · [闭路](S5-LOOPS.md)
 
 **结论。** 对共用的窄测试函数、硬截断及保留全部解析项的实现，在局部 Weil 型正定的尺度上，任意固定 $0<\alpha<1$、$T=M^\alpha$，都有
 
@@ -11,7 +11,7 @@ $$
  |\mathcal E_T(M)-E(\Lambda)|\le E(\Lambda_T).\quad} \tag{1}
 $$
 
-$A>0$ 可任意固定。因而在沿所讨论序列均有正定性的前提下，这个实现的数值恢复目标与该序列上的 [C0001](../conjectures/C0001.md) 等价。该结论同时覆盖下列归一化闭路。有符号压缩可以保留方向，(1) 不能推出预测正确率接近 $1/2$。C0005 仍是草案，其他恢复规则需另证。
+$A>0$ 可任意固定。因而在沿所讨论序列均有正定性的前提下，这个实现的数值恢复目标与该序列上的 C0001 等价。该结论同时覆盖下列归一化闭路。有符号压缩可以保留方向，(1) 不能推出预测正确率接近 $1/2$。C0005 仍是草案，其他恢复规则需另证。
 
 一阶估计与[方向一](../research-quantum/PHASE-1-LOWPASS.md)、[方向二](../research-quantum/CROSS-PAIR-2-SPECTRAL.md)同期重合。方向一另控制逐行更换扩张的差，方向二另证二阶行矩。以下第 4、5 节分别讨论闭路的点态增益与混合频率集中，后者允许非可分离的耦合。
 

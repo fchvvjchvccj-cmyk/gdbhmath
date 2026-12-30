@@ -111,7 +111,7 @@ M_R(n)=\sum_{v\mid b,\ v\le R}\mu(v)\,U_t(\log(R/v)),\qquad
  U_1(s)=\mathbf1_{s\ge0}.
 $$
 
-在这里对 $v$ 取绝对值，保留 $U_t$。固定 $t,v$，可取的 $m$ 满足 $m\le N/(tv)$，且 $m,N-tvm$ 都避开 $r\le z$ 的零类。每个 $r$ 至多有两条禁类，$r\mid Ntv$ 时只有一条，其余恰两条。$N$ 偶，故 $r=2$ 没有局部矛盾。由[项目上界筛式 (1)、(2)](../assets/SIEVE-OVERLAP.md)，取 $D=\lfloor z\rfloor$、两个调和截断均为 $\lfloor\sqrt D\rfloor$，有
+在这里对 $v$ 取绝对值，保留 $U_t$。固定 $t,v$，可取的 $m$ 满足 $m\le N/(tv)$，且 $m,N-tvm$ 都避开 $r\le z$ 的零类。每个 $r$ 至多有两条禁类，$r\mid Ntv$ 时只有一条，其余恰两条。$N$ 偶，故 $r=2$ 没有局部矛盾。由项目上界筛式 (1)、(2)，取 $D=\lfloor z\rfloor$、两个调和截断均为 $\lfloor\sqrt D\rfloor$，有
 
 $$
 \#m\ll \frac{N}{tv Z^2}\prod_{r\mid Ntv}(1-1/r)^{-1}+z^6

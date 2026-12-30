@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D94　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 复算 · 有限引理 · [记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · 复算 · 有限引理
 
 **现在检查原表。** 旧的[五十类表](C0019-CHAMBERS.md)和[六类表](C0019-TENSOR.md)主要用来压二倍全段中例外个数的幂指数。本篇只取它们的有限比较与体积，另用两次大筛和[短窗乘积估计](C0019-FLATNESS.md)处理计数。得到任意指定短窗内的对数节省，不需要项目的狄利克雷零点假设、Droll 的谱转移或 Wang 的额外分拆估计。
 

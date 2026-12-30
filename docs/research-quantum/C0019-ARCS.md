@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D107　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 复算 · 有限引理 · [记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · 复算 · 有限引理
 
 [反射二阶矩](C0019-OPERATOR.md)把小素数带与任意乘积系数的组合换到了有理频率。此处对其中一条轴取过筛的 Möbius 权。对应 [Hughes 预印本主弧处理中使用的角色分离](https://arxiv.org/pdf/2612.15815#page=20)，但本题的频率分母包含一个与目标同量级的部分。下面在这个大模数上直接控制平方和。
 

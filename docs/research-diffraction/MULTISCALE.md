@@ -56,7 +56,7 @@ $$
 这里的 $1/W$ 决定能否把尺度积分到幂次长度。记 $J(d)=d/\varphi(d)$。用到两条初等估计。
 
 * $1\le W\le U$ 时，$\sum_{e\le e^U,P^-(e)>w}J(e)/e\ll U/W$。这是把所有 $w<r\le e^U$ 的素数幂的几何和相乘，局部因子为 $1+1/r+O(r^{-2})$。
-* 对一个已固定的 $B\le M^{1-\gamma}$，若 $W\le\gamma L/20$，由[两条一次式的上界筛](../assets/SIEVE-OVERLAP.md)可得
+* 对一个已固定的 $B\le M^{1-\gamma}$，若 $W\le\gamma L/20$，由两条一次式的上界筛可得
 
 $$
 \sum_{\substack{m\le M/B,\ P^-(m)>w\\M-Bm\ {\rm prime}}}

@@ -65,7 +65,7 @@ $$
 
 ### 多尺度估计仍成立
 
-[多尺度篇式 (1)–(3)](MULTISCALE.md)对这张表继续成立。给出补足细节，以免把 $O(l^2)$ 当成绝对常数。在其式 (5) 中，将反射端的素数对数权换成期望的上界 $2W_y\mathbf1_{(M-Bm,P_y)=1}$，只讨论随机部分。$W\ge\log y$ 时，筛 $m$ 到 $e^{W'}$，筛 $M-Bm$ 到 $y$，$W'=\min(W,\gamma L/20)$。$M$ 充分大时 $W'\ge\log y$。两条调和截断分别取 $\lfloor e^{W'/2}\rfloor$ 和 $\min(\lfloor e^{W'/2}\rfloor,\lfloor y\rfloor)$。若 $r\mid(B,M)$ 且 $r\le y$，整个门为零。否则第二条禁类只在 $r\mid MB$ 或 $r>y$ 缺失。直接用[有限筛第 2 节](../assets/SIEVE-OVERLAP.md)得到计数 $\ll_\gamma MS J(B)/(B W\log y)$，乘 $2W_y\ll\log y$ 后不超过原式 (5) 的量级。若 $W<\log y$，只筛 $m$ 到 $e^W$，因 $W_y\ll\log y\ll L/W$，也足够。故多尺度篇第 2–4 节逐项适用。适用于 $\tau$ 和 $\tau_4$ 的主项和例外项均不变。
+[多尺度篇式 (1)–(3)](MULTISCALE.md)对这张表继续成立。给出补足细节，以免把 $O(l^2)$ 当成绝对常数。在其式 (5) 中，将反射端的素数对数权换成期望的上界 $2W_y\mathbf1_{(M-Bm,P_y)=1}$，只讨论随机部分。$W\ge\log y$ 时，筛 $m$ 到 $e^{W'}$，筛 $M-Bm$ 到 $y$，$W'=\min(W,\gamma L/20)$。$M$ 充分大时 $W'\ge\log y$。两条调和截断分别取 $\lfloor e^{W'/2}\rfloor$ 和 $\min(\lfloor e^{W'/2}\rfloor,\lfloor y\rfloor)$。若 $r\mid(B,M)$ 且 $r\le y$，整个门为零。否则第二条禁类只在 $r\mid MB$ 或 $r>y$ 缺失。直接用有限筛第 2 节得到计数 $\ll_\gamma MS J(B)/(B W\log y)$，乘 $2W_y\ll\log y$ 后不超过原式 (5) 的量级。若 $W<\log y$，只筛 $m$ 到 $e^W$，因 $W_y\ll\log y\ll L/W$，也足够。故多尺度篇第 2–4 节逐项适用。适用于 $\tau$ 和 $\tau_4$ 的主项和例外项均不变。
 
 把这些期望不等式转给实际表时，只需对 $G$ 的整数截断差、$V$ 的最小素因子与因子数截断、(3) 等逐行非负函数集中。总数是 $M$ 的固定幂，取值由 $L^{O(1)}\tau(n)^{O(1)}$ 控制。一般有界变差权再作分部求和。因而无需对所有逐行相位作概率并集。主项和全部这些绝对矩依然允许 (2) 达到负主量。
 

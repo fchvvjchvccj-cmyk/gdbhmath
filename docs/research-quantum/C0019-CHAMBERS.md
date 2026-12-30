@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D09　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-27 · [C0019](../conjectures/C0019.md) · [六类表与解析转移](C0019-TENSOR.md) · [核验记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-27 · [六类表与解析转移](C0019-TENSOR.md)
 
 ## 1　两个结果和依赖
 

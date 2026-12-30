@@ -83,7 +83,7 @@ $$
 
 ### 2.2 给反射素性留出一个筛条件
 
-取 $Z=\lfloor\sqrt D\rfloor$，只用 $d\le Z$ 与 $M$ 互素的平方自由模数。$M-n$ 为大于 $Z$ 的素数时，$\sum_{d\mid M-n}\lambda_d=1$，其中 $\lambda_1=1$，其余取 Selberg 上界筛系数。至多 $O_k(Z)$ 个小反射素数另计。负反射位置只在平方权上界内多计。按[有限 Selberg 平方权的对角化](../assets/SIEVE-OVERLAP.md)把局部密度换成 $1/(r-1)$，有
+取 $Z=\lfloor\sqrt D\rfloor$，只用 $d\le Z$ 与 $M$ 互素的平方自由模数。$M-n$ 为大于 $Z$ 的素数时，$\sum_{d\mid M-n}\lambda_d=1$，其中 $\lambda_1=1$，其余取 Selberg 上界筛系数。至多 $O_k(Z)$ 个小反射素数另计。负反射位置只在平方权上界内多计。按有限 Selberg 平方权的对角化把局部密度换成 $1/(r-1)$，有
 
 $$
 X_{\rm prime}\le X/G(Z)+O_{A,k,\rho,\xi}(M/L^A),\qquad

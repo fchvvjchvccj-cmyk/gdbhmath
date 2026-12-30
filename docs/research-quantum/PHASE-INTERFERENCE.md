@@ -4,7 +4,7 @@
 
 2026-12-16 · 第二轮 · [目录](README.md) · [两端投影](PHASE-MOVING.md) · [局部观测](PHASE-RECOVERY.md)
 
-本文承接[联合筛权的混合矩](CROSS-PAIR-METHODS.md)和[跨立方根恒等式](../assets/CROSS-CUBE-SIEVE.md)第 2、3 节。记号取自[移动篇](PHASE-MOVING.md)。结论为 B 类纸面推导。入口是下面的 (2) 与 (8)，分别说明哪些大模数可以省、哪些算术误差确实互相抵消。
+本文承接[联合筛权的混合矩](CROSS-PAIR-METHODS.md)和跨立方根恒等式第 2、3 节。记号取自[移动篇](PHASE-MOVING.md)。结论为 B 类纸面推导。入口是下面的 (2) 与 (8)，分别说明哪些大模数可以省、哪些算术误差确实互相抵消。
 
 ## 1. 一个相位差加一个重复底数修正
 

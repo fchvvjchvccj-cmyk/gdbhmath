@@ -23,9 +23,9 @@
 
 ### 哪些已有结果可以直接否决一条路线
 
-* **想用很少的幂同时区分大量素数标签。** `LucasForest.forest` 表明，同一指数表 $V$ 用两项之差的加法阶逐一代表不同素数集 $P$ 时，必须 $|V|\ge |P|+1$。这是存取不同指数的计数限制，不能推成全机步数下界。正向基准用[已验收的补积树](worklog/2026-12-12-lucas-shared-powers.md)。
+* **想用很少的幂同时区分大量素数标签。** `LucasForest.forest` 表明，同一指数表 $V$ 用两项之差的加法阶逐一代表不同素数集 $P$ 时，必须 $|V|\ge |P|+1$。这是存取不同指数的计数限制，不能推成全机步数下界。正向基准用已验收的补积树。
 * **把投影长链从一端搬到另一端。** `rational` 给次数至多 $G$ 的非恒定有理生成和次数至多 $V$ 的非零标量验证多项式的成功数上界 $GV$。`joint` 给完整互补格第一分圆分量的 $n-1\le36\cdot2^{g+v}$，其中 $2^g,2^v$ 分别控制生成、验证的系数绝对值。前者须排除生成像恒在验证簇内，后者须两侧都有非零第一分量。可优先寻找不满足这些前提的构造。
-* **只提高不限时成功率。** `cheap` 给必要条件。若每路至少 $a\ge1$ 步，一次尝试平均费用小于预算 $U$ 乘以成功质量，则花费不超过 $U$ 的成功质量 $r$ 满足 $(U+1-a)r>1$。即使代数成功率很高，全部成功都在截止后就应停止这套排程。[整帧通信下界](worklog/2026-12-13-lucas-cut.md)还要求规范交付、固定帧宽等条件。
+* **只提高不限时成功率。** `cheap` 给必要条件。若每路至少 $a\ge1$ 步，一次尝试平均费用小于预算 $U$ 乘以成功质量，则花费不超过 $U$ 的成功质量 $r$ 满足 $(U+1-a)r>1$。即使代数成功率很高，全部成功都在截止后就应停止这套排程。整帧通信下界还要求规范交付、固定帧宽等条件。
 * **把几个局部通过拼成素性。** `LucasJointFamily` 中 $K=9t+4\ge13$ 的 $475+2^{8K}$ 能命中特定的模 7 和模 19 观察，仍被 17 整除。把它留作删减终检时的负对照。
 
 ## 四条研究线的接入顺序
@@ -39,7 +39,7 @@
 | E3 合数拒绝 | [第 4 节](#couple)用一个随机字让二次和六次方向一致，分别在局部域证明 | 不能把合数上的 Jacobi 符号当作每个素因子的符号 |
 | 四线共用 | [第 5 节](#blocks)按不同未知因子分别定格的平移整除次数 | 各项必须在同一个真因子上同时成立，模数重叠先去重 |
 
-**本地依据。** 主仓为 [统一制证第 26 轮](worklog/2026-12-13-hex-orbit.md)（原版本）和 [Lucas 第 30 轮](worklog/2026-12-13-lucas-signed.md)（原版本）。下文用两个本地协作检出，其他机器可按提交和相对路径定位。
+**本地依据。** 主仓为 统一制证第 26 轮（原版本）和 Lucas 第 30 轮（原版本）。下文用两个本地协作检出，其他机器可按提交和相对路径定位。
 
 * E0a 位于 。原版本、原版本 的 `docs/E0a-lattice.md` 第 6、7 节给出确定性格终检。原版本 的 `tools/e0a/Hidden*.lean` 与 `hidden_test.py`、`hidden_grid.py` 给出单迹和未知阶的两层条件，见 原版本 的 `docs/E0a-hidden.md`。
 * E3 位于 。`1661143`、原版本 的 `tools/e3/DuoXPack.lean` 与 `docs/E3-duox.md` 第 4 节给出二次根的方向和单余类终检。
@@ -131,7 +131,7 @@ Frobenius 把 $u$ 送到 $u$ 或 $v$。按 E3 `DualGate.classes` 的消去办法
 
 ## 3. 用 Lucas 的终端符号选出一个满阶迹
 
-沿用 [Lucas 第 30 轮第 3、4 节](worklog/2026-12-13-lucas-signed.md) 的完整检查，$n$ 与 14 互素，$n+1=2^s7^k m$，$m$ 奇，$s,k\ge1$，$L=2^s7^k$。在实三次代数
+沿用 Lucas 第 30 轮第 3、4 节 的完整检查，$n$ 与 14 互素，$n+1=2^s7^k m$，$m$ 奇，$s,k\ge1$，$L=2^s7^k$。在实三次代数
 
 $$
 R=(\mathbb Z/n)[t]/(t^3+t^2-2t-1),\quad
@@ -201,7 +201,7 @@ $$
 \boxed{c^2+4=4d/z^2.}
 $$
 
-对同一个素因子 $p\mid n$，六次 Frobenius 方向 $j$ 的奇偶满足 $(-1)^j=(d/p)$，见[第 26 轮第 2 节](worklog/2026-12-13-hex-orbit.md)。改用逆生成元不改奇偶。二次式 $X^2-cX-1$ 的判别式恰与 $d$ 同平方类，故 $j$ 偶时两根各自固定，奇时交换。
+对同一个素因子 $p\mid n$，六次 Frobenius 方向 $j$ 的奇偶满足 $(-1)^j=(d/p)$，见第 26 轮第 2 节。改用逆生成元不改奇偶。二次式 $X^2-cX-1$ 的判别式恰与 $d$ 同平方类，故 $j$ 偶时两根各自固定，奇时交换。
 
 若六次局部见证给 $p\equiv n^j\bmod M$，$M\mid n^6-1$，并且第 2 节通过，则因 $n^2\equiv1\bmod 2Fe_p$，
 
@@ -250,7 +250,7 @@ $$
 
 ### 5.1 从一份非零坐标积取得全部降阶
 
-**适用场合。** 第 26 轮 `Seal.localQ` 要求每个素因子上都有局部见证，第 1 节的终检只需其中一个。利用这点，可以把 [Lucas 第 26 轮的坐标法](worklog/2026-12-12-lucas-shared-powers.md) 从三次环移到六次环，无须计算六次范数。下文给一向充分检验。
+**适用场合。** 第 26 轮 `Seal.localQ` 要求每个素因子上都有局部见证，第 1 节的终检只需其中一个。利用这点，可以把 Lucas 第 26 轮的坐标法 从三次环移到六次环，无须计算六次范数。下文给一向充分检验。
 
 设 $n>1$，$A$ 是模 $n$ 上有固定基的有限自由交换代数，$M>0$，$(M,n)=1$。先在原环验有限族中所有 $Y_i^M=1$。取 $M$ 的完整素因子表，对每个不同的素因子 $\ell$ 考察
 
@@ -275,7 +275,7 @@ $$
 
 这里 $\bar\sigma$ 为模 $p$ 的诱导映射。迭代顶层关系得 $\bar\sigma^{\,j}(\bar Y_i)=\bar Y_i^{n^j}$，所以每个见证的阶都整除 $p-n^j$。取最小公倍数即得 $p\equiv n^j\pmod M$，此时可用第 1 节。共同方向是 `aligned` 的 `fr` 前提，对应 `View.shared`。
 
-[第 26 轮第 1 节](worklog/2026-12-13-hex-orbit.md)对其构造的六次循环代数，在 $\gcd(n,6(t^2-t+1))=1$ 且 $\sigma$ 取生成元 $\gamma$ 或 $\gamma^{-1}$ 时给出了这一前提的纸面证明。模每个 $p\mid n$，六个不同的几何根被 $\sigma$ 循环置换，Frobenius 与该六循环交换，故是它的某个幂。由无重根性，等式在整个约化代数上成立。指数可随 $p$ 变化，同一 $p$ 上的全部见证共用一个指数。
+第 26 轮第 1 节对其构造的六次循环代数，在 $\gcd(n,6(t^2-t+1))=1$ 且 $\sigma$ 取生成元 $\gamma$ 或 $\gamma^{-1}$ 时给出了这一前提的纸面证明。模每个 $p\mid n$，六个不同的几何根被 $\sigma$ 循环置换，Frobenius 与该六循环交换，故是它的某个幂。由无重根性，等式在整个约化代数上成立。指数可随 $p$ 变化，同一 $p$ 上的全部见证共用一个指数。
 
 **为什么值得用。** 素数输入时，只要每个标签有一项差非零，就能选到坐标，非零坐标积也必非零。其余检查保持不变时，改用坐标积保留了素数端原来的数学成功集合。合数输入时允许放弃部分路径，但通过者必有一个共同素因子。用短指数表示降阶时，需先用 `drop` 等价还原，或证明分母是单位且被读的向量是单位倍的差。顶层、单位、分解完整性、乘积归约和最终约数排除仍需计费。
 
@@ -318,11 +318,11 @@ $$
 
 因此优先拆开已知比例不同的块。比例相同时主项无损，可尝试合并来减少元数据。例取 $f=1/5,c_1=c_2=2/5,\beta_1=3/20,\beta_2=1/100$，分开时左端为 $0.2565$，合并后为 $0.232$，恰好跨过 $1/4$。这是参数例，未声称项目已有满足这些条件的全域制证器。
 
-**验证顺序。** 先查是否有共同素因子，再查整除的是乘积还是仅最小公倍数，最后核对下界。若 $F_0=e=C=3,x=4,a=1$，两个 3 各自整除 $x-a$，却不能记作 9。只有实际阶的数值下界而没有 $C_i$ 时，回到第 1 节。只有便宜的小素数表时，还会遇到[第 26 轮第 7 节的光滑部限制](worklog/2026-12-13-hex-orbit.md)。
+**验证顺序。** 先查是否有共同素因子，再查整除的是乘积还是仅最小公倍数，最后核对下界。若 $F_0=e=C=3,x=4,a=1$，两个 3 各自整除 $x-a$，却不能记作 9。只有实际阶的数值下界而没有 $C_i$ 时，回到第 1 节。只有便宜的小素数表时，还会遇到第 26 轮第 7 节的光滑部限制。
 
 ## 6. 在 EF65 的三成门槛下把大标签拆小
 
-2026-12-14 核对[研究台主分支快照](https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/0aa5d5457c01606ef633f924d2a417294bf1eb97/lean/Conjectures/PrimeCertificates)和协作分支 EF63–65。以下为据此推导的纸笔结果，未做 Lean 联合核验。与[统一制证第 31 轮第 3 节](worklog/2026-12-14-interval-order.md)相比，换了所覆盖的素数集合，省去匿名块 B，把最大试除标签从 $X^{0.321}$ 降到 $X^{0.055}$。仍需指数级搜索，覆盖常数可能很小。
+2026-12-14 核对[研究台主分支快照](https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/0aa5d5457c01606ef633f924d2a417294bf1eb97/lean/Conjectures/PrimeCertificates)和协作分支 EF63–65。以下为据此推导的纸笔结果，未做 Lean 联合核验。与统一制证第 31 轮第 3 节相比，换了所覆盖的素数集合，省去匿名块 B，把最大试除标签从 $X^{0.321}$ 降到 $X^{0.055}$。仍需指数级搜索，覆盖常数可能很小。
 
 ### 6.1 六个标签和一个投影值
 
@@ -510,7 +510,7 @@ $$
 
 Left to Solve 的[阶乘查询](https://github.com/lefttosolve2/open-math-agents/blob/24fedec82bc020201fea87c8e85c475297c4132f/proofs/PolyTime.isPolyTime_primeFactorsList.R1.H1.R1.H1.lean)用素数整除阶乘把奇数的小因子检测转成互素性问题。[二分控制器](https://github.com/lefttosolve2/open-math-agents/blob/24fedec82bc020201fea87c8e85c475297c4132f/proofs/PolyTime.isPolyTime_primeFactorsList.R1.H3.lean)和[逐因子输出](https://github.com/lefttosolve2/open-math-agents/blob/24fedec82bc020201fea87c8e85c475297c4132f/proofs/PolyTime.isPolyTime_primeFactorsList.R1.H4.lean)分别假定比较器或因子子程序可用。[DeepMind 的总命题](https://github.com/google-deepmind/formal-conjectures/blob/1cb942dd555764d5e0f3e6c52f8fe9410107b3c8/FormalConjectures/Wikipedia/IntegerFactorization.lean)仍列为开放问题。
 
-**本次归约。** [第三十一轮第 1 节](worklog/2026-12-14-interval-order.md)并不能自由指定阶乘上限。给定奇数 $M\ge9$ 和 $2\le k\le\lfloor\sqrt M\rfloor$，取不小于 $4M\lceil\sqrt M\rceil$ 的最小二幂 A。令 v 为满足 $Mv<A$ 的最大正奇数，故 $v\ge3$。置
+**本次归约。** 第三十一轮第 1 节并不能自由指定阶乘上限。给定奇数 $M\ge9$ 和 $2\le k\le\lfloor\sqrt M\rfloor$，取不小于 $4M\lceil\sqrt M\rceil$ 的最小二幂 A。令 v 为满足 $Mv<A$ 的最大正奇数，故 $v\ge3$。置
 
 $$
 R=Mv,\qquad T=M\lceil kv/2\rceil,\qquad C=AT+R,\qquad n=1+AC.
@@ -533,7 +533,7 @@ $$
 
 ### 8.2 E0a：单迹方向将终检缩成偶数窗口
 
-Left to Solve 的 [Proth 证明](https://github.com/lefttosolve2/open-math-agents/blob/24fedec82bc020201fea87c8e85c475297c4132f/proofs/ProthPrime.proth_primality_criterion.lean)从每个奇素因子的二部同余转到最小因子界。下面改用本文第 2 节的两个方向和[第三十一轮第 2 节](worklog/2026-12-14-interval-order.md#2-精确中心和匿名块)的乘积窗口，不能把 Proth 的正方向直接用于负方向。
+Left to Solve 的 [Proth 证明](https://github.com/lefttosolve2/open-math-agents/blob/24fedec82bc020201fea87c8e85c475297c4132f/proofs/ProthPrime.proth_primality_criterion.lean)从每个奇素因子的二部同余转到最小因子界。下面改用本文第 2 节的两个方向和第三十一轮第 2 节的乘积窗口，不能把 Proth 的正方向直接用于负方向。
 
 设 $n+1=FC$，$F=2^s\ge4$，C 奇。第 2 节的单迹检查通过，若合成则可定向成 $x y=n$，$x\equiv1\bmod 2Fe$，$y\equiv n\bmod 2Fe$，其中某个奇数 $e>1$ 整除 C。写 $x=1+Fi,\ y=Fj-1$，则 $2e\mid i$，$j\equiv C\bmod 2e$。所以 i 偶、j 奇、$e\mid j$。只用同一处局部阶。取已证下界 $1\le H\le e$，默认 $H=3$。
 
@@ -559,7 +559,7 @@ $$
 
 [Lean Eval 的整数乘法目标](https://github.com/leanprover/lean-eval/blob/063acb7e9c63ae1c1a6b40fcecd58c5406796994/LeanEval/ModelTheory/IntegerMultiplication.lean)写的是多栈 TM2 的渐近单乘命题，末尾为占位证明。上面 H4 的调用者与子程序分栈模拟可参考其状态保持证明，不能把额外栈直接换成冻结双栈。
 
-**另一个纸笔推论。** 保留 [Lucas 第三十七轮第 6 节](worklog/2026-12-14-lucas-quart.md) 的算术路径、切口和重放假设，将每个域值的“高 k 位”换成“标准代表的任意 k 个不同二进制位”。位号可随可重放的记录变化，必须连同候选位值一起由同一记录列出。仅有固定数位重排仍会得到 $\Omega(b^3/(f+1))$。以下补上散布位所需的傅里叶估计，参考 [Bourgain 对指定二进制位的处理](https://arxiv.org/abs/1105.3895)。
+**另一个纸笔推论。** 保留 Lucas 第三十七轮第 6 节 的算术路径、切口和重放假设，将每个域值的“高 k 位”换成“标准代表的任意 k 个不同二进制位”。位号可随可重放的记录变化，必须连同候选位值一起由同一记录列出。仅有固定数位重排仍会得到 $\Omega(b^3/(f+1))$。以下补上散布位所需的傅里叶估计，参考 [Bourgain 对指定二进制位的处理](https://arxiv.org/abs/1105.3895)。
 
 设 $2^{b-1}\le p<2^b=N$，g 为指定 k 位的指示函数。归一化离散傅里叶系数取求和后除以群大小。在模 N 下，
 
@@ -587,7 +587,7 @@ P vs NP 仓库的 [bezout_box](https://github.com/open-goat/pequalnp-proofs/blob
 
 ## 9. 四组交接与统一制证第 32 轮
 
-2026-12-14 · [第 31 轮原报告](worklog/2026-12-14-interval-order.md) · [冻结命题副本](https://github.com/wanyank/prime-certificates-bit-race/blob/08dd5828cac6541ab73cab2c2cb6e39e09ba8949/lean/Conjectures/PrimeCertificates/FasterUniformBitRace.lean)。这一节补充原资料，供第 32 轮引用。第 9.4 节的条件判据有 Lean 证明，其他新增推导待独立复核，尚无联合程序与全程时钟。
+2026-12-14 · [冻结命题副本](https://github.com/wanyank/prime-certificates-bit-race/blob/08dd5828cac6541ab73cab2c2cb6e39e09ba8949/lean/Conjectures/PrimeCertificates/FasterUniformBitRace.lean)。这一节补充原资料，供第 32 轮引用。第 9.4 节的条件判据有 Lean 证明，其他新增推导待独立复核，尚无联合程序与全程时钟。
 
 ### 9.1 资料从哪里来，接下来用在哪里
 
@@ -595,8 +595,8 @@ P vs NP 仓库的 [bezout_box](https://github.com/open-goat/pequalnp-proofs/blob
 
 | 研究线 | 当前依据 | 待验证的下一步 |
 | --- | --- | --- |
-| Lucas | [第 37 轮](worklog/2026-12-14-lucas-quart.md)双迹和变号下降，[第 38 轮](worklog/2026-12-14-lucas-blend.md)混频、拼接及整段计算，本篇第 8.3 节的分散数位 | $C_j(t)=D_j(2t)/2$，$r=t^2,s=r^2$，$C_9=t((16s-18r)^2+108s-120r+9)$ 的恒等式与迭代已核验。$9+2a$ 的最优性为纸笔。$C_{49}$ 有理费用仍在 17 至 18。四次族要排除 $H=24$。整段算法按余因子位长计费，大素数上仍是三次。 |
-| 统一制证 | [第 29 轮](worklog/2026-12-14-duo-order.md)重叠分块、[第 30 轮](worklog/2026-12-14-square-order.md)平方恢复、[第 31 轮](worklog/2026-12-14-interval-order.md)公开余数和整除查询提取 | 用第 9.2 节的双侧见证尝试认证未知阶。把发现分块、证明下界和生成见证分别计费。 |
+| Lucas | 第 37 轮双迹和变号下降，第 38 轮混频、拼接及整段计算，本篇第 8.3 节的分散数位 | $C_j(t)=D_j(2t)/2$，$r=t^2,s=r^2$，$C_9=t((16s-18r)^2+108s-120r+9)$ 的恒等式与迭代已核验。$9+2a$ 的最优性为纸笔。$C_{49}$ 有理费用仍在 17 至 18。四次族要排除 $H=24$。整段算法按余因子位长计费，大素数上仍是三次。 |
+| 统一制证 | 第 29 轮重叠分块、第 30 轮平方恢复、第 31 轮公开余数和整除查询提取 | 用第 9.2 节的双侧见证尝试认证未知阶。把发现分块、证明下界和生成见证分别计费。 |
 | E0a | [新八次族](https://github.com/wanyank/prime-certificates-bit-race/blob/7262456e9e588579d1f1218b08f51e7bdc213054/docs/E0a-star.md)区分单方向 Lean 定理与三迹纸笔证明。本篇第 8.2 节保留 419、803 两个边界 | 原 $A=6,20$ 同向线性进位、削减辅助认证。结合 [Saouter 判据](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/0aa5d5457c01606ef633f924d2a417294bf1eb97/lean/Conjectures/EmberEdisonNumberTheory/SaouterPrimalityCriterion.lean)和变号下降。不能把单迹多得的一位用于仅知两个可能符号的输入。 |
 | E3 | [第 38 轮](https://github.com/wanyank/prime-certificates-bit-race/blob/7262456e9e588579d1f1218b08f51e7bdc213054/docs/E3-apex.md)的结构指数 $6392/42139$，本篇第 7 节双向系数估计 | 在 $(c,u,w)=(6,2/5,1/10)$，指定高度的 $\Lambda_C/q\le45/8$，推广给 $\Gamma_C\ge p/20+3q/160$。优先覆盖相邻尺度和第二独立关系，保留[网格传播和插值](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/0aa5d5457c01606ef633f924d2a417294bf1eb97/lean/Conjectures/PrimeCertificates/UpperUniformPolynomialPair/Criterion.lean)线索。尚未全域达到 $1/7$。 |
 
@@ -604,8 +604,8 @@ P vs NP 仓库的 [bezout_box](https://github.com/open-goat/pequalnp-proofs/blob
 
 - 研究台跨库检索对应本篇第 6、7 节。除指数盒与 Laurent 代换，保留[共享底数](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/0aa5d5457c01606ef633f924d2a417294bf1eb97/lean/Conjectures/PrimeCertificates/PocklingtonSharedBaseTail.lean)、[加法链倍增](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/0aa5d5457c01606ef633f924d2a417294bf1eb97/lean/Conjectures/PrimeCertificateComplexity/AdditionChainDoubling.lean)和[通用挠点区分](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/0aa5d5457c01606ef633f924d2a417294bf1eb97/lean/Conjectures/PrimeCertificates/LowerGenericTorsionSeparation.lean)。加法链长度不能替代逐位时钟。
 - 七库检索对应第 8 节。保留 Left to Solve、DeepMind、Lean Eval、Open Goat、Open Problems Lab、Equational Theories、Math-Challenge 的源码链接与缺口。第 9.5 节补回上次评估中只存在于聊天的两条加强。
-- OpenAI 手稿检索见[完整笔记](worklog/2026-12-14-openai-order.md)。109/379 是乘法及条件下界的线索，384 与 JMV 用于条件性短种子，011 用于前驱分布，029/021 用于分块筛与 Jacobsthal，142 假定已知素域。第 29 轮的 $8/\pi^2-o(1)$ 依赖相应假设及筛选，事件是联合生成。第 31 轮 Key 已去掉旧的 $I\mid J$ 前提。不能把 011 的单侧分布当成两侧独立。
-- 本地资产提炼见[数学资产库](MATH-ASSETS.md)、[同一局部见证](assets/LOCAL-WITNESSES.md)、[最优核验点](assets/OPTIMAL-CHECKPOINTS.md)、[重合筛](assets/SIEVE-OVERLAP.md)。整数分组研究见[整数误差与强制出现](RESEARCH-THEORY.md)、[双端极值](RESEARCH-BOTH-ENDS.md)。先查逐素数赋值和端点，不能预设所有因子分配连续可达。
+- OpenAI 手稿检索见完整笔记。109/379 是乘法及条件下界的线索，384 与 JMV 用于条件性短种子，011 用于前驱分布，029/021 用于分块筛与 Jacobsthal，142 假定已知素域。第 29 轮的 $8/\pi^2-o(1)$ 依赖相应假设及筛选，事件是联合生成。第 31 轮 Key 已去掉旧的 $I\mid J$ 前提。不能把 011 的单侧分布当成两侧独立。
+- 本地资产提炼见[数学资产库](MATH-ASSETS.md)、同一局部见证、最优核验点、重合筛。整数分组研究见[整数误差与强制出现](RESEARCH-THEORY.md)、[双端极值](RESEARCH-BOTH-ENDS.md)。先查逐素数赋值和端点，不能预设所有因子分配连续可达。
 - E 拆题和历史汇总用于找来源。群友新增进度只跟踪 [dot/ef-unified-20261213](https://github.com/wanyank/prime-certificates-bit-race/tree/dot/ef-unified-20261213)，见第 9.6 节。
 
 ### 9.2 一份原始随机字同时为两侧提供见证
@@ -768,7 +768,7 @@ $C$ 奇，$A$ 是完整二部，$K=\lfloor2t/v\rfloor=k$。并且 $n-1\le kA^3\l
 
 ### 9.7 给第 32 轮的待核验构造与复现位置
 
-**把阶商分成两段。** 设 $n=AC+\varepsilon,\ \varepsilon=\pm1,\ A\ge4$。若合数分解给出 $x=1+Ai,\ y=\varepsilon+Aj,\ f\mid i,j,\ f\mid C$，取任意公开整数 $H\ge1$。令 $\mathcal D_H$ 为[第 31 轮第 2 节](worklog/2026-12-14-interval-order.md)的完整整数窗口。考虑
+**把阶商分成两段。** 设 $n=AC+\varepsilon,\ \varepsilon=\pm1,\ A\ge4$。若合数分解给出 $x=1+Ai,\ y=\varepsilon+Aj,\ f\mid i,j,\ f\mid C$，取任意公开整数 $H\ge1$。令 $\mathcal D_H$ 为第 31 轮第 2 节的完整整数窗口。考虑
 
 $$
 J_s=\gcd(C,(H-1)!),\quad J_l=\gcd(C,\prod_{D\in\mathcal D_H}D),\quad
@@ -783,39 +783,39 @@ $f<H$ 时 $f\mid J_s$。否则 $D=ij$ 在窗口内，$f^2\mid D$，所以 $f\mid
 
 ### 9.8 第 32 轮核对结果
 
-见[完整推导与复现](worklog/2026-12-14-sieve-order.md)。第 9.5 节的布尔归约成立，适用于所有合法输入上的精确互素判定。第 9.7 节的分段覆盖已在 RaceSieve 形式化。另一路从正侧二幂方向覆盖未分解的负侧载体，见 certificate。若重算同源迹，还能由局部二次特征把乘子的奇偶与 Frobenius 方向绑定，见 direction。仅给独立投影值时不能使用该绑定。
+见完整推导与复现。第 9.5 节的布尔归约成立，适用于所有合法输入上的精确互素判定。第 9.7 节的分段覆盖已在 RaceSieve 形式化。另一路从正侧二幂方向覆盖未分解的负侧载体，见 certificate。若重算同源迹，还能由局部二次特征把乘子的奇偶与 Frobenius 方向绑定，见 direction。仅给独立投影值时不能使用该绑定。
 
 第 9.2 节的选字后取标签可以用有理映射回拉与 Weil 界进一步降低失败率。第 9.3 节的双侧六标签下界成立；改用千分指数 25 至 50 的分档首次越线，门槛 252，覆盖比例下极限大于 1/3800。两项均为纸笔定理。分档核算使用定点向下界，混合原型采用 E0a 全窗口约数格，仍有指数规模的标签发现费用。
 
 ### 9.9 第 33 轮的两种入口
 
-[完整推导、计费和复验](worklog/2026-12-14-sext-order.md)。固定六次入口把同源方向绑定到有符号乘子的模六类，一次顶验共享两个分圆投影。偶方向 2 的两条平方约束在已知一次整除后等价。加权因子和进位、共用短幂表和导数删项给出 Õ(1+(n/A³)^(1/5)) 环运算，允许两个载体均未分解。非零差必须在同一环中相乘后提取共同分量。
+完整推导、计费和复验。固定六次入口把同源方向绑定到有符号乘子的模六类，一次顶验共享两个分圆投影。偶方向 2 的两条平方约束在已知一次整除后等价。加权因子和进位、共用短幂表和导数删项给出 Õ(1+(n/A³)^(1/5)) 环运算，允许两个载体均未分解。非零差必须在同一环中相乘后提取共同分量。
 
 变次数入口用同源三次种子和三幂轨道。负侧普通幂轨道长度加倍。组合计数直接排除非素数幂，另验完全幂。原始 b 位字在充分大素数上一次成功率至少 1/3−o(1)，不需要大型 A。已核验 互补作用、取值单射和碰撞矛盾，完整判据为纸笔证明。现有原型要做多次扩张长幂，仍未满足冻结双栈预算。
 
 ### 9.10 第 34 轮的三幂分圆容量
 
-[证明与复现](worklog/2026-12-14-jac-order.md)。令 J=3^(v₃(sn−1)−1)，sn≡1 mod 3。三幂层 m 的局部投影数 I≤min(m,J)。加权六边形给 ln|H_V|≤I ln 2+(2/√3)√(m I ln q ln R)。整数六边形、分裂读数、符号元、理想消分母和有限计数均有核心引理。规范 Jacobi 和的一次顶验覆盖 m 个共轭对。对 q 整除行列式的情形须把有限域核与主单位核分开计数。
+证明与复现。令 J=3^(v₃(sn−1)−1)，sn≡1 mod 3。三幂层 m 的局部投影数 I≤min(m,J)。加权六边形给 ln|H_V|≤I ln 2+(2/√3)√(m I ln q ln R)。整数六边形、分裂读数、符号元、理想消分母和有限计数均有核心引理。规范 Jacobi 和的一次顶验覆盖 m 个共轭对。对 q 整除行列式的情形须把有限域核与主单位核分开计数。
 
 **第 35 轮勘误。** 旧版 loss 的对数主项为 3.5m lg m，撤回原 b^(3.75+o(1)) 制证完备性断言。完全分裂时这套公开上下界无法排除平衡因子。塔的扭转在 J≥b² 时可将平移检验压到常数次。
 
 ### 9.11 第 35 轮的相对类群和多塔
 
-[证明、勘误与复现](worklog/2026-12-14-minus-order.md)。程序的 rankin 模式恢复三幂的 3.75 指数。默认 relative 按实类群像取商，碰撞改用 (z−1)τ(W_i)W_j，奇素数幂导子上扩张单射，结合奇特征行列式把损失降至 m lg m 主项。对公开范围内存在 J_ℓ≤b^.01 的充分大素数，生成及独验各有无 GRH 的纸笔 b^(3.5+o(1)) 位上界。强幂模数供应用一致的 Corollary 3.1。多塔仍有任意大例外，未达冻结时钟。
+证明、勘误与复现。程序的 rankin 模式恢复三幂的 3.75 指数。默认 relative 按实类群像取商，碰撞改用 (z−1)τ(W_i)W_j，奇素数幂导子上扩张单射，结合奇特征行列式把损失降至 m lg m 主项。对公开范围内存在 J_ℓ≤b^.01 的充分大素数，生成及独验各有无 GRH 的纸笔 b^(3.5+o(1)) 位上界。强幂模数供应用一致的 Corollary 3.1。多塔仍有任意大例外，未达冻结时钟。
 
 相对理想与实子环和同一分量的非零乘积给出局部 Lean 引理。共同乘积要求所有降阶差来自指数与 n 互素的扭元。乘积非零可选共同点，余类终检还要让对应余因子也在表中。不能直接用任意分量各自非零替代。全局数域、解析和复杂度连接仍属纸笔。
 
 ## 10. 以光滑移位素数选子域，以分块阶乘重建 Jacobi 和
 
-2026-12-15。[完整推导、出处与复查方法](worklog/2026-12-15-jac-blocks.md)给出一个待独立复审的全输入候选方案。沿用统一制证第 36 轮按大小分段的思路。对辅助导子 $r$ 要求 $r-1$ 光滑，在投影后保住足够的阶。对每个分裂素数 $p$，用二项式恢复特征和的全部频率，零频 $p-2$ 一并反演。这样长幂的子域次数可压在 $b^{0.8+o(1)}$ 内，制证期望与独验最坏的纸笔估计均为 $b^{3.6+o(1)}$ 快速位操作。该估计没有使用 GRH，仍远超冻结双栈预算。
+2026-12-15。完整推导、出处与复查方法给出一个待独立复审的全输入候选方案。沿用统一制证第 36 轮按大小分段的思路。对辅助导子 $r$ 要求 $r-1$ 光滑，在投影后保住足够的阶。对每个分裂素数 $p$，用二项式恢复特征和的全部频率，零频 $p-2$ 一并反演。这样长幂的子域次数可压在 $b^{0.8+o(1)}$ 内，制证期望与独验最坏的纸笔估计均为 $b^{3.6+o(1)}$ 快速位操作。该估计没有使用 GRH，仍远超冻结双栈预算。
 
 分块阶乘、范数倍增与迹换基在计算环境与逐项计数及全域幂作了有限对照，另验 131 位正例的大因子段。未实现完整的新参数验证器，未作全域 Lean 证明。
 
 ### 10.1 分档周期子域、同向保阶和显式写入限制
 
-2026-12-15 的[独立复审](worklog/2026-12-15-graded-audit.md)给出两条全域 $b^{7/2+o(1)}$ 快速位算法纸笔候选。第一条将光滑移位素数方案改为按未知真因子的对数分档，尾部可共用同一批顶验，但须逐档检查容量。第二条把倍增分档一直延伸到最小因子上界，在每档用两次 Bombieri–Vinogradov 估计选导子，无需光滑移位素数定理。两条均将随机性限于生成端。周期乘法矩阵的常数项应从整列扣除，Krylov 倍增只做整数矩阵乘法及逐项约化。
+2026-12-15 的独立复审给出两条全域 $b^{7/2+o(1)}$ 快速位算法纸笔候选。第一条将光滑移位素数方案改为按未知真因子的对数分档，尾部可共用同一批顶验，但须逐档检查容量。第二条把倍增分档一直延伸到最小因子上界，在每档用两次 Bombieri–Vinogradov 估计选导子，无需光滑移位素数定理。两条均将随机性限于生成端。周期乘法矩阵的常数项应从整列扣除，Krylov 倍增只做整数矩阵乘法及逐项约化。
 
-有限核对包括等差筛、投影保阶、矩阵列、换基、131 位混合回归和失败对照。Lean 局部结论覆盖矩形必要次数、两种投影的保阶选择、联合失败计数和 Lucas 第 41 轮冷入口比较。全域渐近连接、有效起点和冻结时钟尚未解决。使用[加权理想秩界](worklog/2026-12-15-graded-audit.md)前，先核对最终真实支撑、加权范数预算及仍须越过的公开容量。
+有限核对包括等差筛、投影保阶、矩阵列、换基、131 位混合回归和失败对照。Lean 局部结论覆盖矩形必要次数、两种投影的保阶选择、联合失败计数和 Lucas 第 41 轮冷入口比较。全域渐近连接、有效起点和冻结时钟尚未解决。使用加权理想秩界前，先核对最终真实支撑、加权范数预算及仍须越过的公开容量。
 
 ## 复用时先做哪几项检查
 

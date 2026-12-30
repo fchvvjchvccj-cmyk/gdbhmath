@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [素数分拆、量子方法与筛法](../contents/research-quantum.md)
 
-2026-12-20 · [任务](C0007-ROUND22.md) · [前轮合并复核，含订正](C0007-R21-REVIEW.md) · [原锁位和库存引理](C0007-R21-AUDIT.md) · [档案](../conjectures/C0007.md)
+2026-12-20 · [任务](C0007-ROUND22.md) · [前轮合并复核，含订正](C0007-R21-REVIEW.md) · [原锁位和库存引理](C0007-R21-AUDIT.md)
 
 ## 1　原障碍与新结论
 

@@ -1,6 +1,6 @@
 # 衍射、频谱与临界距离 · 逐篇索引
 
-**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [分册目录](../five-research/README.md)
+**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [专题导读](../five-research/README.md)
 
 本栏收录 **45** 份文稿。点击篇名打开正文。
 
@@ -41,7 +41,6 @@
 | [第五轮 · 平方根短窗的直接零点公式和高度下限](../research-diffraction/SQUARE-HEIGHT.md) | `SQUARE-HEIGHT` | — |
 | [第五轮 · 精确小端与低零点混合，如何消除端点混叠](../research-diffraction/SQUARE-MIXED.md) | `SQUARE-MIXED` | — |
 | [只读决定一个和值的相位](../research-diffraction/SQUARED-PHASE.md) | `SQUARED-PHASE` | — |
-| [第二轮有限选频的计算复核记录](../research-diffraction/VERIFY-6834.md) | `VERIFY-6834` | — |
 | [第五轮 · 同衍射与临界距离的有限核验](../research-diffraction/VERIFY-CRITICAL.md) | `VERIFY-CRITICAL` | — |
 | [七行报告的计算计算与续算记录](../research-diffraction/VERIFY-SEVEN.md) | `VERIFY-SEVEN` | — |
 | [第四轮 · 零点的 Patterson 函数、标签和三阶相位](../research-diffraction/ZERO-DIFFRACTION.md) | `ZERO-DIFFRACTION` | — |

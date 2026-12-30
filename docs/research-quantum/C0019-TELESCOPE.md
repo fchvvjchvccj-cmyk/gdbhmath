@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D64　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-29 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · [前篇](C0019-DIVISION.md) · 有理核验 · 有限引理 · [记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-29 · [前篇](C0019-DIVISION.md) · 有理核验 · 有限引理
 
 **一个直接用法。** 假定充分大偶数 $N$ 的双素数对还有通常参照量的 $65\%$。在第五根筛后若仍有 $J>.39968 S$，就必须有 $Z_{24,N}>.0049$。$Z_{24,N}$ 是一次预先给定的带号求和，最多在每个模数里标记 22 个素因子。它只读**筛前、整段**的整除次数。原表筛后仍只有四层。本文中的 24 是推导用的层数。
 
@@ -75,7 +75,7 @@ $$
 **无下限标记的说明。** [前篇 (13)](C0019-DIVISION.md)只在单纯形内部固定小盒上说明了 (3)。以下给出让标记贴近边界的步骤，避免把先固定后趋零的截点当作有限公式。
 
 * 记 $a=\prod_{i\le r}p_i$，按标记展开 $\mu(m)$，$m=ad$。只保留 $(d,a)=1$，因 $a$ 平方自由，有 $\mu(ad)=(-1)^r\mu(d)$。每个模数上内层绝对值不超过 $\|w\|_\infty$。低于 $D$ 的绝对误差和仍由[前篇 §4.2](C0019-DIVISION.md)所用的 [Bombieri–Vinogradov](https://personal.science.psu.edu/rcv4/Bombieri.pdf#page=3) 消掉。
-* 真计数中 $q=N-p$。固定 $a\mid q$，把 $q/a$ 中与 $a$ 互素的不同素因子列为 $t_1,\ldots,t_l$。完成 $d$ 求和后是 $v^2$ 的 $l$ 重差分，起点为 $1-(\log(a\prod t_i))/L$。$l>2$ 时为零，其余绝对值至多 $2\prod u_{t_i}$。连同标记，每项受 $2\|w\|_\infty\prod_{p\mid q}u_p$ 控制，排列数只依赖 $r$。若有因子小于 $N^\epsilon$，可提出 $\sqrt\epsilon$，对余下权 $\prod\sqrt{u_p}$ 用[反射乘性界](../assets/REFLECTED-FACTOR-SIEVE.md)，归一化损失 $O_{r,w}(\sqrt\epsilon)$。否则重复因子只付 $o(1)$。平方自由行上起点为 $O(1/L)$，故 $l=0$ 的主项消失，$l=1,2$ 分别给 (3) 中的两项。
+* 真计数中 $q=N-p$。固定 $a\mid q$，把 $q/a$ 中与 $a$ 互素的不同素因子列为 $t_1,\ldots,t_l$。完成 $d$ 求和后是 $v^2$ 的 $l$ 重差分，起点为 $1-(\log(a\prod t_i))/L$。$l>2$ 时为零，其余绝对值至多 $2\prod u_{t_i}$。连同标记，每项受 $2\|w\|_\infty\prod_{p\mid q}u_p$ 控制，排列数只依赖 $r$。若有因子小于 $N^\epsilon$，可提出 $\sqrt\epsilon$，对余下权 $\prod\sqrt{u_p}$ 用反射乘性界，归一化损失 $O_{r,w}(\sqrt\epsilon)$。否则重复因子只付 $o(1)$。平方自由行上起点为 $O(1/L)$，故 $l=0$ 的主项消失，$l=1,2$ 分别给 (3) 中的两项。
 * 在连续主项中把 $d$ 的互素条件改成 $(d,aN)=1$ 后，$1/\varphi(ad)=1/(\varphi(a)\varphi(d))$。对 $v^2$ 部分求和，因零端值为零，内和为
 
 $$

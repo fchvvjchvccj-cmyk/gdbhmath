@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [D109　五次方根筛与奇偶性](../five-research/D.md)
 
-2026-12-30 · [档案](../conjectures/C0019.md) · [索引](../conjectures/README.md) · 复算 · 有限引理 · [记录](../worklog/2026-12-26-rough-parity.md)
+2026-12-30 · 复算 · 有限引理
 
 取过筛行 $q$，原来的待查数是 $N-q$。现在看 $bN-aq$。把它除以 $b$，实数位置可离 $N-q$ 很近。还可指定 $a\equiv b\bmod d$，使 $bN-aq\equiv b(N-q)\bmod d$。这样的整数检验有很多个，能对**同一个** $q$ 合起来计数。下文将[反射真素数比较](C0019-VAUGHAN.md)接到这件事上，处理的是每个偶数内部的行，没有取邻近偶数的平均。
 

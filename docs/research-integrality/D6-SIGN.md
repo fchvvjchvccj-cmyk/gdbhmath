@@ -2,7 +2,7 @@
 
 整理　**Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [整数可实现性与离散障碍](../contents/research-integrality.md)
 
-2026-12-17 · [共用定义](../research-quantum/SPECTRAL-SIGN-ROUND.md) · [C0005 草案](../conjectures/C0005.md) · [逐项核验方法](D6-VERIFY.md) · [无限族](D6-INFINITE.md)
+2026-12-17 · [共用定义](../research-quantum/SPECTRAL-SIGN-ROUND.md) · [逐项核验方法](D6-VERIFY.md) · [无限族](D6-INFINITE.md)
 
 **整数候选模型。** 在 $M=262144$，两张表满足两侧每块的真实配额，甚至每块模 3 的各类人数都等于真表。两表的 $Y_{16}$ 逐坐标相同，权重最大的十行全部反号。构造给出
 
@@ -135,4 +135,4 @@ $$
 
 ## 6. 与其他方向的接口
 
-方向四的[凸包判据](../research-geometry/D4-GAME.md)在只给两张表时化为式 (2)。方向三的[信息下界](../assets/C0005-03-INFORMATION.md)还允许同一报告内多张表混合，所得预测上界不可直接当作某一对表的比值。方向一的[谱包围](../research-quantum/PHASE-1-ENCLOSURE.md)、方向二的[条件截断符号](../research-quantum/CROSS-PAIR-2-LOCAL.md)和方向五的[谱证书](../research-diffraction/S5-CERT.md)可用于真表对照。若要把这些界迁移到本轮的隐藏表，还需证明读数和恢复向量之间的转换，或证明这些表也能作为相应的局部正定算术输入。本轮未采用这样的假设。
+方向四的[凸包判据](../research-geometry/D4-GAME.md)在只给两张表时化为式 (2)。方向三的信息下界还允许同一报告内多张表混合，所得预测上界不可直接当作某一对表的比值。方向一的[谱包围](../research-quantum/PHASE-1-ENCLOSURE.md)、方向二的[条件截断符号](../research-quantum/CROSS-PAIR-2-LOCAL.md)和方向五的[谱证书](../research-diffraction/S5-CERT.md)可用于真表对照。若要把这些界迁移到本轮的隐藏表，还需证明读数和恢复向量之间的转换，或证明这些表也能作为相应的局部正定算术输入。本轮未采用这样的假设。
