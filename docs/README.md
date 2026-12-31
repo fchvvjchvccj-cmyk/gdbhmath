@@ -6,6 +6,8 @@
 
 | 方向 | 文稿数 |
 | --- | ---: |
+| [数学笔记](assets/README.md) | 897 |
+| [筛法的奇偶性障碍与哥德巴赫问题](five-research/筛法的奇偶性障碍与哥德巴赫问题.md) | 1 |
 | [专题综述与选题](contents/overview.md) | 26 |
 | [素数分拆、量子方法与筛法](contents/research-quantum.md) | 294 |
 | [衍射、频谱与临界距离](contents/research-diffraction.md) | 44 |
@@ -15,6 +17,6 @@
 | [跨学科方法](contents/cross-field.md) | 18 |
 | [引理与资料来源](contents/asset-sources.md) | 10 |
 | [论文说明与文献核查](contents/papers.md) | 5 |
-| **合计** | **548** |
+| **合计** | **1,446** |
 
-[阅读与引用说明](contents/editions.md) · [数学条件与核验范围](five-research/scope.md) · [有限见证](WITNESSES.md)
+[新增与修订](contents/new-notes.md) · [早期专题](INDEX.md#topics) · [阅读与引用说明](contents/editions.md) · [数学条件与核验范围](five-research/scope.md) · [有限见证](WITNESSES.md)
