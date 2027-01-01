@@ -1,10 +1,12 @@
 # 随点改变系数的指数多项式方程，按所有选择的并集计数
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-p)　·　[递推、格点计数与周期级数](../contents/new-notes.md#group-2)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-p)　·　[递推、格点计数与周期级数](../contents/new-notes.md#group-2)　·　[多指标递推、保秩与有限检验](../contents/2027-01-01.md#area-3)
 
 [研究总览](PAIR-METHODS.md) · [同时专化与递推压缩](PAIR-SPECIALIZE.md)
 
 ## 能用来做什么
+
+[固定中心定理 9](PAIR-CENTERS.md)把这里按高度分别选择的球改成同一批真实解中心，允许超越底数，并按比值为代数数的方向秩计数。
 
 例如，给定若干个互不相同的非零底数，任意两底数之商都不是单位根。在每个整数时刻 $k$，允许重新选择一个代数向量 $z_k$，次数和定义域都不限，唯一预算是绝对射影对数高度 $\le H$。考察
 

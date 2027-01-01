@@ -2,11 +2,101 @@
 
 整理　**Le Cao**　·　[首页](../README.md) · [总索引](README.md) · [专题综述与选题](contents/overview.md)
 
+2027-01-01 · [曲线等和、整数矩与短区间实幂和](assets/CURVE-TOOLS.md) · [同余覆盖](assets/CURVE-LOCAL-MOMENTS.md) · [有序曲线和体积](assets/CURVE-HULL.md) · 近似等和反例
+
 2026-12-15 · [首页](../README.md) · [按课题阅读](RESEARCH.md)
 
 遇到新问题时，先按手上已有的条件选一行。每篇笔记给出可复用的命题、推导、原始材料和容易误用的边界。**各轮新推论为纸面论证，均待独立复核。** 其中引用的 Lean 定理只担保原文件中的声明。这里没有作外部文献优先权判断。
 
 [49 篇笔记的选题与复核清单](MATH-ASSET-REVIEW.md)给出逐篇建议。按本科选题的工作量初筛，21 篇可考虑独立选题，12 篇宜与相关内容合写，16 篇宜先拆小。清单另列证明状态、文献先例与答辩时值得追问的步骤。
+
+## 单目标素数相关与有限信息
+
+2027-01-01 · [C0019 综述](five-research/筛法的奇偶性障碍与哥德巴赫问题.md)
+
+| 手上的条件 | 可用的结论 |
+|---|---|
+| 区间内两个整数的和或差要精确等于一个数 | [辅助模数与 Jacobi 矩阵](research-quantum/C0019-JACOBI.md)。选择许多稍大于窗宽的模数，在真表上证明逐项绝对值、低秩近似、先按比值分组各有什么限制。 |
+| 要区分局部密度和固定目标的剩余偏差 | [同分母求和](research-quantum/C0019-DENOMINATORS.md)用离格采样与 Ramanujan 和还原局部项。[大模数协方差](research-quantum/C0019-COVARIANCE.md)在 Dirichlet GRH 下以非零余商换元，把偏差保留在接近平方根的三种导子上。 |
+| 先在固定目标按原始符号选行，再让两个加数同向移动 | [八顶点素数计数](research-quantum/C0019-PRIME-CUBE.md)由凸性和单个素数顶点控制三阶一致性，给出对数尺度的无条件分层。[同向平移](research-quantum/C0019-DIAGONAL-SHIFTS.md)在两项外部输入下得到更短区间。 |
+| 要判断局部高斯相位能否由少数特征或低秩矩阵拟合 | [高斯扭转](research-quantum/C0019-GAUSS-TWIST.md)分别算出高次素数幂的单相位公式、奇平方自由模数的精确能量比例和大素数块的稳定秩下界。 |
+| 想把逐目标奇偶偏差变成无符号的素数计数 | [乘积盒四角](research-quantum/C0019-FOUR-CORNERS.md)给出最优常数 1/3 的四次矩余项、局部主项和充分条件。[列二阶矩](research-quantum/C0019-COLUMN-VARIANCE.md)消去长轴筛并分出同余波动。[窗口内检验](research-quantum/C0019-LOCAL-VARIANCE.md)在几乎所有目标控制真素数列，同篇 §6 给出所有其他目标逐列改变量都小的孤立构造。 |
+| 要区分乘积相关的大小与方向 | [误差尺度模型](research-quantum/C0019-CYCLE-SCALE.md)同时实现二阶与四阶门槛的对数阶。[共边四边形](research-quantum/C0019-SEVEN.md)给出在指定模型上检出方向的最少边数。 |
+| 已有一维大弧消去和双线性分解，要判断高阶加法测试还能否检出例外 | [整数双线性判据](research-quantum/C0019-LOG-BILINEAR.md)用约数二阶矩转移固定阶对数精度。[预筛内换行](research-quantum/C0019-REFILL.md)保留分格人数与固定阶一致性，仍能把同表两端配对数变为 0 或两倍筛后人数。 |
+| 两列真实整数作加法配对，需要分开大分母和少数异常特征 | [δ 展开与变宽弧](research-quantum/C0019-DELTA.md)把低分母相位、零点高度和提升到大模数的次数一起记账。两素因子层另用较长轴上的乘法大筛。 |
+| 先在全区间作最佳线性约数拟合，再按真实素数选行 | [最小二乘与逐行公式](research-quantum/C0019-PROJECTION.md)用 Ramanujan 正规方程和标记素因子积分算出解释的能量，逐行保留平方因子修正。有限证明另给任意选行的推论。 |
+| 已有单模数的 Dirichlet GRH，需要处理乘积与相加 | [近邻零点对与第三枚零点](research-quantum/C0019-ZERO-TRIPLES.md)。分开算重复编号、伽马连续项和素数幂。 |
+| 稀疏位置任意固定，须在余下位置修正很多线性读数 | [二阶矩延拓](research-quantum/C0019-EXTEND.md)、[单侧多项式与稀疏改表](research-quantum/C0019-SPARSE-EDITS.md)及有限 Lean 证明。两个算术应用的零点条件不同。 |
+| 按素因子对数幂和标记 Möbius 权 | [主特征极点修正](research-quantum/C0019-POLES.md)。在 Dirichlet GRH 下用同一个小修正处理同模全部特征。 |
+
+## 双边大筛、有限谱与整数幂和
+
+2027-01-01
+
+| 研究问题 | 结论与证明 |
+|---|---|
+| 分母和系数各禁若干余数，大筛常数还剩多少 | [两张禁类表的乘积公式和门槛](assets/SPARSE-ARITHMETIC-TWO-SIEVES.md) · [保留分子并再筛一枚素数](assets/SPARSE-ARITHMETIC-SIEVE-UPPER.md) · [投影与零一下界](assets/SPARSE-ARITHMETIC-SIEVE-LOWER.md) |
+| 同一批位置能否一次算出所有分母权重的谱 | [分区判据、非单一分母的共同空间及有理数算法](assets/SPARSE-ARITHMETIC-DIVISOR-SPECTRUM.md) |
+| 全部低阶混合迹相同，极值还能差多大 | [可交换的真实余数反例](assets/SPARSE-ARITHMETIC-SIEVE-MOMENTS.md) · [外推系数的整数化、固定总和的分拆及其大筛实现](assets/POWER-SUM-INTEGER-LIFT.md) |
+
+---
+
+## 大筛、主峰、余数类反演与同余模数
+
+2027-01-01
+
+| 需要判定的问题 | 入口与适用范围 |
+|---|---|
+| 筛选分母和限制系数支撑对大筛影响多大 | [分母禁集与匹配下界](assets/SPARSE-ARITHMETIC-SIEVED-MODULI.md) · [素数模数下避开小素因子的精确量级](assets/SPARSE-ARITHMETIC-ROUGH-SIEVE.md) |
+| 如何用有限张素数表选取最坏的余数集合 | [所有预算与同时见证](assets/SPARSE-ARITHMETIC-OPTIMAL-CLASSES.md) · [连续分配与第三项](assets/SPARSE-ARITHMETIC-CLASS-LAW.md) · [仅观察素数模数](assets/SPARSE-ARITHMETIC-PRIME-CLASSES.md) |
+| 能否用余项表恢复素数上的标记 | [有符号向量的配对](assets/SPARSE-ARITHMETIC-CLASS-MATCHING.md) · [极值和经验分布的双向判据](assets/SPARSE-ARITHMETIC-CLASS-INVERSE.md) |
+| 平移欧拉积窗口能随精度增长多快 | [大分母命中表的例外估计](assets/SPARSE-ARITHMETIC-DENOMINATORS.md) · [精度下界和充分量级](assets/SPARSE-ARITHMETIC-WINDOW-SCALE.md) · [组合主峰与模 15 规则](assets/SPARSE-ARITHMETIC-WINDOW-PEAKS.md) |
+| 如何从独立模型转回真实抽样 | [整数区间的分段容斥](assets/SPARSE-ARITHMETIC-WINDOW-TRANSFER.md) · [素数样本及例外实特征](assets/SPARSE-ARITHMETIC-PRIME-WINDOWS.md) |
+| 能否用较小模数或较少根数实现指定 Frobenius 表 | [固定点列的整数和有理判据](assets/SPARSE-ARITHMETIC-ROOT-CONES.md) · [从角色求极小模数](assets/SPARSE-ARITHMETIC-ROOT-CHARACTERS.md) · [任意素数和深度的等号族](assets/SPARSE-ARITHMETIC-ROOT-FAMILY.md) |
+
+---
+
+## 稀疏素因子、局部概率与碰撞
+
+2027-01-01
+
+| 手上的条件 | 可用的结论 |
+|---|---|
+| 同一批素数改变多个读数，含相乘、相消、联立 | [从恒等式求两层集中指数和主峰常数](assets/SPARSE-ARITHMETIC-PROFILES.md) · [证明及碰撞、傅里叶矩](assets/SPARSE-ARITHMETIC-PROOF.md) · [六例及计算程序](assets/SPARSE-ARITHMETIC-EXAMPLES.md) |
+| 从整数或素数样本读出多项式的整除性 | [按首次超限比较小区间的相对概率](assets/SPARSE-ARITHMETIC-TRANSFER.md) · [寻找固定素数和不可判定性边界](assets/SPARSE-ARITHMETIC-FIXED.md) |
+| 希望按多项式的根型选择素数，或由目标权重反求多项式 | [正向强度与平移重叠](assets/SPARSE-ARITHMETIC-FROBENIUS.md) · [任意辅助分裂域和任意模数的有限判据](assets/SPARSE-ARITHMETIC-ROOTS.md) |
+| 位置的素数权重或同余筛选随精度变化 | [无密度时的有限乘积和代换判据](assets/SPARSE-ARITHMETIC-CUTOFF.md) · [最不利的余数集合、两阶误差和排序办法](assets/SPARSE-ARITHMETIC-RESIDUES.md) |
+| 自守首迹和非整数素数权重 | [去平滑、端点与多迹组合](assets/SPARSE-ARITHMETIC-TRACES.md) · [用整数自身数字实现原权重](assets/SPARSE-ARITHMETIC-CODING.md) |
+| 平移欧拉积之和、哥德巴赫奇异级数的窗口 | [集中极限与任意固定阶展开](assets/SPARSE-ARITHMETIC-WINDOWS.md) · [窗口长度依赖及增长窗口的真实整数版](assets/SPARSE-ARITHMETIC-GROWTH.md) |
+| 素因子上的对称式与正核 | [固定零点的对数多项式](assets/SPARSE-ARITHMETIC-SYMMETRIC.md) · [幂次窗口中最大区间的分界](assets/SPARSE-ARITHMETIC-SCALES.md) |
+| 随机中心、精确读数、阶数趋近一的矩 | [普通点的双向级数判据](assets/SPARSE-ARITHMETIC-TYPICAL.md) · [精确截断的信息量](assets/SPARSE-ARITHMETIC-INFORMATION.md) · [局部概率分布与碰撞](assets/SPARSE-ARITHMETIC-MOMENTS.md) |
+| 同一批素数提供多少个可分辨方向、多少信息 | [联合局部维数的秩公式](assets/SPARSE-ARITHMETIC-RANK.md) · [对共同微扰的精确信息维数与时间分布](assets/SPARSE-ARITHMETIC-ENTROPY.md) |
+
+---
+
+**外部研究报告**　素数研究成果总览 · 奇偶墙、PCC 与布衣素数矩阵（2026-12-30）。第 3 章讨论哥德巴赫分拆与奇偶性，第 5 章讨论黎曼零点对关联，第 6 章讨论素数间距与孪生素数。报告中的证明状态沿用原作者标注，未经本项目独立复核。
+
+## 从局部观测推断整张表
+
+[局部检验与整体交付的结果对照](assets/LOCAL-GLOBAL-BOUNDS.md)汇总穿刺和配额的定阶范围、证明入口与剩余差距。
+
+2026-12-30
+
+| 手上的条件 | 建议读法 |
+|---|---|
+| 在任意维素域中插值或从矩恢复，每条直线上至多有 $(p-1)/2$ 个样本点 | [由平面覆盖推出与维数无关的二次点数界](assets/QUADRATIC-INTERPOLATION.md)，含加权投影、碰撞归纳、矩形反例和恢复程序 |
+| 子集和已知但部分位置读数缺失，或想判断双谱删边后是否连通 | [能量集中、最坏误差和双谱切分界](assets/BISPECTRAL-GAP.md)，含任意有限矩阵的估计、精确误差证书与任意大取等族 |
+| 只有禁用平移或排列行，想知道哪些频率能同时出现 | [有限群的分量数界与指定比例连通性](assets/SPECTRAL-CONNECTIVITY.md)，含联合生成、递归拆分和二十九阶七维例子 |
+| 频率重数、交换线和，或逐组约束的全阶对比 | [循环表的最小支撑和取等构造](assets/CYCLIC-SUPPORT.md)，包含非线性前缀、秩公式和 Tverberg 分割的条件性计数 |
+| 一批斜线读数、缺失层、拉丁方替换或指示函数 | [平行层的自由度、精确恢复与重叠界](assets/PARALLEL-TRADES.md)，可分开算带号解与二值解的门槛 |
+| 要判定一组方向是否强制仿射解，或一个已知色类能否唯一延拓 | [局部排列、射影点对和商空间分类](assets/EXCHANGE-CERTIFICATES.md)，附有限阶计算证明和重建命令 |
+| 素数个点组成的铺砌块，希望分类全部补集 | [长直线、逐次降维和十字形铺砌](assets/PRIME-TILINGS.md)，任意维数的充分条件与两套有限复算 |
+| 一条轴需要同时与许多其他轴配合，单独查二维表仍有解 | [相邻轴联立覆盖](assets/AXIS-SECTIONS.md)，给出十一、十三阶所有仿射张成的铺砌块，以及十七、十九阶含共线三点时的全部补集分类 |
+| 已知道所有候选法向，想排除非仿射解 | [比例缺口、子空间分组与模素数插值](assets/SPECTRAL-TILING.md)，包括任意素数下的次数判据和七维实例 |
+| 有一批点来自低次多项式，另一些点位置不受控制 | [完整矩曲线、任意换点与变次数定理](assets/MOMENT-CURVES.md)，用射影割线与最高几项系数统一内层置换 |
+| 置换多项式有多个不同素因子，分解和计数会重复 | [狄克森基的下标最大公约数及容斥](assets/DICKSON-COUNT.md)，用于任意有限域的驯例外多项式，可恢复每个代表的全部完全分解数 |
+| 参数曲线含多种复合次数，要求所有铺砌补集都仿射 | [混合次数的割线消元与指定比例](assets/MIXED-CURVES.md)，$5\le d\le157$ 覆盖全部 $p>d^4$，更高次数留下的待查素数少于 $17d/2$ 个 |
+| 两块都要避开禁用点，还要保持其中一块的仿射形状 | [共同允许集合中的补集极值](assets/PRESCRIBED-HOST.md)，给出每个删点数的最坏情形、全部正数取等条件、指定交点与互不相交副本的构造 |
 
 ## 压缩样本时保留全局可行性
 
@@ -25,6 +115,17 @@
 | 改变单次触发点数，想知道何时所有输入的总费用才能统一线性 | 触发点数的对数门槛和变化范围。局部计数表对任意嵌套清单的最坏倍数有统一的 $N^{1/r}$ 阶上界，要求亮齐初段时达到该阶 |
 | 只能用单点格检查，想知道最坏表容量及原、对偶条件的区别 | 单点最坏容量 为对数平方阶，原维和对偶维为一的分界，均有 Lean 证明 |
 | 位置只在某个局部区域稀疏，允许多张合法选票 | 保留份数、类型和逐点正确率，包括清单有界歧义的情形与同阶下界 |
+| 全族用 $jk$ 点仍无法命中，想保留一小份已足以否定 $k$ 点的约束 | [横截数的短证书与最低放宽倍数](assets/SMALL-TRANSVERSAL-WITNESSES.md)。原维 $d$ 时 $j>d$ 就有多项式界，维数二起任意固定倍数都不能保证线性条数 |
+| 想让同一张表的总输出按实际输入线性计费，又希望只用少量输入点命中目标 | [必要见证只随前缀横截数按对数增长](assets/PREFIX-LINEAR.md)。给出可复用的分型充分条件。只要求命中首漏项，最坏必要点数也已达到对数阶 |
+| 原 VC 维至多一，各项阈值和每份方案的评分任取 | [按变化次数作局部检验](assets/ORDERED-LOCAL-QUOTAS.md)。对所有 $j\ge r\ge2$，最坏需 $\Theta((j/r)k^{r/(r-1)})$ 条原约束。分组估计也适用于一般维数 |
+| 两条不同要求共同排除的方案数少于 $d$，固定 $r\ge 2d\ge4$ 或 $(d,r)=(2,3)$ | [稀疏失败集的局部配额](assets/SPARSE-QUOTAS.md)。最坏需 $\Theta_{d,r}(j^{(r-1)/(r-d)}(\log j)^{1-1/(r-d)})$ 条。单槽下界也适用于只有两种 VC 维上界的模型 |
+| 不同约束各有配额，需要 $j$ 份方案中每项至多 $r-1$ 份失败 | [极小失败迹与局部检验](assets/ROBUST-LOCAL-QUOTAS.md)。含实权、可变份数及普通 $(p,q)$ 横截界，附[不相容条件下同时命中与配额下界](assets/QUOTA-BARRIERS.md) |
+| 有方案分布，需要恰好交付指定份数，或想从原约束中挑出保留全过判定的一小批 | [失败列秩与整数交付](assets/FINITE-QUOTA-RANK.md)，含严格号处的反例及与乘法权重表的衔接。另见[带权测试的适用范围](assets/WEIGHTED-TESTS-TRANSFER.md) |
+| 每项失败域是盒的并，想从一批局部可行解推出逐项失败次数上界 | [有限乘积上的局部到整体](assets/PRODUCT-PIERCING.md#sec-2)。可令点分布随方案权重连续变化，分开处理不同数量的坐标提供者 |
+| 每项允许的失败次数随方案数增加，想知道最少要检查多大的子族 | [局部配额检验的精确阶](assets/SHARP-LOCAL-QUOTAS.md)。固定原维与对偶 VC 维上界均至少为 2，评分复杂度 $s=O(k)$，$n\ge 2r$ 且 $r$ 至少为 $\log(2+nk)$ 的充分大常数倍时，最坏需要 $\Theta((kn/r)\log(2+kn/r))$ 条。任取 $k$ 个不同点的模型已有匹配下界 |
+| 任意 $p$ 个对象中都有 $q$ 个相交，想估计全部要用多少个点穿刺 | [分层盒子的三种范围](assets/LAMINAR-BOX-PIERCING.md)和[多盒并的两参数界](assets/MANY-BOX-PIERCING.md)。[按交点坐标来源分开计费](assets/PRODUCT-PIERCING.md)给出无投影限制的精确阶。固定 $1\le d<q$ 且 $k,p\ge q$，最坏穿刺数为 $\Theta_{d,q}(k^{q/(q-d)}p^{(q-1)/(q-d)})$ |
+| 每个对象的成分数 $k<q$，或各成分分处 $k$ 个互不相交的区域 | [少量盒子与分区盒子的穿刺数](assets/FEW-BOX-PIERCING.md)。固定 $d\ge2,k,q$ 时，令 $a=k(d-1)-1$，下界 $\Omega(p(\log p/\log\log p)^a)$，[分列计费与坐标切点](assets/COLUMN-CUTS.md)将上界统一到 $O(p\log^a p)$。单盒有[两次条件估计](assets/SHARP-SINGLE-BOXES.md)，得到精确阶 $\Theta_{d,q}(p\log^{d-2}p)$ |
+| 双列表中同一投影出现多次，想控制两列同时不交的最大子表 | [投影计数与区域乘积界的限制](assets/PRODUCT-MASK-LIMIT.md)。若两列各能用 $h_1,h_2$ 种颜色分开相交行，$m$ 行中分别出现 $u,v$ 个不同投影，则可取至少 $m^2/(2h_1h_2(u+v))$ 行 |
 
 ## 任意多行的并集、子空间和与净覆盖
 

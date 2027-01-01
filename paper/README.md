@@ -4,6 +4,15 @@
 
 [首页](../README.md) · PDF 目录 · [离线网页与 LaTeX 稿](../docs/contents/papers.md) · 本地运行约定
 
+## 2026 年 12 月 31 日英文稿
+
+| 英文论文 | 页数 | 延伸阅读 |
+| --- | ---: | --- |
+| [Negative Dependence and Couplings on Integer Fibers](../output/pdf/integer-fibers-advances-en.pdf) | 35 | [四端点判据及最优性](../docs/papers/integer-fibers-four-proof.md) · [文献对照](../docs/papers/integer-fibers-four-literature.md) · [Kahn–Neiman 问题 17](../docs/papers/integer-fibers-question17.md) |
+| [Hausdorff Dimension Growth under Scale-Dependent Rational Translations and Applications to Modular Distributions](../output/pdf/tilt-growth-mathematika.pdf) | 19 | [修订说明](tilt-growth/README.md) · [13 条编号结论与 Lean 陈述](tilt-growth/lean-statements.md) |
+
+两份 PDF 均为作者稿，保留署名、研究方法披露及参考文献。公开副本略去通讯信息。下列历史版本中的页码和定理编号以各自稿本为准。
+
 ## 小奇模数下素数幂分布的显式误差界
 
 - 阅读 中文 PDF 或 英文 PDF。

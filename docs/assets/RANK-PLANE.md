@@ -1,8 +1,8 @@
 # 短边为三的秩二问题，最坏代数次数恰为长边减一平方的三倍
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)　·　[低秩恢复与多项式优化](../contents/2027-01-01.md#area-4)
 
-[原模型](RANK-SLICE.md) · [一般上界](RANK-DEGREE.md) · [任意秩推广](RANK-POLAR.md) · [固定行数的精确界](PLANE-ROWS.md) · [三阶十二次族](RANK-CORANK.md) · [四至六阶显式证书](PLANE-CERTIFICATES.md)
+[原模型](RANK-SLICE.md) · [一般上界](RANK-DEGREE.md) · [任意秩推广](RANK-POLAR.md) · [固定行数的精确界](PLANE-ROWS.md) · [三阶十二次族](RANK-CORANK.md) · [四条方向的精确界](RANK-EDGES.md) · [四至六阶显式证书](PLANE-CERTIFICATES.md)
 
 设 $V$ 有 $h$ 列且满列秩，耦合 $C$ 有 $t$ 行、秩 $p$，记 $s=t-p$。考虑任意有理矩阵的全观测恢复值
 

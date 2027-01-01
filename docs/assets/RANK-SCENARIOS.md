@@ -1,6 +1,6 @@
 # 一份低秩证书怎样同时处理重叠场景和删除预算
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)　·　[低秩恢复与多项式优化](../contents/2027-01-01.md#area-4)
 
 [全观测公式](RANK-SLICE.md) · [固定行数次数](RANK-FIXED.md) · [二维精确计数](RANK-GROUPS.md) · [共同输出的冲突判据](PROPER-RECOVERY.md)
 
@@ -47,6 +47,8 @@ $$
 
 于是任何一份正下界 $L$ 都可由至多 $pd+1$ 行证明。若这些行全部留在 $I(D)$ 中，把紧缩见证补零即可证明 $R(I(D))\ge L$。这比仅知道存在小冲突多了一步，可以直接从已有数值证书中取出它。
 
+程序使用一遍基更新，主元子式的逆随列增广或替换，并列到零的列可以暂时作为零权基向量。[支撑定理](RANK-SUPPORT.md)给出这一行数界的锐例。即使方向表只比可逆方阵多一行，$pd+1$ 条活动行也可能全部必需。
+
 ## 3　按见证支撑分支，相对误差不累积
 
 设行子表求解器给出 $l\le R(I)\le u\le(1+\eta)l$ 和下界见证。先对它做第 2 节的压缩，得到不低于 $l$ 的新值 $l'$ 及支撑 $J$。从 $D=\varnothing$ 出发，按下面的规则只访问预算内的删除集合。
@@ -64,6 +66,8 @@ $$
 $\sum_{j=0}^b(pd+1)^j$，实际可通过合并重复节点降低。这个界只约束调用次数，单次求解的网格和线性规划成本见[原算法](RANK-SLICE.md)。上界只保留获胜方案的一份完整证书。下界只需每个节点的紧缩见证及行号，核验者可自行重建全部分支。
 
 ## 4　重叠场景的容量证书
+
+同一容量条件还可用来[构造抗场景删除和探测丢失的共同符号](RANK-PROBES.md)。两种应用共用场景和容量规划，各自独立核对低秩见证或探测残差。
 
 这一步沿用研究台已核验的[加权恢复证书](https://www.goldbach.tech/problems/ai-foundations/?lemma=L-ai-foundations-weighted-recovery-certificate)中“一个事件的额度可分给多个冲突点，每个点不能超支”的思想。这里冲突由一整组低秩见证行组成，额外需要处理场景重叠。以下是独立的推导，本地 Lean 的 `RankScenarios.surviving` 证明其有限求和部分。
 
@@ -88,7 +92,7 @@ $$
 
 ## 5　例子与用法
 
-各份 JSON 分别输入 `solve.py`。
+各份 JSON 分别输入程序 `solve.py`。
 
 ```json
 {"model":"rank_scenarios","instance":{"source":1,"vectors":[[1]],"targets":[[0],[1],[4],[10]],"coupling":[[1],[1],[1],[1]]},"scenarios":[[0,1],[1,2],[2,3],[0]],"weights":[2,3,1,1],"budget":1}

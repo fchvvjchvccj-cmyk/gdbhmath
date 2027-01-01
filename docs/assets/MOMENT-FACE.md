@@ -1,8 +1,8 @@
 # 五行有理恢复题怎样实现任意正实代数数
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-m)　·　[C135　测量设计与统一恢复](../five-research/C.md#c135)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-m)　·　[C135　测量设计与统一恢复](../five-research/C.md#c135)　·　[低秩恢复与多项式优化](../contents/2027-01-01.md#area-4)
 
-[全观测公式](RANK-SLICE.md) · [二元曲面与局部半正定障碍](MOMENT-SURFACE.md) · [有限点表及补点](TARGET-ENVELOPE.md)
+[全观测公式](RANK-SLICE.md) · [缩短表并指定唯一见证的数域](RANK-FIELD.md) · [二元曲面与局部半正定障碍](MOMENT-SURFACE.md) · [有限点表及补点](TARGET-ENVELOPE.md)
 
 考虑所有至多二维的实赋范空间，允许针对每个空间使用最佳恢复规则。以下固定两个输出，五行目标，单个全观测模型。测量方向和目标均有理，输出系数只用 $0,\pm1$。即使如此，最优误差倍数也可等于**任意正实代数数**。构造的关键是先得到一条曲线，再定量控制曲线以外的所有竞争解。
 

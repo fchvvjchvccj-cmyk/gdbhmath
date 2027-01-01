@@ -1,10 +1,12 @@
 # 一道题在所有低维实范数中的代价
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[C132　测量设计与统一恢复](../five-research/C.md#c132)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[C132　测量设计与统一恢复](../five-research/C.md#c132)　·　[低秩恢复与多项式优化](../contents/2027-01-01.md#area-4)
 
-[全路线导读](RANK-RECOVERY-GUIDE.md) · [无损判据](EXACT-BLOCKS.md) · [二项与三项的分界](RANK-SPARSE.md) · [阈值分离与近似点修复](RANK-PRECISION.md) · [代数次数的最优增长阶](RANK-DEGREE.md) · [任意自由矩形的精确最坏次数](RANK-SECTIONS.md) · [给定行数的二维检验](RANK-GROUPS.md) · [重叠场景和删除预算](RANK-SCENARIOS.md) · [多元多项式构造](RANK-POLYNOMIAL.md) · [任意正实代数数的五行题](MOMENT-FACE.md) · [矩阵上界与五行精确例](RANK-PENCIL.md) · [固定范数的迁移](VOLUME-RANK.md)
+[全路线导读](RANK-RECOVERY-GUIDE.md) · [有限参数](RANK-CHART.md) · [全部目标的相对近似](RANK-LIBRARY.md) · [无损判据](EXACT-BLOCKS.md) · [二项与三项的分界](RANK-SPARSE.md) · [阈值分离与近似点修复](RANK-PRECISION.md) · [代数次数的最优增长阶](RANK-DEGREE.md) · [任意自由矩形的精确最坏次数](RANK-SECTIONS.md) · [给定行数的二维检验](RANK-GROUPS.md) · [重叠场景和删除预算](RANK-SCENARIOS.md) · [多元多项式构造](RANK-POLYNOMIAL.md) · [任意正实代数数的五行题](MOMENT-FACE.md) · [矩阵上界与五行精确例](RANK-PENCIL.md) · [固定范数的迁移](VOLUME-RANK.md)
 
 输入只需一个多面体范数、几行目标和输出系数。对所有至多 $d$ 维的实赋范空间，允许各自使用最好的非线性算法，问它们中最坏的误差是多少。一般可输出相对误差证据及真实的低维读数。单输出时有有限精确公式。
+
+已经有一份可行见证时，可以[只保留少量原行与原方向](RANK-SUPPORT.md)，不增加见证质量。对满足显式支撑和二次型条件的原表，还能[直接核验全局最优性与唯一性](RANK-PEAK.md)。
 
 ## 1　全观测问题与一个秩条件
 

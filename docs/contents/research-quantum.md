@@ -2,7 +2,7 @@
 
 **Le Cao**　·　[首页](../../README.md) · [总索引](../README.md) · [专题导读](../five-research/README.md)
 
-本栏收录 **294** 份文稿。点击篇名打开正文。
+本栏收录 **314** 份文稿。点击篇名打开正文。
 
 [C0006](#file-c0006) · [C0007](#file-c0007) · [C0019](#file-c0019) · [其他方法](#file-其他方法)
 
@@ -125,16 +125,22 @@
 | [用辅助筛和有限比较表压低例外指数](../research-quantum/C0019-CHAMBERS.md) | `C0019-CHAMBERS` | [D09](../five-research/D.md) |
 | [C0019　所有普通标记都给出正常值，符号比仍可越线吗](../research-quantum/C0019-COALESCE.md) | `C0019-COALESCE` | [D80](../five-research/D.md) |
 | [C0019　任意固定细分的整除检查与两端联合计数](../research-quantum/C0019-COLORS.md) | `C0019-COLORS` | [D87](../five-research/D.md) |
+| [C0019　同一长乘数上的两次真素数检验](../research-quantum/C0019-COLUMN-VARIANCE.md) | `C0019-COLUMN-VARIANCE` | — |
 | [C0019　一个大例外必须同时改变哪四组合数配对](../research-quantum/C0019-COMPENSATE.md) | `C0019-COMPENSATE` | [D38](../five-research/D.md) |
 | [两端只计合数的奇偶判据与双模数检验的局限](../research-quantum/C0019-COMPOSITE.md) | `C0019-COMPOSITE` | [D23](../five-research/D.md) |
 | [筛后刘维尔和的最佳恢复常数](../research-quantum/C0019-CONSTANTS.md) | `C0019-CONSTANTS` | [D11](../five-research/D.md) |
 | [C0019　四项偏差与两种整除检验的分界](../research-quantum/C0019-CONTRAST.md) | `C0019-CONTRAST` | [D25](../five-research/D.md) |
 | [C0019　一个越线点如何在同一张正常表里留下成排的异常交集](../research-quantum/C0019-CORNERS.md) | `C0019-CORNERS` | [D55](../five-research/D.md) |
 | [五次方根筛的例外数和真实配对数](../research-quantum/C0019-COUPLING.md) | `C0019-COUPLING` | [D26](../five-research/D.md) |
+| [C0019　固定偶数的偏差等于大模数上的平均协方差](../research-quantum/C0019-COVARIANCE.md) | `C0019-COVARIANCE` | — |
 | [C0019　两端各留二至四因子的非负计分](../research-quantum/C0019-CUBIC.md) | `C0019-CUBIC` | [D74](../five-research/D.md) |
 | [C0019　允许两端同时挑选后，同一张表里每一行和每一列都得偏高](../research-quantum/C0019-CUTS.md) | `C0019-CUTS` | [D46](../five-research/D.md) |
+| [C0019　四角精度为什么会到对数的负四次方](../research-quantum/C0019-CYCLE-SCALE.md) | `C0019-CYCLE-SCALE` | — |
 | [C0019　用循环置换给筛前区间恢复的最佳常数作下界](../research-quantum/C0019-CYCLES.md) | `C0019-CYCLES` | [D103](../five-research/D.md) |
 | [C0019　假如一个大偶数越线，哪一层必须偏少](../research-quantum/C0019-DEFECT.md) | `C0019-DEFECT` | [D34](../five-research/D.md) |
+| [C0019　用 δ 展开隔开大分母和少数小导子](../research-quantum/C0019-DELTA.md) | `C0019-DELTA` | — |
+| [C0019　逐目标算出同分母各项相消后还剩多少](../research-quantum/C0019-DENOMINATORS.md) | `C0019-DENOMINATORS` | — |
+| [C0019　先选原表中的行，再把两个加数同时平移](../research-quantum/C0019-DIAGONAL-SHIFTS.md) | `C0019-DIAGONAL-SHIFTS` | — |
 | [C0019　按较小余组标记，改进例外数上界](../research-quantum/C0019-DIRECTED.md) | `C0019-DIRECTED` | [D51](../five-research/D.md) |
 | [C0019　整段整除偏差能迫使各层同步到什么程度](../research-quantum/C0019-DIVISION.md) | `C0019-DIVISION` | [D63](../five-research/D.md) |
 | [C0019　多列同时过筛时，共同的大素因子怎样记账](../research-quantum/C0019-DOUBLE.md) | `C0019-DOUBLE` | [D61](../five-research/D.md) |
@@ -144,6 +150,7 @@
 | [C0019　整段整除次数逐列完全相同的两份名单](../research-quantum/C0019-EXACT.md) | `C0019-EXACT` | [D44](../five-research/D.md) |
 | [旧判据漏掉了哪些偶数](../research-quantum/C0019-EXCEPTIONS.md) | `C0019-EXCEPTIONS` | [D28](../five-research/D.md) |
 | [C0019　用相邻筛限排除异常，检查剩下的可能性](../research-quantum/C0019-EXCLUDE.md) | `C0019-EXCLUDE` | [D36](../five-research/D.md) |
+| [C0019　预筛表上任意指定筛后名单的代价](../research-quantum/C0019-EXTEND.md) | `C0019-EXTEND` | — |
 | [C0019　固定任意其余因子后，在同一份保留表上检查偏差](../research-quantum/C0019-FACES.md) | `C0019-FACES` | [D47](../five-research/D.md) |
 | [C0019　真实越线点必须有许多高乘数和整片素数网格](../research-quantum/C0019-FIBERS.md) | `C0019-FIBERS` | [D45](../five-research/D.md) |
 | [C0019　把原表的短窗缩到 $X^{.1599}$](../research-quantum/C0019-FINER.md) | `C0019-FINER` | [D96](../five-research/D.md) |
@@ -151,19 +158,24 @@
 | [只用整段计数的奇偶判据与最佳误差](../research-quantum/C0019-FLAT.md) | `C0019-FLAT` | [D18](../five-research/D.md) |
 | [C0019　任意短窗里的小素数对照表](../research-quantum/C0019-FLATNESS.md) | `C0019-FLATNESS` | [D93](../five-research/D.md) |
 | [C0019　用同一条筛限直接比较两种配对](../research-quantum/C0019-FLIP.md) | `C0019-FLIP` | [D78](../five-research/D.md) |
+| [C0019　固定偶数的四角真素数计数](../research-quantum/C0019-FOUR-CORNERS.md) | `C0019-FOUR-CORNERS` | — |
 | [C0019　离一个越线偶数很近时，可以同时追踪哪些行](../research-quantum/C0019-GAPS.md) | `C0019-GAPS` | [D39](../five-research/D.md) |
+| [C0019　素数幂的单个相位与大素数上的高斯和矩阵](../research-quantum/C0019-GAUSS-TWIST.md) | `C0019-GAUSS-TWIST` | — |
 | [平方根处能保证多少素数对](../research-quantum/C0019-HALF.md) | `C0019-HALF` | [D13](../five-research/D.md) |
 | [C0019　在两个整数变量上取特征平均](../research-quantum/C0019-HYBRID.md) | `C0019-HYBRID` | [D95](../five-research/D.md) |
 | [C0019　同一底表上两排真实标记的独立性](../research-quantum/C0019-INDEPENDENCE.md) | `C0019-INDEPENDENCE` | [D59](../five-research/D.md) |
 | [C0019　两头都去掉素数与二因子数](../research-quantum/C0019-INTERIOR.md) | `C0019-INTERIOR` | [D82](../five-research/D.md) |
 | [C0019　孤立例外能把偏差传给哪些邻居](../research-quantum/C0019-ISOLATE.md) | `C0019-ISOLATE` | [D33](../five-research/D.md) |
 | [C0019　按素因子个数截断偶数层，逐个偶数的误差有多大](../research-quantum/C0019-ISOMETRY.md) | `C0019-ISOMETRY` | [D73](../five-research/D.md) |
+| [C0019　同一目标在许多互不重叠的导子族上留下什么](../research-quantum/C0019-JACOBI.md) | `C0019-JACOBI` | — |
 | [多种判据能否在同一个偶数上失效](../research-quantum/C0019-JOINT.md) | `C0019-JOINT` | [D27](../five-research/D.md) |
 | [C0019　同时检查合数对，能否排除三类异常](../research-quantum/C0019-JOINTLOSS.md) | `C0019-JOINTLOSS` | [D35](../five-research/D.md) |
 | [C0019　同一个偶数逐个换小素数，两次非负核估计](../research-quantum/C0019-KERNEL.md) | `C0019-KERNEL` | [D68](../five-research/D.md) |
 | [C0019　位移与目标同量级时的行列式分组](../research-quantum/C0019-LATTICE.md) | `C0019-LATTICE` | [D105](../five-research/D.md) |
 | [真素数全集的 $0.36$ 界及其 Lean 证明](../research-quantum/C0019-LEAN.md) | `C0019-LEAN` | [D05](../five-research/D.md) |
 | [C0019　真实例外在两端各三至十八因子的配对中必须留下偏差](../research-quantum/C0019-LEGENDRE.md) | `C0019-LEGENDRE` | [D85](../five-research/D.md) |
+| [C0019　真素数列二阶矩在每个长窗口中的表现](../research-quantum/C0019-LOCAL-VARIANCE.md) | `C0019-LOCAL-VARIANCE` | — |
+| [C0019　从整数双线性分解到任意固定阶的对数节省](../research-quantum/C0019-LOG-BILINEAR.md) | `C0019-LOG-BILINEAR` | — |
 | [C0019　只数合数时，二因子配三因子要占多少](../research-quantum/C0019-MAJORITY.md) | `C0019-MAJORITY` | [D79](../five-research/D.md) |
 | [九次方根合数对的四次标记、两条筛限与奇偶信息](../research-quantum/C0019-MARKS.md) | `C0019-MARKS` | [D24](../five-research/D.md) |
 | [C0019　整枚乘数任意取号与多数单独斜率的素数计数](../research-quantum/C0019-MASKS.md) | `C0019-MASKS` | [D110](../five-research/D.md) |
@@ -180,24 +192,31 @@
 | [C0019　从六张邻表恢复同一批行](../research-quantum/C0019-PATTERNS.md) | `C0019-PATTERNS` | [D41](../five-research/D.md) |
 | [C0019　给替代表逐模数加多项式相位](../research-quantum/C0019-PHASES.md) | `C0019-PHASES` | [D112](../five-research/D.md) |
 | [C0019　普通标记外只补一个拆分计数](../research-quantum/C0019-PIVOT.md) | `C0019-PIVOT` | [D81](../five-research/D.md) |
+| [C0019　素因子对数的多项式与主特征极点](../research-quantum/C0019-POLES.md) | `C0019-POLES` | — |
 | [C0019　筛前所有真约数的整段计数能恢复多少奇偶差](../research-quantum/C0019-POWERS.md) | `C0019-POWERS` | [D100](../five-research/D.md) |
+| [C0019　用八顶点素数计数控制固定原行的平移](../research-quantum/C0019-PRIME-CUBE.md) | `C0019-PRIME-CUBE` | — |
 | [C0019　双约数格在乘积接近目标时的正常误差](../research-quantum/C0019-PRODUCT.md) | `C0019-PRODUCT` | [D88](../five-research/D.md) |
 | [C0019　同一组正常邻表，事后按因子大小分组](../research-quantum/C0019-PROFILES.md) | `C0019-PROFILES` | [D58](../five-research/D.md) |
+| [C0019　平方根以下的最佳线性约数近似能看见多少奇偶信息](../research-quantum/C0019-PROJECTION.md) | `C0019-PROJECTION` | — |
 | [C0019　先筛再展开，每个大偶数上的两合数检验](../research-quantum/C0019-PRUNE.md) | `C0019-PRUNE` | [D69](../five-research/D.md) |
 | [C0019　一个目标上的四阶迹可以单独抬高](../research-quantum/C0019-PULSE.md) | `C0019-PULSE` | [D99](../five-research/D.md) |
 | [C0019　每个目标的余商奇偶抵消与大模数平均](../research-quantum/C0019-QUOTIENT.md) | `C0019-QUOTIENT` | [D114](../five-research/D.md) |
 | [真实五次方根筛的移动权重与三分之一例外指数](../research-quantum/C0019-RARE.md) | `C0019-RARE` | [D07](../five-research/D.md) |
 | [筛前、筛后同时读取整除计数的奇偶障碍](../research-quantum/C0019-RAW.md) | `C0019-RAW` | [D15](../five-research/D.md) |
+| [C0019　固定阶加法一致性仍容许两种相反的零步](../research-quantum/C0019-REFILL.md) | `C0019-REFILL` | — |
 | [C0019　只用合数作两端，越线怎样影响二因子和三因子的互配](../research-quantum/C0019-REFLECTION.md) | `C0019-REFLECTION` | [D65](../five-research/D.md) |
 | [C0019　六组素数相邻任取，五次配对都要成立](../research-quantum/C0019-RELAYS.md) | `C0019-RELAYS` | [D92](../five-research/D.md) |
 | [C0019　两边各留三至十一枚因子后，例外必须缺多少](../research-quantum/C0019-RESERVE.md) | `C0019-RESERVE` | [D90](../five-research/D.md) |
 | [C0019　允许每个除数选区间后，精确恢复四层的代价](../research-quantum/C0019-RESOLUTION.md) | `C0019-RESOLUTION` | [D102](../five-research/D.md) |
 | [C0019　真实大例外在二因子一层就得多出 7.91%](../research-quantum/C0019-SEMIPRIME.md) | `C0019-SEMIPRIME` | [D48](../five-research/D.md) |
+| [C0019　两个共边四边形首次检出偏差的方向](../research-quantum/C0019-SEVEN.md) | `C0019-SEVEN` | — |
 | [整除计数的两个精确临界指数](../research-quantum/C0019-SHARP.md) | `C0019-SHARP` | [D17](../five-research/D.md) |
 | [两端同时用带标记的筛权，哪些信息还不能区分奇偶](../research-quantum/C0019-SHIFT.md) | `C0019-SHIFT` | [D21](../five-research/D.md) |
 | [最后一次打平，发生在选素数的哪一步](../research-quantum/C0019-SIGN.md) | `C0019-SIGN` | [D29](../five-research/D.md) |
 | [C0019　每个偶数的原行在邻近有理斜率上的真素数分布](../research-quantum/C0019-SLOPES.md) | `C0019-SLOPES` | [D109](../five-research/D.md) |
+| [C0019　用与筛后人数同阶的改动制造孤立偏差](../research-quantum/C0019-SPARSE-EDITS.md) | `C0019-SPARSE-EDITS` | — |
 | [C0019　预先指定平方、立方或其他多项式步长后还剩多少例外](../research-quantum/C0019-SPARSE.md) | `C0019-SPARSE` | [D40](../five-research/D.md) |
+| [C0019　谱隙究竟消去哪几项](../research-quantum/C0019-SPECTRUM.md) | `C0019-SPECTRUM` | — |
 | [C0019　同一张无限名单可以在指定的无穷多个位置失配](../research-quantum/C0019-SPLICE.md) | `C0019-SPLICE` | [D113](../five-research/D.md) |
 | [在平方根与五分之三之间单列四因子层](../research-quantum/C0019-SPLIT.md) | `C0019-SPLIT` | [D16](../five-research/D.md) |
 | [C0019　一起使用各阶等和下界，能排除多少孤点](../research-quantum/C0019-SPREAD.md) | `C0019-SPREAD` | [D54](../five-research/D.md) |
@@ -219,6 +238,7 @@
 | [C0019　只看距离为对数级的邻表，能否排除一个越线点](../research-quantum/C0019-VISIBILITY.md) | `C0019-VISIBILITY` | [D50](../five-research/D.md) |
 | [C0019　只用两组合数，跨组必须比同组多多少票](../research-quantum/C0019-VOTES.md) | `C0019-VOTES` | [D70](../five-research/D.md) |
 | [C0019　原表在每一段短窗里的两档估计](../research-quantum/C0019-WINDOW.md) | `C0019-WINDOW` | [D94](../five-research/D.md) |
+| [C0019　把两素因子层送到单一模数的近邻零点对](../research-quantum/C0019-ZERO-TRIPLES.md) | `C0019-ZERO-TRIPLES` | — |
 
 [回到本页目录](research-quantum.md)
 

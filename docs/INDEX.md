@@ -9,7 +9,7 @@
 - [论文说明与文献核查](contents/papers.md)
 - [有限见证](WITNESSES.md)
 
-- [全部 897 篇数学笔记](assets/README.md)
+- [全部 1,047 篇数学笔记](assets/README.md)
 - [新收录的四组笔记](contents/new-notes.md)
 - [筛法的奇偶性障碍与哥德巴赫问题](five-research/筛法的奇偶性障碍与哥德巴赫问题.md)
 

@@ -1,8 +1,8 @@
 # 一张漏点表的完整二维投影与最坏损失
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-t)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-t)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)　·　[低秩恢复与多项式优化](../contents/2027-01-01.md#area-4)
 
-[原反例](TARGET-ENVELOPE.md) · [支撑面定理与混合子式](RANK-MINORS.md)
+[原反例](TARGET-ENVELOPE.md) · [最少见证数](CURVE-NET.md) · [首项常数](CURVE-RATE.md) · [支撑面定理与混合子式](RANK-MINORS.md)
 
 对同一组 $V,C$，原始低秩极点有时会低估 $R_2(Z)$。这张表能精确算完一整个目标平面。取
 

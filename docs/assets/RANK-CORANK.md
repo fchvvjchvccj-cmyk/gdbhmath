@@ -1,8 +1,8 @@
 # 只差一阶时的共同次数界与三阶精确答案
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)　·　[低秩恢复与多项式优化](../contents/2027-01-01.md#area-4)
 
-[全观测模型](RANK-SLICE.md) · [一般次数界](RANK-DEGREE.md) · [短边为三时的精确界](RANK-PLANE.md) · [任意秩的极次数公式](RANK-POLAR.md) · [支撑面定理](RANK-MINORS.md)
+[全观测模型](RANK-SLICE.md) · [把方向数压到五和四](RANK-EDGES.md) · [一般次数界](RANK-DEGREE.md) · [短边为三时的精确界](RANK-PLANE.md) · [任意秩的极次数公式](RANK-POLAR.md) · [支撑面定理](RANK-MINORS.md)
 
 对有理 $V,C,Z$，记 $h$ 为方向表列数、$t$ 为行约束数、$p$ 为有效输出秩、$d$ 为检验维数。回忆
 
@@ -12,6 +12,8 @@ R_d=\max\{\langle Z,HV\rangle:\ C^\top HV=0,\ \|H\|_{1,\mathrm{entry}}\le1,\
 $$
 
 **精确结论。** 双输出、二维检验、三维读数时，即 $p=d=2,\ h=3$，不管有多少行和多少方向，$R_2$ 及某份完整最优矩阵 $H$ 可取在同一至多十二次的数域中。四行及以下总能取有理数。五行起，允许任意多方向时，最坏次数恰为十二。达到十二次只需十个固定方向、固定耦合表和一个变化的有理参数。下文的无穷族还有伽罗瓦群 $S_{12}$，其中任一个最优值都不能由有理数经过有限次四则运算和开根得到，允许复数中间量也一样。
+
+[限定方向数的新表](RANK-EDGES.md)只用五条方向就给出一次十二次取等和全对称群。四条方向时精确上界降为八，三条时为一。
 
 ## 1　方阵少一秩时的上界
 

@@ -4,13 +4,19 @@
 
 *Hausdorff Dimension Growth under Scale-Dependent Rational Translations and Applications to Modular Distributions*
 
-Le Cao。2026 年 12 月 15 日的历史 PDF 署名为 Le Cao。
+作者为 Le Cao。
 
 | 语言 | 论文 | AMS 源稿 |
 | --- | --- | --- |
 | 中文 | 中文 PDF，16 页 | main.tex |
 | 英文 | 英文 PDF，18 页 | main-en.tex |
 | 英文校订版 | 12 月 15 日旧版 PDF，18 页 | 当前 arXiv 源稿，尚未重新编译 |
+
+## 2026 年 12 月 31 日英文修订稿
+
+[阅读英文论文，19 页](../../output/pdf/tilt-growth-mathematika.pdf) · [13 条编号结论与 Lean 定理对照](lean-statements.md)
+
+英文修订稿在引言与第 2 节之间增设不编号的 Methodology，说明数学推导、文献检索、证明检查与辅助工具的使用范围。有关研究方法的完整说明见论文第 4 页。形式化记录中的定理陈述须与论文逐项对读。
 
 ## 2026 年 12 月 16 日 arXiv 单文件源稿
 

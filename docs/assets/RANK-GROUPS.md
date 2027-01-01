@@ -1,6 +1,6 @@
 # 二维检验、任意行数和任意矩形的精确次数
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)　·　[低秩恢复与多项式优化](../contents/2027-01-01.md#area-4)
 
 [原问题](RANK-SLICE.md) · [任意检验维数的分组原理](RANK-FIXED.md) · [非分组计数](RANK-SECTIONS.md) · [三自由行](PLANE-ROWS.md)
 
@@ -222,7 +222,7 @@ $T_4$ 只需 $2n-1$ 行，$T_3$ 需 $2n$ 个独立条件。唯一需处理的缺
 
 ## 6　调用与复算
 
-把下面各份 JSON 分别交给 `solve.py`。
+把下面各份 JSON 分别交给程序 `solve.py`。
 
 ```json
 {"model":"rank_groups","outputs":3,"rows":7,"width":4,"layout":true}
@@ -244,7 +244,7 @@ $T_4$ 只需 $2n-1$ 行，$T_3$ 需 $2n$ 个独立条件。唯一需处理的缺
 {"model":"rank_degree_bound","source":2,"outputs":3,"rows":7,"width":4}
 ```
 
-`rank_groups` 处理 (1) 非平凡的尺寸。`maximum` 是全表最大次数，`profile` 中每行依次为 $s,m$、本层实际比较的分拆数、该层最大次数和一份取得最大值的分拆。`tested` 是总分拆数。`free,dimension,codimensions,active_rows,direction_bound` 给出最高次数的自由行数、截面维数、正余维分组、活动行数和达到该次数所需方向条数的一个上界。可选 `layout` 给出按组的左右向量和各列配到的行号，行号从零开始，描述扰动前的有理局部模型。
+`rank_groups` 处理 (1) 非平凡的尺寸。`maximum` 是全表最大次数，`profile` 中每行依次为 $s,m$、本层实际比较的分拆数、该层最大次数和一份取得最大值的分拆。`tested` 是总分拆数。`free,dimension,codimensions,active_rows,direction_bound` 给出最高次数的自由行数、截面维数、正余维分组、活动行数和达到该次数所需方向条数的一个上界 $rh-S$。[自动满秩](RANK-FIXED.md#sec-6)省去补齐坐标所需的预留项，旧版多预留 $h$ 条的证据仍可核验。可选 `layout` 给出按组的左右向量和各列配到的行号，行号从零开始，描述扰动前的有理局部模型。
 
 指定 `codimensions` 时只考察 $s=t-p$ 的这一份正余维列表，返回 `count`。不自动拆分，也不把该值作为整题最大次数。`verify_rank_groups` 接受原请求和 `answer`，重放并逐项核验。公式中的达到性使用不可约特化，局部模型本身无须达到这个代数次数。
 

@@ -1,6 +1,6 @@
 # 稀疏耦合的二项与三项分界
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)　·　[低秩恢复与多项式优化](../contents/2027-01-01.md#area-4)
 
 [原始问题](RANK-SLICE.md) · [固定方向布尔表](ROW-BOOLEAN.md) · [零一化](RANK-BINARY.md)
 
@@ -15,7 +15,7 @@
    * $Z$ 只重复固定的零行与坐标行。只有 $C$ 的连接方式和表长需要记录实例。
 3. 在第二种结构下，任意非空布尔电路接受集的凸包仍可作低秩凸包某个暴露面的线性像。
 
-分界指每条等式允许连接多少行。第二条同时限制每行出现次数。本文没有按每行出现次数单独给出全部分类。
+分界指每条等式允许连接多少行。第二条同时限制每行出现次数。三维输入、二维检验时，[四方向版本](FOUR-BOOLEAN.md)保留双侧三项限制。[升维版本](FOUR-LIFT.md)对每个固定 $h>d\ge2$ 只需 $h+1$ 条方向，也保留双侧三项限制。本文没有按每行出现次数单独给出全部分类。
 
 ## 2　任意权重的双项图算法
 
@@ -126,6 +126,6 @@ $O(t\log(\Delta+2)+b_0\operatorname{nnz}(C))$，因为每块的 $u$ 不超过块
 {"model":"row_boolean","source":2,"variables":1,"clauses":[[1]],"reward":1,"decide":true,"ternary":true,"binary":false}
 ```
 
-`ternary:true` 启用三项拆分，同时默认启用零一扩展。示例显式关闭后者以便查看短表。去掉 `binary:false` 得到每列至多三个一的稀疏零一表，再把 `instance` 送给 `rank_spread` 并取 `block:7`，得两侧至多三个一的表。大例请用流式核查或 `expand:false`。在命令行用 `solve.py`，每个例子的结果都可放回 `answer` 并在模型名前加 `verify_` 重验。
+`ternary:true` 启用三项拆分，同时默认启用零一扩展。示例显式关闭后者以便查看短表。去掉 `binary:false` 得到每列至多三个一的稀疏零一表，再把 `instance` 送给 `rank_spread` 并取 `block:7`，得两侧至多三个一的表。大例请用流式核查或 `expand:false`。在命令行用程序 `solve.py`，每个例子的结果都可放回 `answer` 并在模型名前加 `verify_` 重验。
 
-本机对完整三维例的 5163018 行按旧行的形式符号逐项消去，统计结果见复算记录。程序对输入的有理题按本身的算术重建证据。一般分界是纸面归约结论。
+本地对完整三维例的 5163018 行按旧行的形式符号逐项消去。程序对输入的有理题按本身的算术重建证据。一般分界是纸面归约结论。

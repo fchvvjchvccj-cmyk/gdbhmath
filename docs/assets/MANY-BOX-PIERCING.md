@@ -1,8 +1,8 @@
 # 每个对象允许多个盒子时的穿刺数
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-m)　·　[样本压缩、配额与穿刺问题](../contents/new-notes.md#group-4)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-m)　·　[样本压缩、配额与穿刺问题](../contents/new-notes.md#group-4)　·　[盒族穿刺、局部检验与配额](../contents/2027-01-01.md#area-6)
 
-2026-12-30。一条要求可由若干候选区域中的任意一个满足。所有区域是同一个 $d$ 维空间的轴平行闭盒，允许重叠。选择的穿刺点要命中每个对象的至少一个区域。下面追踪**每个对象的区域数**和**局部相交门槛**同时增长的情形。
+2026-12-30，2027-01-01 更新。通用上界与下界现已同阶，详见[按坐标来源分开估计](PRODUCT-PIERCING.md)。一条要求可由若干候选区域中的任意一个满足。所有区域是同一个 $d$ 维空间的轴平行闭盒，允许重叠。选择的穿刺点要命中每个对象的至少一个区域。下面追踪**每个对象的区域数**和**局部相交门槛**同时增长的情形。
 
 ## 1　结论及适用范围
 
@@ -20,12 +20,14 @@ M_2(k,p,q)=\Theta_q\!\left(k^{q/(q-2)}p^{(q-1)/(q-2)}\right).
 $$
 
   特别地，任意 $p$ 中有三者相交时，$k\ge3$ 的最坏穿刺数为 $\Theta(k^3p^2)$。
-* **一般维数。** 对 $k\ge q$，有 $M_d(k,p,q)=\Omega_{d,q}(H)$。对每个固定 $d\ge3$，上界为 $O_{d,q}(H\log\log(4+H))$。对一维，上下界同阶，正是 [Keller 的多区间定理](https://arxiv.org/pdf/2612.43965#page=2)中已有的量级。
+* **一般维数。** 对 $k\ge q$，有 $M_d(k,p,q)=\Theta_{d,q}(H)$。[乘积测度上的密度网与不动点方法](PRODUCT-PIERCING.md)把原来三维以上上界中的 $\log\log(4+H)$ 消去。对一维，上下界同阶，正是 [Keller 的多区间定理](https://arxiv.org/pdf/2612.43965#page=2)中已有的量级。
 * **投影受限的盒子并。** 沿同一个固定方向删去一个坐标，把每个成分盒投影到底面。在全部对象中，若每点至多属于 $h$ 个**不同**底面，相同底面只计一次，则上界为 $O_{d,q}(hH)$。下界只用 $h\le q$。所以有界投影重数这一类在允许 $h=q$ 时，所有维数都达到 $\Theta_{d,q}(H)$。此结论有不依赖一般矩形穿刺定理的直接证明。
 
 上界对 $k\ge1$ 都有效。一般类的匹配下界这里要求 $k\ge q$。单个平面矩形已有关于 $p$ 的线性上界，不应把上式去掉条件推广到 $k=1$。$k<q$ 时还有更细的对数级分界，见[少盒与分区穿刺](FEW-BOX-PIERCING.md)。所有下界也适用于允许用至多 $k$ 个任意凸集作并的更大类。相应上界则使用了盒子的特殊结构。
 
 ## 2　从共同交点数到带权覆盖
+
+下面保留只用任意点权的早期上界，便于辨认需要额外对数的步骤。现行的一般维数上界直接用[新的证明](PRODUCT-PIERCING.md#sec-8)。
 
 先取所有盒子成员关系的有限等价类代表。任取 $m$ 个对象，把不超过 $km$ 个盒子的各坐标端点排好序。每方向要判断左端点是否已到、右端点是否已过。沿数轴满足的这些判断只增不减，故点对这批对象的成员关系至多 $(2km+1)^d$ 种。
 
@@ -45,6 +47,8 @@ $\varepsilon=1/(8qk\ell)$，且 $1/\varepsilon=O_{d,q}(H)$。
 3. 若投影重数至多 $h$，按相同底面分组。组内是区间问题，按最小右端点贪心，穿刺点数至多为该组可选出的不交重区间数。各组取出的重盒在每点至多重叠 $h$ 次。把权重在它们中求和，穿刺点总数至多 $h/\varepsilon$。一维可按只有一组理解。
 
 第 2 项的双对数来自最后的网。[Keller 给出一般盒子弱网的匹配下界](https://hexagonmath.org/pdf/2612.02822v1#page=1)，单凭这个下界不能断定这里的局部相交条件也需要该因子。
+
+<a id="sec-4"></a>
 
 ## 3　一个点同时选择 $q$ 个编号
 
@@ -125,9 +129,9 @@ $B=\max(1,\lfloor((p-1)/(q(q-1)^2))^{1/s}\rfloor)$。因 $B=1$ 的加强情形�
 * 对每个合法实例，给出 $m$ 个点足以命中，$m^{q-d}\le C k^q p^{q-1}$。
 * 构造一个至少含 $p$ 个下标的合法实例，使任意能命中全族的 $n$ 个点都满足 $k^q p^{q-1}\le c n^{q-d}$。
 
-**平面无条件结论** 的 `plane_order` 只要求 $2<q$，`three` 直接展开 $q=3$ 的量词。连接过程分两步。Orders 中的 `plane` 先把问题归结为 `packingLaw`。Station 从研究台源码内部的 `G76.fine_pierce` 得到单矩形的穿刺数不超过不交数的 $1\,452\,960$ 倍，使用坐标转换消去这一假设。该常数属于所用证明，不是本研究的优化结果。三份输入源码来自[研究台正式入口](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/lean/Conjectures/BenGreen/RectangleWeakNet.lean)和其 [Part1](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/lean/Conjectures/BenGreen/RectangleWeakNet/Part1.lean)、[Part2](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/lean/Conjectures/BenGreen/RectangleWeakNet/Part2.lean)。按源码署名，证明改编自 Left to Solve 的 贡献者，涉及 Zerbib 及 Rao、Eom、Kim 的方法。未修改研究台证明。
+**平面无条件结论** 的 `plane_order` 只要求 $2<q$，`three` 直接展开 $q=3$ 的量词。连接过程分两步。Orders 中的 `plane` 先把问题归结为 `packingLaw`。Station 从研究台源码内部的 `G76.fine_pierce` 得到单矩形的穿刺数不超过不交数的 $1\,452\,960$ 倍，使用坐标转换消去这一假设。该常数属于所用证明，不是本研究的优化结果。三份输入源码来自[研究台正式入口](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/lean/Conjectures/BenGreen/RectangleWeakNet.lean)和其 [Part1](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/lean/Conjectures/BenGreen/RectangleWeakNet/Part1.lean)、[Part2](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/lean/Conjectures/BenGreen/RectangleWeakNet/Part2.lean)。按源码署名，证明改编自 Left to Solve 的 @yizhizhangxiu，涉及 Zerbib 及 Rao、Eom、Kim 的方法。未修改研究台证明。
 
-`exact_projected` 只假设 $1\le d<q\le h$，不依赖平面定理。高维一般上界的弱网仍是外部输入，转移接口为 general。没有添加论文公理。
+`exact_projected` 只假设 $1\le d<q\le h$，不依赖平面定理。旧方法把一般弱网作为 general 的外部参数。新的 ProductPiercing.many 对 $1\le d<q$ 直接给出同一个 `exact_order d q none`，无需外部弱网、平面定理或投影条件。`ProductPiercing.upper` 单列出 $k\ge1$ 的全称上界。没有添加论文公理。
 
 * 附加格、共同点、任意重复下标与挖孔独立于实数坐标。切开后的段数、投影重数及构造封装连接到有限网格。
 * 自然数参数核对为简化不等式，把 $q(q-1)^2$ 放大到 $q^3$，选择 $B=1$ 或 $q^3 B^s<p$。上界中 Powers 用 $j=w=qp$。两处均只改变允许的常数。

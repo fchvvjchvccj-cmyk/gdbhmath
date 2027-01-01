@@ -1,8 +1,8 @@
 # 固定测量方向与输出关系，反求最难的目标
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-t)　·　[C133　测量设计与统一恢复](../five-research/C.md#c133)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-t)　·　[C133　测量设计与统一恢复](../five-research/C.md#c133)　·　[低秩恢复与多项式优化](../contents/2027-01-01.md#area-4)
 
-[全观测模型](RANK-SLICE.md) · [小面上界](RANK-MINORS.md) · [完整二维投影](TARGET-PROFILE.md) · [低秩凸包的无穷多个暴露点](MOMENT-FACE.md) · [核方向分区](KERNEL-COVER.md)
+[全观测模型](RANK-SLICE.md) · [任意精度的全部目标覆盖](RANK-LIBRARY.md) · [小面上界](RANK-MINORS.md) · [完整二维投影](TARGET-PROFILE.md) · [低秩凸包的无穷多个暴露点](MOMENT-FACE.md) · [核方向分区](KERNEL-COVER.md)
 
 给定方向表 $V$、输出表 $C$ 和检验维数 $d$。同一组表可用于无穷多张目标表 $Z$。以下方法一次给出对所有 $Z$ 有效的上界、一张逼近该界的目标表，以及可单独复查的分解。关键是把目标设计改写成低秩矩阵的最小代价分解。
 

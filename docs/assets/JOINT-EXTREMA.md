@@ -1,8 +1,8 @@
 # 一个实根同时给出最优值与整份最优见证
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-j)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-j)　·　[低秩恢复、代数次数与精确判定](../contents/new-notes.md#group-1)　·　[低秩恢复与多项式优化](../contents/2027-01-01.md#area-4)
 
-[全观测秩公式](RANK-SLICE.md) · [已知次数上下界](RANK-DEGREE.md) · [双侧增长](RANK-GROWTH.md) · [多元嵌入](RANK-POLYNOMIAL.md)
+[全观测秩公式](RANK-SLICE.md) · [值和唯一见证可分别指定的数域](RANK-FIELD.md) · [已知次数上下界](RANK-DEGREE.md) · [双侧增长](RANK-GROWTH.md) · [多元嵌入](RANK-POLYNOMIAL.md)
 
 仅有最优值的定义方程时，不能从任意几个坐标根拼出最优点。以下方法用一个辅助变量的不同次幂标识坐标。从一张消去式的首项，同时提取最优点的全部坐标。应用到低秩恢复时，可使整份见证和最优值处在同一个小次数的实数域中。
 
@@ -148,7 +148,7 @@ $$
 {"model":"rank_joint","source":2,"outputs":2,"terms":[[[1,0],1],[[0,1],1],[[2,0],-1],[[0,2],-1],[[1,1],"1/12"]],"integer":true}
 ```
 
-把请求送给 `solve.py`，再将结果作为 `answer` 加回原输入并改选 `verify_rank_joint`。本入口针对[多元构造](RANK-POLYNOMIAL.md)生成的题。`optimizer` 给出共同根、隔离区间和坐标多项式，`maximum` 给出原多项式最大值的定义方程，`recovery` 给出实际恢复值的定义方程。二者都允许区间外的额外根。`reduction` 含原始表、有理参数、稀疏见证和实际可达目标。`digits` 控制原多项式上界与见证值之差至多 $10^{-\text{digits}}$。`stats` 给出遍历的盒面、矩阵数和最大阶数。
+把请求送给程序 `solve.py`，再将结果作为 `answer` 加回原输入并改选 `verify_rank_joint`。本入口针对[多元构造](RANK-POLYNOMIAL.md)生成的题。`optimizer` 给出共同根、隔离区间和坐标多项式，`maximum` 给出原多项式最大值的定义方程，`recovery` 给出实际恢复值的定义方程。二者都允许区间外的额外根。`reduction` 含原始表、有理参数、稀疏见证和实际可达目标。`digits` 控制原多项式上界与见证值之差至多 $10^{-\text{digits}}$。`stats` 给出遍历的盒面、矩阵数和最大阶数。
 
 第一个例子的最优坐标是 $\sqrt{4/15},\sqrt{7/30}$。若只用第一坐标投影会合并不同的根。在 $t_0=1$ 展开时，可用 $900s^4-900s^2+1=0$ 在 $(1/2,1)$ 内的根 $s$，恢复两坐标 $31s/2-15s^3$ 与 $15s^3-29s/2$。第二个例子精确得到 $12/23$，可与[二元伯恩斯坦界](MOMENT-SURFACE.md)交叉核对。
 

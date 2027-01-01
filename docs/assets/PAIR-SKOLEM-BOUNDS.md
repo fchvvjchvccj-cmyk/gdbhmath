@@ -1,8 +1,10 @@
 # 两种有效性，定位例外与随机保留全部零点
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-p)　·　[递推、格点计数与周期级数](../contents/new-notes.md#group-2)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-p)　·　[递推、格点计数与周期级数](../contents/new-notes.md#group-2)　·　[多指标递推、保秩与有限检验](../contents/2027-01-01.md#area-3)
 
 [总览](PAIR-METHODS.md) · [随点改变系数](PAIR-MOVING.md) · [共同零点与主项](PAIR-SKOLEM.md)
+
+多指标的[固定规模位长界](PAIR-PROJECTION-HEIGHT.md)和[换行子式证书](PAIR-VALUATION.md)分别处理概率选择和可直接验证整除性的子类。这里保留对单指标输入阶数变化的分析。
 
 这里把研究台的可计算位置界同传统的解数界分开。前者能给出搜索范围，后者足以把一次抽样的随机位数压到输入长度的多项式。第二个结论的证明不调用第一个结论。
 

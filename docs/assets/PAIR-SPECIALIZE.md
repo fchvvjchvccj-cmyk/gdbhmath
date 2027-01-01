@@ -1,10 +1,12 @@
 # 一次有理专化，同时保护无限多个非零条件
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-p)　·　[递推、格点计数与周期级数](../contents/new-notes.md#group-2)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-p)　·　[递推、格点计数与周期级数](../contents/new-notes.md#group-2)　·　[多指标递推、保秩与有限检验](../contents/2027-01-01.md#area-3)
 
 [总览](PAIR-METHODS.md) · [高度与球覆盖](PAIR-MOVING.md) · [格点主项](PAIR-INCIDENCE.md) · [共同零点](PAIR-SKOLEM.md)
 
 ## 1. 纯指数参数族可以从原族抽出很小的覆盖
+
+含指标多项式时见[按余维专化](PAIR-CODIMENSION.md)。新结论保留了在全部指标上选择同一个有理参数的能力。消去不可见指标方向时会扩大覆盖，因此下面的原族代表结论仍单独使用。
 
 取数域 $K$ 和有限生成乘法子群 $G\le(K^*)^m$。记
 

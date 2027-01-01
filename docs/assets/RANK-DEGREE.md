@@ -1,6 +1,6 @@
 # 有理全观测恢复值的代数次数
 
-整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[C138　测量设计与统一恢复](../five-research/C.md#c138)
+整理　**Le Cao**　·　[首页](../../README.md)　·　[总索引](../README.md)　·　[数学笔记](README.md#file-r)　·　[C138　测量设计与统一恢复](../five-research/C.md#c138)　·　[低秩恢复与多项式优化](../contents/2027-01-01.md#area-4)
 
 [秩公式与赫利缩行](RANK-SLICE.md) · [多元构造](RANK-POLYNOMIAL.md) · [三阶精确上界与十二次族](RANK-CORANK.md) · [任意秩的短边差一阶公式](RANK-POLAR.md) · [全矩形精确计数](RANK-SECTIONS.md) · [固定行数的有限算法](RANK-FIXED.md) · [二维检验的分组计数](RANK-GROUPS.md) · [短边为三的平面界](RANK-PLANE.md) · [两输出精确公式](PLANE-ROWS.md) · [双侧增长与共同次数界](RANK-GROWTH.md) · [最优值和整份见证共用一个数域](JOINT-EXTREMA.md) · [一元指定值](MOMENT-FACE.md) · [固定参数的判定分类](RANK-BOOLEAN.md)
 
@@ -24,6 +24,8 @@ $$
 当 $h=d+1$ 且 $b=1$，另有[较小的共同次数界](RANK-CORANK.md) $h\,d^d$。若 $d\ge2,b>0,\min(h,d+b)=d+1$，还能用[极次数公式](RANK-POLAR.md) $P(d,\max(h,d+b))$，行数充足可达到。$p=d=2,h=3,t\ge5$ 的精确最坏次数为十二。$d=2$ 且 $b=1$ 或 $d=2,h=3,b>0$ 时还可用[平面界](RANK-PLANE.md) $3\max(h-1,b+1)^2$，其中 $h=3$ 时总能取等。$d=2,b=1$ 时 [固定行数公式](PLANE-ROWS.md) 进一步给出精确最大值 $A(h,p+3)$，已用于 `rank_degree_bound`。
 
 对任意 $2\le d<\min(h,d+b)$，另可按[全矩形公式](RANK-SECTIONS.md)计算自由矩阵尺寸 $(d+b)\times h$ 的最坏次数。该式在行数充足时精确，程序在定位预算允许时使用它。$d=2$ 时已有[任意行数精确计数](RANK-GROUPS.md)，四列时用闭式，其他需要分组修正的尺寸在分拆预算允许时用完整枚举。
+
+若需要固定行数下的精确值，任意检验维数可用 [`rank_fixed`](RANK-MAXIMUM.md)。它按[截断条件](RANK-LAYOUT.md)和[分层积分](RANK-STRATA.md)比较整组分拆。`rank_degree_bound` 保留本页的通用上界接口和预算回退行为。
 
 固定 $p,d,t$，允许方向数任意，所有有理题中的最大次数满足
 
@@ -161,6 +163,6 @@ $X^L-2$ 由艾森斯坦判别法不可约。将 $\zeta$ 送到 $\omega\zeta$ 的
 {"model":"rank_degree","outputs":2,"source":3,"last_free":1,"degrees":[8,9,11],"digits":10}
 ```
 
-通过 `solve.py` 调用。重验时将结果放入原请求的 `answer`，模型名前加 `verify_`。字段约定同[多项式入口](RANK-POLYNOMIAL.md)。`exact` 给出 (3) 清分母前的根式，`factors` 两个倍率的乘积给出清分母后的变化。`parameters` 逐一隔离正根。`addition` 是清分母前附加目标的上下界，宽度至多 $10^{-\text{digits}}$。`recovery` 给出实际表的区间，下界由所附有理见证取得。精度约束针对 `addition`，整数放大后区间宽度也相应放大。
+通过程序 `solve.py` 调用。重验时将结果放入原请求的 `answer`，模型名前加 `verify_`。字段约定同[多项式入口](RANK-POLYNOMIAL.md)。`exact` 给出 (3) 清分母前的根式，`factors` 两个倍率的乘积给出清分母后的变化。`parameters` 逐一隔离正根。`addition` 是清分母前附加目标的上下界，宽度至多 $10^{-\text{digits}}$。`recovery` 给出实际表的区间，下界由所附有理见证取得。精度约束针对 `addition`，整数放大后区间宽度也相应放大。
 
 重验按互素、正系数和根式公式核对次数，检查隔离区间、交替递推、实际见证及目标。上界接口只计算 (1) 的数值，未枚举所有支撑或求任意输入的最小多项式。
